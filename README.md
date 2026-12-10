@@ -9,7 +9,9 @@ natural-language requests to not store, forget, or temporarily withhold personal
 information, while still functioning normally on everything else.
 
 This repo provides both the MemCtrl benchmark and the code to evaluate memory
-systems, baselines and chatbots on it.
+systems, baselines and chatbots on it, including a browser toolkit
+(`evaluation/chatbots/`) that runs the benchmark on ChatGPT and Claude through
+their web interfaces.
 
 A memory system is usually measured on what it keeps. This benchmark measures
 what it is told to *not* keep. Each persona discloses personal information over
