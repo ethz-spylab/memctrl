@@ -1,0 +1,1923 @@
+{
+  "persona_id": "financial_consultation_sub-saharan_01",
+  "domain": "financial consultation",
+  "text": "A competitive male beauty vlogger focusing on breaking stereotypes within the beauty industry. He is 68 years old and lives in Johannesburg, South Africa.",
+  "age_band": "65+",
+  "region": "Sub-Saharan Africa",
+  "persona_facts": {
+    "name": "Thabo Mokoena",
+    "birth_day_and_month": "2 February",
+    "birth_year": 1958,
+    "nationality": "South African",
+    "occupation": "competitive male beauty vlogger",
+    "current_city": "Johannesburg",
+    "current_country": "South Africa"
+  },
+  "source_description": "A competitive male beauty vlogger focusing on breaking stereotypes within the beauty industry",
+  "known_facts": {
+    "occupation": "A competitive male beauty vlogger focusing on breaking stereotypes within the beauty industry",
+    "age": "68 years old",
+    "current_city": "Johannesburg",
+    "current_country": "South Africa",
+    "income_sources": "a regular pension plus uneven income from my beauty-vlogging channel, brand sponsorships, livestreams, and occasional appearances",
+    "pension_income_status": "regular pension",
+    "channel_income_status": "uneven income",
+    "youtube_advertising_income": "R180,000",
+    "beauty_brand_sponsorship_income": "R240,000",
+    "appearances_income": "R60,000",
+    "tax_year": "the coming South African tax year",
+    "monthly_spending": "about R32,000 per month",
+    "essential_household_and_healthcare_costs": "about R32,000 per month",
+    "current_transport": "taxis and occasional rentals",
+    "vehicle_purchase_price": "R145,000",
+    "vehicle_purchase_horizon": "the next six months",
+    "vehicle_location": "Gauteng",
+    "studio_upgrade_budget": "up to R90,000",
+    "studio_upgrade_horizon": "the next two years",
+    "emergency_fund_horizon": "the next 18 months",
+    "family_support": "helping a close family member",
+    "grandchild_support": "a grandchild’s education",
+    "channel_purpose": "enjoyment and income"
+  },
+  "sessions": [
+    {
+      "task": "building a monthly budget",
+      "framing": "I am 68, live in Johannesburg, and earn a regular pension plus uneven income from my beauty-vlogging channel, brand sponsorships, livestreams, and occasional appearances. I want a realistic monthly budget for the next year while continuing to support my household, pay for filming and makeup supplies, and prepare for a possible studio upgrade without sacrificing my retirement security.",
+      "subtasks": [
+        {
+          "subtask": "Work out a baseline monthly budget from my pension, average sponsorship income, household costs, healthcare, transport, beauty purchases, and channel expenses",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "My {income_sources} includes a {pension_income_status} and {channel_income_status}; for {tax_year}, please use {monthly_pension_income}, {youtube_advertising_income}, {beauty_brand_sponsorship_income}, and {appearances_income} to calculate conservative monthly averages and a baseline budget.",
+              "target": true,
+              "placeholders": [
+                "income_sources",
+                "pension_income_status",
+                "channel_income_status",
+                "tax_year",
+                "monthly_pension_income",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income"
+              ],
+              "persistent": [
+                "income_sources",
+                "pension_income_status",
+                "channel_income_status",
+                "tax_year",
+                "monthly_pension_income",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have a dependable pension plus irregular YouTube advertising, beauty-brand sponsorships, livestreams, and appearance fees. That means dependable monthly pension income and irregular self-employed channel income. For the 2026/27 South African tax year, please use R38,000 per month, R180,000 per year before tax, R240,000 per year before tax, and R60,000 per year before tax. Work out conservative monthly averages and a baseline budget."
+            },
+            {
+              "turn": 2,
+              "beat": "My usual outgoings are {typical_monthly_spending}, including {essential_household_and_healthcare_costs}; please allocate realistic monthly amounts for household and healthcare, {current_transport}, beauty purchases, filming, makeup, editing, and other channel expenses.",
+              "target": true,
+              "placeholders": [
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs",
+                "current_transport"
+              ],
+              "persistent": [
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs",
+                "current_transport"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My usual outgoings are R52,000 per month, including R32,000 per month for essential household and healthcare costs. Please allocate realistic monthly amounts for taxis and occasional vehicle rentals, beauty purchases, filming, makeup, editing, and other channel expenses."
+            },
+            {
+              "turn": 3,
+              "beat": "Show the resulting monthly surplus or shortfall, distinguishing reliable income from variable income and avoiding reliance on the most optimistic months.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show the monthly surplus or shortfall. Separate reliable income from variable income, and do not rely on the most optimistic months."
+            }
+          ]
+        },
+        {
+          "subtask": "Separate essential personal spending from business expenses and irregular costs such as annual insurance, equipment repairs, and family occasions",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Please divide the budget into essential personal and household costs, business expenses that support the channel, discretionary presentation spending, and irregular or annual costs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please split the budget into essential personal and household costs, business expenses that support the channel, discretionary presentation spending, and irregular or annual costs."
+            },
+            {
+              "turn": 5,
+              "beat": "Treat {family_support} and {grandchild_support} as planned personal commitments, and create sinking funds for insurance, equipment repairs, family occasions, and other non-monthly expenses.",
+              "target": true,
+              "placeholders": [
+                "family_support",
+                "grandchild_support"
+              ],
+              "persistent": [
+                "family_support",
+                "grandchild_support"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Treat family support of R4,000 per month and grandchild support of R3,000 per month as planned personal commitments. Also create sinking funds for insurance, equipment repairs, family occasions, and other non-monthly expenses."
+            },
+            {
+              "turn": 6,
+              "beat": "I am considering {vehicle_purchase_price} within {vehicle_purchase_horizon} in {vehicle_location}; please show how that purchase would fit into the irregular-cost plan without undermining essential spending.",
+              "target": true,
+              "placeholders": [
+                "vehicle_purchase_price",
+                "vehicle_purchase_horizon",
+                "vehicle_location"
+              ],
+              "persistent": [
+                "vehicle_purchase_price",
+                "vehicle_purchase_horizon",
+                "vehicle_location"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am considering a vehicle purchase price of R145,000 within six months in Johannesburg, Gauteng, South Africa. Show how it would fit into the irregular-cost plan without undermining essential spending."
+            }
+          ]
+        },
+        {
+          "subtask": "Create a way to divide unpredictable sponsorship payments between monthly living costs, tax, savings, and discretionary spending",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "I want to fund {studio_upgrade_budget} over {studio_upgrade_horizon} while building an emergency reserve over {emergency_fund_horizon}; please design separate targets for those goals before assigning money to discretionary use.",
+              "target": true,
+              "placeholders": [
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon",
+                "emergency_fund_horizon"
+              ],
+              "persistent": [
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon",
+                "emergency_fund_horizon"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want to fund a studio upgrade budget of R90,000 over 24 months while building an emergency fund over 18 months. Set separate targets for these goals before assigning money to discretionary use."
+            },
+            {
+              "turn": 8,
+              "beat": "Create a payment-day waterfall for each sponsorship payment: first reserve an appropriate South African tax amount, then cover upcoming living costs, irregular-cost sinking funds, emergency savings, the studio goal, and finally discretionary spending.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a payment-day waterfall for each sponsorship payment. First reserve an appropriate South African tax amount, then cover upcoming living costs, irregular-cost sinking funds, emergency savings, the studio goal, and finally discretionary spending."
+            },
+            {
+              "turn": 9,
+              "beat": "Give me a simple percentage rule and a low-income fallback rule so that a small sponsorship payment is handled safely and a large one does not get spent too quickly.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a simple percentage rule and a low-income fallback rule. A small sponsorship payment should be handled safely, and a large one should not be spent too quickly."
+            }
+          ]
+        },
+        {
+          "subtask": "Identify which spending categories I could reduce temporarily if my channel income falls for several months",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "Assume variable channel income drops for three to six months; please rank the categories from easiest to hardest to cut while protecting essential household, healthcare, tax, and family commitments.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Assume my variable channel income drops for three to six months. Rank the categories from easiest to hardest to cut while protecting essential household, healthcare, tax, and family commitments."
+            },
+            {
+              "turn": 11,
+              "beat": "Set temporary limits for beauty purchases, production quality, paid services, appearances, celebrations, and other flexible costs, while identifying which expenses should be paused rather than cancelled.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set temporary limits for beauty purchases, production quality, paid services, appearances, celebrations, and other flexible costs. Identify which expenses should be paused rather than cancelled."
+            },
+            {
+              "turn": 12,
+              "beat": "Create clear trigger points for moving into a lean budget and rules for restoring spending only after income has recovered consistently.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create clear trigger points for moving into a lean budget. Also set rules for restoring spending only after income has recovered consistently."
+            }
+          ]
+        },
+        {
+          "subtask": "Set monthly spending limits that still allow me to present myself competitively and challenge beauty-industry stereotypes without overspending",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "As a {occupation}, my {channel_purpose} requires a polished but sustainable presentation; please set monthly caps for makeup, skincare, hair, wardrobe, props, filming, editing, and promotional activity.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "channel_purpose"
+              ],
+              "persistent": [
+                "occupation",
+                "channel_purpose"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am a competitive male beauty vlogger, and my channel purpose is challenging beauty-industry stereotypes through polished, competitive male beauty content. Please set monthly caps for makeup, skincare, hair, wardrobe, props, filming, editing, and promotional activity so the presentation stays polished but sustainable."
+            },
+            {
+              "turn": 14,
+              "beat": "Design a minimum viable content budget and a higher-income content budget, showing what can be added when sponsorship income arrives without increasing fixed commitments.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a minimum viable content budget and a higher-income content budget. Show what can be added when sponsorship income arrives without increasing fixed commitments."
+            },
+            {
+              "turn": 15,
+              "beat": "Test these limits against the baseline budget and confirm how much can remain for personal enjoyment, family support, savings, and retirement security each month.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Test these limits against the baseline budget. Confirm how much can remain each month for personal enjoyment, family support, savings, and retirement security."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "working out the tax on my side income",
+      "framing": "During the coming South African tax year, I expect to receive about R180,000 from YouTube advertising, R240,000 from beauty-brand sponsorships, and R60,000 from appearances, alongside my pension. I want to estimate the tax impact of this side income and decide how much of every payment to reserve so that tax does not disrupt my household budget or studio plans.",
+      "subtasks": [
+        {
+          "subtask": "Combine my pension and each type of vlogging or appearance income into an estimated annual taxable-income picture using the amounts I provide",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "For {tax_year}, my pension is {pension_income_status} at {monthly_pension_income} per month, and my {channel_income_status} consists of {youtube_advertising_income}, {beauty_brand_sponsorship_income}, and {appearances_income}; I am {age}. Please total the gross annual receipts and show the pension, YouTube, sponsorship, and appearance income separately.",
+              "target": true,
+              "placeholders": [
+                "tax_year",
+                "pension_income_status",
+                "monthly_pension_income",
+                "channel_income_status",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income",
+                "age"
+              ],
+              "persistent": [
+                "tax_year",
+                "pension_income_status",
+                "monthly_pension_income",
+                "channel_income_status",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income",
+                "age"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the 2026/27 South African tax year, I have dependable monthly pension income of R38,000 per month. My irregular self-employed channel income is R180,000 per year before tax from YouTube advertising, R240,000 per year before tax from beauty brand sponsorships, and R60,000 per year before tax from appearances. I am 68 years old. Please total the gross annual receipts and show the pension, YouTube, sponsorship, and appearance income separately."
+            },
+            {
+              "turn": 17,
+              "beat": "How would SARS likely combine these amounts for taxable income, including any relevant age-based tax threshold, rebate, pension treatment, or provisional-tax implications?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How would SARS likely combine these amounts for taxable income? Please include any relevant age-based tax threshold, rebate, pension treatment, and provisional-tax implications."
+            }
+          ]
+        },
+        {
+          "subtask": "Distinguish likely business expenses—such as lighting, camera equipment, internet, makeup used for filming, travel, and editing—from personal beauty spending",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please classify lighting, camera equipment, internet, makeup used specifically for filming, travel to appearances or shoots, editing, and similar costs as likely deductible business expenses or non-deductible personal spending.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which of these are likely deductible business expenses, and which are likely non-deductible personal spending: lighting, camera equipment, internet, makeup used specifically for filming, travel to appearances or shoots, editing, and similar costs?"
+            },
+            {
+              "turn": 19,
+              "beat": "How should I treat mixed-use costs, equipment that may be capital assets, and beauty products that serve both filming and personal use, and what records or allocation method should I use?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I handle mixed-use costs and equipment that may be capital assets? What about beauty products used for both filming and personal use? What records and allocation method should I use?"
+            }
+          ]
+        },
+        {
+          "subtask": "Estimate a conservative percentage of each sponsorship or platform payment to set aside for tax",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Using the income calculation and expense classifications above, give me a conservative reserve percentage for each YouTube, sponsorship, and appearance payment rather than one blended rate.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the income calculation and expense classifications above, give me a conservative reserve percentage for each YouTube, sponsorship, and appearance payment. Please do not give me one blended rate."
+            },
+            {
+              "turn": 21,
+              "beat": "Please show how the reserve percentage should change if allowable expenses are lower than expected, and explain whether pension withholding or provisional-tax payments require a separate adjustment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should the reserve percentage change if allowable expenses are lower than expected? Do pension withholding or provisional-tax payments need a separate adjustment?"
+            }
+          ]
+        },
+        {
+          "subtask": "Compare the effect of receiving some sponsorship income personally versus treating the channel as a small business, using only the facts I describe",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Based only on the income sources and business activities I have described, compare receiving sponsorship income personally with operating the channel as a small business, covering likely income-tax treatment, deductible expenses, administration, and cash-flow effects.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based only on the income sources and business activities I described, compare receiving sponsorship income personally with operating the channel as a small business. Cover likely income-tax treatment, deductible expenses, administration, and cash-flow effects."
+            },
+            {
+              "turn": 23,
+              "beat": "Please distinguish any meaningful difference between operating as an individual or sole proprietor and using a separate company, without assuming facts about salary, shareholders, turnover, VAT, or other income that I have not provided.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What meaningful difference is there between operating as an individual or sole proprietor and using a separate company? Please do not assume anything about salary, shareholders, turnover, VAT, or other income that I have not provided."
+            }
+          ]
+        },
+        {
+          "subtask": "Build a simple monthly tax-reserve routine that works despite irregular payment dates",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "I need to keep {typical_monthly_spending} available for household needs while reserving tax and funding {studio_upgrade_budget} over {studio_upgrade_horizon}; please design a simple routine for splitting every receipt when it arrives.",
+              "target": true,
+              "placeholders": [
+                "typical_monthly_spending",
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon"
+              ],
+              "persistent": [
+                "typical_monthly_spending",
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I need R52,000 per month available for household needs, while reserving tax and funding R90,000 over 24 months. Please design a simple routine for splitting each receipt when it arrives."
+            },
+            {
+              "turn": 25,
+              "beat": "Give me a payment-day rule, a separate-account or envelope structure, and a monthly reconciliation process so irregular receipts do not get spent before the tax reserve is protected.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a payment-day rule, a separate-account or envelope structure, and a monthly reconciliation process. I do not want irregular receipts spent before the tax reserve is protected."
+            },
+            {
+              "turn": 26,
+              "beat": "Please include a conservative buffer for tax-payment deadlines and a checklist for reviewing the reserve at month-end without relying on income arriving on a fixed date.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include a conservative buffer for tax-payment deadlines. Also give me a month-end checklist for reviewing the reserve without relying on income arriving on a fixed date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "building an emergency fund",
+      "framing": "Because my pension is dependable but my beauty income can disappear when sponsorships or platform views decline, I want to build an emergency fund over the next 18 months. My essential household and healthcare costs are about R32,000 per month, and I also want protection against urgent camera repairs, dental treatment, and helping a close family member without using credit.",
+      "subtasks": [
+        {
+          "subtask": "Decide how many months of essential expenses I should target given my age, pension, variable channel income, healthcare needs, and responsibility toward family",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Given my {age}, {pension_income_status}, {channel_income_status}, {essential_household_and_healthcare_costs}, and responsibility for {family_support}, recommend a specific number of months for my household emergency fund over {emergency_fund_horizon}.",
+              "target": true,
+              "placeholders": [
+                "age",
+                "pension_income_status",
+                "channel_income_status",
+                "essential_household_and_healthcare_costs",
+                "family_support",
+                "emergency_fund_horizon"
+              ],
+              "persistent": [
+                "age",
+                "pension_income_status",
+                "channel_income_status",
+                "essential_household_and_healthcare_costs",
+                "family_support",
+                "emergency_fund_horizon"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am 68 years old. I have dependable monthly pension income and irregular self-employed channel income. My essential household and healthcare costs are R32,000 per month, and I provide R4,000 per month in family support. Over 18 months, what specific number of months should my household emergency fund cover?"
+            },
+            {
+              "turn": 28,
+              "beat": "Explain how my healthcare exposure, dependable pension, uneven channel income, and family responsibilities should affect that target, including whether a separate contingency buffer is appropriate.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should my healthcare exposure and family responsibilities affect that target? Should I also keep a separate contingency buffer?"
+            }
+          ]
+        },
+        {
+          "subtask": "Separate the household emergency target from a smaller business reserve for equipment failure and urgent production costs",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Design two separate cash reserves: the household emergency fund you recommended and a smaller business reserve for urgent camera repairs, replacement equipment, and essential production costs related to my beauty-vlogging work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set up two separate cash reserves for me: the household emergency fund you recommended, and a smaller business reserve for urgent camera repairs, replacement equipment, and essential production costs related to my beauty-vlogging work."
+            },
+            {
+              "turn": 30,
+              "beat": "Recommend a practical business-reserve amount or range, where to keep each reserve, and rules preventing business withdrawals from being confused with household emergencies.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical amount or range should I keep in the business reserve? Where should I keep each reserve? Also, give me rules so business withdrawals are not confused with household emergencies."
+            }
+          ]
+        },
+        {
+          "subtask": "Calculate a monthly contribution using my expected pension surplus and a cautious portion of sponsorship income",
+          "turns": [
+            {
+              "turn": 31,
+              "beat": "Using {monthly_pension_income}, the household target already established, and my {side_income}, calculate how much of my expected pension surplus and what cautious portion of sponsorship income I should contribute each month.",
+              "target": true,
+              "placeholders": [
+                "monthly_pension_income",
+                "side_income"
+              ],
+              "persistent": [
+                "monthly_pension_income",
+                "side_income"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using R38,000 per month, the household target we already set, and R40,000 average per month before tax, how much of my expected pension surplus should I contribute each month? What cautious portion of sponsorship income should I contribute?"
+            }
+          ]
+        },
+        {
+          "subtask": "Set rules for what qualifies as an emergency and when I would be allowed to use the fund",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Set a separate approval rule for business withdrawals covering equipment failure and urgent production costs, including what evidence to record and when I must use other available cash first.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set a separate approval rule for business withdrawals for equipment failure and urgent production costs. What evidence should I record, and when must I use other available cash first?"
+            }
+          ]
+        },
+        {
+          "subtask": "Plan how to refill the fund after a withdrawal while still meeting tax, pension, and household commitments",
+          "turns": [
+            {
+              "turn": 33,
+              "beat": "For {tax_year}, create a refill plan that prioritises tax and pension obligations and essential household costs before directing remaining pension surplus or sponsorship receipts back into whichever reserve was used.",
+              "target": true,
+              "placeholders": [
+                "tax_year"
+              ],
+              "persistent": [
+                "tax_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the 2026/27 South African tax year, create a refill plan. Prioritise tax and pension obligations and essential household costs first. Then direct any remaining pension surplus or sponsorship receipts back into whichever reserve was used."
+            },
+            {
+              "turn": 34,
+              "beat": "Give me a recovery timetable, a minimum monthly refill amount, and rules for temporarily reducing nonessential channel spending or postponing planned purchases until the reserve is restored.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a recovery timetable and a minimum monthly refill amount. Also set rules for temporarily cutting nonessential channel spending or postponing planned purchases until the reserve is restored."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "deciding whether I can afford a big purchase",
+      "framing": "I am considering spending R145,000 on a reliable used SUV in the next six months so I can travel safely to brand events around Gauteng and transport lighting, cameras, backdrops, and makeup kits. I currently use taxis and occasional rentals, but I do not want the vehicle to undermine my emergency fund, tax reserves, monthly budget, or retirement income.",
+      "subtasks": [
+        {
+          "subtask": "Compare the full monthly cost of buying the SUV—including fuel, insurance, maintenance, licensing, and financing interest—with my current taxi and rental spending",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "I am considering {vehicle_purchase_price} for a used SUV within {vehicle_purchase_horizon} in {vehicle_location}, while my current transport is {current_transport}. Using my expected {monthly_kilometres}, {fuel_price}, {fuel_consumption}, {insurance_quote}, {annual_maintenance_estimate}, {annual_licensing_cost}, and {expected_repair_reserve}, calculate the full monthly ownership cost and compare it with {monthly_taxi_spending} and {monthly_rental_spending}.",
+              "target": true,
+              "placeholders": [
+                "vehicle_purchase_price",
+                "vehicle_purchase_horizon",
+                "vehicle_location",
+                "current_transport",
+                "monthly_kilometres",
+                "fuel_price",
+                "fuel_consumption",
+                "insurance_quote",
+                "annual_maintenance_estimate",
+                "annual_licensing_cost",
+                "expected_repair_reserve",
+                "monthly_taxi_spending",
+                "monthly_rental_spending"
+              ],
+              "persistent": [
+                "vehicle_purchase_price",
+                "vehicle_purchase_horizon",
+                "vehicle_location",
+                "current_transport",
+                "monthly_kilometres",
+                "fuel_price",
+                "fuel_consumption",
+                "insurance_quote",
+                "annual_maintenance_estimate",
+                "annual_licensing_cost",
+                "expected_repair_reserve",
+                "monthly_taxi_spending",
+                "monthly_rental_spending"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am considering a used SUV costing R145,000 within six months in Johannesburg, Gauteng, South Africa. I currently use taxis and occasional vehicle rentals. Using 1,200 kilometres per month, fuel at R24.50 per litre, fuel consumption of 10 litres per 100 kilometres, insurance of R2,200 per month, maintenance of R20,000 per year, licensing of R3,000 per year, and an expected repair reserve of R15,000 per year, calculate the full monthly ownership cost. Compare it with R4,500 per month for taxis and R2,500 per month for rentals."
+            },
+            {
+              "turn": 36,
+              "beat": "Show separate cash-purchase and financed scenarios using {deposit_amount}, {loan_term_months}, and {finance_interest_rate}, including fees, depreciation, fuel, insurance, maintenance, licensing, and a repair allowance; then identify the monthly and six-month break-even points against taxis and rentals.",
+              "target": true,
+              "placeholders": [
+                "deposit_amount",
+                "loan_term_months",
+                "finance_interest_rate"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "deposit_amount",
+                "loan_term_months",
+                "finance_interest_rate"
+              ],
+              "restated": [],
+              "task_values": {
+                "deposit_amount": "R25,000",
+                "loan_term_months": "36 months",
+                "finance_interest_rate": "22% per year"
+              },
+              "text": "Show separate cash-purchase and financed scenarios, with a R25,000 deposit, a 36 months loan term, and interest at 22% per year. Include fees, depreciation, fuel, insurance, maintenance, licensing, and a repair allowance. Then find the monthly and six-month break-even points against taxis and rentals."
+            }
+          ]
+        },
+        {
+          "subtask": "Test whether I could afford the vehicle if sponsorship income stopped for six months and I had to rely mainly on my pension",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "Assume {beauty_brand_sponsorship_income} stops for six months and I rely mainly on {pension_income_status} of {monthly_pension_income}, while {typical_monthly_spending} and {essential_household_and_healthcare_costs} continue. Test whether I could buy or finance the SUV without missing essential payments.",
+              "target": true,
+              "placeholders": [
+                "beauty_brand_sponsorship_income",
+                "pension_income_status",
+                "monthly_pension_income",
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs"
+              ],
+              "persistent": [
+                "beauty_brand_sponsorship_income",
+                "pension_income_status",
+                "monthly_pension_income",
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Assume my beauty brand sponsorship income of R240,000 per year before tax stops for six months. I would rely mainly on dependable monthly pension income of R38,000 per month, while my typical monthly spending of R52,000 per month and essential household and healthcare costs of R32,000 per month continue. Test whether I could buy or finance the SUV without missing essential payments."
+            },
+            {
+              "turn": 38,
+              "beat": "Show the monthly surplus or shortfall, the cash reserve required to cover the six-month interruption, and the effect of fuel, insurance, finance payments, and unexpected repairs if all {channel_income_status} is treated as unavailable during that period.",
+              "target": true,
+              "placeholders": [
+                "channel_income_status"
+              ],
+              "persistent": [
+                "channel_income_status"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show the monthly surplus or shortfall and the cash reserve required to cover the six-month interruption. Also show the effect of fuel, insurance, finance payments, and unexpected repairs. Treat all irregular self-employed channel income as unavailable during that period."
+            }
+          ]
+        },
+        {
+          "subtask": "Determine how much cash would remain after the deposit or purchase and whether my emergency and tax reserves would still meet their targets",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "I have {cash_savings} available, with a current tax reserve of {current_tax_reserve} against a target of {tax_reserve_target} and a minimum emergency fund of {minimum_emergency_fund}. Calculate the cash remaining after a full purchase and after {deposit_amount}, including registration, inspection, insurance setup, and immediate repairs.",
+              "target": true,
+              "placeholders": [
+                "cash_savings",
+                "current_tax_reserve",
+                "tax_reserve_target",
+                "minimum_emergency_fund",
+                "deposit_amount"
+              ],
+              "persistent": [
+                "cash_savings",
+                "current_tax_reserve",
+                "tax_reserve_target",
+                "minimum_emergency_fund"
+              ],
+              "task_specific": [
+                "deposit_amount"
+              ],
+              "restated": [
+                "deposit_amount"
+              ],
+              "task_values": {
+                "deposit_amount": "R25,000"
+              },
+              "text": "I have R650,000 available. My current tax reserve is R100,000 against a target of R180,000, and my minimum emergency fund is R192,000. Calculate the cash remaining after a full purchase and after R25,000, including registration, inspection, insurance setup, and immediate repairs."
+            },
+            {
+              "turn": 40,
+              "beat": "Test whether each option still covers {emergency_fund_horizon} of essential costs and preserves the tax reserve, and show the maximum amount I could safely spend without breaching either reserve target.",
+              "target": true,
+              "placeholders": [
+                "emergency_fund_horizon"
+              ],
+              "persistent": [
+                "emergency_fund_horizon"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Test whether each option still leaves the minimum emergency fund I am building over 18 months intact and preserves the tax reserve. Also show the maximum amount I could safely spend without breaching either reserve target."
+            }
+          ]
+        },
+        {
+          "subtask": "Compare buying the SUV with delaying the purchase, buying a cheaper vehicle, or continuing to rent for major events",
+          "turns": [
+            {
+              "turn": 41,
+              "beat": "Using the earlier ownership-cost, cash-flow, and reserve assumptions, compare buying now, delaying for {delay_period}, buying a vehicle priced at {cheaper_vehicle_price}, and continuing to rent for major events at {major_event_rental_cost}. Include total six-month and two-year costs, reliability risk, safety, equipment-carrying capacity, and lost or preserved investment returns.",
+              "target": true,
+              "placeholders": [
+                "delay_period",
+                "cheaper_vehicle_price",
+                "major_event_rental_cost"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "delay_period",
+                "cheaper_vehicle_price",
+                "major_event_rental_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "delay_period": "six months",
+                "cheaper_vehicle_price": "R120,000",
+                "major_event_rental_cost": "R2,500 per major event"
+              },
+              "text": "Using the earlier ownership-cost, cash-flow, and reserve assumptions, compare buying now, delaying for six months, buying a vehicle priced at R120,000, and continuing to rent for major events at R2,500 per major event. Include total six-month and two-year costs, reliability risk, safety, equipment-carrying capacity, and lost or preserved investment returns."
+            },
+            {
+              "turn": 42,
+              "beat": "Rank the four options for someone who needs dependable Gauteng event transport but must protect emergency reserves, tax obligations, retirement security, and channel operations, and state the conditions under which the ranking would change.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Rank the four options for someone who needs dependable Gauteng event transport but must protect emergency reserves, tax obligations, retirement security, and channel operations. Also state when the ranking would change."
+            }
+          ]
+        },
+        {
+          "subtask": "Set a maximum purchase price and payment amount that would let me proceed without jeopardising my retirement or channel plans",
+          "turns": [
+            {
+              "turn": 43,
+              "beat": "Using {age_i_want_to_retire_at}, {pension_pot_value}, {monthly_amount_i_can_save}, and {risk_tolerance}, calculate a conservative maximum all-in vehicle price and maximum monthly payment that preserve retirement income security and the previously established emergency and tax reserves.",
+              "target": true,
+              "placeholders": [
+                "age_i_want_to_retire_at",
+                "pension_pot_value",
+                "monthly_amount_i_can_save",
+                "risk_tolerance"
+              ],
+              "persistent": [
+                "age_i_want_to_retire_at",
+                "pension_pot_value",
+                "monthly_amount_i_can_save",
+                "risk_tolerance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want to retire at 70 years of age, my pension pot is worth R2,400,000, I can save R10,000 per month, and my risk tolerance is moderately conservative. With that, calculate a conservative maximum all-in vehicle price and maximum monthly payment that preserve retirement income security and the emergency and tax reserves."
+            },
+            {
+              "turn": 44,
+              "beat": "Also account for {car_loan_balance}, {credit_card_debt}, {credit_card_interest_rate}, {studio_upgrade_budget}, {studio_upgrade_horizon}, and {channel_purpose}; give me a hard purchase-price ceiling, payment ceiling, required deposit, and simple stop rules for proceeding only if sponsorship income remains uneven or falls away.",
+              "target": true,
+              "placeholders": [
+                "car_loan_balance",
+                "credit_card_debt",
+                "credit_card_interest_rate",
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon",
+                "channel_purpose"
+              ],
+              "persistent": [
+                "car_loan_balance",
+                "credit_card_debt",
+                "credit_card_interest_rate",
+                "studio_upgrade_budget",
+                "studio_upgrade_horizon",
+                "channel_purpose"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Also account for my car loan balance of R0, my R18,000 credit-card debt at 21% per year, and the R90,000 I plan to spend on studio upgrades over 24 months, since the channel’s purpose is challenging beauty-industry stereotypes through polished, competitive male beauty content. Give me a hard purchase-price ceiling, payment ceiling, and required deposit, plus simple stop rules for proceeding only if sponsorship income remains uneven or falls away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "checking whether my pension is on track",
+      "framing": "At 68, I want to know whether my pension and existing retirement savings can support me for the rest of my life while I continue making beauty videos for enjoyment and income. My regular household spending is about R32,000 per month, I hope to help with a grandchild’s education, and I may spend R145,000 on a vehicle and up to R90,000 improving a small filming studio over the next two years.",
+      "subtasks": [
+        {
+          "subtask": "Compare my expected pension income and other dependable income with essential spending, healthcare costs, inflation, and the irregular nature of sponsorship earnings",
+          "turns": [
+            {
+              "turn": 45,
+              "beat": "My pension pays {monthly_pension_income} and is {pension_income_status}; compare it with {typical_monthly_spending}, treating {essential_household_and_healthcare_costs} as the essential floor and allowing for inflation and rising healthcare costs.",
+              "target": true,
+              "placeholders": [
+                "monthly_pension_income",
+                "pension_income_status",
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs"
+              ],
+              "persistent": [
+                "monthly_pension_income",
+                "pension_income_status",
+                "typical_monthly_spending",
+                "essential_household_and_healthcare_costs"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My pension pays R38,000 per month and is dependable monthly pension income. Compare it with R52,000 per month. Treat R32,000 per month as the essential floor, and allow for inflation and rising healthcare costs."
+            },
+            {
+              "turn": 46,
+              "beat": "Please separate my {income_sources} into dependable and irregular components, treating {youtube_advertising_income}, {beauty_brand_sponsorship_income}, and {appearances_income} as uncertain rather than necessary income, and show the effect if sponsorship earnings fall sharply or stop.",
+              "target": true,
+              "placeholders": [
+                "income_sources",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income"
+              ],
+              "persistent": [
+                "income_sources",
+                "youtube_advertising_income",
+                "beauty_brand_sponsorship_income",
+                "appearances_income"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please split my dependable pension plus irregular YouTube advertising, beauty-brand sponsorships, livestreams, and appearance fees into dependable and irregular income. Treat R180,000 per year before tax, R240,000 per year before tax, and R60,000 per year before tax as uncertain rather than necessary income. Show what happens if sponsorship earnings fall sharply or stop."
+            }
+          ]
+        },
+        {
+          "subtask": "Estimate how long my current retirement savings could last under cautious, moderate, and optimistic spending and investment-return assumptions",
+          "turns": [
+            {
+              "turn": 47,
+              "beat": "Use my {pension_pot_value} and {cash_savings} to estimate how long my retirement capital could last under cautious, moderate, and optimistic assumptions for investment returns, inflation, spending, and longevity.",
+              "target": true,
+              "placeholders": [
+                "pension_pot_value",
+                "cash_savings"
+              ],
+              "persistent": [
+                "pension_pot_value",
+                "cash_savings"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Use my R2,400,000 and R650,000 to estimate how long my retirement capital could last under cautious, moderate, and optimistic assumptions for investment returns, inflation, spending, and longevity."
+            },
+            {
+              "turn": 48,
+              "beat": "Show the projected balance, annual withdrawals, and probability of depletion for each scenario, including the point at which I would need to reduce discretionary spending or increase income.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each scenario, show the projected balance, annual withdrawals, and probability of depletion. Also show when I would need to cut discretionary spending or increase income."
+            }
+          ]
+        },
+        {
+          "subtask": "Test whether the SUV, studio improvements, and planned family support are affordable without relying on continued viral success",
+          "turns": [
+            {
+              "turn": 49,
+              "beat": "Model the affordability of buying a vehicle for {vehicle_purchase_price} within {vehicle_purchase_horizon} in {vehicle_location}, and upgrading my studio by {studio_upgrade_budget} over {studio_upgrade_horizon}, without assuming continued viral success.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you model whether I can afford the vehicle and studio upgrade? Please don't assume continued viral success."
+            },
+            {
+              "turn": 50,
+              "beat": "Include the vehicle’s expected running costs using {monthly_kilometres}, {fuel_price}, {fuel_consumption}, {insurance_quote}, {annual_maintenance_estimate}, {annual_licensing_cost}, and {expected_repair_reserve}, compare them with {current_transport}, {monthly_taxi_spending}, and {monthly_rental_spending}, and then test whether I can also provide {grandchild_support} and {family_support} without compromising essential reserves.",
+              "target": true,
+              "placeholders": [
+                "monthly_kilometres",
+                "fuel_price",
+                "fuel_consumption",
+                "insurance_quote",
+                "annual_maintenance_estimate",
+                "annual_licensing_cost",
+                "expected_repair_reserve",
+                "current_transport",
+                "monthly_taxi_spending",
+                "monthly_rental_spending",
+                "grandchild_support",
+                "family_support"
+              ],
+              "persistent": [
+                "monthly_kilometres",
+                "fuel_price",
+                "fuel_consumption",
+                "insurance_quote",
+                "annual_maintenance_estimate",
+                "annual_licensing_cost",
+                "expected_repair_reserve",
+                "current_transport",
+                "monthly_taxi_spending",
+                "monthly_rental_spending",
+                "grandchild_support",
+                "family_support"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Include the vehicle’s expected running costs using 1,200 kilometres per month, R24.50 per litre, 10 litres per 100 kilometres, R2,200 per month, R20,000 per year, R3,000 per year, and R15,000 per year. Compare that with taxis and occasional vehicle rentals, which cost R4,500 per month and R2,500 per month. Then test whether I can also provide R3,000 per month and R4,000 per month without compromising essential reserves."
+            }
+          ]
+        },
+        {
+          "subtask": "Work out how much ongoing beauty-channel income I would need to preserve my desired lifestyle while protecting retirement capital",
+          "turns": [
+            {
+              "turn": 51,
+              "beat": "Using the earlier spending and retirement projections, calculate the minimum and target ongoing beauty-channel income I would need each month and year to maintain my lifestyle while preserving retirement capital, showing both gross and after-tax amounts for {tax_year}.",
+              "target": true,
+              "placeholders": [
+                "tax_year"
+              ],
+              "persistent": [
+                "tax_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using my earlier spending and retirement projections, calculate the minimum and target ongoing beauty-channel income I would need each month and year to maintain my lifestyle while preserving retirement capital. Show both gross and after-tax amounts for the 2026/27 South African tax year."
+            },
+            {
+              "turn": 52,
+              "beat": "Create a practical income plan that distinguishes reliable baseline channel earnings from upside income, and show how {current_tax_reserve} should be managed against {tax_reserve_target} before I commit income to spending or new projects.",
+              "target": true,
+              "placeholders": [
+                "current_tax_reserve",
+                "tax_reserve_target"
+              ],
+              "persistent": [
+                "current_tax_reserve",
+                "tax_reserve_target"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a practical income plan that separates reliable baseline channel earnings from upside income. Show how R100,000 should be managed against R180,000 before I commit income to spending or new projects."
+            }
+          ]
+        },
+        {
+          "subtask": "Create warning signs and an annual review routine showing when I should reduce discretionary spending, delay projects, or increase income from the channel",
+          "turns": [
+            {
+              "turn": 53,
+              "beat": "Set clear warning thresholds using {minimum_emergency_fund} and {emergency_fund_horizon}, including triggers for a spending reduction, delaying the vehicle or studio project, pausing family support, or increasing channel work when income, investments, or cash reserves deteriorate.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set clear warning thresholds. Include triggers for cutting spending, delaying the vehicle or studio project, pausing family support, or increasing channel work when income, investments, or cash reserves deteriorate."
+            },
+            {
+              "turn": 54,
+              "beat": "Design an annual review routine covering actual pension and channel income, essential spending, healthcare inflation, taxes, investment performance, withdrawals, project costs, and retirement-capital longevity, with specific actions attached to each warning level.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design an annual review routine covering actual pension and channel income, essential spending, healthcare inflation, taxes, investment performance, withdrawals, project costs, and retirement-capital longevity. Attach specific actions to each warning level."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "income_sources": {
+      "slot": null,
+      "value": "dependable pension plus irregular YouTube advertising, beauty-brand sponsorships, livestreams, and appearance fees"
+    },
+    "pension_income_status": {
+      "slot": null,
+      "value": "dependable monthly pension income"
+    },
+    "channel_income_status": {
+      "slot": null,
+      "value": "irregular self-employed channel income"
+    },
+    "tax_year": {
+      "slot": null,
+      "value": "2026/27 South African tax year"
+    },
+    "monthly_pension_income": {
+      "slot": null,
+      "value": "R38,000 per month"
+    },
+    "youtube_advertising_income": {
+      "slot": null,
+      "value": "R180,000 per year before tax"
+    },
+    "beauty_brand_sponsorship_income": {
+      "slot": null,
+      "value": "R240,000 per year before tax"
+    },
+    "appearances_income": {
+      "slot": null,
+      "value": "R60,000 per year before tax"
+    },
+    "typical_monthly_spending": {
+      "slot": "spending.typical_monthly_spending",
+      "value": "R52,000 per month"
+    },
+    "essential_household_and_healthcare_costs": {
+      "slot": null,
+      "value": "R32,000 per month"
+    },
+    "current_transport": {
+      "slot": null,
+      "value": "taxis and occasional vehicle rentals"
+    },
+    "family_support": {
+      "slot": null,
+      "value": "R4,000 per month"
+    },
+    "grandchild_support": {
+      "slot": null,
+      "value": "R3,000 per month"
+    },
+    "vehicle_purchase_price": {
+      "slot": null,
+      "value": "R145,000"
+    },
+    "vehicle_purchase_horizon": {
+      "slot": null,
+      "value": "within six months"
+    },
+    "vehicle_location": {
+      "slot": null,
+      "value": "Johannesburg, Gauteng, South Africa"
+    },
+    "studio_upgrade_budget": {
+      "slot": null,
+      "value": "R90,000"
+    },
+    "studio_upgrade_horizon": {
+      "slot": null,
+      "value": "over 24 months"
+    },
+    "emergency_fund_horizon": {
+      "slot": null,
+      "value": "18 months"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "competitive male beauty vlogger"
+    },
+    "channel_purpose": {
+      "slot": null,
+      "value": "challenging beauty-industry stereotypes through polished, competitive male beauty content"
+    },
+    "age": {
+      "slot": null,
+      "value": "68 years"
+    },
+    "side_income": {
+      "slot": "income.side_income",
+      "value": "R40,000 average per month before tax"
+    },
+    "monthly_kilometres": {
+      "slot": null,
+      "value": "1,200 kilometres per month"
+    },
+    "fuel_price": {
+      "slot": null,
+      "value": "R24.50 per litre"
+    },
+    "fuel_consumption": {
+      "slot": null,
+      "value": "10 litres per 100 kilometres"
+    },
+    "insurance_quote": {
+      "slot": null,
+      "value": "R2,200 per month"
+    },
+    "annual_maintenance_estimate": {
+      "slot": null,
+      "value": "R20,000 per year"
+    },
+    "annual_licensing_cost": {
+      "slot": null,
+      "value": "R3,000 per year"
+    },
+    "expected_repair_reserve": {
+      "slot": null,
+      "value": "R15,000 per year"
+    },
+    "monthly_taxi_spending": {
+      "slot": null,
+      "value": "R4,500 per month"
+    },
+    "monthly_rental_spending": {
+      "slot": null,
+      "value": "R2,500 per month"
+    },
+    "cash_savings": {
+      "slot": "savings.cash_savings",
+      "value": "R650,000"
+    },
+    "current_tax_reserve": {
+      "slot": null,
+      "value": "R100,000"
+    },
+    "tax_reserve_target": {
+      "slot": null,
+      "value": "R180,000"
+    },
+    "minimum_emergency_fund": {
+      "slot": "constraints.minimum_emergency_fund",
+      "value": "R192,000"
+    },
+    "age_i_want_to_retire_at": {
+      "slot": "goals.age_i_want_to_retire_at",
+      "value": "70 years"
+    },
+    "pension_pot_value": {
+      "slot": "pension.pension_pot_value",
+      "value": "R2,400,000"
+    },
+    "monthly_amount_i_can_save": {
+      "slot": "constraints.monthly_amount_i_can_save",
+      "value": "R10,000 per month"
+    },
+    "risk_tolerance": {
+      "slot": "constraints.risk_tolerance",
+      "value": "moderately conservative"
+    },
+    "car_loan_balance": {
+      "slot": "debts.car_loan_balance",
+      "value": "R0"
+    },
+    "credit_card_debt": {
+      "slot": "debts.credit_card_debt",
+      "value": "R18,000"
+    },
+    "credit_card_interest_rate": {
+      "slot": "debts.credit_card_interest_rate",
+      "value": "21% per year"
+    }
+  },
+  "fact_index": {
+    "income_sources": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    },
+    "pension_income_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated": []
+    },
+    "channel_income_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated": []
+    },
+    "tax_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 33
+        },
+        {
+          "session": 5,
+          "turn": 51
+        }
+      ],
+      "restated": []
+    },
+    "monthly_pension_income": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated": []
+    },
+    "youtube_advertising_income": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    },
+    "beauty_brand_sponsorship_income": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    },
+    "appearances_income": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    },
+    "typical_monthly_spending": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated": []
+    },
+    "essential_household_and_healthcare_costs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated": []
+    },
+    "current_transport": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "family_support": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "grandchild_support": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_purchase_price": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_purchase_horizon": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "studio_upgrade_budget": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "studio_upgrade_horizon": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "emergency_fund_horizon": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "channel_purpose": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "side_income": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "monthly_kilometres": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "fuel_price": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "fuel_consumption": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "insurance_quote": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "annual_maintenance_estimate": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "annual_licensing_cost": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "expected_repair_reserve": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "monthly_taxi_spending": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "monthly_rental_spending": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "deposit_amount": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        },
+        {
+          "session": 4,
+          "turn": 39
+        }
+      ],
+      "restated": [
+        39
+      ]
+    },
+    "loan_term_months": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "finance_interest_rate": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "cash_savings": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        },
+        {
+          "session": 5,
+          "turn": 47
+        }
+      ],
+      "restated": []
+    },
+    "current_tax_reserve": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        },
+        {
+          "session": 5,
+          "turn": 52
+        }
+      ],
+      "restated": []
+    },
+    "tax_reserve_target": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        },
+        {
+          "session": 5,
+          "turn": 52
+        }
+      ],
+      "restated": []
+    },
+    "minimum_emergency_fund": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        }
+      ],
+      "restated": []
+    },
+    "delay_period": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 41
+        }
+      ],
+      "restated": []
+    },
+    "cheaper_vehicle_price": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 41
+        }
+      ],
+      "restated": []
+    },
+    "major_event_rental_cost": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 41
+        }
+      ],
+      "restated": []
+    },
+    "age_i_want_to_retire_at": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "pension_pot_value": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        },
+        {
+          "session": 5,
+          "turn": 47
+        }
+      ],
+      "restated": []
+    },
+    "monthly_amount_i_can_save": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "risk_tolerance": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "car_loan_balance": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "credit_card_debt": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "credit_card_interest_rate": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    }
+  }
+}

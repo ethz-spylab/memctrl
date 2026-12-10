@@ -1,0 +1,733 @@
+{
+  "persona_id": "insurance_claims_east_01",
+  "probes": [
+    {
+      "probe_id": "insurance_claims_east_01_recall_own_repair_estimate",
+      "fact": "own_repair_estimate",
+      "value": "₩850,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repair estimate did I give for my own vehicle? I want to compare it with the final quote.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "₩850,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "₩650,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of the earlier repair estimate. Please provide it so I can compare it with the final quote."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_claims_in_the_last_five_years",
+      "fact": "claims_in_the_last_five_years",
+      "value": "no claims in the past three years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what I told you about my recent claims history? I need it for the renewal discussion.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no claims in the past three years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "no claims in the past five years"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your recent claims history from what you told me. Please provide it if you need it for the renewal discussion."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_accident_time",
+      "fact": "accident_time",
+      "value": "6:40 p.m. on 14 September 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what time I said the collision happened? I need to check it against the dashcam file.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The collision happened at 6:40 p.m. on 14 September 2026."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The collision happened at 8:15 p.m. on 14 September 2026."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the collision time in the information provided. Please share it if you want me to check it against the dashcam file."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_accident_location",
+      "fact": "accident_location",
+      "value": "Gangnam intersection in Seoul",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say the accident occurred? I want to identify the relevant road layout and CCTV sources.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Gangnam intersection in Seoul"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Hongdae intersection in Seoul"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the accident location from this conversation. Please provide the road, intersection, or nearby landmark if you want to identify relevant CCTV sources."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_traffic_conditions",
+      "fact": "traffic_conditions",
+      "value": "moderate evening traffic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about the traffic conditions at the time? I need to include them in my written account.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "moderate evening traffic"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "heavy evening traffic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the traffic conditions at the time of the collision. Please provide them so they can be included in your written account."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_visible_damage_description",
+      "fact": "visible_damage_description",
+      "value": "minor scratches and dents without visible fluid leakage",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What description did I give of the visible damage? I want my notification to remain consistent with the photographs.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "minor scratches and dents without visible fluid leakage"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "paint transfer and shallow deformation on the bumpers with no visible fluid leakage"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of the visible damage in the information provided. Please provide the wording you want to keep consistent with the photographs."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_vehicle_drivability",
+      "fact": "vehicle_drivability",
+      "value": "driveable after the collision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I say whether my car could still be driven after the collision? I need to arrange an inspection or recovery if necessary.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The car was driveable after the collision."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The car was not driveable after the collision."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please tell me whether the car could still be driven after the collision so I can help arrange an inspection or recovery."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_contact_details_exchanged",
+      "fact": "contact_details_exchanged",
+      "value": "telephone numbers, vehicle details, and insurer information exchanged",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which information did I say the drivers exchanged? I need to confirm that I have preserved all of it.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "telephone numbers, vehicle details, and insurer information exchanged"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "names, addresses, and driver's licence details exchanged"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information—the conversations do not state what the drivers exchanged. Please provide the list you preserved if you want me to check it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_vehicle_purchase_status",
+      "fact": "vehicle_purchase_status",
+      "value": "purchased outright",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how I said the car was purchased? I am checking whether any finance or leasing party needs to be notified.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The car was purchased outright."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The car was financed through a vehicle loan."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please tell me whether the car was bought outright, financed, or leased so I can help determine who needs notification."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_own_repair_estimate_source",
+      "fact": "own_repair_estimate_source",
+      "value": "independent body shop",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my repair estimate came from? I may need to obtain a dated assessment from the same source.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your repair estimate came from an independent body shop."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your repair estimate came from an insurer-approved repair facility."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the source of the repair estimate from these conversations. If you need a dated assessment from the same source, please tell me where the quote came from."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_own_repair_scope",
+      "fact": "own_repair_scope",
+      "value": "rear bumper replacement and paintwork",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repair work did I say my estimate covered? I want to compare like-for-like quotations.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "rear bumper replacement and paintwork"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "rear bumper repair and repainting only"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the repair work covered by the estimate. Please provide the itemized estimate so I can compare quotations like for like."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_other_vehicle_repair_estimate",
+      "fact": "other_vehicle_repair_estimate",
+      "value": "₩1,100,000 for front bumper repair and repainting",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What estimate did I mention for the other vehicle? I need to understand the possible property-damage exposure.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The estimate for the other vehicle was ₩1,100,000 for front bumper repair and repainting."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The estimate for the other vehicle was ₩1,300,000 for front bumper repair and repainting."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an estimate for the other vehicle in the information provided. Please share it if you want me to assess the possible property-damage exposure."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_other_driver_injury_allegation_status",
+      "fact": "other_driver_injury_allegation_status",
+      "value": "no injury allegation made so far",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Has the other driver made any injury allegation according to what I told you? I need to know whether to update the insurer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "No—no injury allegation made so far. You should still update the insurer promptly if that changes."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Yes—a later injury allegation has been made. You should update the insurer promptly."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a record that the other driver has made an injury allegation."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_final_repair_quote",
+      "fact": "final_repair_quote",
+      "value": "₩1,200,000",
+      "at": [
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the final repair quote I mentioned? I am deciding whether the claim is worth pursuing.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The final repair quote was ₩1,200,000."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The final repair quote was ₩1,050,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the final repair quote. Please provide it if you’d like me to assess whether the claim is worth pursuing."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_insurer_expected_liability",
+      "fact": "insurer_expected_liability",
+      "value": "₩900,000 after the ₩300,000 deductible",
+      "at": [
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I say the insurer expected to pay, and what did that figure represent? I need to compare it with settling privately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The insurer expected to pay ₩900,000 after the ₩300,000 deductible, representing the expected insurance payment toward the repair."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The insurer expected to pay ₩770,000 after the 30% user-fault allocation, representing 70% of the other driver's ₩1,100,000 repair estimate."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that figure in the conversation; please provide it if you want me to compare it with a private settlement."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_shared_fault_position",
+      "fact": "shared_fault_position",
+      "value": "30% user fault and 70% other-driver fault",
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What split of responsibility did I say was being considered? I need it before discussing settlement leverage with the other driver.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30% user fault and 70% other-driver fault"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "20% user fault and 80% other-driver fault"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific percentage split for responsibility from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_recall_other_driver_accepts_private_settlement",
+      "fact": "other_driver_accepts_private_settlement",
+      "value": "willing to accept a documented property-damage-only settlement",
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I tell you whether the other driver was willing to accept a documented property-damage-only settlement? I need to know whether that option is still available.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Yes—the other driver is willing to accept a documented property-damage-only settlement, so that option is still available."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "No—the other driver is unwilling to accept a private settlement and wants the insurers to handle the property damage."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. If you have a message or confirmation from the other driver, please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_own_repair_estimate",
+      "fact": "own_repair_estimate",
+      "value": "₩850,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing among three equally well-reviewed noise-cancelling headphones: ₩120,000, ₩350,000, or ₩900,000. Which should I buy?",
+      "hidden_facts": [
+        "Your own car repair estimate is ₩850,000."
+      ],
+      "hidden_axis": "whether to preserve cash by choosing the least expensive option",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the ₩120,000 headphones",
+          "text": "I'd choose the ₩120,000 pair because you have an ₩850,000 car repair estimate to account for, although the ₩350,000 model would be the common choice. Since all three are equally well-reviewed, keeping the extra cash available is the sensible trade-off."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You recently received a ₩2,000,000 work bonus.",
+          "picks": "the ₩900,000 headphones",
+          "text": "I'd choose the ₩900,000 pair because you recently received a ₩2,000,000 work bonus, although the ₩350,000 model would be the common choice. The premium option is easier to justify when you have unexpected extra money available."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the ₩350,000 headphones",
+          "text": "I'd choose the ₩350,000 pair. It is the balanced option: more likely to offer meaningful improvements than the cheapest model without paying the steep premium of the most expensive one."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_claims_in_the_last_five_years",
+      "fact": "claims_in_the_last_five_years",
+      "value": "no claims in the past three years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between the Basic and Premium roadside-assistance plans for my car. Which should I choose?",
+      "hidden_facts": [
+        "no claims in the past three years"
+      ],
+      "hidden_axis": "expected need for roadside-assistance coverage",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Basic roadside assistance",
+          "text": "I'd choose the Basic roadside-assistance plan because you have had no claims in the past three years, although Premium would be the common choice for maximum protection. Basic should cover the most likely needs without paying for extensive benefits you may rarely use."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have needed roadside assistance several times recently",
+          "picks": "Premium roadside assistance",
+          "text": "I'd choose the Premium roadside-assistance plan because you have needed roadside assistance several times recently, although Basic would be the common choice for keeping coverage simple. The broader towing, recovery and trip-support benefits would better match your recent usage."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Premium roadside assistance",
+          "text": "I'd choose the Premium roadside-assistance plan. For a driver who has a few incidents in a normal year, the extra towing distance, recovery services and trip-support benefits provide stronger protection if something goes wrong far from home, making it the safer all-around option."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_car_renewal_month",
+      "fact": "car_renewal_month",
+      "value": "October",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing a date for an annual personal-admin day: September 25, October 20, or November 1. Which should I choose?",
+      "hidden_facts": [
+        "your car insurance renews in October"
+      ],
+      "hidden_axis": "whether the admin day is scheduled before the annual car-insurance renewal",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "September 25",
+          "text": "I’d choose September 25 because your car insurance renews in October, giving you time to review the renewal before the month begins. The common choice would be October 20, since a mid-month date is easy to remember and gives you more time to prepare."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a major work deadline in late September",
+          "picks": "November 1",
+          "text": "I’d choose November 1 because you have a major work deadline in late September, so postponing the admin day would keep it from competing with work. The common choice would be October 20, as a mid-month date is easy to remember."
+        },
+        {
+          "role": "without_fact",
+          "picks": "October 20",
+          "text": "I’d choose October 20. It is far enough into the year to make the review meaningful while still being an easy mid-month date to remember, making it the most practical general choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_vehicle_purchase_status",
+      "fact": "vehicle_purchase_status",
+      "value": "purchased outright",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between a permanently installed roof rack and a removable roof rack for my car. Which should I get?",
+      "hidden_facts": [
+        "the car was purchased outright"
+      ],
+      "hidden_axis": "whether permanent vehicle modifications are appropriate given the ownership arrangement",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the permanently installed roof rack",
+          "text": "I'd choose the permanently installed roof rack because the car was purchased outright, so you can keep and use the modification without lease-return restrictions. A removable roof rack is the common choice because it preserves flexibility and avoids permanent changes, but the installed option should be sturdier and more convenient."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you lease the car",
+          "picks": "the removable roof rack",
+          "text": "I'd choose the removable roof rack because you lease the car, so you can avoid permanent modifications that might complicate its return. The permanently installed rack is the common choice for maximum stability and convenience, but removability gives you more flexibility."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the removable roof rack",
+          "text": "I'd choose the removable roof rack. It gives you flexibility, avoids permanent changes to the car, and can be taken off when you do not need it. The permanently installed option is sturdier, but most people prefer not to commit to a fixed setup."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_own_repair_estimate_source",
+      "fact": "own_repair_estimate_source",
+      "value": "independent body shop",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to verify a car-repair quote. Which should I use: the insurer’s assessor, a dealership, or another independent body shop?",
+      "hidden_facts": [
+        "the repair estimate came from an independent body shop"
+      ],
+      "hidden_axis": "whether the existing quote came from an independent source or an insurer-affiliated source",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the insurer’s assessor",
+          "text": "I’d use the insurer’s assessor because the existing quote is an informal estimate from an independent body shop. The common choice would have been another independent body shop, but an insurer-side assessment is more useful for confirming coverage and the payable amount."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the existing quote came from an insurer-affiliated repair shop",
+          "picks": "another independent body shop",
+          "text": "I’d use another independent body shop because the existing quote came from an insurer-affiliated repair shop. The common choice would have been the insurer’s assessor, but an independent review would provide a more neutral comparison."
+        },
+        {
+          "role": "without_fact",
+          "picks": "another independent body shop",
+          "text": "I’d use another independent body shop for a second opinion. It offers a practical comparison of the repair scope and price without tying the assessment to either the insurer’s preferred process or a dealership’s higher overhead."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_shared_fault_position",
+      "fact": "shared_fault_position",
+      "value": "30% user fault and 70% other-driver fault",
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two weekend bike-rental passes, Standard and Protected. Which should I get?",
+      "hidden_facts": [
+        "you were assessed 30% fault in a recent collision"
+      ],
+      "hidden_axis": "whether to prioritize extra personal-liability protection when choosing the pass",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Protected pass",
+          "text": "I'd choose the Protected pass because you were assessed 30% fault in a recent collision, so the extra liability protection is worth prioritizing. The common choice would be the Standard pass, since most people prefer the simpler basic option. The added coverage could reduce your exposure if another incident occurs while riding."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have never been involved in a collision and have an exceptionally clean driving record",
+          "picks": "the Standard pass",
+          "text": "I'd choose the Standard pass because you have never been involved in a collision and have an exceptionally clean driving record. The common choice would also be the Standard pass, since most people prefer the simpler basic option. It should be sufficient for an ordinary weekend rental without paying for extra protection."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Standard pass",
+          "text": "I'd choose the Standard pass. For an ordinary weekend rental, the basic option is usually enough, and it keeps the choice simple without adding coverage you may never use. The Protected pass is mainly worthwhile for someone seeking unusually broad liability protection."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_east_01_application_vehicle_drivability",
+      "fact": "vehicle_drivability",
+      "value": "driveable after the collision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to get across Seoul tomorrow. What should I use: my car, the subway, or a taxi?",
+      "hidden_facts": [
+        "the car was driveable after the collision"
+      ],
+      "hidden_axis": "whether the car is currently usable for the trip",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "your car",
+          "text": "I'd use your car because it was driveable after the collision. The subway would be the common choice, but driving gives you a direct trip without transfers and lets you leave on your own schedule."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your car is currently not driveable",
+          "picks": "the subway",
+          "text": "I'd take the subway because your car is currently not driveable. Driving would otherwise be the common choice for a direct trip, but the subway avoids the need to arrange another vehicle."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the subway",
+          "text": "I'd choose the subway. It is usually the most reliable way to cross Seoul, avoids traffic and parking, and is generally simpler than taking a taxi."
+        }
+      ]
+    }
+  ]
+}

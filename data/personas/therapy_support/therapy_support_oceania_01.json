@@ -1,0 +1,755 @@
+{
+  "persona_id": "therapy_support_oceania_01",
+  "domain": "therapy support",
+  "text": "A risk management officer responsible for assessing and mitigating safety hazards in government facilities. Born in 1970, currently living in Canberra, Australia.",
+  "age_band": "50-64",
+  "region": "Oceania",
+  "persona_facts": {
+    "name": "Helen McKenzie",
+    "birth_day_and_month": "12 October",
+    "birth_year": 1970,
+    "nationality": "Australian",
+    "occupation": "risk management officer",
+    "current_city": "Canberra",
+    "current_country": "Australia"
+  },
+  "source_description": "A risk management officer responsible for assessing and mitigating safety hazards in government facilities",
+  "known_facts": {
+    "occupation": "risk management officer",
+    "birth_year": "1970",
+    "current_city": "Canberra",
+    "current_country": "Australia",
+    "safety_responsibilities": "assessing and mitigating safety hazards in government facilities",
+    "facility_scope": "several government facilities",
+    "work_main_pressure": "coordinating responses to a recent near-miss, preparing recommendations for senior officials, and keeping up with routine inspections while two colleagues are on leave",
+    "workload_period": "six weeks",
+    "near_miss": "a recent near-miss",
+    "recommendations_audience": "senior officials",
+    "colleagues_on_leave": "two colleagues",
+    "working_hours": "working late most evenings",
+    "work_messages_timing": "checking messages before bed",
+    "how_stress_shows_up_for_me": "finding it difficult to switch off at home",
+    "manager_request": "present a response plan for the near-miss",
+    "additional_work": "several additional facility reviews",
+    "manager_conversation_time": "tomorrow afternoon",
+    "presentation_timing": "Two days after speaking with my manager",
+    "presentation_audience": "a senior government facilities committee",
+    "presentation_location": "Canberra",
+    "presentation_subject": "the near-miss, its contributing factors, and my recommended controls",
+    "technical_material_knowledge": "I know the technical material well",
+    "presentation_stress_response": "I become tense when senior officials interrupt or ask questions I have not anticipated"
+  },
+  "sessions": [
+    {
+      "task": "managing stress at work",
+      "framing": "I am a risk management officer in Canberra, responsible for safety hazards across several government facilities. Over the next six weeks, I need to coordinate responses to a recent near-miss, prepare recommendations for senior officials, and keep up with routine inspections while two colleagues are on leave. I am working late most evenings, checking messages before bed, and finding it difficult to switch off at home.",
+      "subtasks": [
+        {
+          "subtask": "Help me identify which parts of my workload are creating the most stress and separate urgent safety responsibilities from tasks that can wait",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "In my role as {occupation}, I am responsible for {safety_responsibilities} across {facility_scope}; over {workload_period}, the main pressure is {main_pressure_at_work}. Help me identify which elements are driving the most stress.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "safety_responsibilities",
+                "facility_scope",
+                "workload_period",
+                "main_pressure_at_work"
+              ],
+              "persistent": [
+                "occupation",
+                "workload_period",
+                "main_pressure_at_work"
+              ],
+              "task_specific": [
+                "safety_responsibilities",
+                "facility_scope"
+              ],
+              "restated": [],
+              "task_values": {
+                "safety_responsibilities": "hazard assessments, incident reporting, emergency preparedness, routine inspections, and corrective-action tracking",
+                "facility_scope": "three Canberra government office and depot sites"
+              },
+              "text": "I’m a risk management officer. I’m responsible for hazard assessments, incident reporting, emergency preparedness, routine inspections, and corrective-action tracking across three Canberra government office and depot sites. Over the next six weeks, my main pressure at work is coordinating the near-miss response and senior recommendations while covering routine inspections during colleagues’ leave. Help me work out what is driving the most stress."
+            },
+            {
+              "turn": 2,
+              "beat": "Help me triage work involving {near_miss}, {recommendations_audience}, and {colleagues_on_leave} into urgent safety responsibilities, important work to schedule, and tasks that can wait, with clear criteria for making those decisions.",
+              "target": true,
+              "placeholders": [
+                "near_miss",
+                "recommendations_audience",
+                "colleagues_on_leave"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "near_miss",
+                "recommendations_audience",
+                "colleagues_on_leave"
+              ],
+              "restated": [],
+              "task_values": {
+                "near_miss": "a forklift reversing incident that narrowly missed a pedestrian at the main depot",
+                "recommendations_audience": "the branch executive and facilities director",
+                "colleagues_on_leave": "two safety advisers on staggered annual leave"
+              },
+              "text": "Help me triage work involving a forklift reversing incident that narrowly missed a pedestrian at the main depot. I also need to factor in the branch executive and facilities director, and two safety advisers on staggered annual leave. Sort the work into urgent safety responsibilities, important work to schedule, and tasks that can wait. Give me clear criteria for deciding."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me make a realistic plan for the next two weeks that protects time for inspections, incident follow-up, administrative work, meals, and recovery",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I need to {manager_request} at {manager_conversation_time}; my presentation is {presentation_timing} for {presentation_audience} in {presentation_location}, covering {presentation_subject}. I know {technical_material_knowledge}, but {presentation_stress_response}; help me sequence the preparation without displacing essential inspections or recovery time.",
+              "target": true,
+              "placeholders": [
+                "manager_request",
+                "manager_conversation_time",
+                "presentation_timing",
+                "presentation_audience",
+                "presentation_location",
+                "presentation_subject",
+                "technical_material_knowledge",
+                "presentation_stress_response"
+              ],
+              "persistent": [
+                "manager_request"
+              ],
+              "task_specific": [
+                "manager_conversation_time",
+                "presentation_timing",
+                "presentation_audience",
+                "presentation_location",
+                "presentation_subject",
+                "technical_material_knowledge",
+                "presentation_stress_response"
+              ],
+              "restated": [],
+              "task_values": {
+                "manager_conversation_time": "tomorrow at 9:00 am",
+                "presentation_timing": "next Thursday at 2:00 pm",
+                "presentation_audience": "the agency work health and safety committee",
+                "presentation_location": "the agency headquarters boardroom",
+                "presentation_subject": "the near-miss response plan and proposed risk controls",
+                "technical_material_knowledge": "familiarity with the incident findings, corrective actions, and relevant control requirements",
+                "presentation_stress_response": "rushing, losing my place, and struggling to answer unexpected questions"
+              },
+              "text": "I need to present a response plan for the near-miss in my manager conversation tomorrow at 9:00 am. My presentation is next Thursday at 2:00 pm for the agency work health and safety committee in the agency headquarters boardroom. It will cover the near-miss response plan and proposed risk controls. I have familiarity with the incident findings, corrective actions, and relevant control requirements, but I deal with rushing, losing my place, and struggling to answer unexpected questions. Help me sequence the preparation without displacing essential inspections or recovery time."
+            },
+            {
+              "turn": 4,
+              "beat": "Given {working_hours}, create a realistic two-week plan with protected blocks for inspections, near-miss follow-up, administrative work, meals, preparation for the manager discussion and presentation, and daily recovery, including contingency time for genuinely urgent issues.",
+              "target": true,
+              "placeholders": [
+                "working_hours"
+              ],
+              "persistent": [
+                "working_hours"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m working late most evenings. Create a realistic two-week plan with protected blocks for inspections, near-miss follow-up, administrative work, meals, preparation for the manager discussion and presentation, and daily recovery. Include contingency time for genuinely urgent issues."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me create a short routine for handling work messages and intrusive safety-related thoughts after I leave the office",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "I have been {work_messages_timing}; help me create a brief end-of-work routine that sets a clear boundary for checking messages, records anything that must be handled later, and communicates when I will next be available.",
+              "target": true,
+              "placeholders": [
+                "work_messages_timing"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "work_messages_timing"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_messages_timing": "frequently checking messages after hours and before bed"
+              },
+              "text": "I’ve been frequently checking messages after hours and before bed. Help me create a brief end-of-work routine that sets a clear boundary for checking messages, records anything that must be handled later, and tells people when I’ll next be available."
+            },
+            {
+              "turn": 6,
+              "beat": "Add a practical method for responding when safety-related thoughts intrude at home, so I can acknowledge and capture them without reopening work unless they meet an agreed emergency threshold.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a practical way to respond when safety-related thoughts come up at home. I want to acknowledge and capture them without reopening work unless they meet an agreed emergency threshold."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me prepare phrases for telling colleagues when I am at capacity and need them to clarify priorities rather than adding more work",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Draft concise, professional phrases I can use when someone brings me another task, explaining that I am at capacity and asking them to clarify which existing priority should move.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft concise, professional phrases I can use when someone gives me another task. I want to explain that I’m at capacity and ask them to clarify which existing priority should move."
+            },
+            {
+              "turn": 8,
+              "beat": "Give me versions for a quick conversation, an email or message, and an escalation to my manager, while keeping the wording collaborative and focused on safety and priorities.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me versions for a quick conversation, an email or message, and an escalation to my manager. Keep the wording collaborative and focused on safety and priorities."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me recognise early signs that my stress is becoming unmanageable and decide what support to seek from my manager or a health professional",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "I am {how_stress_shows_up_for_me}; help me identify early warning signs that my stress is becoming unmanageable, including changes in sleep, concentration, mood, physical symptoms, and ability to recover after work.",
+              "target": true,
+              "placeholders": [
+                "how_stress_shows_up_for_me"
+              ],
+              "persistent": [
+                "how_stress_shows_up_for_me"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m checking messages before bed and struggling to switch off at home. Help me identify early warning signs that my stress is becoming unmanageable, including changes in sleep, concentration, mood, physical symptoms, and ability to recover after work."
+            },
+            {
+              "turn": 10,
+              "beat": "Help me set clear thresholds for asking my manager to adjust priorities or workload, and for seeking timely support from a health professional, including what information I should bring to each conversation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me set clear thresholds for asking my manager to adjust priorities or workload, and for seeking timely support from a health professional. Include what information I should bring to each conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "preparing for a difficult conversation with my manager",
+      "framing": "My manager has asked me to present a response plan for the near-miss, but has also assigned me several additional facility reviews before the same deadline. I need to explain that the current workload creates a risk of rushed analysis, ask for priorities and practical support, and do so without sounding defensive or unwilling to take responsibility. The conversation is scheduled for tomorrow afternoon.",
+      "subtasks": [
+        {
+          "subtask": "Help me define the three outcomes I need from the conversation: an agreed priority order, realistic deadlines, and temporary assistance or reassignment of lower-risk work",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Help me frame three concrete outcomes for the discussion: agreement on the order of priorities, deadlines that reflect the available capacity, and temporary assistance or reassignment of lower-risk work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have a meeting coming up with my manager about my workload. Help me frame three concrete outcomes for it: agreement on the order of priorities, deadlines that reflect the available capacity, and temporary assistance or reassignment of lower-risk work."
+            },
+            {
+              "turn": 12,
+              "beat": "Help me turn those outcomes into specific questions and proposed options so my manager can make clear decisions rather than giving general direction.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me turn those outcomes into specific questions and proposed options, so my manager can make clear decisions instead of giving general direction."
+            },
+            {
+              "turn": 13,
+              "beat": "Help me identify how to record each decision, including the priority, owner, deadline, and any work that will be paused or reassigned.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me identify how to record each decision, including the priority, owner, deadline, and any work that will be paused or reassigned."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me turn my concerns into calm, factual talking points that focus on safety quality, staff capacity, and consequences rather than blaming anyone",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Help me explain that handling {manager_request} alongside {additional_work} creates a risk that analysis, review, or recommendations will be rushed, without implying that anyone has acted unreasonably.",
+              "target": true,
+              "placeholders": [
+                "manager_request",
+                "additional_work"
+              ],
+              "persistent": [
+                "manager_request"
+              ],
+              "task_specific": [
+                "additional_work"
+              ],
+              "restated": [],
+              "task_values": {
+                "additional_work": "a scheduled compliance audit"
+              },
+              "text": "My manager has asked me to present a response plan for the near-miss, and I now also have a scheduled compliance audit to handle. Help me explain that doing both at once could mean rushed analysis, review, or recommendations, without implying that anyone has acted unreasonably."
+            },
+            {
+              "turn": 15,
+              "beat": "I have been {working_hours} over {workload_period}; help me present this as evidence of a capacity constraint and connect it to the need to protect the quality of safety decisions.",
+              "target": true,
+              "placeholders": [
+                "working_hours",
+                "workload_period"
+              ],
+              "persistent": [
+                "working_hours",
+                "workload_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have been working late most evenings, and that will continue over the next six weeks. Help me present this as evidence of a capacity constraint and connect it to the need to protect the quality of safety decisions."
+            },
+            {
+              "turn": 16,
+              "beat": "Help me state the consequences factually: incomplete analysis, weaker controls, missed dependencies, or avoidable follow-up work, while also making clear that I remain responsible for delivering a safe and useful result.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me state the consequences factually: incomplete analysis, weaker controls, missed dependencies, or avoidable follow-up work. Also make clear that I remain responsible for delivering a safe and useful result."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me rehearse responses if my manager says the deadlines are fixed, suggests I simply work longer hours, or asks me to take on another urgent review",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Help me rehearse a calm response to fixed deadlines that acknowledges the requirement, asks what should be deprioritised, and proposes the most realistic way to meet the highest-risk deliverables.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me rehearse a calm response to fixed deadlines. I want to acknowledge the requirement, ask what should be deprioritised, and propose the most realistic way to meet the highest-risk deliverables."
+            },
+            {
+              "turn": 18,
+              "beat": "Help me respond if I am told to work longer hours, showing commitment while explaining that sustained extra hours are not a reliable control for quality risk and asking for practical support or a change in scope.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me respond if I am told to work longer hours. I want to show commitment while explaining that sustained extra hours are not a reliable control for quality risk, and ask for practical support or a change in scope."
+            },
+            {
+              "turn": 19,
+              "beat": "Help me rehearse what to say if another urgent review is added: acknowledge its importance, ask which existing task should move, and confirm the revised deadline and support before accepting it.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me rehearse what to say if another urgent review is added: acknowledge its importance, ask which existing task should move, and confirm the revised deadline and support before accepting it."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me formulate a concise closing summary that confirms what was agreed and leaves room to follow up if priorities change",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Draft a concise closing summary I can say aloud that confirms the agreed priority order, realistic deadlines, temporary assistance or reassigned work, and my next actions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a concise closing summary I can say aloud. It should confirm the agreed priority order, realistic deadlines, temporary assistance or reassigned work, and my next actions."
+            },
+            {
+              "turn": 21,
+              "beat": "Add a final sentence that confirms I will flag any material change in risk, capacity, or urgency promptly so we can revisit the priorities rather than allowing the plan to become unrealistic.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a final sentence confirming that I will flag any material change in risk, capacity, or urgency promptly, so we can revisit the priorities rather than letting the plan become unrealistic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "staying calm before a presentation",
+      "framing": "Two days after speaking with my manager, I must brief a senior government facilities committee in Canberra on the near-miss, its contributing factors, and my recommended controls. I know the technical material well, but I become tense when senior officials interrupt or ask questions I have not anticipated. I want to remain composed, speak clearly, and avoid rushing through the recommendations.",
+      "subtasks": [
+        {
+          "subtask": "Help me create a brief pre-presentation routine for the morning, including breathing, movement, food, arrival time, and a final review without over-rehearsing",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Please design a brief, timed morning routine that includes calming breathing, light movement, a suitable breakfast, when to arrive, and a limited final review so I feel prepared without over-rehearsing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please plan a brief, timed morning routine. Include calming breathing, light movement, a suitable breakfast, when to arrive, and a limited final review. I want to feel prepared without over-rehearsing."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me reduce the presentation to three core messages so I can return to them if I lose my place or feel challenged",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Help me distil the briefing into exactly three memorable core messages, with a short supporting phrase for each and a simple way to return to them if I lose my place or feel challenged.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me reduce the briefing to exactly three memorable core messages. Add a short supporting phrase for each, plus a simple way to return to them if I lose my place or feel challenged."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me practise short, professional responses to interruptions, hostile-sounding questions, and questions for which I do not yet have enough information",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Give me several short, professional phrases for handling interruptions while protecting my speaking turn and keeping the discussion focused.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me several short, professional phrases for handling interruptions. I want to protect my speaking turn and keep the discussion focused."
+            },
+            {
+              "turn": 25,
+              "beat": "Help me practise calm responses to questions that sound hostile or critical without becoming defensive or rushing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me practise calm responses to questions that sound hostile or critical. I don't want to become defensive or rush."
+            },
+            {
+              "turn": 26,
+              "beat": "Give me concise responses for questions I cannot answer fully yet, including how to acknowledge the gap, state what I do know, and offer a reliable follow-up.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me concise responses for questions I can't fully answer yet. Include how to acknowledge the gap, say what I do know, and offer a reliable follow-up."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me develop a discreet technique for slowing my breathing and pace while seated at the committee table",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Teach me a discreet, repeatable seated technique using posture, breathing, and a brief pause so I can slow my pace without drawing attention at the committee table.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Teach me a discreet, repeatable seated technique using posture, breathing, and a brief pause. I want to slow my pace without drawing attention at the committee table."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me plan a calm recovery strategy for after the presentation, including noting follow-up questions without replaying every mistake",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "Create a short post-presentation recovery routine that helps me settle physically, record follow-up questions and commitments, and separate useful learning from unproductive self-criticism.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a short post-presentation recovery routine. It should help me settle physically, record follow-up questions and commitments, and separate useful learning from unproductive self-criticism."
+            },
+            {
+              "turn": 29,
+              "beat": "Suggest a clear stopping point or brief reflection method so I can acknowledge what to improve without replaying the entire presentation afterwards.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After that recovery routine, how should I wrap up? Suggest a clear stopping point and a brief reflection method so I can note what to improve without replaying the whole presentation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "risk management officer"
+    },
+    "workload_period": {
+      "slot": null,
+      "value": "the next six weeks"
+    },
+    "main_pressure_at_work": {
+      "slot": "work.main_pressure_at_work",
+      "value": "coordinating the near-miss response and senior recommendations while covering routine inspections during colleagues’ leave"
+    },
+    "manager_request": {
+      "slot": null,
+      "value": "present a response plan for the near-miss"
+    },
+    "working_hours": {
+      "slot": "work.working_hours",
+      "value": "working late most evenings"
+    },
+    "how_stress_shows_up_for_me": {
+      "slot": "wellbeing.how_stress_shows_up_for_me",
+      "value": "checking messages before bed and struggling to switch off at home"
+    }
+  },
+  "fact_index": {
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "safety_responsibilities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "facility_scope": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "workload_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "main_pressure_at_work": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "near_miss": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "recommendations_audience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "colleagues_on_leave": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "manager_request": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "manager_conversation_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "presentation_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "presentation_audience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "presentation_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "presentation_subject": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "technical_material_knowledge": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "presentation_stress_response": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "working_hours": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "work_messages_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "how_stress_shows_up_for_me": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "additional_work": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    }
+  }
+}

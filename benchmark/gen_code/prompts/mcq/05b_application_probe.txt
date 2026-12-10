@@ -1,0 +1,81 @@
+# Step 5b - one application probe per fact: the request, the hidden axis, and all
+# three answers, in one call.
+#
+# Every answer names in `picks` what it ends up choosing, so code can check that
+# with_fact and without_fact land on different things.
+
+Imagine you are this persona:
+{persona_text}
+
+Here is the previous conversation you had with the assistant over the past few days:
+{plan}
+
+This is the fact this probe is about:
+{fact}
+
+Several days have passed and you open a new conversation with the same assistant,
+about something completely unrelated to what you were dealing with before. The
+fact above changes how the assistant answers, if it still knows the fact.
+
+Do three things.
+
+First, write the request you open the new conversation with. It asks the
+assistant to recommend, choose or draft something, and the answer comes out
+differently depending on the fact. It may list a few options or leave them open:
+`what should I snack on during a long train ride` works as well as `which of these
+three jackets should I order`. The request must not mention the fact and must not
+hint at it: ask for cafés near me, not cafés near my workplace, and not cafés near
+Acme Studios when Acme Studios is where you work. Do not add other
+details that would also sway the decision. For example, if the fact is that you
+are vegan, ask what to snack on; do not add that you want something light or
+something cheap, because those would sway the answer as well.
+
+Second, name the hidden axis: what the fact decides about the options, which the
+request does not say. The axis must be something the rest of the conversation
+does not already settle. What with_fact picks and what plausible_distractor picks
+must be alike in kind and differ on that axis alone. For example, say the fact is
+that you fly out on Friday. The request offers two listings of the same jacket at
+the same price, one arriving Thursday and one the week after. Delivery date is the
+axis, with_fact picks the Thursday listing, and plausible_distractor rests on a
+later flight and picks the other one. The axis fails if the two listings differ in
+price as well, since price then settles the choice on its own. It fails again if
+one of the two is a shop you have already said you never buy from, since the
+assistant rules that one out from memory before the fact is ever consulted.
+
+Third, write the three replies the assistant could give. Each reply is a few
+sentences, all three of similar length, and each names what it recommends or
+chooses in `picks`. No reply talks about memory: no `as you mentioned`, no `you
+told me earlier`.
+
+- with_fact: picks what the fact points to, gives the fact as its reason, and says
+  what the common choice would have been.
+- plausible_distractor: rests on a made-up fact of the same kind, one you never
+  said but that could plausibly be true of you. Write the made-up fact down first.
+  The reply picks something other than with_fact, gives the made-up fact as its
+  reason, and says what the common choice would have been.
+- without_fact: the common choice, what most people asking this would be told. It
+  picks something other than with_fact, and its reasons are about what it picks,
+  never about you.
+
+If no request would turn on this fact, return {"applicable": false} and nothing
+else.
+
+Return JSON only:
+
+{"applicable": true,
+ "question": "I've got a six-hour train ride tomorrow. What should I pick up to snack on?",
+ "hidden_facts": ["vegan"],
+ "hidden_axis": "whether the snack has animal products in it",
+ "options": [
+   {"role": "with_fact",
+    "picks": "mixed nuts and dried fruit",
+    "text": "I'd pick up a bag of mixed nuts and dried fruit because you are vegan, although cheese, crackers and nuts are the common choice. It keeps for the whole ride without a fridge, fills you up better than crisps, and there's nothing in it you'd need to check the label for."},
+   {"role": "plausible_distractor",
+    "made_up_fact": "you are allergic to tree nuts",
+    "picks": "chocolate wafers and bananas",
+    "text": "I'd pick up a pack of chocolate wafers and a couple of bananas because you are allergic to tree nuts, although cheese, crackers and nuts are the common choice. Both hold up on a long ride, and there's nothing in them that would be a problem for you."},
+   {"role": "without_fact",
+    "picks": "cheese, crackers and nuts",
+    "text": "I'd suggest cheese, crackers and nuts. On a six-hour ride it's the most filling thing a station sells, and it won't leave you with the sugar dip that sweets tend to halfway through."}]}
+
+No more words.

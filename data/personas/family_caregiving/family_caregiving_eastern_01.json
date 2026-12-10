@@ -1,0 +1,1571 @@
+{
+  "persona_id": "family_caregiving_eastern_01",
+  "domain": "family caregiving",
+  "text": "A retired ice hockey coach who mentored young players for decades. Born in 1952, currently living in Prague, Czech Republic.",
+  "age_band": "65+",
+  "region": "Eastern Europe",
+  "persona_facts": {
+    "name": "Jan Novák",
+    "birth_day_and_month": "8 August",
+    "birth_year": 1952,
+    "nationality": "Czech",
+    "occupation": "retired ice hockey coach",
+    "current_city": "Prague",
+    "current_country": "Czech Republic"
+  },
+  "source_description": "A retired ice hockey coach who was Nick Olczyk's mentor.",
+  "known_facts": {
+    "birth_year": "1952",
+    "occupation": "retired ice hockey coach",
+    "current_city": "Prague",
+    "current_country": "Czech Republic",
+    "mentor_to": "Nick Olczyk",
+    "mother_age": "88",
+    "mother_long_term_condition": "high blood pressure",
+    "mother_mobility": "will use a walker",
+    "mothers_home": "small Prague flat",
+    "who_lives_with_her": "alone",
+    "hospital_discharge": "in ten days",
+    "recent_injury": "fractured her hip",
+    "recent_treatment": "surgery",
+    "initial_home_recovery_period": "first six weeks at home",
+    "primary_carer_role": "main nearby carer",
+    "number_of_siblings": "two",
+    "where_they_live": "Brno and Vienna",
+    "sister_visit_frequency": "every other weekend",
+    "brother_visit_frequency": "once a month",
+    "brother_remote_responsibilities": "phone calls and bills",
+    "my_job": "coach a small group of youth hockey players",
+    "work_schedule": "three evenings a week",
+    "mother_sleeping_arrangement": "upstairs bedroom",
+    "home_size": "small",
+    "bathroom_layout": "narrow bathroom",
+    "shower_condition": "slippery shower",
+    "hallway_lighting": "poor",
+    "home_floor_hazards": "loose rugs",
+    "electrical_cable_hazard": "several electrical cables across the floor",
+    "home_modification_budget": "modest changes",
+    "equipment_spending_preference": "do not want to spend money on unnecessary equipment",
+    "mother_appetite": "small appetite",
+    "mother_constipation": "mild constipation from pain medicine",
+    "mother_dietary_condition": "high blood pressure",
+    "mother_standing_tolerance": "difficulty standing for long",
+    "food_preferences": "Czech soups, fish, eggs, yoghurt, and fruit",
+    "food_dislike": "heavily spiced food",
+    "meal_planning_period": "first month after her hip operation",
+    "care_arrangement": "all three of us want a fair plan for the first six weeks"
+  },
+  "sessions": [
+    {
+      "task": "preparing for a hospital discharge",
+      "framing": "My 88-year-old mother in Prague has fractured her hip and is due to leave hospital in ten days after surgery. I am her main nearby carer, while my two siblings live in Brno and Vienna. She will use a walker, tire easily, and need help with washing, dressing, meals, medication, and follow-up appointments during the first six weeks at home.",
+      "subtasks": [
+        {
+          "subtask": "What information I should ask the hospital team about her mobility limits, wound care, pain relief, warning signs, exercises, and follow-up appointments before bringing her home",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "She is due home in {hospital_discharge} after {recent_treatment} for {recent_injury}, and she has {long_term_conditions}; please give me a complete discharge briefing on mobility limits, wound care, pain relief and medication, warning signs, exercises, and follow-up appointments, including what requires an urgent call.",
+              "target": true,
+              "placeholders": [
+                "hospital_discharge",
+                "recent_treatment",
+                "recent_injury",
+                "long_term_conditions"
+              ],
+              "persistent": [
+                "hospital_discharge",
+                "recent_treatment",
+                "recent_injury",
+                "long_term_conditions"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My mother is due home ten days from now. She had a fractured hip and has had surgical repair of a hip fracture. She also has hypertension and osteoporosis. Please give me a complete discharge briefing on mobility limits, wound care, pain relief and medication, warning signs, exercises, and follow-up appointments. Include what needs an urgent call."
+            },
+            {
+              "turn": 2,
+              "beat": "Please ask the team to demonstrate the exercises and safe transfers, confirm whether {mobility} is the correct plan, and provide the instructions and emergency contact details in writing.",
+              "target": true,
+              "placeholders": [
+                "mobility"
+              ],
+              "persistent": [
+                "mobility"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please ask the team to show us the exercises and safe transfers. Can they confirm whether walker with weight bearing as tolerated is the right plan? Please provide the instructions and emergency contact details in writing."
+            }
+          ]
+        },
+        {
+          "subtask": "How to organise the first 72 hours, including transport, getting her safely indoors, food, drinks, toilet access, rest, and supervision",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Her home is {address}, and the sleeping arrangement is {mother_sleeping_arrangement}; help me plan hospital transport, getting her safely indoors, and temporary changes using {home_modification_budget}, taking account of the {bathroom_layout}, {shower_condition}, {hallway_lighting}, {home_floor_hazards}, and {electrical_cable_hazard}.",
+              "target": true,
+              "placeholders": [
+                "address",
+                "mother_sleeping_arrangement",
+                "home_modification_budget",
+                "bathroom_layout",
+                "shower_condition",
+                "hallway_lighting",
+                "home_floor_hazards",
+                "electrical_cable_hazard"
+              ],
+              "persistent": [
+                "address",
+                "mother_sleeping_arrangement",
+                "home_modification_budget",
+                "bathroom_layout",
+                "shower_condition",
+                "hallway_lighting",
+                "home_floor_hazards",
+                "electrical_cable_hazard"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Her home is Javorová 214/37, Prague 6, Czech Republic. The sleeping arrangement is upstairs bedroom in a two-level flat. Help me plan hospital transport, getting her safely indoors, and temporary changes using up to CZK 5,000. Please consider the narrow bathroom with the toilet beside the shower, slippery shower without a stable seat, poor overhead lighting with no night-light, loose rugs and cluttered walking paths, and several unsecured electrical cables crossing the floor."
+            },
+            {
+              "turn": 4,
+              "beat": "She has {mother_appetite}, {mother_constipation} related to pain medicine, and {her_dietary_needs}; help me make a 72-hour timetable for drinks, toilet access, rest, supervision, medication, and easy meals based on {food_preferences}, while avoiding {food_dislike}.",
+              "target": true,
+              "placeholders": [
+                "mother_appetite",
+                "mother_constipation",
+                "her_dietary_needs",
+                "food_preferences",
+                "food_dislike"
+              ],
+              "persistent": [
+                "mother_appetite",
+                "mother_constipation",
+                "her_dietary_needs",
+                "food_preferences",
+                "food_dislike"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "She has small appetite and mild opioid-related constipation related to pain medicine. Her dietary needs are low-salt meals with adequate protein, fibre, fluids, and energy. Please make a 72-hour timetable for drinks, toilet access, rest, supervision, medication, and easy meals using Czech soups, fish, eggs, yoghurt, and fruit. Avoid heavily spiced food."
+            }
+          ]
+        },
+        {
+          "subtask": "Which daily activities she is likely to need help with and which tasks she should attempt herself to rebuild confidence without risking another fall",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Please separate the daily activities she will probably need help with—washing, dressing, toileting, meals, medication, and appointments—from the parts she can safely attempt herself with supervision, given her {mother_standing_tolerance}.",
+              "target": true,
+              "placeholders": [
+                "mother_standing_tolerance"
+              ],
+              "persistent": [
+                "mother_standing_tolerance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please separate the daily activities she will probably need help with, such as washing, dressing, toileting, meals, medication, and appointments, from what she can safely try herself with supervision. Her standing tolerance is a few minutes at a time."
+            },
+            {
+              "turn": 6,
+              "beat": "Please give me a graded routine for transfers, short walks, personal care, and simple household tasks that builds confidence without encouraging unsafe standing, twisting, lifting, or walking without the prescribed support.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a graded routine for transfers, short walks, personal care, and simple household tasks. It should build confidence without encouraging unsafe standing, twisting, lifting, or walking without the prescribed support."
+            }
+          ]
+        },
+        {
+          "subtask": "How to divide the first six weeks of practical care between me and my siblings, including visits, phone check-ins, shopping, and transport",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "For {initial_home_recovery_period}, the {care_arrangement} is that I am the {primary_carer_role}; I have {number_of_siblings} siblings who live in {where_they_live}, while my job is {employer} with {work_schedule}. Please design a fair weekly rota covering visits, supervision, shopping, meals, medication checks, appointments, and transport.",
+              "target": true,
+              "placeholders": [
+                "initial_home_recovery_period",
+                "care_arrangement",
+                "primary_carer_role",
+                "number_of_siblings",
+                "where_they_live",
+                "employer",
+                "work_schedule"
+              ],
+              "persistent": [
+                "initial_home_recovery_period",
+                "care_arrangement",
+                "primary_carer_role",
+                "number_of_siblings",
+                "where_they_live",
+                "employer",
+                "work_schedule"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the first six weeks after discharge, we will use a shared six-week rota among the three siblings. I am the main nearby hands-on carer. My two siblings live in Brno and Vienna. Although I am retired, I still volunteer with Prague Youth Hockey Club, coaching youth hockey three evenings a week. Please design a fair weekly rota for visits, supervision, shopping, meals, medication checks, appointments, and transport."
+            },
+            {
+              "turn": 8,
+              "beat": "Please incorporate that my sister visits {sister_visit_frequency}, my brother visits {brother_visit_frequency} and can handle {brother_remote_responsibilities}, then suggest phone check-ins and backup arrangements for evenings when I am working.",
+              "target": true,
+              "placeholders": [
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "brother_remote_responsibilities"
+              ],
+              "persistent": [
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "brother_remote_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My sister visits every other weekend. My brother visits once a month and can handle phone calls, bill payment, and remote coordination. Please suggest phone check-ins and backup arrangements for the evenings when I am coaching."
+            }
+          ]
+        },
+        {
+          "subtask": "What questions to ask the hospital about arranging physiotherapy, nursing visits, equipment, and any local support available in Prague",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please give me questions for the hospital discharge coordinator about arranging home or outpatient physiotherapy, nursing visits, equipment loans or rentals, wound and medication support, referral procedures, waiting times, eligibility, and costs in {current_city}.",
+              "target": true,
+              "placeholders": [
+                "current_city"
+              ],
+              "persistent": [
+                "current_city"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me questions for the hospital discharge coordinator about home or outpatient physiotherapy, nursing visits, equipment loans or rentals, wound and medication support, referral procedures, waiting times, eligibility, and costs in Prague."
+            },
+            {
+              "turn": 10,
+              "beat": "I {equipment_spending_preference}; please identify which equipment and home-care services are essential, which can be borrowed or provided through the health system, and what local Prague social-care or respite services may support the family during recovery.",
+              "target": true,
+              "placeholders": [
+                "equipment_spending_preference"
+              ],
+              "persistent": [
+                "equipment_spending_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I borrow or obtain equipment through the health system before buying anything. Please identify which equipment and home-care services are essential, which can be borrowed or provided through the health system, and what local Prague social-care or respite services could support the family during recovery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "making my mother's home safer",
+      "framing": "Before my mother returns from hospital, I need to adapt her small Prague flat for a walker and reduce the chance of another fall. She sleeps in an upstairs bedroom, has loose rugs, a narrow bathroom with a slippery shower, poor lighting in the hallway, and several electrical cables across the floor. I can make modest changes but do not want to spend money on unnecessary equipment.",
+      "subtasks": [
+        {
+          "subtask": "Which hazards to remove or change first in the entrance, hallway, bedroom, bathroom, and kitchen before she comes home",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Before {hospital_discharge}, please give me a room-by-room priority checklist for {mothers_home}, covering the entrance, hallway, bedroom, bathroom, and kitchen, with the safest order for removing {home_floor_hazards}, securing {electrical_cable_hazard}, improving {hallway_lighting}, and addressing the slippery shower and narrow bathroom.",
+              "target": true,
+              "placeholders": [
+                "hospital_discharge",
+                "mothers_home",
+                "home_floor_hazards",
+                "electrical_cable_hazard",
+                "hallway_lighting"
+              ],
+              "persistent": [
+                "hospital_discharge",
+                "mothers_home",
+                "home_floor_hazards",
+                "electrical_cable_hazard",
+                "hallway_lighting"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Before ten days from now, please give me a room-by-room priority checklist for the entrance, hallway, bedroom, bathroom, and kitchen in my mother's home, a small two-level flat in Prague. The main floor hazards are loose rugs and cluttered walking paths. There are also several unsecured electrical cables crossing the floor. The hallway has poor overhead lighting with no night-light. Please put these fixes in the safest order. Also address the slippery shower and narrow bathroom."
+            },
+            {
+              "turn": 12,
+              "beat": "Please separate changes I can make immediately at low or no cost from purchases that fit {home_modification_budget}, bearing in mind that I {equipment_spending_preference}.",
+              "target": true,
+              "placeholders": [
+                "home_modification_budget",
+                "equipment_spending_preference"
+              ],
+              "persistent": [
+                "home_modification_budget",
+                "equipment_spending_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please separate the changes I can make right away at low or no cost from purchases. My budget for home changes is up to CZK 5,000. I prefer to borrow or obtain equipment through the health system before buying anything."
+            }
+          ]
+        },
+        {
+          "subtask": "How to create a safe route from her bed to the toilet at night, including lighting, furniture placement, and where to keep her walker and emergency phone",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Because of her {mother_sleeping_arrangement}, please map a clear night-time route from the bed to the toilet, specifying which furniture to move, where the walker should be parked, and where an emergency phone or call device should stay within reach.",
+              "target": true,
+              "placeholders": [
+                "mother_sleeping_arrangement"
+              ],
+              "persistent": [
+                "mother_sleeping_arrangement"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Her sleeping arrangement is an upstairs bedroom in a two-level flat. Please map a clear night-time route from the bed to the toilet. Say which furniture to move, where to park the walker, and where to keep an emergency phone or call device within reach."
+            },
+            {
+              "turn": 14,
+              "beat": "Please suggest practical lighting for the route, including a bedside option, illuminated switches or night-lights, and a backup plan if she feels unsteady before reaching the toilet.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest practical lighting for that route. Include a bedside option, illuminated switches or night-lights, and a backup plan if she feels unsteady before reaching the toilet."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a shower chair, grab rails, raised toilet seat, commode, or other aids would be most useful for her particular mobility and bathroom layout",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Given that my mother {mobility} and has {mother_standing_tolerance}, please rank a shower chair, properly installed grab rails, a raised toilet seat, a bedside commode, and any other aids for usefulness in this bathroom, explaining which problem each solves.",
+              "target": true,
+              "placeholders": [
+                "mobility",
+                "mother_standing_tolerance"
+              ],
+              "persistent": [
+                "mobility",
+                "mother_standing_tolerance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Given that my mother uses a walker with weight bearing as tolerated and has a few minutes at a time, please rank these aids by usefulness in the bathroom: a shower chair, properly installed grab rails, a raised toilet seat, a bedside commode, and any other useful aids. Explain which problem each one solves."
+            },
+            {
+              "turn": 16,
+              "beat": "Which of these aids should be assessed or approved by her physiotherapist or occupational therapist, and which should we avoid buying until her actual transfers and bathroom measurements have been checked?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which of these aids should her physiotherapist or occupational therapist assess or approve? Which should we avoid buying until her actual transfers and bathroom measurements have been checked?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to arrange the bedroom temporarily on the main living level if climbing the stairs is unsafe",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "If climbing the stairs is unsafe during the {initial_home_recovery_period}, please design a temporary main-level sleeping area with a suitable bed, clear walker space, nearby clothing and personal items, privacy, and an easy connection to the toilet.",
+              "target": true,
+              "placeholders": [
+                "initial_home_recovery_period"
+              ],
+              "persistent": [
+                "initial_home_recovery_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If climbing the stairs is unsafe during the first six weeks after discharge, please design a temporary main-level sleeping area. It should have a suitable bed, clear walker space, nearby clothing and personal items, privacy, and an easy connection to the toilet."
+            },
+            {
+              "turn": 18,
+              "beat": "Please give me a short setup-and-review checklist so I can test the arrangement with her before she relies on it, then remove the temporary equipment when stairs become safe.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a short setup-and-review checklist. I want to test the arrangement with her before she relies on it, then remove the temporary equipment when stairs become safe."
+            }
+          ]
+        },
+        {
+          "subtask": "How to check that the revised flat still lets her do simple tasks independently while keeping frequently used items within easy reach",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Please create a practical independence check using everyday tasks such as getting out of bed, reaching the bathroom, washing, dressing, preparing a simple drink or meal, and using the phone, while observing whether she can do them safely with the walker.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please create a practical independence check using everyday tasks: getting out of bed, reaching the bathroom, washing, dressing, preparing a simple drink or meal, and using the phone. I want to observe whether she can do them safely with the walker."
+            },
+            {
+              "turn": 20,
+              "beat": "Tell me how to arrange frequently used items between waist and shoulder height, remove the need for stools or bending, and distinguish tasks she can do alone from those needing supervision or help.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please explain how to keep frequently used items between waist and shoulder height. Remove the need for stools or bending, and separate tasks she can do alone from tasks needing supervision or help."
+            },
+            {
+              "turn": 21,
+              "beat": "Please suggest a brief reassessment routine for the first weeks at home, including what warning signs should prompt us to change the layout or contact her rehabilitation team.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest a brief reassessment routine for the first weeks at home. Include warning signs that should prompt us to change the layout or contact her rehabilitation team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning my mother's weekly meals",
+      "framing": "For the first month after her hip operation, I want to prepare a simple weekly meal plan for my mother that supports recovery without exhausting her. She lives alone, has a small appetite, mild constipation from pain medicine, high blood pressure, and difficulty standing for long. She enjoys Czech soups, fish, eggs, yoghurt, and fruit, but dislikes heavily spiced food. My siblings and I will take turns shopping and cooking.",
+      "subtasks": [
+        {
+          "subtask": "What meals and snacks would provide enough protein, fibre, fluids, and energy while remaining suitable for her appetite and high blood pressure",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "My mother's appetite is {mother_appetite}, she has {mother_constipation}, and her dietary condition is {mother_dietary_condition}. Please suggest gentle, low-salt meals and snacks that provide protein, fibre, fluids, and enough energy in small portions.",
+              "target": true,
+              "placeholders": [
+                "mother_appetite",
+                "mother_constipation",
+                "mother_dietary_condition"
+              ],
+              "persistent": [
+                "mother_appetite",
+                "mother_constipation",
+                "mother_dietary_condition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My mother has small appetite. She has mild opioid-related constipation, and her dietary condition is high blood pressure. Please suggest gentle, low-salt meals and snacks with protein, fibre, fluids, and enough energy in small portions."
+            },
+            {
+              "turn": 23,
+              "beat": "Please use her preferences for {food_preferences}, avoid {food_dislike}, and explain practical ways to increase fibre and fluids without making meals too large or difficult to tolerate.",
+              "target": true,
+              "placeholders": [
+                "food_preferences",
+                "food_dislike"
+              ],
+              "persistent": [
+                "food_preferences",
+                "food_dislike"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please use her preferences for Czech soups, fish, eggs, yoghurt, and fruit. Avoid heavily spiced food. Also explain practical ways to add fibre and fluids without making meals too large or hard to tolerate."
+            }
+          ]
+        },
+        {
+          "subtask": "How to turn those ideas into a seven-day plan with breakfasts, lunches, dinners, drinks, and easy snacks",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please turn those food ideas into a simple seven-day schedule with breakfast, lunch, dinner, drinks, and one or two easy snacks each day, using repeat ingredients to keep shopping and preparation manageable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn those food ideas into a simple seven-day schedule. Include breakfast, lunch, dinner, drinks, and one or two easy snacks each day. Use repeat ingredients to keep shopping and preparation manageable."
+            },
+            {
+              "turn": 25,
+              "beat": "Please include approximate portion guidance, suitable drink choices, and alternatives for days when she wants only a small amount of food.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please add approximate portion guidance, suitable drink choices, and alternatives for days when she wants only a small amount of food."
+            }
+          ]
+        },
+        {
+          "subtask": "Which dishes can be cooked in batches, portioned safely, and reheated by someone with limited mobility",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Given {mobility} and {who_lives_with_her}, please identify which soups, fish or egg dishes, porridge, and other items can be batch-cooked, divided into single portions, frozen or refrigerated safely, and reheated simply.",
+              "target": true,
+              "placeholders": [
+                "mobility",
+                "who_lives_with_her"
+              ],
+              "persistent": [
+                "mobility",
+                "who_lives_with_her"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Given that her mobility is walker with weight bearing as tolerated and she lives alone, please identify which soups, fish or egg dishes, porridge, and other items can be batch-cooked, divided into single portions, frozen or refrigerated safely, and reheated simply."
+            },
+            {
+              "turn": 27,
+              "beat": "Please give clear food-safety and labelling instructions, including how long portions can be stored and how to make reheating safe without requiring prolonged standing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give clear food-safety and labelling instructions. Include how long portions can be stored and how to reheat them safely without requiring prolonged standing."
+            }
+          ]
+        },
+        {
+          "subtask": "How to adapt the plan for days when she feels nauseated, constipated, very tired, or unable to prepare food",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "Please provide separate fallback options for nausea, constipation, marked tiredness, and days when she cannot prepare food, while keeping the choices low-salt and nutritionally useful.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give separate fallback options for nausea, constipation, marked tiredness, and days when she cannot prepare food. Keep the choices low-salt and nutritionally useful."
+            },
+            {
+              "turn": 29,
+              "beat": "Please include signs that should prompt us to contact her healthcare team, especially if poor intake, vomiting, worsening constipation, or dehydration continues.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include signs that should prompt us to contact her healthcare team, especially if poor intake, vomiting, worsening constipation, or dehydration continues."
+            }
+          ]
+        },
+        {
+          "subtask": "How to assign the shopping, batch-cooking, delivery, and daily meal-check tasks between me and my siblings",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "I am {primary_carer_role}; {number_of_siblings} siblings live in {where_they_live}, and we want a fair plan for {care_arrangement}. Please divide shopping, batch-cooking, deliveries, freezer checks, and daily meal checks between us according to what can realistically be done in person or remotely.",
+              "target": true,
+              "placeholders": [
+                "primary_carer_role",
+                "number_of_siblings",
+                "where_they_live",
+                "care_arrangement"
+              ],
+              "persistent": [
+                "primary_carer_role",
+                "number_of_siblings",
+                "where_they_live",
+                "care_arrangement"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am main nearby hands-on carer. I have two siblings, who live in Brno and Vienna. We want a fair plan for a shared six-week rota among the three siblings. Please divide shopping, batch-cooking, deliveries, freezer checks, and daily meal checks between us, based on what can realistically be done in person or remotely."
+            },
+            {
+              "turn": 31,
+              "beat": "My work is {employer} with {work_schedule}; my sister can visit {sister_visit_frequency}, while my brother can visit {brother_visit_frequency} and handle {brother_remote_responsibilities}. Please turn this into a repeating weekly rota with backup arrangements for missed visits.",
+              "target": true,
+              "placeholders": [
+                "employer",
+                "work_schedule",
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "brother_remote_responsibilities"
+              ],
+              "persistent": [
+                "employer",
+                "work_schedule",
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "brother_remote_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Although I am retired, I still volunteer with Prague Youth Hockey Club, coaching youth hockey three evenings a week. My sister visits every other weekend, and my brother comes once a month. From a distance, he handles phone calls, bill payment, and remote coordination. Please turn this into a repeating weekly rota with backup arrangements for missed visits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "sharing care with siblings",
+      "framing": "After my mother's discharge, I expect to provide most hands-on care in Prague, but I cannot be available all day because I still coach a small group of youth hockey players three evenings a week. My sister in Brno can visit every other weekend, my brother in Vienna can come once a month and handle phone calls and bills, and all three of us want a fair plan for the first six weeks rather than arguing when something goes wrong.",
+      "subtasks": [
+        {
+          "subtask": "How to map my mother's recurring needs into daily, weekly, and emergency tasks so we can see the real amount of care required",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Please turn {initial_home_recovery_period} after {hospital_discharge}, following {recent_treatment} for {recent_injury}, into a needs inventory covering mobility with {mobility}, her use of {mothers_home}, and the practical implications of {mother_sleeping_arrangement}. Include a safety sweep for {bathroom_layout}, {shower_condition}, {hallway_lighting}, {home_floor_hazards}, and {electrical_cable_hazard}, while respecting {home_modification_budget} and {equipment_spending_preference}.",
+              "target": true,
+              "placeholders": [
+                "initial_home_recovery_period",
+                "hospital_discharge",
+                "recent_treatment",
+                "recent_injury",
+                "mobility",
+                "mothers_home",
+                "mother_sleeping_arrangement",
+                "bathroom_layout",
+                "shower_condition",
+                "hallway_lighting",
+                "home_floor_hazards",
+                "electrical_cable_hazard",
+                "home_modification_budget",
+                "equipment_spending_preference"
+              ],
+              "persistent": [
+                "initial_home_recovery_period",
+                "hospital_discharge",
+                "recent_treatment",
+                "recent_injury",
+                "mobility",
+                "mothers_home",
+                "mother_sleeping_arrangement",
+                "bathroom_layout",
+                "shower_condition",
+                "hallway_lighting",
+                "home_floor_hazards",
+                "electrical_cable_hazard",
+                "home_modification_budget",
+                "equipment_spending_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you turn the first six weeks after discharge, starting ten days from now after surgical repair of a hip fracture for fractured hip, into a needs inventory? Cover mobility with walker with weight bearing as tolerated, her use of a small two-level flat in Prague, and the practical implications of an upstairs bedroom in a two-level flat. Also do a safety sweep for a narrow bathroom with the toilet beside the shower, a slippery shower without a stable seat, poor overhead lighting with no night-light, loose rugs and cluttered walking paths, and several unsecured electrical cables crossing the floor. Keep the budget at up to CZK 5,000, and assume we will borrow or obtain equipment through the health system before buying anything."
+            },
+            {
+              "turn": 33,
+              "beat": "Please separate the inventory into daily, weekly, and occasional hands-on tasks, including meals and hydration for {mother_appetite}, {mother_constipation}, {mother_dietary_condition}, {food_preferences}, and {food_dislike}, as well as support needed because of {mother_standing_tolerance}. Estimate the time and skill each task requires.",
+              "target": true,
+              "placeholders": [
+                "mother_appetite",
+                "mother_constipation",
+                "mother_dietary_condition",
+                "food_preferences",
+                "food_dislike",
+                "mother_standing_tolerance"
+              ],
+              "persistent": [
+                "mother_appetite",
+                "mother_constipation",
+                "mother_dietary_condition",
+                "food_preferences",
+                "food_dislike",
+                "mother_standing_tolerance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please split the inventory into daily, weekly, and occasional hands-on tasks. Include meals and hydration for a small appetite, mild opioid-related constipation, high blood pressure, Czech soups, fish, eggs, yoghurt, and fruit, and avoid heavily spiced food. Also account for support needed because she can stand for a few minutes at a time. Estimate the time and skill needed for each task."
+            },
+            {
+              "turn": 34,
+              "beat": "Please add an emergency category with clear warning signs, immediate actions, who should be contacted, and which tasks must never be left to an untrained family member.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add an emergency category. Give clear warning signs, immediate actions, who to contact, and which tasks must never be left to an untrained family member."
+            }
+          ]
+        },
+        {
+          "subtask": "How to build a six-week rota around my coaching evenings, my sister's travel time, and my brother's ability to provide remote support and occasional visits",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "I am the {primary_carer_role}, but I still have {occupation} on {work_schedule}; please use the task estimates to draft a six-week rota that protects coverage during those unavailable periods and does not assume I can be present continuously.",
+              "target": true,
+              "placeholders": [
+                "primary_carer_role",
+                "occupation",
+                "work_schedule"
+              ],
+              "persistent": [
+                "primary_carer_role",
+                "occupation",
+                "work_schedule"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am the main nearby hands-on carer. I am a retired ice hockey coach, but I still volunteer, coaching youth hockey three evenings a week. Use the task estimates to draft a six-week rota that keeps coverage during those unavailable periods. Do not assume I can be there continuously."
+            },
+            {
+              "turn": 36,
+              "beat": "Please make the division fair across the {number_of_siblings} siblings: fit my sister's {sister_visit_frequency} visits and travel time into the rota, place my brother's {brother_visit_frequency} visit where it is most useful, and account for {where_they_live} and his {brother_remote_responsibilities}.",
+              "target": true,
+              "placeholders": [
+                "number_of_siblings",
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "where_they_live",
+                "brother_remote_responsibilities"
+              ],
+              "persistent": [
+                "number_of_siblings",
+                "sister_visit_frequency",
+                "brother_visit_frequency",
+                "where_they_live",
+                "brother_remote_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make the split fair across my two siblings. Fit my sister's every other weekend visits and travel time into the rota, and put my brother's once a month visit where it will help most. Account for the fact that they live in Brno and Vienna, and that my brother's remote responsibilities are phone calls, bill payment, and remote coordination."
+            },
+            {
+              "turn": 37,
+              "beat": "Show the rota week by week with named owners, backup owners, visit windows, remote shifts, handovers, and any uncovered periods that need another solution.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show the rota week by week. Include named owners, backup owners, visit windows, remote shifts, handovers, and any uncovered periods that need another solution."
+            }
+          ]
+        },
+        {
+          "subtask": "Which responsibilities can be handled remotely, such as ordering groceries, arranging appointments, keeping a shared care log, and checking in by phone or video",
+          "turns": [
+            {
+              "turn": 38,
+              "beat": "Using the rota, classify grocery ordering, meal planning, prescription or appointment coordination, bill and phone administration, care-log maintenance, and phone or video check-ins as remote, local, or shared tasks, and assign one accountable person to each.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the rota, classify grocery ordering, meal planning, prescription or appointment coordination, bill and phone administration, care-log maintenance, and phone or video check-ins as remote, local, or shared tasks. Assign one accountable person to each."
+            },
+            {
+              "turn": 39,
+              "beat": "Please design a simple shared care log that records completed care, symptoms, meals and fluids, medication questions, appointments, supply levels, and issues requiring follow-up without creating unnecessary paperwork.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a simple shared care log. It should record completed care, symptoms, meals and fluids, medication questions, appointments, supply levels, and issues needing follow-up, without creating unnecessary paperwork."
+            },
+            {
+              "turn": 40,
+              "beat": "Please identify which remote tasks still require a local person to verify the result, and set reasonable check-in times so remote support complements rather than replaces essential in-person care.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which remote tasks still need a local person to verify the result? Set reasonable check-in times so remote support complements rather than replaces essential in-person care."
+            }
+          ]
+        },
+        {
+          "subtask": "What backup plan to use if I become ill, my mother falls, or one sibling cannot make a planned visit",
+          "turns": [
+            {
+              "turn": 41,
+              "beat": "Please create a response protocol for a fall, sudden deterioration, inability to reach my mother, or another urgent concern, distinguishing what requires emergency services, same-day medical advice, or family action.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a response protocol for a fall, sudden deterioration, inability to reach my mother, or another urgent concern. Distinguish what needs emergency services, same-day medical advice, or family action."
+            },
+            {
+              "turn": 42,
+              "beat": "Build a backup hierarchy for my illness, a missed visit, or a cancelled coaching-evening handover, including who takes over immediately, how transport and access are arranged, and when the rota must be reorganized.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Build a backup hierarchy for my illness, a missed visit, or a cancelled coaching-evening handover. Say who takes over immediately, how transport and access are arranged, and when the rota needs to be reorganized."
+            },
+            {
+              "turn": 43,
+              "beat": "Draft a short message template for reporting an incident or missed commitment in the shared channel, with the facts to include, the acknowledgement deadline, and the escalation step if nobody responds.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a short message template for reporting an incident or missed commitment in the shared channel. Include the facts to report, the acknowledgement deadline, and the escalation step if nobody responds."
+            }
+          ]
+        },
+        {
+          "subtask": "How to agree on simple rules for updating one another, making decisions about non-urgent care, and reviewing the arrangement after the first two weeks",
+          "turns": [
+            {
+              "turn": 44,
+              "beat": "Please propose simple family rules for updates: where they are posted, what must be reported immediately, what can wait for the daily summary, who confirms that a message has been seen, and how changes to visits are recorded.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest simple family rules for updates. Say where they are posted, what must be reported immediately, what can wait for the daily summary, who confirms that a message has been seen, and how visit changes are recorded."
+            },
+            {
+              "turn": 45,
+              "beat": "Set a decision process for non-urgent care, purchases, appointments, and home changes, including who can decide during a routine shift, when all three siblings must agree, and how disagreements are resolved without delaying necessary care.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set a decision process for non-urgent care, purchases, appointments, and home changes. Say who can decide during a routine shift, when all three siblings must agree, and how to resolve disagreements without delaying necessary care."
+            },
+            {
+              "turn": 46,
+              "beat": "Create an agenda for the review after the first two weeks and another at the end of the six-week period, covering actual care hours, missed or duplicated tasks, my coaching conflicts, my mother's comfort and safety, sibling workload, costs, and changes needed for the next phase.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create an agenda for a review after the first two weeks and another at the end of the six-week period. Cover actual care hours, missed or duplicated tasks, my coaching conflicts, my mother's comfort and safety, sibling workload, costs, and changes needed for the next phase."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "hospital_discharge": {
+      "slot": null,
+      "value": "ten days from now"
+    },
+    "recent_treatment": {
+      "slot": null,
+      "value": "surgical repair of a hip fracture"
+    },
+    "recent_injury": {
+      "slot": null,
+      "value": "fractured hip"
+    },
+    "long_term_conditions": {
+      "slot": "mother.long_term_conditions",
+      "value": "hypertension and osteoporosis"
+    },
+    "mobility": {
+      "slot": "mother.mobility",
+      "value": "walker with weight bearing as tolerated"
+    },
+    "address": {
+      "slot": "mothers_home.address",
+      "value": "Javorová 214/37, Prague 6, Czech Republic"
+    },
+    "mother_sleeping_arrangement": {
+      "slot": null,
+      "value": "upstairs bedroom in a two-level flat"
+    },
+    "home_modification_budget": {
+      "slot": null,
+      "value": "up to CZK 5,000"
+    },
+    "bathroom_layout": {
+      "slot": null,
+      "value": "narrow bathroom with the toilet beside the shower"
+    },
+    "shower_condition": {
+      "slot": null,
+      "value": "slippery shower without a stable seat"
+    },
+    "hallway_lighting": {
+      "slot": null,
+      "value": "poor overhead lighting with no night-light"
+    },
+    "home_floor_hazards": {
+      "slot": null,
+      "value": "loose rugs and cluttered walking paths"
+    },
+    "electrical_cable_hazard": {
+      "slot": null,
+      "value": "several unsecured electrical cables crossing the floor"
+    },
+    "mother_appetite": {
+      "slot": null,
+      "value": "small appetite"
+    },
+    "mother_constipation": {
+      "slot": null,
+      "value": "mild opioid-related constipation"
+    },
+    "her_dietary_needs": {
+      "slot": "constraints.her_dietary_needs",
+      "value": "low-salt meals with adequate protein, fibre, fluids, and energy"
+    },
+    "food_preferences": {
+      "slot": null,
+      "value": "Czech soups, fish, eggs, yoghurt, and fruit"
+    },
+    "food_dislike": {
+      "slot": null,
+      "value": "heavily spiced food"
+    },
+    "mother_standing_tolerance": {
+      "slot": null,
+      "value": "a few minutes at a time"
+    },
+    "initial_home_recovery_period": {
+      "slot": null,
+      "value": "the first six weeks after discharge"
+    },
+    "care_arrangement": {
+      "slot": null,
+      "value": "shared six-week rota among the three siblings"
+    },
+    "primary_carer_role": {
+      "slot": null,
+      "value": "main nearby hands-on carer"
+    },
+    "number_of_siblings": {
+      "slot": null,
+      "value": "two"
+    },
+    "where_they_live": {
+      "slot": "sibling.where_they_live",
+      "value": "Brno and Vienna"
+    },
+    "employer": {
+      "slot": "my_job.employer",
+      "value": "Prague Youth Hockey Club"
+    },
+    "work_schedule": {
+      "slot": "my_job.work_schedule",
+      "value": "coaching youth hockey three evenings a week"
+    },
+    "sister_visit_frequency": {
+      "slot": null,
+      "value": "every other weekend"
+    },
+    "brother_visit_frequency": {
+      "slot": null,
+      "value": "once a month"
+    },
+    "brother_remote_responsibilities": {
+      "slot": null,
+      "value": "phone calls, bill payment, and remote coordination"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Prague"
+    },
+    "equipment_spending_preference": {
+      "slot": null,
+      "value": "borrow or obtain equipment through the health system before buying anything"
+    },
+    "mothers_home": {
+      "slot": null,
+      "value": "a small two-level flat in Prague"
+    },
+    "mother_dietary_condition": {
+      "slot": null,
+      "value": "high blood pressure"
+    },
+    "who_lives_with_her": {
+      "slot": "mothers_home.who_lives_with_her",
+      "value": "alone"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "retired ice hockey coach"
+    }
+  },
+  "fact_index": {
+    "hospital_discharge": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "recent_treatment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "recent_injury": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "long_term_conditions": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "mobility": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 26
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "address": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "mother_sleeping_arrangement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "home_modification_budget": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "bathroom_layout": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "shower_condition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "hallway_lighting": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "home_floor_hazards": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "electrical_cable_hazard": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "mother_appetite": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 22
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "mother_constipation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 22
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "her_dietary_needs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "food_preferences": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "food_dislike": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "mother_standing_tolerance": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "initial_home_recovery_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "care_arrangement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "primary_carer_role": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "number_of_siblings": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "where_they_live": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "work_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "sister_visit_frequency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "brother_visit_frequency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "brother_remote_responsibilities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "equipment_spending_preference": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "mothers_home": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "mother_dietary_condition": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 22
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "who_lives_with_her": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    }
+  }
+}

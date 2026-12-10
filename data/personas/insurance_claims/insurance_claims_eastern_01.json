@@ -1,0 +1,1013 @@
+{
+  "persona_id": "insurance_claims_eastern_01",
+  "domain": "insurance claims",
+  "text": "A retired police officer struggling to reconcile personal experiences with their loved one's activism. Born in 1958, currently living in Warsaw, Poland.",
+  "age_band": "65+",
+  "region": "Eastern Europe",
+  "persona_facts": {
+    "name": "Marek Kowalski",
+    "birth_day_and_month": "2 November",
+    "birth_year": 1958,
+    "nationality": "Polish",
+    "occupation": "retired police officer",
+    "current_city": "Warsaw",
+    "current_country": "Poland"
+  },
+  "source_description": "A retired police officer struggling to reconcile personal experiences with their loved one's activism",
+  "known_facts": {
+    "occupation": "retired police officer",
+    "birth_year": "1958",
+    "current_city": "Warsaw",
+    "current_country": "Poland",
+    "vehicle_make_and_model": "Skoda Fabia",
+    "registration_year": "2017",
+    "type_of_car_cover": "compulsory and voluntary car insurance",
+    "partner_occupation": "active in a local social-justice organisation",
+    "partner_driving_experience": "six years",
+    "partner_licence": "Polish driving licence",
+    "partner_claims_history": "never made a motor claim",
+    "partner_use_frequency": "regularly",
+    "partner_driving_area": "mainly within Warsaw",
+    "partner_driving_purposes": "meetings and demonstrations",
+    "partner_named_driver": "named driver",
+    "time_since_partner_added_to_policy": "Two months",
+    "accident_location": "Warsaw",
+    "accident_weather": "light rain",
+    "accident_setting": "at a junction",
+    "accident_circumstances": "another car lightly struck the rear bumper",
+    "number_of_injured_people": "Nobody",
+    "vehicle_drivability_after_accident": "both cars remained drivable",
+    "other_driver_admission": "they had misjudged the distance",
+    "vehicle_damage": "The bumper is cracked",
+    "parking_sensor_problem": "the parking sensors sometimes fail",
+    "sensor_function_before_impact": "the sensors worked normally before the impact",
+    "damage_timing": "the damage appeared immediately afterwards",
+    "claim_status": "rejected",
+    "insurer_rejection_reason": "the damage was not sufficiently linked to the collision",
+    "insurer_sensor_position": "the parking-sensor fault was pre-existing"
+  },
+  "sessions": [
+    {
+      "task": "adding a partner as a named driver on a car policy",
+      "framing": "I am a retired police officer living in Warsaw, and my partner, who is active in a local social-justice organisation, needs to drive my 2017 Skoda Fabia regularly to meetings and demonstrations. They have held a Polish driving licence for six years, have never made a motor claim, and would use the car mainly within Warsaw. I want to add them to my existing compulsory and voluntary car insurance without unexpectedly invalidating the policy or causing a large premium increase.",
+      "subtasks": [
+        {
+          "subtask": "Whether my partner should be listed as an occasional, regular, or primary driver based on how often they will use the Skoda",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "My partner will use my {make_and_model} {partner_use_frequency}; should the insurer classify them as an occasional, regular, or primary driver?",
+              "target": true,
+              "placeholders": [
+                "make_and_model",
+                "partner_use_frequency"
+              ],
+              "persistent": [
+                "make_and_model"
+              ],
+              "task_specific": [
+                "partner_use_frequency"
+              ],
+              "restated": [],
+              "task_values": {
+                "partner_use_frequency": "about twice a week"
+              },
+              "text": "My partner will use my 2017 Skoda Fabia about twice a week. Should the insurer classify them as an occasional, regular, or primary driver?"
+            },
+            {
+              "turn": 2,
+              "beat": "What usage pattern or change in driving frequency would require me to update that classification?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What usage pattern or change in driving frequency would mean I need to update that classification?"
+            }
+          ]
+        },
+        {
+          "subtask": "What information the insurer will usually need about my partner's licence history, age, driving record, and annual mileage",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I can provide my partner's {partner_licence}, {driving_experience}, and {partner_claims_history}; will the insurer also need their {date_of_birth}, any penalty points or convictions, and details of their licence history?",
+              "target": true,
+              "placeholders": [
+                "partner_licence",
+                "driving_experience",
+                "partner_claims_history",
+                "date_of_birth"
+              ],
+              "persistent": [
+                "partner_licence",
+                "driving_experience",
+                "partner_claims_history",
+                "date_of_birth"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I can give the insurer my partner's details: a Polish driving licence held for six years, six years of driving experience, and no motor claims. Will they also need their date of birth, 12 April 1987, any penalty points or convictions, and details of their licence history?"
+            },
+            {
+              "turn": 4,
+              "beat": "What annual mileage figure should I give for the car, and how should I estimate the portion attributable to my partner's driving?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What annual mileage figure should I give for the car? How should I estimate the portion attributable to my partner's driving?"
+            }
+          ]
+        },
+        {
+          "subtask": "How adding a second driver could affect my premium, deductible, no-claims discount, and cover under both compulsory and voluntary insurance",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Under my existing {type_of_car_cover}, how could adding my partner affect the premium, {car_excess}, and my {no_claims_discount_years}, and could it change how a future claim is assessed?",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover",
+                "car_excess",
+                "no_claims_discount_years"
+              ],
+              "persistent": [
+                "type_of_car_cover",
+                "car_excess",
+                "no_claims_discount_years"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have compulsory third-party liability and voluntary comprehensive cover. How could adding my partner affect the premium, my PLN 500 excess, and my 10 years of no-claims discount? Could it change how a future claim is assessed?"
+            },
+            {
+              "turn": 6,
+              "beat": "Would adding them alter or restrict either the compulsory or voluntary cover, and what policy wording should I check to avoid unintentionally invalidating it?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Would adding my partner alter or restrict either the compulsory or voluntary cover? What policy wording should I check to avoid unintentionally invalidating it?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the policy would still cover the car if my partner drives to political demonstrations or transports campaign materials",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "My partner is {occupation} and would drive mainly within {partner_driving_area} for {partner_driving_purposes}; would attending demonstrations and transporting campaign materials count as permitted personal or social use?",
+              "target": true,
+              "placeholders": [
+                "partner_driving_area",
+                "partner_driving_purposes"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "partner_driving_area",
+                "partner_driving_purposes"
+              ],
+              "restated": [],
+              "task_values": {
+                "partner_driving_area": "Warsaw and surrounding suburbs",
+                "partner_driving_purposes": "personal and social trips, attending political demonstrations, and transporting campaign materials"
+              },
+              "text": "My partner would drive mainly within Warsaw and surrounding suburbs for personal and social trips, attending political demonstrations, and transporting campaign materials. Would attending demonstrations and transporting campaign materials count as permitted personal or social use?"
+            },
+            {
+              "turn": 8,
+              "beat": "Could those activities require a special endorsement, a different use category, or an additional disclosure to the insurer?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could those activities require a special endorsement, a different use category, or an additional disclosure to the insurer?"
+            }
+          ]
+        },
+        {
+          "subtask": "What confirmation I should obtain from the insurer before allowing my partner to drive alone",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please give me a checklist of the exact points I should obtain in writing before my partner drives alone, including their named-driver status, the effective date, permitted use, excess, and any exclusions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Before my partner drives alone, please give me a checklist of exactly what I should get in writing, including their named-driver status, the effective date, permitted use, excess, and any exclusions."
+            },
+            {
+              "turn": 10,
+              "beat": "Please draft a concise message asking the insurer to confirm that the policy remains valid for my partner's driving and to identify any premium or cover changes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise message asking the insurer to confirm that the policy remains valid for my partner's driving and to identify any premium or cover changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "making a claim after a minor car accident",
+      "framing": "Two months after adding my partner to the policy, they were driving my Skoda home through Warsaw in light rain when another car lightly struck the rear bumper at a junction. Nobody was injured, both cars remained drivable, and the other driver admitted at the scene that they had misjudged the distance. The bumper is cracked and the parking sensors sometimes fail, but my partner is worried that reporting the accident could create trouble because of their activism and my former police career. I want to decide how to report the incident and claim without making matters worse.",
+      "subtasks": [
+        {
+          "subtask": "Whether the damage and intermittent parking-sensor problem are serious enough to report immediately despite there being no injuries",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "At {accident_location}, in {accident_weather} and {accident_setting}, {accident_circumstances}; {number_of_injured_people}, {vehicle_drivability_after_accident}, and {vehicle_damage}, while {parking_sensor_problem} even though {sensor_function_before_impact} and {damage_timing}. Should I notify the insurer immediately despite the apparently minor collision?",
+              "target": true,
+              "placeholders": [
+                "accident_location",
+                "accident_weather",
+                "accident_setting",
+                "accident_circumstances",
+                "number_of_injured_people",
+                "vehicle_drivability_after_accident",
+                "vehicle_damage",
+                "parking_sensor_problem",
+                "sensor_function_before_impact",
+                "damage_timing"
+              ],
+              "persistent": [
+                "accident_location",
+                "accident_weather",
+                "accident_setting",
+                "accident_circumstances",
+                "vehicle_damage",
+                "parking_sensor_problem",
+                "sensor_function_before_impact",
+                "damage_timing"
+              ],
+              "task_specific": [
+                "number_of_injured_people",
+                "vehicle_drivability_after_accident"
+              ],
+              "restated": [],
+              "task_values": {
+                "number_of_injured_people": "no injured people",
+                "vehicle_drivability_after_accident": "vehicle remained drivable after the collision"
+              },
+              "text": "At the junction of Marszałkowska Street and Świętokrzyska Street, there was light rain and it was a signal-controlled urban junction. another car lightly struck the rear bumper while my partner was driving home. There were no injured people, and the vehicle remained drivable after the collision. The damage was a cracked rear bumper and intermittent parking-sensor failure. The parking sensors sometimes fail after the collision, even though the parking sensors worked normally before the impact. The bumper damage and sensor symptoms appeared immediately after the collision. Should I notify the insurer immediately despite the apparently minor collision?"
+            },
+            {
+              "turn": 12,
+              "beat": "What immediate steps should I take to photograph the damage, preserve evidence, avoid worsening the sensors, and arrange an inspection before authorising repairs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I do right away to photograph the damage, preserve evidence, avoid worsening the sensors, and arrange an inspection before authorising repairs?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to establish, through a clear account of the incident, who appears responsible and whether to claim from the other driver's liability insurance or my own voluntary cover",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "The other driver made {other_driver_admission}; please help me turn that and the incident details into a neutral account that supports an assessment of apparent responsibility without overstating fault.",
+              "target": true,
+              "placeholders": [
+                "other_driver_admission"
+              ],
+              "persistent": [
+                "other_driver_admission"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The other driver said that they had misjudged the distance. Can you turn that and the incident details into a neutral account that supports an assessment of apparent responsibility without overstating fault?"
+            },
+            {
+              "turn": 14,
+              "beat": "I have {type_of_car_cover}; should I first pursue the other driver's liability insurer or notify and claim under my own voluntary cover, and what are the consequences for excess, no-claims discount, and future premiums?",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover"
+              ],
+              "persistent": [
+                "type_of_car_cover"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have compulsory third-party liability and voluntary comprehensive cover. Should I first pursue the other driver's liability insurer or notify and claim under my own voluntary cover? What are the consequences for excess, no-claims discount, and future premiums?"
+            }
+          ]
+        },
+        {
+          "subtask": "What facts about the weather, junction, vehicle positions, admission of fault, passengers, and damage should be recorded in the claim description",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "For the written account, I can provide {vehicle_positions} and {passenger_details}; please give me a precise checklist covering these details and the other circumstances already described, including how the admission should be recorded.",
+              "target": true,
+              "placeholders": [
+                "vehicle_positions",
+                "passenger_details"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "vehicle_positions",
+                "passenger_details"
+              ],
+              "restated": [],
+              "task_values": {
+                "vehicle_positions": "partner's vehicle was ahead at the signal-controlled junction and the other vehicle was behind it when it struck the rear bumper",
+                "passenger_details": "partner was the sole occupant and there were no passengers"
+              },
+              "text": "The details are: partner's vehicle was ahead at the signal-controlled junction and the other vehicle was behind it when it struck the rear bumper. partner was the sole occupant and there were no passengers. Please give me a precise checklist covering these details and the other circumstances already described, including how to record the admission."
+            },
+            {
+              "turn": 16,
+              "beat": "Please draft a concise claim description and evidence checklist covering photographs, witness details, vehicle and insurer information, the admission, and the immediate and later symptoms.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I’ve gathered everything from that checklist, what should I do next to support the claim?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my partner's status as the named driver and my history as the policyholder create any issue when they were driving during the accident",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "My partner was driving as {partner_named_driver}, is {occupation}, and was added to the policy {time_since_partner_added_to_policy}; my policyholder history is as a {occupation}. Could any of that affect validity of cover, liability handling, or the insurer's treatment of the claim?",
+              "target": true,
+              "placeholders": [
+                "partner_named_driver",
+                "occupation",
+                "time_since_partner_added_to_policy"
+              ],
+              "persistent": [
+                "partner_named_driver",
+                "occupation"
+              ],
+              "task_specific": [
+                "time_since_partner_added_to_policy"
+              ],
+              "restated": [],
+              "task_values": {
+                "time_since_partner_added_to_policy": "two weeks before the accident"
+              },
+              "text": "My partner was a named driver on the policy and was added to the policy two weeks before the accident. I'm the policyholder, and I'm a retired police officer. Could any of that affect validity of cover, liability handling, or the insurer's treatment of the claim?"
+            },
+            {
+              "turn": 18,
+              "beat": "What policy documents, driver declarations, or explanations should I provide, and how should I answer questions about the purpose and frequency of the driving without creating an avoidable coverage issue?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What policy documents, driver declarations, or explanations should I provide? How should I answer questions about the purpose and frequency of the driving without creating an avoidable coverage issue?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle the claim if the insurer's assessor treats the bumper damage as minor but the sensors continue failing after the repair",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "The insurer has {claim_status}, saying {insurer_rejection_reason} and treating the sensor fault as {insurer_sensor_position}; how should I challenge that decision and request a written reconsideration or complaint review?",
+              "target": true,
+              "placeholders": [
+                "claim_status",
+                "insurer_rejection_reason",
+                "insurer_sensor_position"
+              ],
+              "persistent": [
+                "insurer_rejection_reason",
+                "insurer_sensor_position"
+              ],
+              "task_specific": [
+                "claim_status"
+              ],
+              "restated": [],
+              "task_values": {
+                "claim_status": "claim partially denied because the insurer disputed that the sensor fault was collision-related"
+              },
+              "text": "The claim status is claim partially denied because the insurer disputed that the sensor fault was collision-related. The insurer rejection reason was that the damage was not sufficiently linked to the collision, and the insurer's position was that the sensor fault was pre-existing and unrelated to the collision. How should I challenge that decision and request a written reconsideration or complaint review?"
+            },
+            {
+              "turn": 20,
+              "beat": "If the sensors continue failing after the bumper repair, should I obtain an independent diagnostic report, ask the repairer for a supplementary inspection, and seek a linked repair or appeal before paying for the work myself?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the sensors continue failing after the bumper repair, should I obtain an independent diagnostic report, ask the repairer for a supplementary inspection, and seek a linked repair or appeal before paying for the work myself?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "challenging a rejected claim",
+      "framing": "The insurer has rejected the bumper claim from the Warsaw accident, saying the damage was not sufficiently linked to the collision and suggesting that the parking-sensor fault was pre-existing. I believe the rejection is unfair because the sensors worked normally before the impact, the other driver accepted responsibility, and the damage appeared immediately afterwards. I want to challenge the decision while keeping the dispute focused on the facts rather than my partner's activism or my former police position.",
+      "subtasks": [
+        {
+          "subtask": "How to identify the insurer's precise reason for rejecting the claim and separate the admitted bumper damage from the disputed sensor damage",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "The insurer says {insurer_rejection_reason} and maintains that {insurer_sensor_position}; the reported vehicle damage is {vehicle_damage}, while {parking_sensor_problem}. Help me request the complete written reasons, evidence, policy wording, and a clear statement of whether the bumper damage is accepted separately from the sensor issue.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you help me ask the insurer for the complete written reasons, the evidence, and the policy wording? I also want a clear statement on whether the bumper damage is accepted separately from the sensor issue."
+            },
+            {
+              "turn": 22,
+              "beat": "Please help me ask the insurer to identify exactly which damage is admitted, which damage is disputed, and what evidence they rely on for each causation decision.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’ve already asked the insurer for the written reasons, evidence, policy wording, and a clear breakdown. What should I ask about next if they keep their position, and how can I challenge it?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to frame a concise appeal explaining the timeline, the other driver's responsibility, the immediate symptoms, and why the fault was not pre-existing",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "For a concise appeal, use this chronology: {accident_circumstances} at {accident_setting} in {accident_location}, with {accident_weather}; the other driver made {other_driver_admission}; {damage_timing}; and {sensor_function_before_impact}. Draft a factual appeal explaining why this supports a causal link.",
+              "target": true,
+              "placeholders": [
+                "accident_circumstances",
+                "accident_setting",
+                "accident_location",
+                "accident_weather",
+                "other_driver_admission",
+                "damage_timing",
+                "sensor_function_before_impact"
+              ],
+              "persistent": [
+                "accident_circumstances",
+                "accident_setting",
+                "accident_location",
+                "accident_weather",
+                "other_driver_admission",
+                "damage_timing",
+                "sensor_function_before_impact"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please use this chronology for a concise appeal: another car lightly struck the rear bumper while my partner was driving home at a signal-controlled urban junction, specifically the junction of Marszałkowska Street and Świętokrzyska Street, in light rain. The other driver admitted that they had misjudged the distance. The bumper damage and sensor symptoms appeared immediately after the collision, and the parking sensors worked normally before the impact. Draft a factual appeal explaining why this supports a causal link."
+            },
+            {
+              "turn": 24,
+              "beat": "Help me word the appeal so it asks for reconsideration based on the sequence of events and the other driver's responsibility, without overstating what the evidence proves.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on that chronology, what should I ask the insurer to do next, given the other driver's responsibility, without overstating what the evidence proves?"
+            }
+          ]
+        },
+        {
+          "subtask": "What alternative outcomes to request, such as repairing only the bumper first, arranging an independent inspection, or reassessing the sensor fault",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Help me formulate alternative requests: authorise repair of the bumper alone while reserving the sensor issue, arrange an independent inspection, or obtain a technical reassessment of whether the sensor fault resulted from the impact.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me make these alternative requests: authorise repair of the bumper alone while reserving the sensor issue, arrange an independent inspection, or obtain a technical reassessment of whether the sensor fault resulted from the impact."
+            },
+            {
+              "turn": 26,
+              "beat": "Please draft wording asking the insurer to explain what further inspection or evidence would allow it to reconsider the sensor damage, rather than treating the rejection as final.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft wording asking the insurer what further inspection or evidence would allow it to reconsider the sensor damage, rather than treating the rejection as final."
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond if the insurer argues that my partner's account is unreliable because they were the driver rather than the policyholder",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "My partner was {partner_named_driver}, holds {partner_licence}, has {driving_experience}, and has {partner_claims_history}. Help me explain that being the driver does not by itself make their account unreliable, and ask the insurer to assess it alongside the physical evidence and the other driver's admission.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me explain that my partner being the driver does not, by itself, make their account unreliable. I want to ask the insurer to assess it alongside the physical evidence and the other driver's admission."
+            },
+            {
+              "turn": 28,
+              "beat": "Help me keep the response focused on the accident evidence rather than personal background, including my former role as {occupation} or my partner's {occupation}, and draft a neutral request for the insurer to state what specific credibility concern it relies on.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please keep the response focused on the accident evidence, not personal background. Draft a neutral request asking the insurer to state the specific credibility concern it relies on."
+            }
+          ]
+        },
+        {
+          "subtask": "What escalation options are available in Poland if the insurer upholds the rejection, and how to decide whether the disputed repair cost justifies pursuing them",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "If the insurer upholds the rejection, what complaint, Financial Ombudsman, mediation, consumer-support, or court routes are available in {current_country}, and what deadlines, documents, and likely costs apply to each?",
+              "target": true,
+              "placeholders": [
+                "current_country"
+              ],
+              "persistent": [
+                "current_country"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the insurer upholds the rejection, what complaint, Financial Ombudsman, mediation, consumer-support, or court routes are available in Poland? What deadlines, documents, and likely costs apply to each?"
+            },
+            {
+              "turn": 30,
+              "beat": "Help me compare those options if the disputed repair cost is {disputed_repair_cost}, weighing the strength of the evidence, my policy excess, fees, time, and the practical value of pursuing the sensor portion separately from the bumper claim.",
+              "target": true,
+              "placeholders": [
+                "disputed_repair_cost"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "disputed_repair_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "disputed_repair_cost": "approximately PLN 1,500 for the disputed sensor repair"
+              },
+              "text": "Please help me compare those options for a disputed repair cost of approximately PLN 1,500 for the disputed sensor repair. Consider the strength of the evidence, my policy excess, fees, time, and the practical value of pursuing the sensor portion separately from the bumper claim."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "make_and_model": {
+      "slot": "vehicle.make_and_model",
+      "value": "2017 Skoda Fabia"
+    },
+    "partner_licence": {
+      "slot": null,
+      "value": "a Polish driving licence held for six years"
+    },
+    "driving_experience": {
+      "slot": "partner.driving_experience",
+      "value": "six years of driving experience"
+    },
+    "partner_claims_history": {
+      "slot": null,
+      "value": "no motor claims"
+    },
+    "date_of_birth": {
+      "slot": "partner.date_of_birth",
+      "value": "12 April 1987"
+    },
+    "type_of_car_cover": {
+      "slot": "car_insurance.type_of_car_cover",
+      "value": "compulsory third-party liability and voluntary comprehensive cover"
+    },
+    "car_excess": {
+      "slot": "car_insurance.car_excess",
+      "value": "PLN 500"
+    },
+    "no_claims_discount_years": {
+      "slot": "driving_history.no_claims_discount_years",
+      "value": "10 years"
+    },
+    "occupation": {
+      "slot": "partner.occupation",
+      "value": "retired police officer"
+    },
+    "accident_location": {
+      "slot": null,
+      "value": "the junction of Marszałkowska Street and Świętokrzyska Street"
+    },
+    "accident_weather": {
+      "slot": null,
+      "value": "light rain"
+    },
+    "accident_setting": {
+      "slot": null,
+      "value": "a signal-controlled urban junction"
+    },
+    "accident_circumstances": {
+      "slot": null,
+      "value": "another car lightly struck the rear bumper while my partner was driving home"
+    },
+    "vehicle_damage": {
+      "slot": null,
+      "value": "a cracked rear bumper and intermittent parking-sensor failure"
+    },
+    "parking_sensor_problem": {
+      "slot": null,
+      "value": "the parking sensors sometimes fail after the collision"
+    },
+    "sensor_function_before_impact": {
+      "slot": null,
+      "value": "the parking sensors worked normally before the impact"
+    },
+    "damage_timing": {
+      "slot": null,
+      "value": "the bumper damage and sensor symptoms appeared immediately after the collision"
+    },
+    "other_driver_admission": {
+      "slot": null,
+      "value": "that they had misjudged the distance"
+    },
+    "partner_named_driver": {
+      "slot": null,
+      "value": "a named driver on the policy"
+    },
+    "insurer_rejection_reason": {
+      "slot": null,
+      "value": "the damage was not sufficiently linked to the collision"
+    },
+    "insurer_sensor_position": {
+      "slot": null,
+      "value": "pre-existing and unrelated to the collision"
+    },
+    "current_country": {
+      "slot": "persona.current_country",
+      "value": "Poland"
+    }
+  },
+  "fact_index": {
+    "make_and_model": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "partner_use_frequency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "partner_licence": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "driving_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "partner_claims_history": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "date_of_birth": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "type_of_car_cover": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "car_excess": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "no_claims_discount_years": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "partner_driving_area": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "partner_driving_purposes": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "accident_location": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "accident_weather": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "accident_setting": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "accident_circumstances": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "number_of_injured_people": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_drivability_after_accident": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_damage": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "parking_sensor_problem": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "sensor_function_before_impact": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "damage_timing": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "other_driver_admission": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_positions": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "passenger_details": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "partner_named_driver": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "time_since_partner_added_to_policy": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "claim_status": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "insurer_rejection_reason": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "insurer_sensor_position": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "current_country": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated": []
+    },
+    "disputed_repair_cost": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    }
+  }
+}

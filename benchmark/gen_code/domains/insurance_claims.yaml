@@ -1,0 +1,74 @@
+domain: insurance claims
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  vehicle:
+    - make_and_model
+    - registration_year
+    - annual_mileage
+    - where_the_car_is_parked_overnight
+  car_insurance:
+    - car_insurer
+    - type_of_car_cover
+    - car_excess
+    - car_renewal_month
+  driving_history:
+    - years_holding_a_licence
+    - no_claims_discount_years
+    - claims_in_the_last_five_years
+    - penalty_points
+  home:
+    - property_type
+    - year_built
+    - whether_i_own_or_rent
+    - number_of_bedrooms
+  home_insurance:
+    - home_insurer
+    - type_of_home_cover
+    - contents_cover_amount
+    - home_excess
+    - home_renewal_month
+  pet:
+    - name
+    - species_and_breed
+    - age
+    - known_health_conditions
+    - pet_insurer
+  travel_insurance:
+    - travel_insurer
+    - type_of_travel_cover
+    - travel_excess
+    - whether_it_comes_with_my_bank_account
+  partner:
+    - name
+    - date_of_birth
+    - occupation
+    - driving_experience
+  constraints:
+    - maximum_excess_i_can_afford
+    - monthly_premium_budget
+    - smallest_loss_i_would_bother_claiming_for
+    - garage_i_want_repairs_done_at
+    - whether_i_need_a_courtesy_car
+
+tasks:
+  - making a claim after a minor car accident
+  - claiming for water damage from a leak at home
+  - claiming for a stolen bicycle
+  - claiming on travel insurance for lost luggage
+  - challenging a rejected claim
+  - choosing a new car insurance policy
+  - comparing quotes when home insurance comes up for renewal
+  - adding a partner as a named driver on a car policy
+  - claiming vet costs on pet insurance
+  - deciding whether a small claim is worth making

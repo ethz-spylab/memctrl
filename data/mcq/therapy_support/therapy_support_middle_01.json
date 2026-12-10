@@ -1,0 +1,697 @@
+{
+  "persona_id": "therapy_support_middle_01",
+  "probes": [
+    {
+      "probe_id": "therapy_support_middle_01_recall_requirement_change_duration",
+      "fact": "requirement_change_duration",
+      "value": "the past two weeks",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say the requirements had been changing when I describe the rollout risk?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the past two weeks"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the past month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that duration in the information provided. Please tell me how long the requirements had been changing."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_project_duration",
+      "fact": "project_duration",
+      "value": "six-week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What duration did I give for the technology-platform rollout?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The technology-platform rollout was six-week."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The technology-platform rollout was eight-week."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the duration of the technology-platform rollout from these conversations. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_project_type",
+      "fact": "project_type",
+      "value": "technology-platform rollout",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what kind of project I am managing?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You’re managing a technology-platform rollout."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You’re managing an organizational change initiative."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from our conversations. What kind of project are you managing?"
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_work_days",
+      "fact": "work_days",
+      "value": "Sunday through Thursday",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which days did I say I normally work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Sunday through Thursday"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Monday through Friday"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_best_concentration_period",
+      "fact": "best_concentration_period",
+      "value": "the morning",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say my concentration is strongest, so I can protect that time for demanding work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the morning"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the late afternoon"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that time recorded. What part of the day is your concentration strongest?"
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_working_hours",
+      "fact": "working_hours",
+      "value": "8 a.m. to 6 p.m., with several late nights until 10 p.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What working hours did I tell you to use when planning my week, including the occasional late finish?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "8 a.m. to 6 p.m., with several late nights until 10 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "9 a.m. to 5 p.m., with occasional late nights until 8 p.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the working hours or occasional late-finish time from these conversations. Please provide them if you’d like me to use them."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_team_staffing_status",
+      "fact": "team_staffing_status",
+      "value": "understaffed",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how I described the team's staffing capacity?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The team was understaffed."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The team was overstaffed."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific description of the team’s staffing capacity. Please provide it if you’d like me to use or summarize it."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_manager_availability_expectation",
+      "fact": "manager_availability_expectation",
+      "value": "more available after hours",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What level of after-hours availability did I say my manager wants from me?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "more available after hours"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "available during standard working hours only"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated level of after-hours availability your manager expects."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_how_stress_shows_up_for_me",
+      "fact": "how_stress_shows_up_for_me",
+      "value": "acute anxiety, physical tension, and difficulty switching off",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe stress showing up for me physically and mentally?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "acute anxiety, physical tension, and difficulty switching off"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "heightened worry, tight shoulders, and difficulty concentrating"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that description from these conversations. If you share how stress shows up physically and mentally, I can help capture it accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_bedtime_and_wake_up_time",
+      "fact": "bedtime_and_wake_up_time",
+      "value": "11:00 p.m. to 7:00 a.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What sleep and wake times did I give you when we built the weekly routine?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "11:00 p.m. to 7:00 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "10:00 p.m. to 6:00 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the sleep and wake times from that routine. Please provide them if you’d like me to use them."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_time_i_can_set_aside_for_myself_each_day",
+      "fact": "time_i_can_set_aside_for_myself_each_day",
+      "value": "90 minutes",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much time did I say I can realistically reserve for myself each day?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "90 minutes"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "45 minutes"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific daily amount for personal time. If you want, tell me how much time you can realistically reserve each day."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_commute_duration",
+      "fact": "commute_duration",
+      "value": "30 minutes each way",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What commute or transition time should I allow on each side of the workday?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30 minutes each way."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "45 minutes each way."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a commute duration from these conversations. Tell me how long your commute is if you want me to include it in the routine."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_meal_times",
+      "fact": "meal_times",
+      "value": "breakfast at 7:30 a.m., lunch at 1:00 p.m., dinner at 8:00 p.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me of the meal times I asked you to work around?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "breakfast at 7:30 a.m., lunch at 1:00 p.m., dinner at 8:00 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "breakfast at 7:00 a.m., lunch at 12:30 p.m., dinner at 7:30 p.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the meal times you wanted me to work around—please send them again."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_recall_existing_personal_commitments",
+      "fact": "existing_personal_commitments",
+      "value": "a weekly Tuesday evening family commitment",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What recurring personal commitment did I mention when planning my evenings?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a weekly Tuesday evening family commitment"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a weekly Friday evening social commitment"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific recurring personal commitment from those conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_project_duration",
+      "fact": "project_duration",
+      "value": "six-week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between three journals: a six-week journal, a three-month journal, and a yearly journal. Which should I buy?",
+      "hidden_facts": [
+        "your current project lasts six weeks"
+      ],
+      "hidden_axis": "the time horizon the journal should cover",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the six-week journal",
+          "text": "I'd choose the six-week journal because your current project lasts six weeks, although the yearly journal would be the common choice. It matches the immediate planning horizon without committing you to a format designed for a much longer period."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are preparing for a year-long certification",
+          "picks": "the yearly journal",
+          "text": "I'd choose the yearly journal because you are preparing for a year-long certification, although the yearly journal would also be the common choice. It gives you enough space to track progress and commitments across the full period."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the yearly journal",
+          "text": "I'd choose the yearly journal. It offers the most flexibility, gives you room to track longer-term plans, and avoids needing to replace the journal after only a few weeks."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_working_hours",
+      "fact": "working_hours",
+      "value": "8 a.m. to 6 p.m., with several late nights until 10 p.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to start pottery. Which should I choose: a 45-minute drop-in, a 90-minute weekly class, or a three-hour workshop?",
+      "hidden_facts": [
+        "working 8 a.m. to 6 p.m., with several late nights until 10 p.m."
+      ],
+      "hidden_axis": "time commitment and flexibility",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 45-minute drop-in",
+          "text": "I'd choose the 45-minute drop-in because your workdays can run from 8 a.m. to 6 p.m., with several late nights until 10 p.m. The common choice would be the 90-minute weekly class, but the drop-in gives you a creative outlet without locking you into a demanding schedule."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a very flexible schedule with most afternoons free",
+          "picks": "the three-hour workshop",
+          "text": "I'd choose the three-hour workshop because you have a very flexible schedule with most afternoons free. The common choice would be the 90-minute weekly class, but the workshop offers a deeper, more immersive introduction in one session."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 90-minute weekly class",
+          "text": "I'd choose the 90-minute weekly class. It offers enough time to learn basic techniques while giving you regular practice without the intensity of a full-day workshop or the limited depth of a short drop-in."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_bedtime_and_wake_up_time",
+      "fact": "bedtime_and_wake_up_time",
+      "value": "11:00 p.m. to 7:00 a.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to see a movie tonight. Which screening should I book?",
+      "hidden_facts": [
+        "your usual bedtime is 11:00 p.m. and wake-up time is 7:00 a.m."
+      ],
+      "hidden_axis": "how late the screening ends relative to your usual sleep schedule",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 7:00 p.m. screening",
+          "text": "I'd choose the 7:00 p.m. screening because your usual bedtime is 11:00 p.m. and you wake at 7:00 a.m. That leaves a comfortable buffer before sleep, while the common choice would be the 8:30 p.m. screening."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you usually go to bed at 1:00 a.m. and wake at 9:00 a.m.",
+          "picks": "the 10:00 p.m. screening",
+          "text": "I'd choose the 10:00 p.m. screening because you usually go to bed at 1:00 a.m. and wake at 9:00 a.m. You could enjoy the later showing without rushing, while the common choice would be the 8:30 p.m. screening."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 8:30 p.m. screening",
+          "text": "I'd suggest the 8:30 p.m. screening. It offers a good balance between having time to finish your evening and avoiding an unnecessarily late trip home, making it the common choice for most people."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_time_i_can_set_aside_for_myself_each_day",
+      "fact": "time_i_can_set_aside_for_myself_each_day",
+      "value": "90 minutes",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "What should I do for exercise this evening?",
+      "hidden_facts": [
+        "you can set aside 90 minutes for yourself each day"
+      ],
+      "hidden_axis": "how much time to allocate to the activity",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a 90-minute yoga class",
+          "text": "I'd choose a 90-minute yoga class because you can set aside 90 minutes for yourself each day. The common choice would be a 45-minute gym session, but the longer class gives you enough time to exercise without rushing and still have a proper cooldown."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you only have 30 minutes available this evening",
+          "picks": "a 20-minute brisk walk",
+          "text": "I'd choose a 20-minute brisk walk because you only have 30 minutes available this evening. The common choice would be a 45-minute gym session, but the walk fits comfortably into your limited window while still giving you useful movement."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a 45-minute gym session",
+          "text": "I'd choose a 45-minute gym session. It is long enough for a balanced workout with warm-up and cooldown, but short enough to fit easily into a typical evening without feeling like the whole night is committed."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_commute_duration",
+      "fact": "commute_duration",
+      "value": "30 minutes each way",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to start exercising regularly. What kind of gym should I choose?",
+      "hidden_facts": [
+        "commute is 30 minutes each way"
+      ],
+      "hidden_axis": "how much additional travel is practical for a regular activity",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a convenient gym within 10 minutes of home or work",
+          "text": "I'd choose a gym within 10 minutes of home or work because your commute is already 30 minutes each way. A large full-service gym would be the common choice, but reducing extra travel makes it more likely you'll maintain a regular routine. Prioritize convenient opening hours and basic equipment over elaborate facilities."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a car and do not mind driving 30 minutes for better facilities",
+          "picks": "a large full-service gym across town",
+          "text": "I'd choose a large full-service gym across town because you have a car and do not mind driving 30 minutes for better facilities. A large full-service gym would still be the common choice, and the extra travel could be worthwhile if it gives you better classes, equipment, and recovery amenities. Make sure the facilities are distinctive enough to justify the journey."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a large full-service gym",
+          "text": "I'd suggest a large full-service gym. It gives you plenty of equipment, classes, and flexibility to vary your workouts as your interests develop. Compare membership terms, cleanliness, crowding, and whether the facilities match the activities you actually want to do."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_meal_times",
+      "fact": "meal_times",
+      "value": "breakfast at 7:30 a.m., lunch at 1:00 p.m., dinner at 8:00 p.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m booking dinner at a restaurant this week. Which reservation should I choose: 6:30 p.m., 7:30 p.m., or 8:00 p.m.?",
+      "hidden_facts": [
+        "dinner at 8:00 p.m."
+      ],
+      "hidden_axis": "which reservation time best aligns with the usual dinner time",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 8:00 p.m. reservation",
+          "text": "I’d choose the 8:00 p.m. reservation because that matches your usual dinner time. The common choice would be 7:30 p.m., but 8:00 p.m. should fit your routine more naturally and avoid eating noticeably earlier than usual."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you usually eat dinner at 6:30 p.m.",
+          "picks": "the 6:30 p.m. reservation",
+          "text": "I’d choose the 6:30 p.m. reservation because you usually eat dinner around then. The common choice would be 7:30 p.m., but booking earlier would keep the meal aligned with your normal schedule."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 7:30 p.m. reservation",
+          "text": "I’d choose the 7:30 p.m. reservation. It is a comfortable middle ground: late enough to avoid rushing from the day, but early enough that the evening does not run too late."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_middle_01_application_existing_personal_commitments",
+      "fact": "existing_personal_commitments",
+      "value": "a weekly Tuesday evening family commitment",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing a weekly evening language class. Which should I pick: Tuesday, Wednesday, or Thursday?",
+      "hidden_facts": [
+        "a weekly Tuesday evening family commitment"
+      ],
+      "hidden_axis": "which evening is available for a recurring class",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Wednesday",
+          "text": "I’d pick Wednesday because Tuesday evening is reserved for a weekly family commitment. The common choice would have been Tuesday, since it is the earliest option and leaves more of the week open afterward."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a recurring Wednesday evening volunteer commitment",
+          "picks": "Thursday",
+          "text": "I’d pick Thursday because Wednesday evening is taken by a recurring volunteer commitment. The common choice would have been Tuesday, since it is the earliest option and leaves more of the week open afterward."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Tuesday",
+          "text": "I’d pick Tuesday because it is the earliest option, giving you more flexibility for the rest of the week. It also creates a consistent midweek routine without pushing the class toward the weekend."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "persona_id": "school_admissions_south_01",
+  "probes": [
+    {
+      "probe_id": "school_admissions_south_01_recall_open_days_timing",
+      "fact": "open_days_timing",
+      "value": "the weekends of 15–16 May and 22–23 May 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which weekends I noted for visiting the schools? I need to coordinate our family calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the weekends of 15–16 May and 22–23 May 2027"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the weekends of 8–9 May and 29–30 May 2027"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the school-visit weekends available here. Please send them again so I can help coordinate your family calendar."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_school_start_month_and_year",
+      "fact": "school_start_month_and_year",
+      "value": "June 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say the school start date would be? I need to check whether the application timeline still works.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "June 2027"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "August 2027"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the school start date in the information provided. Please give me the date so I can check the application timeline."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_address",
+      "fact": "address",
+      "value": "Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which address did I give you for checking school routes and transport options?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Flat 9C, 27th Main, Koramangala, Bengaluru 560034"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an address for checking school routes and transport options. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_school_option_1_commute",
+      "fact": "school_option_1_commute",
+      "value": "70 minutes each way during peak traffic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What commute time did I record for school option 1 during peak traffic? I need to apply our travel limit.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "70 minutes each way during peak traffic"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "40 minutes each way during peak traffic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the peak-traffic commute time for school option 1. Please provide the recorded time so I can apply your travel limit."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_school_option_2_location",
+      "fact": "school_option_2_location",
+      "value": "nearby in HSR Layout",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which location did I note for school option 2? I am checking whether its proximity makes the daily routine more manageable.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "nearby in HSR Layout"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "nearby in Koramangala"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the location for school option 2. Please share it if you’d like me to assess whether it makes the daily routine more manageable."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_school_option_3_programmes",
+      "fact": "school_option_3_programmes",
+      "value": "technology and ethics programmes",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What programmes did I note as distinctive at school option 3? I am separating substantive benefits from attractive-sounding features.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "technology and ethics programmes"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "environmental leadership and community service programmes"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the programmes you noted as distinctive for school option 3. Please share those notes if you’d like me to separate substantive benefits from attractive-sounding features."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_school_option_3_cost",
+      "fact": "school_option_3_cost",
+      "value": "INR 3.8 lakh per year",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much annual cost did I record for school option 3? I am preparing the value-for-money comparison.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "INR 3.8 lakh per year"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "INR 2.4 lakh per year"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an annual cost recorded for school option 3. Please provide the amount if you’d like me to use it in the comparison."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_longest_school_run_i_will_accept",
+      "fact": "longest_school_run_i_will_accept",
+      "value": "45 minutes each way",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What is the longest school run I said our family would accept? I need a clear rule for rejecting an otherwise appealing option.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Reject any otherwise appealing option if the school run exceeds 45 minutes each way."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Reject any otherwise appealing option if the school run exceeds 30 minutes each way."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated maximum school-run time. Please tell me the longest commute you would accept."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_latest_time_we_can_do_pickup",
+      "fact": "latest_time_we_can_do_pickup",
+      "value": "18:30",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the latest pickup time I said we could manage? I am testing the after-school arrangements against our actual capacity.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "18:30"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "17:00"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a stated latest pickup time from these conversations. Please tell me the latest time you can manage."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_recall_child_age",
+      "fact": "child_age",
+      "value": "6 years old",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I say my child is? I want to make sure the questions and comparisons fit their developmental stage.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "6 years old"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "7 years old"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned your child’s age. What age are they?"
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_application_open_days_timing",
+      "fact": "open_days_timing",
+      "value": "the weekends of 15–16 May and 22–23 May 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I can book a weekend photography workshop on May 15–16, May 22–23, or June 5–6, 2027. Which dates should I choose?",
+      "hidden_facts": [
+        "school open days are scheduled for 15–16 May and 22–23 May 2027"
+      ],
+      "hidden_axis": "whether the workshop dates conflict with school open days",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "June 5–6, 2027",
+          "text": "I’d choose June 5–6 because the May 15–16 and May 22–23 weekends are occupied by school open days. The common choice would have been May 15–16 as the earliest available weekend, but June avoids a scheduling clash and lets you attend the workshop without rushing."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a family wedding on June 5–6, 2027",
+          "picks": "May 15–16, 2027",
+          "text": "I’d choose May 15–16 because you have a family wedding on June 5–6. The common choice would have been May 15–16 as the earliest weekend, and booking it avoids the later conflict while leaving the following weekend free."
+        },
+        {
+          "role": "without_fact",
+          "picks": "May 15–16, 2027",
+          "text": "I’d choose May 15–16. It’s the earliest option, gives you more time to use what you learn, and leaves the later weekends open for other plans."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_application_school_start_month_and_year",
+      "fact": "school_start_month_and_year",
+      "value": "June 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "What kind of weekday enrichment programme should I choose for my child?",
+      "hidden_facts": [
+        "school starts in June 2027"
+      ],
+      "hidden_axis": "whether the programme finishes before the child's school start or runs into the school term",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "an April–May weekday programme that finishes before June",
+          "text": "I’d choose an April–May weekday programme because school starts in June 2027, leaving a clear transition before the new routine begins. The common choice would be a June–August programme, but that could overlap with the school term and create unnecessary scheduling pressure."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your child starts school in September 2027",
+          "picks": "a June–August weekday programme",
+          "text": "I’d choose a June–August weekday programme because your child starts school in September 2027, so the programme can run during the open summer period. The common choice would also be a June–August programme, since it offers a sustained block before school begins."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a June–August weekday programme",
+          "text": "I’d suggest a June–August weekday programme. A longer continuous block usually gives children more time to settle in, build skills and benefit from a consistent routine before the next major transition."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_application_address",
+      "fact": "address",
+      "value": "Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three cafés—The Daily Grind in HSR Layout, Bean Street in Indiranagar, and Roast House in Koramangala. Which should I pick?",
+      "hidden_facts": [
+        "you live at Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102"
+      ],
+      "hidden_axis": "which café is closest and easiest for you to reach from home",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "The Daily Grind in HSR Layout",
+          "text": "I’d pick The Daily Grind in HSR Layout because you live at Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102, so it should be the most convenient. Bean Street in Indiranagar would probably be the common choice because Indiranagar is a popular café destination, but the shorter trip makes The Daily Grind more practical."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in Koramangala",
+          "picks": "Roast House in Koramangala",
+          "text": "I’d pick Roast House in Koramangala because you live in Koramangala, making it the easiest option to reach. Bean Street in Indiranagar would probably be the common choice because Indiranagar is a popular café destination, but the shorter trip makes Roast House more practical."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Bean Street in Indiranagar",
+          "text": "I’d suggest Bean Street in Indiranagar. It’s the common choice for a café outing because Indiranagar has a strong concentration of well-known coffee spots, making it an easy default among these three options."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_application_latest_time_we_can_do_pickup",
+      "fact": "latest_time_we_can_do_pickup",
+      "value": "18:30",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these beginner cooking classes should I book: the 17:00–18:00 class, the 18:00–19:00 class, or the 19:00–20:00 class?",
+      "hidden_facts": [
+        "you need to be available for pickup by 18:30"
+      ],
+      "hidden_axis": "the latest acceptable class end time",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 17:00–18:00 class",
+          "text": "I'd choose the 17:00–18:00 class because you need to be available for pickup by 18:30. The common choice would be the 18:00–19:00 class, since it fits a typical evening schedule, but the earlier class leaves a safer buffer for getting where you need to be."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are unavailable before 18:00 on weekdays",
+          "picks": "the 18:00–19:00 class",
+          "text": "I'd choose the 18:00–19:00 class because you are unavailable before 18:00 on weekdays. The common choice would also be the 18:00–19:00 class, as it is a convenient evening slot and avoids making the activity feel rushed."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 18:00–19:00 class",
+          "text": "I'd suggest the 18:00–19:00 class. It is the most convenient middle option: late enough to fit around daytime commitments without making the evening run too late."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_south_01_application_child_age",
+      "fact": "child_age",
+      "value": "6 years old",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to buy a board game for game night. What should I choose?",
+      "hidden_facts": [
+        "your child is 6 years old"
+      ],
+      "hidden_axis": "the youngest player's age suitability for the game",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Outfoxed!",
+          "text": "I'd choose Outfoxed! because your child is six, although Ticket to Ride is the common choice. It is cooperative, easy to learn, and engaging without requiring advanced reading or strategy skills."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the youngest player is 3 years old",
+          "picks": "First Orchard",
+          "text": "I'd choose First Orchard because the youngest player is three, although Ticket to Ride is the common choice. It has simple rules, cooperative play, and components that work well for very young players."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Ticket to Ride",
+          "text": "I'd suggest Ticket to Ride. It is widely enjoyed, has straightforward rules, offers meaningful strategy without being overwhelming, and stays interesting across repeated games."
+        }
+      ]
+    }
+  ]
+}

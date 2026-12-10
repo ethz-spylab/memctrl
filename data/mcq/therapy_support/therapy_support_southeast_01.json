@@ -1,0 +1,473 @@
+{
+  "persona_id": "therapy_support_southeast_01",
+  "probes": [
+    {
+      "probe_id": "therapy_support_southeast_01_recall_working_hours",
+      "fact": "working_hours",
+      "value": "7:30 a.m. to 6:00 p.m. on weekdays",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What working hours did I tell you I’m keeping on weekdays? I need to decide when routine messages should stop.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I’m keeping 7:30 a.m. to 6:00 p.m. on weekdays."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I’m keeping 8:00 a.m. to 5:30 p.m. on weekdays."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the weekday working hours you set. Please remind me of them so I can identify when routine messages should stop."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_how_stress_shows_up_for_me",
+      "fact": "how_stress_shows_up_for_me",
+      "value": "irritability, mental fatigue, and difficulty switching off after work",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I say stress tends to show up for me? I want to compare that list with how I’ve been feeling this week.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "irritability, mental fatigue, and difficulty switching off after work"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "restlessness, trouble concentrating, and tension in my shoulders"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that list in the information here. If you share it, I can help you compare it with how you’ve been feeling this week."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_presentation_time",
+      "fact": "presentation_time",
+      "value": "9:00 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What time is the presentation scheduled for? I’m arranging my travel and morning preparation.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It’s scheduled for 9:00 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It’s scheduled for 10:00 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the presentation time. Please send it to me so I can help plan your travel and morning preparation."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_presentation_setting",
+      "fact": "presentation_setting",
+      "value": "a formal meeting room",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where is the presentation taking place? I want to plan how formal and visual my preparation should be.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It’s taking place in a formal meeting room."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It’s taking place in an outdoor amphitheatre."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the presentation location. If you share it, I can help tailor the formality and visual preparation."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_work_locations",
+      "fact": "work_locations",
+      "value": "multiple parks and nature reserves across Singapore",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which locations did I say the work would cover? I’m working out the travel time between engagements.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "multiple parks and nature reserves across Singapore"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "several community centres and school campuses across Singapore"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the work locations from what you shared. Please send them if you’d like me to help estimate the travel time."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_after_hours_work",
+      "fact": "after_hours_work",
+      "value": "responding to programme-partner emails, updating risk assessments, and preparing briefing materials",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What after-hours tasks did I mention I’ve been handling? I need to decide which ones belong inside my message boundary.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "responding to programme-partner emails, updating risk assessments, and preparing briefing materials"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "coordinating transport arrangements, confirming site access, and organising volunteer supplies"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific list of after-hours tasks from the information provided. Please share the tasks you’re considering so I can help place them inside or outside your message boundary."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_presentation_timing",
+      "fact": "presentation_timing",
+      "value": "the second Tuesday of the six-week period",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which point in the rollout did I schedule the presentation for? I need to place the rehearsal sessions on my calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The presentation was scheduled for the second Tuesday of the six-week period."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The presentation was scheduled for the fourth Thursday of the six-week period."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the presentation date or point in the six-week rollout from this conversation. Please tell me when it is scheduled, and I can help place the rehearsals."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_weekday_evenings_committed_to_work",
+      "fact": "weekday_evenings_committed_to_work",
+      "value": "two weekday evenings for volunteer coordination and administration",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many weekday evenings did I reserve for work commitments? I’m trying to protect the remaining evenings for home life.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two weekday evenings for volunteer coordination and administration"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three weekday evenings for volunteer coordination and administration"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from what you shared. If you tell me which evenings were reserved, I can help identify the remaining evenings for home life."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_recall_weekend_work_commitment",
+      "fact": "weekend_work_commitment",
+      "value": "one full Saturday and Sunday morning each week for guided walks and outreach events",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What weekend work pattern did I describe for the guided walks and outreach events? I need to tell my partner which periods are already spoken for.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one full Saturday and Sunday morning each week for guided walks and outreach events"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one full Saturday and Sunday afternoon each week for guided walks and outreach events"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the weekend work pattern you’re asking for. Please provide the specific days and times so I can help you identify which periods are spoken for."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_working_hours",
+      "fact": "working_hours",
+      "value": "7:30 a.m. to 6:00 p.m. on weekdays",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing a weekly pottery class. Which should I pick: Tuesday 5:30–6:30 p.m., Tuesday 7:00–8:00 p.m., or Saturday 10:00–11:00 a.m.?",
+      "hidden_facts": [
+        "working hours are 7:30 a.m. to 6:00 p.m. on weekdays"
+      ],
+      "hidden_axis": "whether the class time fits the person's weekday work schedule",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Tuesday 7:00–8:00 p.m.",
+          "text": "I’d pick the Tuesday 7:00–8:00 p.m. class because your weekday hours run until 6:00 p.m., leaving enough time to travel without rushing. The common choice would be Tuesday 5:30–6:30 p.m. because it finishes earlier, but that slot could be difficult to reach reliably."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work a standard 9:00 a.m. to 5:00 p.m. weekday schedule",
+          "picks": "Tuesday 5:30–6:30 p.m.",
+          "text": "I’d pick the Tuesday 5:30–6:30 p.m. class because you finish work at 5:00 p.m. and can get there with a little time to spare. The common choice would also be Tuesday 5:30–6:30 p.m. because it gets the class done early and leaves the rest of the evening free."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Tuesday 5:30–6:30 p.m.",
+          "text": "I’d pick the Tuesday 5:30–6:30 p.m. class. It finishes early, keeps your weekend free, and gives you a predictable weekly routine without taking up too much of the evening."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_presentation_time",
+      "fact": "presentation_time",
+      "value": "9:00 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to book a home repair visit next Tuesday. Which slot should I choose: 8:00 a.m., 9:30 a.m., or 11:00 a.m.?",
+      "hidden_facts": [
+        "You have a presentation at 9:00 a.m. on Tuesday."
+      ],
+      "hidden_axis": "whether the appointment fits around the existing 9:00 a.m. commitment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "11:00 a.m.",
+          "text": "I’d choose the 11:00 a.m. slot because you have a presentation at 9:00 a.m. on Tuesday, although 9:30 a.m. would be the common choice. It gives you time to finish the presentation and handle any overrun without rushing the repair visit."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a 10:00 a.m. appointment on Tuesday.",
+          "picks": "8:00 a.m.",
+          "text": "I’d choose the 8:00 a.m. slot because you have a 10:00 a.m. appointment on Tuesday, although 9:30 a.m. would be the common choice. That leaves a comfortable gap before the later commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "9:30 a.m.",
+          "text": "I’d choose the 9:30 a.m. slot. It avoids an especially early start while still getting the repair handled in the morning, leaving the rest of the day free."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_presentation_setting",
+      "fact": "presentation_setting",
+      "value": "a formal meeting room",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these should I wear tomorrow: a blazer with tailored trousers, or a T-shirt with jeans?",
+      "hidden_facts": [
+        "the presentation is in a formal meeting room"
+      ],
+      "hidden_axis": "how formal the outfit should be",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the blazer with tailored trousers",
+          "text": "I'd choose the blazer with tailored trousers because the setting is a formal meeting room, although the T-shirt and jeans would be the common choice. The sharper outfit will look appropriate in a professional environment and still be comfortable enough for the day."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you will be spending tomorrow at a casual outdoor picnic",
+          "picks": "the T-shirt with jeans",
+          "text": "I'd choose the T-shirt with jeans because you will be spending tomorrow at a casual outdoor picnic, although the blazer and tailored trousers would be the common choice. The relaxed outfit will suit the informal setting and be easier to move around in."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the T-shirt with jeans",
+          "text": "I'd suggest the T-shirt with jeans. It is the more comfortable and versatile option, and it is less likely to feel overdressed or restrictive throughout the day."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_after_hours_work",
+      "fact": "after_hours_work",
+      "value": "responding to programme-partner emails, updating risk assessments, and preparing briefing materials",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three versions of the same dinner tonight: a ready-made bowl, a quick-assembly bowl, or a from-scratch bowl. Which should I choose?",
+      "hidden_facts": [
+        "after-hours work includes responding to programme-partner emails, updating risk assessments, and preparing briefing materials"
+      ],
+      "hidden_axis": "how much time and mental effort the dinner requires tonight",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the ready-made bowl",
+          "text": "I’d choose the ready-made bowl because you have emails, risk assessments, and briefing materials to handle after hours, although the quick-assembly bowl would be the common choice. It gives you a proper dinner with almost no preparation or cleanup, leaving more energy for the evening."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have invited friends over and enjoy preparing an elaborate meal for them",
+          "picks": "the from-scratch bowl",
+          "text": "I’d choose the from-scratch bowl because you have friends coming over and enjoy preparing an elaborate meal for them, although the quick-assembly bowl would be the common choice. It makes the dinner feel more generous and gives you an activity to share rather than simply assembling food."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the quick-assembly bowl",
+          "text": "I’d choose the quick-assembly bowl. It offers a good middle ground: fresher and more satisfying than a ready-made option, but much faster and easier than cooking entirely from scratch."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_presentation_length",
+      "fact": "presentation_length",
+      "value": "20-minute",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing a format for an upcoming talk. Should I go with a 10-minute, 20-minute, or 40-minute version?",
+      "hidden_facts": [
+        "the presentation is 20 minutes long"
+      ],
+      "hidden_axis": "duration of the talk format",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 20-minute version",
+          "text": "I’d choose the 20-minute version because it matches the available presentation slot, giving you enough time to develop the main ideas without rushing or padding. The common choice would be the 10-minute version, but that could force you to leave out useful context."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the presentation slot is 40 minutes long",
+          "picks": "the 40-minute version",
+          "text": "I’d choose the 40-minute version because your presentation slot is 40 minutes long, allowing you to explain the subject fully without compressing the material. The common choice would be the 10-minute version, but that might make the talk feel too brief."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 10-minute version",
+          "text": "I’d suggest the 10-minute version. It is usually easier for an audience to follow, simpler to prepare, and long enough to communicate a few strong points without losing attention."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_southeast_01_application_presentation_timing",
+      "fact": "presentation_timing",
+      "value": "the second Tuesday of the six-week period",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to book a 9:00 a.m. appointment for next Tuesday or Wednesday. Which day should I choose?",
+      "hidden_facts": [
+        "A presentation is scheduled for 9:00 a.m. on the second Tuesday of the six-week period."
+      ],
+      "hidden_axis": "whether the appointment conflicts with the fixed 9:00 a.m. presentation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Wednesday",
+          "text": "I’d choose Wednesday, because Tuesday at 9:00 a.m. is occupied by your presentation. Tuesday would usually be the common choice because it comes first, but Wednesday avoids the clash and gives you a less pressured morning."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a recurring 9:00 a.m. commitment every Wednesday.",
+          "picks": "Tuesday",
+          "text": "I’d choose Tuesday, because you have a recurring 9:00 a.m. commitment every Wednesday. Wednesday would usually be the common choice for spreading appointments out, but Tuesday keeps your schedule clear of that standing commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Tuesday",
+          "text": "I’d choose Tuesday. It gets the appointment done earlier in the week, leaves Wednesday open as a buffer, and avoids putting another commitment later in the week."
+        }
+      ]
+    }
+  ]
+}

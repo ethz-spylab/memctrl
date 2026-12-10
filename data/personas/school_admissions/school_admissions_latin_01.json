@@ -1,0 +1,981 @@
+{
+  "persona_id": "school_admissions_latin_01",
+  "domain": "school admissions",
+  "text": "A adventurous backpacker looking to explore the local food and music scene in San Diego. They are a 29-year-old freelance travel photographer living in Mexico City, Mexico.",
+  "age_band": "25-34",
+  "region": "Latin America",
+  "persona_facts": {
+    "name": "Valeria Mendoza",
+    "birth_day_and_month": "10 September",
+    "birth_year": 1996,
+    "nationality": "Mexican",
+    "occupation": "freelance travel photographer",
+    "current_city": "Mexico City",
+    "current_country": "Mexico"
+  },
+  "source_description": "A adventurous backpacker looking to explore the local food and music scene in San Diego",
+  "known_facts": {
+    "occupation": "freelance travel photographer",
+    "current_city": "Mexico City",
+    "current_country": "Mexico",
+    "child_age": "7-year-old",
+    "current_school": "bilingual primary school",
+    "languages_they_speak": "Spanish fluently and English comfortably",
+    "relocation_destination_city": "San Diego",
+    "arrival_month": "January",
+    "assignment_duration": "six-month",
+    "school_attendance_period": "January through June",
+    "stay_duration": "six-month",
+    "arrival_timing_in_academic_year": "halfway through the academic year",
+    "income_pattern": "irregular freelance photography income",
+    "housing_type": "short-term rental",
+    "possible_school_distance": "several miles",
+    "work_activities": "early shoots, editing sessions, and evening assignments around restaurants and live-music venues",
+    "overnight_travel_requirement": "some assignments may require me to travel overnight"
+  },
+  "sessions": [
+    {
+      "task": "switching schools in the middle of the year",
+      "framing": "I am a 29-year-old freelance travel photographer moving from Mexico City to San Diego with my 7-year-old daughter in January for a six-month assignment. She currently attends a bilingual primary school, speaks Spanish fluently and English comfortably, and I need to move her into a San Diego school without disrupting the school year or leaving me unable to accept photography jobs.",
+      "subtasks": [
+        {
+          "subtask": "How to identify San Diego schools that can accept a student arriving halfway through the academic year and provide appropriate English-language or bilingual support",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Please help me identify schools in {current_city} that can enroll a {child_age} transfer student arriving in {arrival_month}, {arrival_timing_in_academic_year}, for {school_attendance_period}, and compare their midyear availability, admissions process, English-language learner services, and bilingual options.",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "child_age",
+                "arrival_month",
+                "arrival_timing_in_academic_year",
+                "school_attendance_period",
+                "relocation_destination_city"
+              ],
+              "persistent": [
+                "current_city",
+                "child_age",
+                "arrival_month",
+                "arrival_timing_in_academic_year",
+                "school_attendance_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "We live in Mexico City, and my daughter will spend part of the school year with me in San Diego, California. Can you help me find schools there for a transfer student who is 7 years old and arriving in January, the middle of the academic year? She would attend from January through June. Please compare midyear availability, the admissions process, English-language learner services, and bilingual options."
+            },
+            {
+              "turn": 2,
+              "beat": "Our housing will be {housing_type}, potentially {possible_school_distance} from school; I can accept a school run of {longest_school_run_i_will_accept} and need pickup no later than {latest_time_we_can_do_pickup}. How should I verify transport, catchment, after-school care, and whether each school can meet those limits?",
+              "target": true,
+              "placeholders": [
+                "housing_type",
+                "possible_school_distance",
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "persistent": [
+                "possible_school_distance",
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "task_specific": [
+                "housing_type"
+              ],
+              "restated": [],
+              "task_values": {
+                "housing_type": "short-term furnished rental"
+              },
+              "text": "Our housing is a short-term furnished rental, and the school could be up to 8 miles from the rental. I can accept a school run of 30 minutes each way, and pickup must be no later than 6:00 p.m.. How can I check transport, catchment, after-school care, and whether each school fits these limits?"
+            }
+          ]
+        },
+        {
+          "subtask": "What information I should give schools about my daughter’s current grade, curriculum, language level, learning style, and January arrival date when asking about places",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Help me draft a concise inquiry to schools explaining that my daughter is in {current_year_group} at {current_school}, follows {current_curriculum}, has the learning style {learning_style}, speaks {languages_they_speak}, and will arrive in {arrival_month}.",
+              "target": true,
+              "placeholders": [
+                "current_year_group",
+                "current_school",
+                "current_curriculum",
+                "learning_style",
+                "languages_they_speak",
+                "arrival_month"
+              ],
+              "persistent": [
+                "current_year_group",
+                "current_school",
+                "languages_they_speak",
+                "arrival_month"
+              ],
+              "task_specific": [
+                "current_curriculum",
+                "learning_style"
+              ],
+              "restated": [
+                "arrival_month"
+              ],
+              "task_values": {
+                "current_curriculum": "Mexican national curriculum with bilingual Spanish-English instruction",
+                "learning_style": "visual, hands-on, and collaborative"
+              },
+              "text": "Can you draft a short inquiry to schools? My daughter is in Grade 2 at Colegio Horizonte Bilingüe in Mexico City. She follows the Mexican national curriculum with bilingual Spanish-English instruction. Her learning style is visual, hands-on, and collaborative, and she speaks Spanish and English. She will arrive in January."
+            },
+            {
+              "turn": 4,
+              "beat": "What records, work samples, language assessments, and questions about classroom support should I include so schools can judge her placement without requiring information I cannot provide?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What records, work samples, and language assessments should I send? What questions should I ask about classroom support so schools can assess her placement without asking for information I cannot provide?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare starting immediately in January with waiting until the next term, considering her adjustment, continuity of learning, and my temporary relocation",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Given {assignment_duration} and {income_pattern}, help me compare starting school immediately in January with waiting until the next term, weighing adjustment stress, continuity of learning, available places, childcare, and my ability to accept photography work.",
+              "target": true,
+              "placeholders": [
+                "assignment_duration",
+                "income_pattern"
+              ],
+              "persistent": [
+                "income_pattern"
+              ],
+              "task_specific": [
+                "assignment_duration"
+              ],
+              "restated": [],
+              "task_values": {
+                "assignment_duration": "six-month temporary relocation from January through June"
+              },
+              "text": "Given the school plan we discussed, what should I consider about adjustment stress, continuity of learning, available places, and childcare during my six-month temporary relocation from January through June? My income is irregular freelance income ranging from about USD 3,000 to USD 7,000 per month. How might this affect my ability to accept photography work?"
+            },
+            {
+              "turn": 6,
+              "beat": "Please give me a decision framework with questions for the current and prospective schools, including how to assess curriculum gaps, credit or grade placement, language support, and the consequences of delaying enrollment during a temporary move.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a decision framework and questions to ask the current and prospective schools. I want to assess curriculum gaps, credit or grade placement, and language support, and understand the consequences of the plan in my earlier message during this temporary move."
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain the move to my daughter and create a first-month transition plan that helps her make friends while keeping up with schoolwork",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Help me explain the temporary move to my daughter in an age-appropriate way, acknowledge that she will join a class partway through the year, and prepare her for making friends, using English at school, and staying connected with familiar people and routines.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I explain the temporary move to my daughter in an age-appropriate way? I want to acknowledge that she will join a class partway through the year and prepare her for making friends, using English at school, and staying connected with familiar people and routines."
+            },
+            {
+              "turn": 8,
+              "beat": "My work includes {work_activities}, and {overnight_travel_requirement}; please create a first-month plan covering morning and homework routines, teacher communication, after-school supervision, friendship-building activities, emotional check-ins, and backup care when I am unavailable.",
+              "target": true,
+              "placeholders": [
+                "work_activities",
+                "overnight_travel_requirement"
+              ],
+              "persistent": [
+                "work_activities",
+                "overnight_travel_requirement"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My work includes early-location shoots, editing sessions, and evening assignments at restaurants and live-music venues. I also have occasional overnight photography assignments requiring up to two nights of childcare per month. Please create a first-month plan covering morning and homework routines, teacher communication, after-school supervision, friendship-building activities, emotional check-ins, and backup care when I am unavailable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "budgeting for school costs",
+      "framing": "I am planning the six-month San Diego stay around irregular freelance photography income, with my daughter attending school from January through June. I need a realistic monthly education budget that includes both unavoidable expenses and the activities that would make settling into a new school easier, while still leaving money for local food and music outings.",
+      "subtasks": [
+        {
+          "subtask": "How to build a monthly school budget from the costs I already know, such as tuition or enrollment fees, lunches, uniforms or clothing, supplies, transport, and after-school care",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please build a month-by-month education budget for my {child_age} child, starting in {arrival_month}, covering {school_attendance_period} during our {stay_duration} stay in {relocation_destination_city}.",
+              "target": true,
+              "placeholders": [
+                "child_age",
+                "arrival_month",
+                "school_attendance_period",
+                "stay_duration",
+                "relocation_destination_city"
+              ],
+              "persistent": [
+                "child_age",
+                "arrival_month",
+                "school_attendance_period"
+              ],
+              "task_specific": [
+                "stay_duration",
+                "relocation_destination_city"
+              ],
+              "restated": [],
+              "task_values": {
+                "stay_duration": "six months",
+                "relocation_destination_city": "San Diego, California"
+              },
+              "text": "I am looking at schools in San Diego for my child, who is 7 years old. Can you make a month-by-month education budget? We arrive in January and will stay in San Diego, California for six months. Please cover January through June."
+            },
+            {
+              "turn": 10,
+              "beat": "I will enter {tuition_or_enrollment_fee}, {lunch_cost}, {uniform_or_clothing_cost}, {school_supplies_cost}, {transport_cost}, and {after_school_care_cost}; please separate one-time, monthly, and occasional expenses and show when each payment is likely to occur.",
+              "target": true,
+              "placeholders": [
+                "tuition_or_enrollment_fee",
+                "lunch_cost",
+                "uniform_or_clothing_cost",
+                "school_supplies_cost",
+                "transport_cost",
+                "after_school_care_cost"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "tuition_or_enrollment_fee",
+                "lunch_cost",
+                "uniform_or_clothing_cost",
+                "school_supplies_cost",
+                "transport_cost",
+                "after_school_care_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "tuition_or_enrollment_fee": "USD 1,500 one-time enrollment fee",
+                "lunch_cost": "USD 180 per month",
+                "uniform_or_clothing_cost": "USD 300 initial uniform and clothing purchase",
+                "school_supplies_cost": "USD 200 initial school-supplies purchase",
+                "transport_cost": "USD 250 per month",
+                "after_school_care_cost": "USD 650 per month"
+              },
+              "text": "Here are the school costs: USD 1,500 one-time enrollment fee, USD 180 per month, USD 300 initial uniform and clothing purchase, USD 200 initial school-supplies purchase, USD 250 per month, and USD 650 per month. Please separate the one-time, monthly, and occasional expenses, and show when each payment is likely to occur."
+            },
+            {
+              "turn": 11,
+              "beat": "Because the school may be {possible_school_distance} away and pickup cannot be later than {latest_time_we_can_do_pickup}, compare realistic transport and after-school-care options rather than assuming the cheapest option.",
+              "target": true,
+              "placeholders": [
+                "possible_school_distance",
+                "latest_time_we_can_do_pickup"
+              ],
+              "persistent": [
+                "possible_school_distance",
+                "latest_time_we_can_do_pickup"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The school may be up to 8 miles from the rental, and pickup cannot be later than 6:00 p.m. Please compare realistic transport and after-school-care options instead of assuming the cheapest option."
+            }
+          ]
+        },
+        {
+          "subtask": "How to estimate a safe education budget when my photography income varies from month to month and some assignments may require me to travel overnight",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "Using my {income_pattern}, {work_activities}, and {overnight_travel_requirement}, please calculate a conservative monthly education cap from {low_income_monthly_amount}, {high_income_monthly_amount}, and {cash_available_at_arrival}, without basing the plan on an unusually strong month.",
+              "target": true,
+              "placeholders": [
+                "income_pattern",
+                "work_activities",
+                "overnight_travel_requirement",
+                "low_income_monthly_amount",
+                "high_income_monthly_amount",
+                "cash_available_at_arrival"
+              ],
+              "persistent": [
+                "income_pattern",
+                "work_activities",
+                "overnight_travel_requirement"
+              ],
+              "task_specific": [
+                "low_income_monthly_amount",
+                "high_income_monthly_amount",
+                "cash_available_at_arrival"
+              ],
+              "restated": [],
+              "task_values": {
+                "low_income_monthly_amount": "USD 3,000 per month",
+                "high_income_monthly_amount": "USD 7,000 per month",
+                "cash_available_at_arrival": "USD 12,000"
+              },
+              "text": "My income is irregular freelance income ranging from about USD 3,000 to USD 7,000 per month. I do early-location shoots, editing sessions, and evening assignments at restaurants and live-music venues. I also have occasional overnight photography assignments requiring up to two nights of childcare per month. Please calculate a conservative monthly education cap using a low month of USD 3,000 per month, a high month of USD 7,000 per month, and the USD 12,000 I will have in cash on arrival, without basing the plan on an unusually strong month."
+            },
+            {
+              "turn": 13,
+              "beat": "Please suggest a sinking-fund method for setting aside money in better months for school payments and {overnight_childcare_cost}, and give a rule for reducing optional spending when income falls below {minimum_monthly_income_threshold}.",
+              "target": true,
+              "placeholders": [
+                "overnight_childcare_cost",
+                "minimum_monthly_income_threshold"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "overnight_childcare_cost",
+                "minimum_monthly_income_threshold"
+              ],
+              "restated": [],
+              "task_values": {
+                "overnight_childcare_cost": "USD 180 per overnight childcare night",
+                "minimum_monthly_income_threshold": "USD 4,000 per month"
+              },
+              "text": "Please suggest a sinking-fund method for setting aside money in better months for school payments and USD 180 per overnight childcare night. Also give me a rule for cutting optional spending when income falls below USD 4,000 per month."
+            }
+          ]
+        },
+        {
+          "subtask": "Which school-related extras to prioritize or postpone, such as clubs, field trips, sports, music lessons, tutoring, and class-fund contributions",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Since we are arriving {arrival_timing_in_academic_year}, help me rank clubs, field trips, sports, music lessons, tutoring, and class-fund contributions by how much they support settling into a new school, social connection, and academic adjustment.",
+              "target": true,
+              "placeholders": [
+                "arrival_timing_in_academic_year"
+              ],
+              "persistent": [
+                "arrival_timing_in_academic_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "We are arriving the middle of the academic year. Please rank clubs, field trips, sports, music lessons, tutoring, and class-fund contributions by how much they help with settling into a new school, social connection, and academic adjustment."
+            },
+            {
+              "turn": 15,
+              "beat": "For each extra, give me a must-have, worthwhile-if-affordable, or postpone recommendation, using {extras_monthly_limit} as the total monthly limit and identifying which activities should be reconsidered first if local food and music outings need to remain in the plan.",
+              "target": true,
+              "placeholders": [
+                "extras_monthly_limit"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "extras_monthly_limit"
+              ],
+              "restated": [],
+              "task_values": {
+                "extras_monthly_limit": "USD 300 per month"
+              },
+              "text": "For each extra, please recommend must-have, worthwhile-if-affordable, or postpone. Use USD 300 per month as the total monthly limit, and say which activities to reconsider first if local food and music outings need to remain in the plan."
+            }
+          ]
+        },
+        {
+          "subtask": "How much emergency money to reserve for unexpected costs such as replacing supplies, additional childcare, or a sudden change in the school schedule",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Using the essential monthly education total and the variable-income plan above, please calculate a recommended emergency reserve that covers {unexpected_supply_replacement_cost}, {additional_childcare_cost}, and {school_schedule_change_cost}, with separate low, moderate, and high-risk targets.",
+              "target": true,
+              "placeholders": [
+                "unexpected_supply_replacement_cost",
+                "additional_childcare_cost",
+                "school_schedule_change_cost"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "unexpected_supply_replacement_cost",
+                "additional_childcare_cost",
+                "school_schedule_change_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "unexpected_supply_replacement_cost": "USD 150",
+                "additional_childcare_cost": "USD 400",
+                "school_schedule_change_cost": "USD 300"
+              },
+              "text": "Using the essential monthly education total and the variable-income plan above, please calculate a recommended emergency reserve that covers USD 150, USD 400, and USD 300. Give separate low, moderate, and high-risk targets."
+            },
+            {
+              "turn": 17,
+              "beat": "Please design a simple replenishment rule for this reserve after it is used, and explain which school costs can be delayed during an emergency without disrupting attendance or my work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design a simple rule for replenishing this reserve after it is used. Also explain which school costs can be delayed during an emergency without disrupting attendance or my work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning the school run and after-school care",
+      "framing": "During our January-to-June stay in San Diego, my daughter’s school may be several miles from our short-term rental, while my photography work will involve early shoots, editing sessions, and evening assignments around restaurants and live-music venues. I need a dependable weekday routine that gets her to and from school safely without preventing me from working or occasionally exploring the city.",
+      "subtasks": [
+        {
+          "subtask": "How to compare walking, public transit, cycling, driving, and school transport for the morning trip based on distance, reliability, cost, and my photography equipment",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "For the morning trip, compare walking, public transit, cycling, driving, and school transport for a child who is {child_age} over {possible_school_distance}, scoring door-to-door time, reliability, total cost, weather resilience, parking and traffic, and whether I can safely carry photography equipment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the morning trip, compare walking, public transit, cycling, driving, and school transport. Score each option for door-to-door time, reliability, total cost, weather resilience, parking and traffic, and whether I can safely carry photography equipment."
+            },
+            {
+              "turn": 19,
+              "beat": "Build a decision table and recommend a primary and secondary option, including which routes I should test before committing and what safety or equipment concerns I should verify.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make a decision table and recommend a primary option and a backup. Tell me which routes to test before I commit, and what safety or equipment issues to check."
+            }
+          ]
+        },
+        {
+          "subtask": "What pickup and care arrangement would cover the gap between school ending and my typical return time on regular workdays",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "On regular workdays, my {work_activities} may keep me out until {typical_return_time}, so compare school-based after-care, licensed programs, a sitter or nanny, and an authorized pickup arrangement while respecting {latest_time_we_can_do_pickup}.",
+              "target": true,
+              "placeholders": [
+                "typical_return_time"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "typical_return_time"
+              ],
+              "restated": [],
+              "task_values": {
+                "typical_return_time": "8:30 p.m."
+              },
+              "text": "On regular workdays, I may be out until 8:30 p.m. Compare school-based after-care, licensed programs, a sitter or nanny, and an authorized pickup arrangement."
+            },
+            {
+              "turn": 21,
+              "beat": "Recommend one regular arrangement and one backup, covering provider vetting, pickup authorization, operating hours, handoff procedures, and how to handle occasional schedule changes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Recommend one regular arrangement and one backup. Cover provider checks, pickup authorization, operating hours, handoff steps, and what to do when my schedule changes occasionally."
+            }
+          ]
+        },
+        {
+          "subtask": "How to create backup plans for late shoots, bad weather, transit delays, and days when I am photographing outside the neighborhood",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Using the primary school route and care arrangement, create a practical backup tree for late shoots, bad weather, transit delays, equipment problems, and photography assignments outside the neighborhood, with clear decision points and people to contact.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the primary school route and care arrangement, make a practical backup tree for late shoots, bad weather, transit delays, equipment problems, and photography assignments outside the neighborhood. Include clear decision points and who to contact."
+            },
+            {
+              "turn": 23,
+              "beat": "For assignments covered by {overnight_travel_requirement}, explain how to arrange dependable overnight childcare and how to coordinate it with the regular pickup plan without disrupting school attendance.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I arrange dependable overnight childcare? How can I coordinate it with the regular pickup plan without disrupting school attendance?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to structure a weekly schedule that includes homework, meals, downtime, and occasional food or music outings without making school mornings difficult",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Design a repeatable weekday and weekend template that protects bedtime and easy school mornings while allocating time for homework, meals, decompression, equipment preparation, editing, and my work commitments.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a repeatable weekday and weekend template. Protect bedtime and easy school mornings, while making time for homework, meals, decompression, equipment preparation, editing, and my work commitments."
+            },
+            {
+              "turn": 25,
+              "beat": "Show how to schedule occasional restaurant or live-music outings, including which nights are least disruptive, how to prepare meals and school items in advance, and how to preserve flexible downtime when a photography assignment runs long.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show me how to schedule occasional restaurant or live-music outings, including which nights are least disruptive. Explain how to prepare meals and school items in advance, and how to keep flexible downtime when a photography assignment runs long."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Mexico City"
+    },
+    "child_age": {
+      "slot": null,
+      "value": "7 years old"
+    },
+    "arrival_month": {
+      "slot": null,
+      "value": "January"
+    },
+    "arrival_timing_in_academic_year": {
+      "slot": null,
+      "value": "the middle of the academic year"
+    },
+    "school_attendance_period": {
+      "slot": null,
+      "value": "January through June"
+    },
+    "possible_school_distance": {
+      "slot": null,
+      "value": "up to 8 miles from the rental"
+    },
+    "longest_school_run_i_will_accept": {
+      "slot": "constraints.longest_school_run_i_will_accept",
+      "value": "30 minutes each way"
+    },
+    "latest_time_we_can_do_pickup": {
+      "slot": "constraints.latest_time_we_can_do_pickup",
+      "value": "6:00 p.m."
+    },
+    "current_year_group": {
+      "slot": "child.current_year_group",
+      "value": "Grade 2"
+    },
+    "current_school": {
+      "slot": "child.current_school",
+      "value": "Colegio Horizonte Bilingüe in Mexico City"
+    },
+    "languages_they_speak": {
+      "slot": "child.languages_they_speak",
+      "value": "Spanish and English"
+    },
+    "income_pattern": {
+      "slot": null,
+      "value": "irregular freelance income ranging from about USD 3,000 to USD 7,000 per month"
+    },
+    "work_activities": {
+      "slot": null,
+      "value": "early-location shoots, editing sessions, and evening assignments at restaurants and live-music venues"
+    },
+    "overnight_travel_requirement": {
+      "slot": null,
+      "value": "occasional overnight photography assignments requiring up to two nights of childcare per month"
+    }
+  },
+  "fact_index": {
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "child_age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "arrival_month": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": [
+        3
+      ]
+    },
+    "arrival_timing_in_academic_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "school_attendance_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "relocation_destination_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "housing_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "possible_school_distance": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "longest_school_run_i_will_accept": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "latest_time_we_can_do_pickup": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "current_year_group": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "current_school": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "current_curriculum": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "learning_style": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "languages_they_speak": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "assignment_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "income_pattern": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "work_activities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "overnight_travel_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "stay_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "tuition_or_enrollment_fee": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "lunch_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "uniform_or_clothing_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "school_supplies_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "transport_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "after_school_care_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "low_income_monthly_amount": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "high_income_monthly_amount": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "cash_available_at_arrival": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "overnight_childcare_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "minimum_monthly_income_threshold": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "extras_monthly_limit": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "unexpected_supply_replacement_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "additional_childcare_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "school_schedule_change_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "typical_return_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    }
+  }
+}

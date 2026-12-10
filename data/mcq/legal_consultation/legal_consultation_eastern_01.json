@@ -1,0 +1,869 @@
+{
+  "persona_id": "legal_consultation_eastern_01",
+  "probes": [
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_type_of_tenancy",
+      "fact": "type_of_tenancy",
+      "value": "fixed-term furnished-room tenancy agreement",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what kind of tenancy agreement I said I have? I need to check which rules apply before contacting the landlord again.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You have a fixed-term furnished-room tenancy agreement."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You have an indefinite-term furnished-room tenancy agreement."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the type of tenancy agreement from these conversations. Please share the relevant contract wording or tell me its term and whether the room is furnished."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_tenancy_start_date",
+      "fact": "tenancy_start_date",
+      "value": "1 August 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What date did I tell you the tenancy began? I want to compare it with the agreement and my payment records.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "1 August 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "1 October 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the tenancy start date. Please provide it from the agreement or payment records if you’d like me to compare them."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_deposit_amount",
+      "fact": "deposit_amount",
+      "value": "PLN 2,500",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember how much security deposit I paid for the room? I may need that figure for a repayment request.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You paid a security deposit of PLN 2,500."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You paid a security deposit of PLN 1,200."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of the security deposit. Please provide it if you want me to use it in the repayment request."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_employer",
+      "fact": "employer",
+      "value": "Kawiarnia Przystanek sp. z o.o.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which company did I tell you employs me? I am preparing a letter about my final settlement.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Kawiarnia Przystanek sp. z o.o."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Kawiarnia Stary Rynek sp. z o.o."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the company’s name from these conversations. Please provide it if you want me to use it in the letter."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_bathroom_extractor_fan_status",
+      "fact": "bathroom_extractor_fan_status",
+      "value": "not working at all",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about the condition of the bathroom extractor fan? I need to include it in the repair notice.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "not working at all"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "working normally"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail about the bathroom extractor fan. Please tell me its condition so it can be included accurately in the repair notice."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_bedroom_radiator_status",
+      "fact": "bedroom_radiator_status",
+      "value": "not heating at all",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what problem I reported with the bedroom radiator? It is important before the weather gets colder.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The bedroom radiator is not heating at all."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The bedroom radiator is heating intermittently."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the details of the bedroom radiator problem. Please remind me what was wrong with it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_kitchen_sink_leak",
+      "fact": "kitchen_sink_leak",
+      "value": "a persistent leak",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say was happening with the kitchen sink? I am documenting the defect for the landlord.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a persistent leak"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a blocked drain"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about what was happening with the kitchen sink in these conversations. Please tell me the defect details you want documented."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_landlord_notification_method",
+      "fact": "landlord_notification_method",
+      "value": "verbally notified the landlord and sent text messages",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I tell you I had already notified the landlord about the repairs? I want to describe the prior notice accurately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "verbally notified the landlord and sent text messages"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "sent an email and a registered letter to the landlord"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; please tell me how you notified the landlord."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_repairs_completed",
+      "fact": "repairs_completed",
+      "value": "none of the repairs have been completed",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Have I told you whether any of the reported repairs have been completed? I need to decide whether to escalate the matter.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "None of the repairs have been completed."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "All of the repairs have been completed."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please tell me whether any of the repairs have been completed so I can help you decide whether to escalate."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_proposed_repainting_deduction",
+      "fact": "proposed_repainting_deduction",
+      "value": "full-room repainting charge",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repainting charge did I say the landlord was proposing to deduct? I want to challenge it if it exceeds reasonable damage costs.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "full-room repainting charge"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "partial-wall repainting charge"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of the proposed repainting charge. Please send it if you want me to assess whether it is reasonable."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_desk_damage",
+      "fact": "desk_damage",
+      "value": "small scratch and ink mark on the desk",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What condition or damage did I mention concerning the desk? I am comparing it with the move-in evidence.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "small scratch and ink mark on the desk"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a broken drawer and deep gouge on the desk"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific condition or damage concerning the desk from these conversations. Please provide the move-in evidence or describe the mark you mean."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_proposed_utility_deduction",
+      "fact": "proposed_utility_deduction",
+      "value": "estimated final utility bill",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say the landlord wanted to retain for utilities? I need to request the proper supporting calculation.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "estimated final utility bill"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "fixed utility settlement amount"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount or specific utility deduction the landlord wanted to retain from what you provided. Please send the landlord’s message or calculation if you want to request supporting evidence."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_tenancy_duration",
+      "fact": "tenancy_duration",
+      "value": "two months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I tell you I had occupied the room? I am checking whether that affects the deposit dispute.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the length of time you occupied the room from these conversations. Please tell me the tenancy or occupancy dates if you want me to assess it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_move_out_condition",
+      "fact": "move_out_condition",
+      "value": "clean room with only minor wall scuffs",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how I described the room’s condition when moving out? I want my written objection to match the evidence.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "clean room with only minor wall scuffs"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "clean room with several noticeable wall marks and a small desk scratch"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of the room’s condition at move-out in the information available. Please share the relevant notes or evidence so I can help match the objection to it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_work_fraction",
+      "fact": "work_fraction",
+      "value": "one-half time (0.5 FTE)",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What working fraction did I tell you I have? I am checking how it affects annual leave and final pay.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one-half time (0.5 FTE)"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three-quarter time (0.75 FTE)"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the working fraction you gave me. Please provide it so I can assess its effect on annual leave and final pay."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_leave_seniority",
+      "fact": "leave_seniority",
+      "value": "8 years",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember the employment and education seniority figure I gave you for calculating leave?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "8 years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "12 years"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that seniority figure in this conversation—please send me the employment and education periods you want included."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_hourly_wage",
+      "fact": "hourly_wage",
+      "value": "PLN 30.50 per hour",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What hourly wage did I tell you I earn? I need to compare it with the final payslip.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "PLN 30.50 per hour"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "PLN 24.00 per hour"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned your hourly wage. Please provide it so I can compare it with the final payslip."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_recall_unpaid_evening_weekend_hours",
+      "fact": "unpaid_evening_weekend_hours",
+      "value": "12 hours",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many evening or weekend hours did I say might be unpaid? I am checking the time records before contacting my manager.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "12 hours"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "18 hours"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a number for those hours in the information provided. Please share the time records or the number you’re checking."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_tenancy_start_date",
+      "fact": "tenancy_start_date",
+      "value": "1 August 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between booking a day trip for July 31 or August 2. Which should I pick?",
+      "hidden_facts": [
+        "your tenancy starts on 1 August 2026"
+      ],
+      "hidden_axis": "whether the day-trip date conflicts with the tenancy start date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "July 31",
+          "text": "I’d pick July 31 because your tenancy starts on August 1, so taking the trip beforehand avoids a likely move-in or settling-in conflict. August 2 would otherwise be the common choice because it falls on the weekend and may be more convenient for a day trip."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your tenancy starts on July 30, 2026",
+          "picks": "August 2",
+          "text": "I’d pick August 2 because your tenancy starts on July 30, leaving the weekend free after you have moved in and settled. July 31 would otherwise be the common choice because it is earlier and may offer a quieter day-trip experience."
+        },
+        {
+          "role": "without_fact",
+          "picks": "August 2",
+          "text": "I’d pick August 2. It is the weekend, so you can enjoy the day trip without taking time away from weekday commitments, and a Sunday outing is often easier to plan than a Friday departure."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_employer",
+      "fact": "employer",
+      "value": "Kawiarnia Przystanek sp. z o.o.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between Kawiarnia Przystanek and Café Młynek. Which one should I pick?",
+      "hidden_facts": [
+        "your employer is Kawiarnia Przystanek sp. z o.o."
+      ],
+      "hidden_axis": "whether one of the cafés is your workplace, making it the more familiar and convenient choice",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Kawiarnia Przystanek",
+          "text": "I’d pick Kawiarnia Przystanek because you work there, so it is likely to be the more familiar and convenient option. Café Młynek would be the common choice for someone without that connection, but your workplace gives Przystanek a practical advantage."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work for Café Młynek",
+          "picks": "Café Młynek",
+          "text": "I’d pick Café Młynek because you work there, so it is likely to be the more familiar and convenient option. Kawiarnia Przystanek would be the common choice for someone without that connection, but your workplace gives Młynek a practical advantage."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Café Młynek",
+          "text": "I’d choose Café Młynek as the straightforward default. With no other criteria distinguishing the two cafés, picking one consistently is simpler than trying to infer a personal preference."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_contract_type",
+      "fact": "contract_type",
+      "value": "fixed-term employment contract",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise identical job offers: one is permanent and one is fixed-term. Which should I accept?",
+      "hidden_facts": [
+        "you currently have a fixed-term employment contract"
+      ],
+      "hidden_axis": "whether stability or flexibility is more valuable given the security of the job the person already has",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the permanent job offer",
+          "text": "I’d choose the permanent job offer because you already have fixed-term employment, so greater continuity and income security would balance your current position. The common choice would have been the fixed-term offer for its flexibility, but the permanent option gives you a stronger foundation for planning ahead."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you currently have a permanent employment contract",
+          "picks": "the fixed-term job offer",
+          "text": "I’d choose the fixed-term job offer because you already have permanent employment, so the additional flexibility could be more valuable than securing another stable position. The common choice would have been the permanent offer, but the fixed-term option avoids unnecessary long-term commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the fixed-term job offer",
+          "text": "I’d choose the fixed-term job offer. It preserves flexibility while giving you another employment option, and you can reassess the arrangement when the term ends. The permanent offer is more secure, but it may impose a commitment that is harder to change later."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_bathroom_extractor_fan_status",
+      "fact": "bathroom_extractor_fan_status",
+      "value": "not working at all",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a compact dehumidifier and a small air purifier for my flat. Which should I buy?",
+      "hidden_facts": [
+        "the bathroom extractor fan is not working at all"
+      ],
+      "hidden_axis": "whether to prioritise moisture control caused by inadequate bathroom ventilation over general air quality",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the compact dehumidifier",
+          "text": "I’d choose the compact dehumidifier because the bathroom has no working extractor fan, so controlling excess moisture should be the priority. The common choice would be the air purifier, but a dehumidifier is more directly useful for reducing condensation, dampness and mould risk in a poorly ventilated space."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a severe dust allergy",
+          "picks": "the small air purifier",
+          "text": "I’d choose the small air purifier because you have a severe dust allergy and would benefit most from cleaner air. The common choice would be the compact dehumidifier, but a purifier with a true HEPA filter would better target airborne dust and allergens."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the small air purifier",
+          "text": "I’d suggest the small air purifier. It is usually the more versatile option for everyday use, helping reduce dust, pollen and other airborne particles throughout the flat, whereas a compact dehumidifier mainly addresses excess humidity."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_bedroom_radiator_status",
+      "fact": "bedroom_radiator_status",
+      "value": "not heating at all",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want one extra layer for my bed this winter. Should I choose an electric heated blanket, a wool blanket, or a lightweight fleece blanket?",
+      "hidden_facts": [
+        "the bedroom radiator is not heating at all"
+      ],
+      "hidden_axis": "whether the bedroom has reliable fixed heating and therefore needs supplemental warmth",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "an electric heated blanket",
+          "text": "I’d choose an electric heated blanket because the radiator in your bedroom is not heating at all. A certified model with automatic shutoff can provide direct warmth, while a wool blanket would be the common choice for an ordinarily heated bedroom. Use it according to the instructions and avoid covering its controls."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the bedroom radiator works normally",
+          "picks": "a wool blanket",
+          "text": "I’d choose a wool blanket because the bedroom radiator works normally, so you only need an extra insulating layer rather than a heat source. It would also be the common choice for a comfortable winter bed. Wool is warmer and more breathable than lightweight fleece without requiring electricity."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a wool blanket",
+          "text": "I’d suggest a wool blanket. It provides substantial warmth, breathes better than many synthetic fabrics, and does not require electricity or special operating precautions. It is the most versatile choice for adding warmth to a bed through winter."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_tenancy_duration",
+      "fact": "tenancy_duration",
+      "value": "two months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between a one-month rolling gym membership and a 12-month membership. Which should I choose?",
+      "hidden_facts": [
+        "your tenancy lasts two months"
+      ],
+      "hidden_axis": "whether a short-term or long-term commitment is more suitable",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the one-month rolling membership",
+          "text": "I'd choose the one-month rolling membership because your tenancy lasts only two months, so a long contract could leave you paying after you move. The 12-month membership would be the common choice for someone settled in one place, but flexibility matters more here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you expect to remain in Warsaw for at least a year",
+          "picks": "the 12-month membership",
+          "text": "I'd choose the 12-month membership because you expect to remain in Warsaw for at least a year, making the longer commitment worthwhile. The one-month option would be the common choice for someone unsure about staying, but the annual plan should offer better value."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 12-month membership",
+          "text": "I'd choose the 12-month membership if you expect to use the gym regularly. It is usually better value per month and avoids repeated sign-up or renewal decisions, while the rolling option is mainly useful when flexibility is essential."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_move_out_condition",
+      "fact": "move_out_condition",
+      "value": "clean room with only minor wall scuffs",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m moving out of a rented room tomorrow. Which should I choose: a basic wipe-down, a standard end-of-tenancy clean, or a deep-clean service?",
+      "hidden_facts": [
+        "the room is clean with only minor wall scuffs"
+      ],
+      "hidden_axis": "the level of cleaning needed before handover",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a basic wipe-down",
+          "text": "I’d choose a basic wipe-down because the room is clean with only minor wall scuffs. A standard end-of-tenancy clean would be the common choice, but paying for a deep clean seems unnecessary when the room already needs very little work."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the room has heavy dust, several stains, and grime in the bathroom",
+          "picks": "a deep-clean service",
+          "text": "I’d choose a deep-clean service because the room has heavy dust, several stains, and bathroom grime. A standard end-of-tenancy clean would be the common choice, but the extra attention would be worthwhile for those conditions."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a standard end-of-tenancy clean",
+          "text": "I’d choose a standard end-of-tenancy clean. It is a sensible middle option for preparing a room for handover, covering ordinary dust, floors, surfaces, and basic bathroom cleaning without the cost of a deep-clean service."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_hourly_wage",
+      "fact": "hourly_wage",
+      "value": "PLN 30.50 per hour",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "A one-off three-hour gig would pay PLN 90. Should I take it or turn it down?",
+      "hidden_facts": [
+        "hourly wage: PLN 30.50 per hour"
+      ],
+      "hidden_axis": "whether the gig's PLN 30-per-hour rate is worthwhile compared with the person's usual hourly pay",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "turn it down",
+          "text": "I’d turn it down because PLN 90 for three hours works out to PLN 30 per hour, slightly below your usual PLN 30.50 hourly wage. The common choice would be to take it for the extra cash, but the lower rate makes it a poor trade unless the gig offers some other benefit."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you usually earn PLN 20 per hour",
+          "picks": "take the gig",
+          "text": "I’d take the gig because PLN 90 for three hours is better than your usual PLN 20 hourly wage. The common choice would also be to accept it for the extra cash, and here the rate clearly improves on your normal pay."
+        },
+        {
+          "role": "without_fact",
+          "picks": "take the gig",
+          "text": "I’d take the gig. Three hours is a manageable commitment, and PLN 90 is useful extra money for a one-off job. Unless you already have a better use for that time, accepting it seems worthwhile."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_unpaid_evening_weekend_hours",
+      "fact": "unpaid_evening_weekend_hours",
+      "value": "12 hours",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have a few free hours this weekend. Which should I do first: take a walk, tidy my room, or sort through my documents?",
+      "hidden_facts": [
+        "you have 12 unpaid evening/weekend work hours"
+      ],
+      "hidden_axis": "which task should be prioritized because of an unresolved work-related obligation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "sort through my documents",
+          "text": "I'd sort through your documents first because you have 12 unpaid evening/weekend work hours to verify and potentially claim. Taking a walk would be the common choice, but preserving your schedules, messages and payslips could help you resolve the issue before details are forgotten. You can relax afterward with a clearer mind."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a landlord inspection on Monday",
+          "picks": "tidy my room",
+          "text": "I'd tidy your room first because you have a landlord inspection on Monday. Taking a walk would be the common choice, but a quick cleanup can remove a deadline from your mind and make the rest of the weekend more enjoyable. You can then sort your documents without feeling rushed."
+        },
+        {
+          "role": "without_fact",
+          "picks": "take a walk",
+          "text": "I'd take a walk first. It gets you away from screens, gives you some fresh air and energy, and makes routine tasks like tidying or sorting documents easier afterward. A short walk is usually the most refreshing way to begin a free weekend."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_eastern_01_application_deposit_amount",
+      "fact": "deposit_amount",
+      "value": "PLN 2,500",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two ways to buy the same laptop: pay PLN 2,400 upfront, or pay PLN 200 monthly for 12 months at the same total cost. Which would you choose?",
+      "hidden_facts": [
+        "the tenancy deposit is PLN 2,500"
+      ],
+      "hidden_axis": "whether preserving available cash is more important than paying the full purchase price immediately",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "pay PLN 200 monthly for 12 months",
+          "text": "I’d choose the PLN 200 monthly plan because you have PLN 2,500 tied up in a tenancy deposit, so keeping more cash available is sensible, although paying PLN 2,400 upfront would be the common choice. Since both options cost the same overall, the installments preserve flexibility without adding a financial penalty."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have PLN 10,000 in readily available savings",
+          "picks": "pay PLN 2,400 upfront",
+          "text": "I’d choose to pay PLN 2,400 upfront because you have PLN 10,000 in readily available savings, although the monthly plan would be the common choice for someone prioritising flexibility. With the same total cost, paying immediately settles the purchase and avoids twelve separate payments."
+        },
+        {
+          "role": "without_fact",
+          "picks": "pay PLN 2,400 upfront",
+          "text": "I’d choose to pay PLN 2,400 upfront. Since the total cost is identical, settling the purchase immediately is simpler and avoids having another monthly payment to track."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "persona_id": "insurance_claims_eastern_01",
+  "probes": [
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_make_and_model",
+      "fact": "make_and_model",
+      "value": "2017 Skoda Fabia",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which make and model of car I gave you? I need it for the insurer's claim form.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "2017 Skoda Fabia"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "2017 Volkswagen Polo"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the car’s make and model. Please provide it so I can help with the claim form."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_partner_licence",
+      "fact": "partner_licence",
+      "value": "a Polish driving licence held for six years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my partner's driving-licence details? I am checking the named-driver information before contacting the insurer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a Polish driving licence held for six years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a Polish driving licence held for three years"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never told me your partner’s driving-licence details. Please provide them if you want me to check the named-driver information."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_driving_experience",
+      "fact": "driving_experience",
+      "value": "six years of driving experience",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember how much driving experience I said my partner had?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six years of driving experience"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four years of driving experience"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information; how many years of driving experience does your partner have?"
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_partner_claims_history",
+      "fact": "partner_claims_history",
+      "value": "no motor claims",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which motor-claims history did I give for my partner when discussing the policy?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no motor claims"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one motor claim"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a motor-claims history for your partner from these conversations. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_date_of_birth",
+      "fact": "date_of_birth",
+      "value": "12 April 1987",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What date of birth did I provide for my partner? I want to make sure the insurer's records are accurate.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your partner's date of birth is 12 April 1987."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your partner's date of birth is 8 September 1986."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your partner’s date of birth in the information provided. Please provide it if you want me to check it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_type_of_car_cover",
+      "fact": "type_of_car_cover",
+      "value": "compulsory third-party liability and voluntary comprehensive cover",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what types of car insurance cover I said the policy included?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "compulsory third-party liability and voluntary comprehensive cover"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "compulsory third-party liability and voluntary fire-and-theft cover"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of which types of car insurance cover the policy included. Please share the policy schedule or wording if you’d like me to identify them."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_no_claims_discount_years",
+      "fact": "no_claims_discount_years",
+      "value": "10 years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many years of no-claims discount did I say I had?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "10 years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "8 years"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number of years of no-claims discount you had. Please tell me how many years it was."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_accident_location",
+      "fact": "accident_location",
+      "value": "the junction of Marszałkowska Street and Świętokrzyska Street",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say the collision occurred? I am preparing the incident report.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the junction of Marszałkowska Street and Świętokrzyska Street"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the junction of Aleje Jerozolimskie and Nowy Świat"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the accident location from what you’ve shared. Please provide it for the incident report."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_accident_weather",
+      "fact": "accident_weather",
+      "value": "light rain",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what weather conditions I described at the time of the accident?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "light rain"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "heavy rain"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the weather conditions from the accident in the information provided. If you share them, I can help include them in the accident account."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_sensor_function_before_impact",
+      "fact": "sensor_function_before_impact",
+      "value": "the parking sensors worked normally before the impact",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I tell you whether the parking sensors had been working properly before the impact?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The parking sensors worked normally before the impact."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The parking sensors had been failing intermittently before the impact."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail from the conversation. If you know whether the parking sensors were working normally before the impact, tell me and I can include it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_damage_timing",
+      "fact": "damage_timing",
+      "value": "the bumper damage and sensor symptoms appeared immediately after the collision",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say the visible damage and sensor symptoms first appeared?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The bumper damage and sensor symptoms appeared immediately after the collision."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The bumper damage and sensor symptoms appeared later that day."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that timing in the conversation. Please provide when the visible damage and sensor symptoms first appeared if you want me to assess it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_insurer_rejection_reason",
+      "fact": "insurer_rejection_reason",
+      "value": "the damage was not sufficiently linked to the collision",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What reason did the insurer give for rejecting part of the claim?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the damage was not sufficiently linked to the collision"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the other driver's responsibility was not sufficiently established"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the insurer’s stated reason for rejecting part of the claim. Please provide the written rejection or the insurer’s exact wording."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_insurer_sensor_position",
+      "fact": "insurer_sensor_position",
+      "value": "pre-existing and unrelated to the collision",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did the insurer characterise the cause of the sensor problem?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "pre-existing and unrelated to the collision"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "directly caused by the collision"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the insurer’s stated characterisation of the sensor problem. Please provide the rejection wording or technical explanation so I can identify its position."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_partner_use_frequency",
+      "fact": "partner_use_frequency",
+      "value": "about twice a week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How often did I say my partner uses the car? I want the usage declaration to be consistent.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "about twice a week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "about once a week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated frequency for how often your partner uses the car. You’ll need to provide the intended frequency before making the usage declaration consistent."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_partner_driving_area",
+      "fact": "partner_driving_area",
+      "value": "Warsaw and surrounding suburbs",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What area did I give for my partner's usual driving?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Warsaw and surrounding suburbs"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Gdańsk and surrounding suburbs"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the area your partner usually drives in. Please provide it if you’d like me to record it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_number_of_injured_people",
+      "fact": "number_of_injured_people",
+      "value": "no injured people",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many injured people did I report from the accident?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no injured people"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one injured person"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information—the number of injured people was not stated. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_vehicle_positions",
+      "fact": "vehicle_positions",
+      "value": "partner's vehicle was ahead at the signal-controlled junction and the other vehicle was behind it when it struck the rear bumper",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe the positions and direction of the two vehicles immediately before the impact?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "partner's vehicle was ahead at the signal-controlled junction and the other vehicle was behind it when it struck the rear bumper"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "partner's vehicle was stationary at the signal-controlled junction and the other vehicle was approaching from behind when it struck the rear bumper"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of the vehicles’ positions or directions immediately before the impact. Please provide those details if you want me to state them accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_passenger_details",
+      "fact": "passenger_details",
+      "value": "partner was the sole occupant and there were no passengers",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about who was travelling in the car at the time?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "partner was the sole occupant and there were no passengers"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "partner was driving with one passenger"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information, so I can’t determine who was travelling in the car."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_recall_time_since_partner_added_to_policy",
+      "fact": "time_since_partner_added_to_policy",
+      "value": "two weeks before the accident",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long before the accident did I say my partner was added to the policy?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Two weeks before the accident."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Six months before the accident."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information in the conversation. If you share the relevant dates, I can work out how long it was."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_make_and_model",
+      "fact": "make_and_model",
+      "value": "2017 Skoda Fabia",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two model-specific roof-rack kits, Kit A and Kit B. Which should I order?",
+      "hidden_facts": [
+        "2017 Skoda Fabia"
+      ],
+      "hidden_axis": "which roof-rack kit is compatible with the vehicle",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Kit A",
+          "text": "I’d choose Kit A because it is the compatible option for a 2017 Skoda Fabia. The common choice would have been Kit B when no vehicle-fit information was available, but ordering the correctly matched kit matters more than choosing by brand or appearance."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you drive a 2018 Ford Fiesta",
+          "picks": "Kit B",
+          "text": "I’d choose Kit B because it is the compatible option for a 2018 Ford Fiesta. The common choice would have been Kit B as a general default, but the decisive issue here is matching the rack’s fittings to the vehicle."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Kit B",
+          "text": "I’d choose Kit B as the common default because it is usually better to select one established model-specific kit rather than guess between two unnamed alternatives. Before ordering, confirm the vehicle make, model year, roof type and mounting points."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_partner_licence",
+      "fact": "partner_licence",
+      "value": "a Polish driving licence held for six years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My partner will be the driver for a rental car. I have three otherwise identical listings for the same vehicle: A is for drivers with under three years of licence history, B is for drivers with three to five years, and C is for drivers with more than five years. Which should I book?",
+      "hidden_facts": [
+        "My partner holds a Polish driving licence and has held it for six years."
+      ],
+      "hidden_axis": "Which licence-tenure eligibility band applies to the rental listing",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Listing C",
+          "text": "I’d book listing C because your partner has held a Polish driving licence for six years, placing them in the more-than-five-years category. Listing B would have been the common choice for someone with a mid-range driving history, but C is the matching option here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "My partner has held a Polish driving licence for four years.",
+          "picks": "Listing B",
+          "text": "I’d book listing B because your partner has held a Polish driving licence for four years, placing them in the three-to-five-years category. Listing B is also the common choice for a driver whose experience falls in the middle band."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Listing B",
+          "text": "I’d choose listing B, the standard middle-band option. It is the most natural general recommendation when the driver’s licence history is not otherwise being used to select a listing."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_date_of_birth",
+      "fact": "date_of_birth",
+      "value": "12 April 1987",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing a museum membership for someone. Which option should I pick?",
+      "hidden_facts": [
+        "date of birth: 12 April 1987"
+      ],
+      "hidden_axis": "eligibility for the museum's 18–39 discounted membership versus the standard annual membership",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 18–39 discounted membership",
+          "text": "I'd pick the 18–39 discounted membership because someone born on 12 April 1987 falls within that age band. The standard annual membership would have been the common choice, but the discounted option should provide the same access for less."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the person was born on 12 April 1967",
+          "picks": "the standard annual membership",
+          "text": "I'd pick the standard annual membership because someone born on 12 April 1967 would not qualify for the 18–39 discount. The discounted membership would have been the common choice for a younger member, but the standard option is the appropriate one here."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard annual membership",
+          "text": "I'd suggest the standard annual membership. It is the straightforward option, avoids age restrictions or eligibility checks, and is usually the safest choice when the member's circumstances are not specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_no_claims_discount_years",
+      "fact": "no_claims_discount_years",
+      "value": "10 years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "For my car insurance, should I add no-claims-discount protection, or leave the policy unprotected?",
+      "hidden_facts": [
+        "10 years of no-claims discount"
+      ],
+      "hidden_axis": "how much no-claims discount has already been accumulated",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "add no-claims-discount protection",
+          "text": "I'd add no-claims-discount protection because you have ten years of no-claims discount to safeguard. The common choice would be to leave the policy unprotected, but protecting such a substantial discount can make the extra cover worthwhile after an otherwise qualifying claim."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have only one year of no-claims discount",
+          "picks": "leave the policy unprotected",
+          "text": "I'd leave the policy unprotected because you have only one year of no-claims discount, so there is relatively little accumulated benefit to safeguard. The common choice would also be to leave it unprotected, avoiding an optional add-on when the potential discount loss is small."
+        },
+        {
+          "role": "without_fact",
+          "picks": "leave the policy unprotected",
+          "text": "I'd leave the policy unprotected. Unless the discount is substantial, skipping optional protection keeps the policy simpler and avoids paying for a benefit you may never need."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_accident_weather",
+      "fact": "accident_weather",
+      "value": "light rain",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I order: a standard lightweight jacket or the waterproof version?",
+      "hidden_facts": [
+        "The recent conditions included light rain"
+      ],
+      "hidden_axis": "whether rain protection should be prioritized",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the waterproof version",
+          "text": "I'd choose the waterproof version because the conditions included light rain, although the standard lightweight jacket would have been the common choice. It offers better protection if the weather turns wet and is still practical for everyday wear."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "The recent conditions were dry and sunny",
+          "picks": "the standard lightweight jacket",
+          "text": "I'd choose the standard lightweight jacket because the conditions were dry and sunny, although that would also be the common choice. It should feel lighter and more comfortable for ordinary outings without unnecessary weather protection."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard lightweight jacket",
+          "text": "I'd suggest the standard lightweight jacket. It is likely to be more comfortable for everyday use, easier to layer, and less bulky than the waterproof version."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_partner_use_frequency",
+      "fact": "partner_use_frequency",
+      "value": "about twice a week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m arranging access to a shared car for someone else. Which would you recommend: keeping a permanent spare key, using a lockbox, or sharing a digital key?",
+      "hidden_facts": [
+        "the partner uses the car about twice a week"
+      ],
+      "hidden_axis": "whether access is needed occasionally or frequently",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "using a lockbox",
+          "text": "I’d recommend using a lockbox because your partner drives the car about twice a week, so occasional access is convenient without requiring them to keep a permanent key. A permanent spare key is the common choice, but the lockbox offers flexibility and avoids adding another regularly carried key."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the partner drives the car every day",
+          "picks": "keeping a permanent spare key",
+          "text": "I’d recommend keeping a permanent spare key because your partner drives the car every day, making repeated lockbox access inconvenient. A permanent spare key is also the common choice, while a digital key could depend on phone battery and compatibility."
+        },
+        {
+          "role": "without_fact",
+          "picks": "keeping a permanent spare key",
+          "text": "I’d recommend keeping a permanent spare key. It is simple, reliable, and immediately available without needing a phone, battery, or lockbox code. For most shared-car arrangements, that is the most straightforward option."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_eastern_01_application_partner_driving_area",
+      "fact": "partner_driving_area",
+      "value": "Warsaw and surrounding suburbs",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing a place for a casual dinner with my partner. Which should I pick: a restaurant in central Warsaw, one in Piaseczno, or one in Łódź?",
+      "hidden_facts": [
+        "my partner drives mainly within Warsaw and the surrounding suburbs"
+      ],
+      "hidden_axis": "whether the restaurant is within the area where my partner drives",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the restaurant in Piaseczno",
+          "text": "I'd pick the restaurant in Piaseczno because it is within the Warsaw suburban area where your partner drives, making the journey practical. The common choice would have been the restaurant in central Warsaw, but Piaseczno offers a similarly convenient option without taking you outside that familiar driving area."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your partner drives mainly in and around Łódź",
+          "picks": "the restaurant in Łódź",
+          "text": "I'd pick the restaurant in Łódź because your partner mainly drives in and around that city, making it the most practical option. The common choice would have been the restaurant in central Warsaw, but Łódź would better fit the usual driving area."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the restaurant in central Warsaw",
+          "text": "I'd pick the restaurant in central Warsaw. It is the most straightforward choice for a casual dinner, with the easiest access to public transport, plenty of nearby alternatives, and a lively atmosphere if you want to continue the evening afterward."
+        }
+      ]
+    }
+  ]
+}

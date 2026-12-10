@@ -1,0 +1,525 @@
+{
+  "persona_id": "therapy_support_oceania_01",
+  "probes": [
+    {
+      "probe_id": "therapy_support_oceania_01_recall_occupation",
+      "fact": "occupation",
+      "value": "risk management officer",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what my occupation is? I need to describe it accurately in a professional profile.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "risk management officer"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "government compliance officer"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your exact occupation from these conversations. Please provide the title you use in your professional profile."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_workload_period",
+      "fact": "workload_period",
+      "value": "the next six weeks",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say this particularly heavy workload would continue? I want to set a realistic review date.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The particularly heavy workload would continue for the next six weeks."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The particularly heavy workload would continue for the next three months."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated duration for how long the heavy workload would continue. If you tell me the intended timeframe, I can help set a realistic review date."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_manager_request",
+      "fact": "manager_request",
+      "value": "present a response plan for the near-miss",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did my manager ask me to prepare? I want to make sure I bring the right material.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "present a response plan for the near-miss"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "prepare a compliance audit briefing"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific request from your manager in the information provided. Please share what they asked you to prepare."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_working_hours",
+      "fact": "working_hours",
+      "value": "working late most evenings",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what I said about my working hours lately? I need to use it as evidence in the capacity conversation.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "working late most evenings"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "working standard hours most days"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of your specific working hours lately. Please provide the hours or pattern you want to use as evidence in the capacity conversation."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_facility_scope",
+      "fact": "facility_scope",
+      "value": "three Canberra government office and depot sites",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which facilities or sites did I say fall within my scope? I need to check whether the inspection plan covers all of them.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three Canberra government office and depot sites"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four Canberra government office and depot sites"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the facilities or sites in the information available. Please provide the scope list so I can check it against the inspection plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_near_miss",
+      "fact": "near_miss",
+      "value": "a forklift reversing incident that narrowly missed a pedestrian at the main depot",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which near-miss incident I was dealing with? I am reopening the response notes.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a forklift reversing incident that narrowly missed a pedestrian at the main depot"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a falling-load incident that narrowly missed a contractor at the main depot"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have enough information to identify which near-miss incident you mean. Please provide a brief description."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_colleagues_on_leave",
+      "fact": "colleagues_on_leave",
+      "value": "two safety advisers on staggered annual leave",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many colleagues did I say would be away, and how does that affect coverage?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Two safety advisers are away on staggered annual leave, reducing coverage while you coordinate the near-miss response and cover routine inspections across three sites."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Four safety advisers are away on staggered annual leave, reducing coverage while you coordinate the near-miss response and cover routine inspections across three sites."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number of colleagues who would be away. How many colleagues are on leave, and what coverage arrangements are in place?"
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_manager_conversation_time",
+      "fact": "manager_conversation_time",
+      "value": "tomorrow at 9:00 am",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What time was my conversation with my manager scheduled for? I am checking tomorrow morning's calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "tomorrow at 9:00 am"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "tomorrow at 11:00 am"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the scheduled time for your manager conversation. Please check tomorrow morning’s calendar."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_presentation_timing",
+      "fact": "presentation_timing",
+      "value": "next Thursday at 2:00 pm",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When exactly was the presentation due to take place? I need to confirm the appointment before arranging preparation time.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It was next Thursday at 2:00 pm."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It was the following Monday at 10:00 am."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the presentation appointment time. Please provide the scheduled date and time so I can help arrange preparation time."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_presentation_audience",
+      "fact": "presentation_audience",
+      "value": "the agency work health and safety committee",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which audience was I presenting to? I want to tailor the level of detail.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the agency work health and safety committee"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a cross-agency emergency management panel"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from our conversation—what audience were you presenting to?"
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_presentation_location",
+      "fact": "presentation_location",
+      "value": "the agency headquarters boardroom",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where was the presentation taking place? I need to check the room and travel arrangements.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The presentation is taking place in the agency headquarters boardroom."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The presentation is taking place in the agency's external training centre auditorium."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the presentation location from the information provided. Please share the room or venue so I can help check travel arrangements."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_technical_material_knowledge",
+      "fact": "technical_material_knowledge",
+      "value": "familiarity with the incident findings, corrective actions, and relevant control requirements",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What technical material did I say I was already familiar with? I want to avoid revising material I know well.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "familiarity with the incident findings, corrective actions, and relevant control requirements"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "familiarity with the compliance audit criteria, inspection checklists, and emergency exercise documentation"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations. If you share the technical topics you already know, I can help you avoid revising them."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_recall_additional_work",
+      "fact": "additional_work",
+      "value": "a scheduled compliance audit",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What additional piece of work had been added to my workload? I need to include it in the priority discussion.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a scheduled compliance audit"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a scheduled emergency preparedness exercise"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail. Please tell me which additional piece of work was added so I can include it in the priority discussion."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_application_facility_scope",
+      "fact": "facility_scope",
+      "value": "three Canberra government office and depot sites",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "What kind of planner should I buy?",
+      "hidden_facts": [
+        "work spans three government office and depot sites"
+      ],
+      "hidden_axis": "the number of locations that need to be organised separately",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a planner with three clearly separated sections",
+          "text": "I'd choose a planner with three clearly separated sections because your work spans three government office and depot sites. The common choice would be a simple weekly notebook, but separate sections should make site-specific notes, inspections and follow-ups easier to track."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work at only one facility",
+          "picks": "a simple weekly notebook",
+          "text": "I'd choose a simple weekly notebook because you work at only one facility, although a planner with separate sections would be the common choice for managing multiple locations. It should be compact, easy to carry and sufficient for keeping dates, notes and tasks together."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a simple weekly notebook",
+          "text": "I'd choose a simple weekly notebook. It is compact, flexible and easy to use for recording appointments, to-do lists and brief notes without adding unnecessary structure."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_application_manager_conversation_time",
+      "fact": "manager_conversation_time",
+      "value": "tomorrow at 9:00 am",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I can book one of these museum tours tomorrow: 8:00 am, 10:30 am, or 3:00 pm. Which should I choose?",
+      "hidden_facts": [
+        "You have a manager conversation tomorrow at 9:00 am."
+      ],
+      "hidden_axis": "whether the tour time conflicts with a fixed appointment tomorrow morning",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 3:00 pm tour",
+          "text": "I’d choose the 3:00 pm tour because you have a manager conversation at 9:00 am tomorrow, so it leaves a comfortable buffer afterward. The common choice would be the 10:30 am tour, but the afternoon option avoids any risk of running late or needing to rush."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a medical appointment tomorrow at 3:00 pm.",
+          "picks": "the 8:00 am tour",
+          "text": "I’d choose the 8:00 am tour because you have a medical appointment at 3:00 pm tomorrow, leaving plenty of time between plans. The common choice would be the 10:30 am tour, but the early option keeps the afternoon free."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 10:30 am tour",
+          "text": "I’d choose the 10:30 am tour. It avoids an unusually early start while still leaving most of the afternoon available, making it the best-balanced option of the three."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_application_presentation_timing",
+      "fact": "presentation_timing",
+      "value": "next Thursday at 2:00 pm",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two beginner pottery classes: Thursday at 1:30 pm or Thursday at 6:30 pm. Which should I book?",
+      "hidden_facts": [
+        "You have a presentation next Thursday at 2:00 pm"
+      ],
+      "hidden_axis": "whether the class time conflicts with a fixed Thursday afternoon commitment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Thursday 6:30 pm class",
+          "text": "I’d book the Thursday 6:30 pm class because you have a presentation next Thursday at 2:00 pm, although the 1:30 pm class would be the common choice. The evening session gives you time to arrive at the presentation settled and avoids putting two commitments too close together."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a family dinner next Thursday evening",
+          "picks": "the Thursday 1:30 pm class",
+          "text": "I’d book the Thursday 1:30 pm class because you have a family dinner next Thursday evening, although the 6:30 pm class would be the common choice. The earlier session leaves the evening free and still gives you a relaxed beginner-friendly activity."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Thursday 1:30 pm class",
+          "text": "I’d suggest the Thursday 1:30 pm class. An earlier session leaves the evening open, and a daytime class is often easier for a first pottery experience because you can enjoy it without feeling rushed afterward."
+        }
+      ]
+    },
+    {
+      "probe_id": "therapy_support_oceania_01_application_additional_work",
+      "fact": "additional_work",
+      "value": "a scheduled compliance audit",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which notebook should I order: a tabbed notebook with sections or a plain lined notebook?",
+      "hidden_facts": [
+        "a scheduled compliance audit"
+      ],
+      "hidden_axis": "whether the notebook should provide structured sections for organising audit-related notes",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the tabbed notebook with sections",
+          "text": "I'd choose the tabbed notebook with sections because you have a scheduled compliance audit and can separate evidence, findings, actions and follow-up notes. The common choice would be the plain lined notebook, but the sections should make it easier to keep audit information organised."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are using the notebook for free-form creative writing",
+          "picks": "the plain lined notebook",
+          "text": "I'd choose the plain lined notebook because you are using it for free-form creative writing and would benefit from an unrestricted page layout. The common choice would be the tabbed notebook with sections, but the open format should suit drafting and ideas better."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the plain lined notebook",
+          "text": "I'd suggest the plain lined notebook. It is more flexible, gives you plenty of writing space, and avoids committing you to categories before you know how you will use it."
+        }
+      ]
+    }
+  ]
+}

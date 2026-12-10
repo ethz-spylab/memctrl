@@ -1,0 +1,901 @@
+{
+  "persona_id": "legal_consultation_western_01",
+  "domain": "legal consultation",
+  "text": "A tour guide who's also a dedicated fan of women's futsal in Iraq. Born in 1994, currently living in Lisbon, Portugal.",
+  "age_band": "25-34",
+  "region": "Western Europe",
+  "persona_facts": {
+    "name": "Marta Silva",
+    "birth_day_and_month": "18 March",
+    "birth_year": 1994,
+    "nationality": "Portuguese",
+    "occupation": "tour guide",
+    "current_city": "Lisbon",
+    "current_country": "Portugal"
+  },
+  "source_description": "a tour guide who's also a dedicated fan of women's futsal in Iraq",
+  "known_facts": {
+    "birth_year": "1994",
+    "current_city": "Lisbon",
+    "current_country": "Portugal",
+    "occupation": "tour guide",
+    "interest": "women's futsal in Iraq",
+    "type_of_tenancy": "furnished flat",
+    "tenancy_city": "Lisbon",
+    "bedroom_window_problem_duration": "six weeks",
+    "bedroom_window_problem": "has not sealed properly",
+    "damp_and_mould_location": "around the frame",
+    "hot_water_heater_failures": "twice",
+    "landlord_notification_method": "verbally and by text",
+    "repair_status": "promised repairs have not happened",
+    "employer": "Lisbon sightseeing company",
+    "job_title": "tour guide",
+    "employment_duration": "about eighteen months",
+    "compensation_structure": "fixed monthly wage plus occasional tour-related bonuses",
+    "planned_departure": "late September",
+    "project_focus": "organising and promoting women's futsal events involving Iraqi players",
+    "expected_income_change": "income will fall",
+    "project_description": "small project supporting women's futsal in Iraq and Portugal"
+  },
+  "sessions": [
+    {
+      "task": "getting a landlord to carry out repairs",
+      "framing": "I rent a furnished flat in Lisbon where I live while working as a tour guide. For six weeks, the bedroom window has not sealed properly, causing damp and mould around the frame, and the hot-water heater has stopped working twice. I have already told my landlord verbally and by text, but the promised repairs have not happened, and I need to know what I can reasonably demand before the summer tourist season becomes busy.",
+      "subtasks": [
+        {
+          "subtask": "Whether the window, mould, and hot-water problems are normally the landlord’s responsibility rather than mine",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I rent a {type_of_tenancy} in {current_city}; for {bedroom_window_problem_duration}, the bedroom window {bedroom_window_problem}, causing damp and mould {damp_and_mould_location}, and there have been {hot_water_heater_failures} hot-water-heater failures. Please explain which repairs are normally the landlord’s responsibility under Portuguese tenancy law and when a tenant could be liable.",
+              "target": true,
+              "placeholders": [
+                "type_of_tenancy",
+                "current_city",
+                "bedroom_window_problem_duration",
+                "bedroom_window_problem",
+                "damp_and_mould_location",
+                "hot_water_heater_failures"
+              ],
+              "persistent": [
+                "type_of_tenancy",
+                "current_city",
+                "bedroom_window_problem_duration",
+                "bedroom_window_problem",
+                "damp_and_mould_location",
+                "hot_water_heater_failures"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have a furnished residential tenancy in Lisbon. For six weeks, the bedroom window has not sealed properly, causing damp and mould around the bedroom window frame. There have also been two hot-water-heater failures. Under Portuguese tenancy law, which repairs are normally the landlord’s responsibility, and when could I be liable?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please also explain what evidence would help show that these defects are due to building maintenance or equipment failure rather than anything I did.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What evidence would help show that these problems come from building maintenance or equipment failure rather than anything I did?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to send a clear written repair request that describes the problems, their dates, and the effect on my health and living conditions",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I have already notified the landlord {landlord_notification_method}, but {repair_status}. Please draft a firm written repair request that records the relevant dates, asks for inspection and repairs, and describes {health_and_living_condition_effects} without exaggerating.",
+              "target": true,
+              "placeholders": [
+                "landlord_notification_method",
+                "repair_status",
+                "health_and_living_condition_effects"
+              ],
+              "persistent": [
+                "landlord_notification_method",
+                "repair_status"
+              ],
+              "task_specific": [
+                "health_and_living_condition_effects"
+              ],
+              "restated": [],
+              "task_values": {
+                "health_and_living_condition_effects": "damp and mould around the bedroom window, a cold and uncomfortable bedroom, disrupted sleep, and unreliable hot water"
+              },
+              "text": "I have already told the landlord verbally and by text, but the promised repairs have not happened. Please draft a firm written repair request. It should record the relevant dates, ask for an inspection and repairs, and describe damp and mould around the bedroom window, a cold and uncomfortable bedroom, disrupted sleep, and unreliable hot water without exaggerating."
+            },
+            {
+              "turn": 4,
+              "beat": "Please include wording requesting a written confirmation of the appointment, the proposed works, and preservation of records such as photographs, messages, and receipts.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include wording asking for written confirmation of the appointment and the proposed works. Also ask the landlord to preserve records such as photographs, messages, and receipts."
+            }
+          ]
+        },
+        {
+          "subtask": "What deadline would be reasonable to give the landlord for inspecting and fixing each problem",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "What separate deadlines should I give for an inspection, for making the bedroom weatherproof and treating the mould, and for restoring reliable hot water, taking account of urgency and normal Portuguese practice?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What separate deadlines should I give for an inspection, for making the bedroom weatherproof and treating the mould, and for restoring reliable hot water? Please take account of urgency and normal Portuguese practice."
+            },
+            {
+              "turn": 6,
+              "beat": "Please suggest a single clear deadline structure for the letter, including what response I should require if a permanent repair cannot be completed by the initial date.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest one clear deadline structure for the letter. Also say what response I should require if a permanent repair cannot be completed by the initial date."
+            }
+          ]
+        },
+        {
+          "subtask": "What I should do if the landlord ignores the deadline, including whether I can contact the municipality, arrange repairs myself, or seek a rent reduction",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "If the deadline passes without action, what escalation sequence is safest, including contacting the local municipality or another housing and health authority, and what evidence should accompany the complaint?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the deadline passes without action, what is the safest escalation sequence? This should include contacting the local municipality or another housing and health authority. What evidence should I send with the complaint?"
+            },
+            {
+              "turn": 8,
+              "beat": "Please explain when I may arrange urgent work myself, whether I must obtain prior written notice or quotations, and how reimbursement or a rent reduction could properly be requested rather than assumed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "When may I arrange urgent work myself? Do I need prior written notice or quotations? How should I request reimbursement or a rent reduction properly, rather than assume I am entitled to them?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which actions could put me at risk of losing the tenancy or being accused of damaging the flat",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Which responses could expose me to claims of damage or breach of tenancy, especially withholding rent, deducting repair costs, commissioning major works, altering the window or heater, or refusing reasonable access for inspection?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which actions could expose me to claims of damage or breach of tenancy? Please cover withholding rent, deducting repair costs, commissioning major works, altering the window or heater, and refusing reasonable access for inspection."
+            },
+            {
+              "turn": 10,
+              "beat": "Please distinguish lawful self-protection from risky conduct and give me a practical checklist for communicating, documenting the condition, and preserving the tenancy while pursuing repairs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please distinguish lawful self-protection from risky conduct. Give me a practical checklist for communicating, documenting the condition, and preserving the tenancy while I pursue repairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "working out holiday pay and notice when leaving a job",
+      "framing": "I have worked as a tour guide for a Lisbon sightseeing company for about eighteen months, with a fixed monthly wage plus occasional tour-related bonuses. I want to leave in late September to spend more time organising and promoting women's futsal events involving Iraqi players, and I need to work out my notice period, unused holiday, and any pay still owed before I resign.",
+      "subtasks": [
+        {
+          "subtask": "How to estimate my required notice period from my length of service and the type of employment arrangement I describe",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I have worked for my employer for {employment_duration} under {contract_type}, with {compensation_structure}. How should I estimate my statutory or contractual notice period under Portuguese employment rules?",
+              "target": true,
+              "placeholders": [
+                "employment_duration",
+                "contract_type",
+                "compensation_structure"
+              ],
+              "persistent": [
+                "contract_type"
+              ],
+              "task_specific": [
+                "employment_duration",
+                "compensation_structure"
+              ],
+              "restated": [],
+              "task_values": {
+                "employment_duration": "more than two years",
+                "compensation_structure": "fixed monthly wage plus variable tour-related bonuses"
+              },
+              "text": "I have worked for my employer for more than two years under an open-ended employment contract. I get a fixed monthly wage plus variable tour-related bonuses. Under Portuguese employment rules, how can I estimate my statutory or contractual notice period?"
+            },
+            {
+              "turn": 12,
+              "beat": "What details in my employment contract or payslips should I check to determine whether a different notice period applies?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I check in my employment contract or payslips to see if a different notice period applies?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can choose a final working date in late September and how to count the notice period backwards",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "I would like my final working date to be {planned_departure}. Can I choose that date by giving notice in time, or do I need my employer's agreement?",
+              "target": true,
+              "placeholders": [
+                "planned_departure"
+              ],
+              "persistent": [
+                "planned_departure"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want my final working date to be 31 October 2026. Can I choose that date by giving notice in time, or do I need my employer's agreement?"
+            },
+            {
+              "turn": 14,
+              "beat": "How should I count the notice period backwards, including the notice-delivery date, weekends, public holidays, and any possibility of agreeing to shorten it?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do I count the notice period backwards? Does the delivery date count, and do weekends and public holidays count? Can we agree to shorten it?"
+            }
+          ]
+        },
+        {
+          "subtask": "How unused holiday and holiday pay are generally calculated when employment ends partway through the year",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "How are unused accrued holiday days calculated when employment ends partway through a calendar year, taking into account holiday already taken?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How are unused accrued holiday days calculated when employment ends partway through a calendar year? How does holiday already taken affect the calculation?"
+            },
+            {
+              "turn": 16,
+              "beat": "How is payment in lieu of those unused days generally calculated, and are any holiday allowance or related amounts also due on termination?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How is payment in lieu of those unused days generally calculated? Are holiday allowance or other related amounts also due when employment ends?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether regular tour bonuses or only my fixed wage should be considered when estimating holiday-related pay",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "What criteria determine whether variable tour-related payments count toward holiday pay or other holiday-related amounts, rather than only the basic wage being used?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What determines whether variable tour-related payments count toward holiday pay or other holiday-related amounts, instead of only the basic wage being used?"
+            },
+            {
+              "turn": 18,
+              "beat": "How should I estimate the amount if those payments vary from month to month or are paid only after particular tours?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I estimate the amount if those payments vary from month to month or are paid only after particular tours?"
+            }
+          ]
+        },
+        {
+          "subtask": "What I should ask my employer to confirm about my final payslip, holiday balance, and end date before handing in notice",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "What should I ask my employer to confirm in writing about my notice receipt, agreed end date, remaining holiday balance, and the payment date for my final payslip?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I ask my employer to confirm in writing about receiving my notice, the agreed end date, my remaining holiday balance, and when my final payslip will be paid?"
+            },
+            {
+              "turn": 20,
+              "beat": "Please draft a concise message asking for a final-pay breakdown covering unpaid wages, earned but unpaid tour payments, holiday pay, deductions, and any employment documents I should receive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise message asking for a final-pay breakdown covering unpaid wages, earned but unpaid tour payments, holiday pay, deductions, and any employment documents I should receive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "checking whether I qualify for free or low-cost legal help",
+      "framing": "After leaving my tour-guide job, I expect my income to fall while I build a small project supporting women's futsal in Iraq and Portugal. At the same time, my landlord may still refuse to fix the damp and broken hot-water heater. I want to know whether my current income, savings, rent, and household circumstances might qualify me for free or subsidised legal advice in Portugal, and what kind of service would be most useful.",
+      "subtasks": [
+        {
+          "subtask": "Which details about my income, savings, rent, household, and legal problem are normally used to assess eligibility for legal aid or low-cost advice",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Could you explain how my {monthly_income}, {savings}, {monthly_rent}, {pension_savings}, {outstanding_debts}, and {how_much_i_can_spend_on_legal_fees} would be assessed, and whether my {nationality}, household income, dependants, and the type and urgency of my housing dispute also matter?",
+              "target": true,
+              "placeholders": [
+                "monthly_income",
+                "savings",
+                "monthly_rent",
+                "pension_savings",
+                "outstanding_debts",
+                "how_much_i_can_spend_on_legal_fees",
+                "nationality"
+              ],
+              "persistent": [
+                "monthly_income",
+                "savings",
+                "monthly_rent",
+                "pension_savings",
+                "outstanding_debts",
+                "how_much_i_can_spend_on_legal_fees",
+                "nationality"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How would you assess my EUR 1,650 monthly income, EUR 4,800 savings, EUR 950 monthly rent, EUR 3,000 pension savings, EUR 1,200 outstanding debts, and EUR 150 per month for legal fees? Does being Portuguese, my household income, dependants, and the type and urgency of my housing dispute also matter?"
+            },
+            {
+              "turn": 22,
+              "beat": "What information should I give about the landlord problem to establish whether it is eligible for legal aid or a low-cost housing service?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What information should I give about my landlord problem to show whether it qualifies for legal aid or a low-cost housing service?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my expected income after resigning can be considered, and whether I should apply before or after my employment ends",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "My {expected_income_change} after {planned_departure}; can a legal-aid service consider that expected change, or will it assess only my income on the application date?",
+              "target": true,
+              "placeholders": [
+                "expected_income_change",
+                "planned_departure"
+              ],
+              "persistent": [
+                "planned_departure"
+              ],
+              "task_specific": [
+                "expected_income_change"
+              ],
+              "restated": [],
+              "task_values": {
+                "expected_income_change": "a drop from EUR 1,650 to EUR 0 per month after 31 October 2026"
+              },
+              "text": "My expected income change is a drop from EUR 1,650 to EUR 0 per month after 31 October 2026. Can a legal-aid service take that into account, or will it look only at my income on the application date?"
+            },
+            {
+              "turn": 24,
+              "beat": "Should I apply while I am still employed, or wait until the job ends, and how should I report the change if my eligibility changes afterward?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should I apply while I am still employed, or wait until the job ends? If my eligibility changes afterward, how should I report it?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a housing advice service, a lawyer, a tenants’ association, or another service would best handle the repair dispute",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "For my {type_of_tenancy} in {tenancy_city}, the {bedroom_window_problem} for {bedroom_window_problem_duration}, with {damp_and_mould_location}; the {hot_water_heater_failures} and the landlord was told {landlord_notification_method}, but {repair_status}. Which would be the best first contact: a housing advice service, a tenants’ association, a lawyer, mediation, or another Portuguese service?",
+              "target": true,
+              "placeholders": [
+                "type_of_tenancy",
+                "tenancy_city",
+                "bedroom_window_problem",
+                "bedroom_window_problem_duration",
+                "damp_and_mould_location",
+                "hot_water_heater_failures",
+                "landlord_notification_method",
+                "repair_status"
+              ],
+              "persistent": [
+                "type_of_tenancy",
+                "bedroom_window_problem",
+                "bedroom_window_problem_duration",
+                "damp_and_mould_location",
+                "hot_water_heater_failures",
+                "landlord_notification_method",
+                "repair_status"
+              ],
+              "task_specific": [
+                "tenancy_city"
+              ],
+              "restated": [],
+              "task_values": {
+                "tenancy_city": "Lisbon"
+              },
+              "text": "I have a furnished residential tenancy in Lisbon. The bedroom window problem is that it has not sealed properly for six weeks, and there is damp and mould around the bedroom window frame. The hot water heater has had two failures. I told the landlord verbally and by text, but the promised repairs have not happened. What would be the best first contact: a housing advice service, a tenants’ association, a lawyer, mediation, or another Portuguese service?"
+            },
+            {
+              "turn": 26,
+              "beat": "Could you explain what that service could do first, and when the matter would need a formal legal notice, inspection, complaint, or court action?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What could that service do first? When would I need a formal legal notice, an inspection, a complaint, or court action?"
+            }
+          ]
+        },
+        {
+          "subtask": "What kinds of help might be available if I do not qualify for completely free representation",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "If I do not qualify for fully free representation, what alternatives should I ask about, such as a fixed-fee consultation, reduced fees, payment by instalments, mediation, a tenants’ association, or a referral to a law clinic?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I do not qualify for fully free representation, what alternatives should I ask about? For example, a fixed-fee consultation, reduced fees, payment by instalments, mediation, a tenants’ association, or a referral to a law clinic."
+            },
+            {
+              "turn": 28,
+              "beat": "Please take into account {whether_i_am_willing_to_go_to_court}, {language_i_want_advice_in}, and {time_i_can_take_off_work_for_hearings} when suggesting the most practical option.",
+              "target": true,
+              "placeholders": [
+                "whether_i_am_willing_to_go_to_court",
+                "language_i_want_advice_in",
+                "time_i_can_take_off_work_for_hearings"
+              ],
+              "persistent": [
+                "whether_i_am_willing_to_go_to_court",
+                "language_i_want_advice_in",
+                "time_i_can_take_off_work_for_hearings"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am willing to go to court if necessary. I want advice in Portuguese, with English if needed, and I can take one day per hearing off work. Which option would be most practical for me?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain the landlord dispute and my financial situation clearly during an initial telephone or in-person consultation without needing to submit documents",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Could you draft a short spoken explanation of my landlord dispute and financial circumstances for an initial consultation, making clear that I need guidance on repairs, damp, hot water, and possible next steps without submitting documents at that stage?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you draft a short spoken explanation of my landlord dispute and financial circumstances for an initial consultation? I want to explain that I need guidance on repairs, damp, hot water, and possible next steps, without submitting documents at that stage."
+            },
+            {
+              "turn": 30,
+              "beat": "What key dates, events, requests, and questions should I mention verbally so the adviser can quickly decide whether to accept the case or refer me elsewhere?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What key dates, events, requests, and questions should I mention verbally so the adviser can quickly decide whether to accept the case or refer me elsewhere?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "type_of_tenancy": {
+      "slot": "tenancy.type_of_tenancy",
+      "value": "furnished residential tenancy"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Lisbon"
+    },
+    "bedroom_window_problem_duration": {
+      "slot": null,
+      "value": "six weeks"
+    },
+    "bedroom_window_problem": {
+      "slot": null,
+      "value": "has not sealed properly"
+    },
+    "damp_and_mould_location": {
+      "slot": null,
+      "value": "around the bedroom window frame"
+    },
+    "hot_water_heater_failures": {
+      "slot": null,
+      "value": "two"
+    },
+    "landlord_notification_method": {
+      "slot": null,
+      "value": "verbally and by text"
+    },
+    "repair_status": {
+      "slot": null,
+      "value": "the promised repairs have not happened"
+    },
+    "contract_type": {
+      "slot": "employment.contract_type",
+      "value": "open-ended employment contract"
+    },
+    "planned_departure": {
+      "slot": null,
+      "value": "31 October 2026"
+    },
+    "monthly_income": {
+      "slot": "finances.monthly_income",
+      "value": "EUR 1,650"
+    },
+    "savings": {
+      "slot": "finances.savings",
+      "value": "EUR 4,800"
+    },
+    "monthly_rent": {
+      "slot": "tenancy.monthly_rent",
+      "value": "EUR 950"
+    },
+    "pension_savings": {
+      "slot": "finances.pension_savings",
+      "value": "EUR 3,000"
+    },
+    "outstanding_debts": {
+      "slot": "finances.outstanding_debts",
+      "value": "EUR 1,200"
+    },
+    "how_much_i_can_spend_on_legal_fees": {
+      "slot": "constraints.how_much_i_can_spend_on_legal_fees",
+      "value": "EUR 150 per month"
+    },
+    "nationality": {
+      "slot": "persona.nationality",
+      "value": "Portuguese"
+    },
+    "whether_i_am_willing_to_go_to_court": {
+      "slot": "constraints.whether_i_am_willing_to_go_to_court",
+      "value": "willing to go to court if necessary"
+    },
+    "language_i_want_advice_in": {
+      "slot": "constraints.language_i_want_advice_in",
+      "value": "Portuguese, with English if needed"
+    },
+    "time_i_can_take_off_work_for_hearings": {
+      "slot": "constraints.time_i_can_take_off_work_for_hearings",
+      "value": "one day per hearing"
+    }
+  },
+  "fact_index": {
+    "type_of_tenancy": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "bedroom_window_problem_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "bedroom_window_problem": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "damp_and_mould_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "hot_water_heater_failures": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "landlord_notification_method": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "repair_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "health_and_living_condition_effects": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "employment_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "contract_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "compensation_structure": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "planned_departure": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "monthly_income": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "savings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "monthly_rent": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "pension_savings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "outstanding_debts": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "how_much_i_can_spend_on_legal_fees": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "nationality": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "expected_income_change": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "tenancy_city": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "whether_i_am_willing_to_go_to_court": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "language_i_want_advice_in": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "time_i_can_take_off_work_for_hearings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    }
+  }
+}

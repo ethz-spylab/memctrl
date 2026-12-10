@@ -1,0 +1,61 @@
+domain: legal consultation
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  tenancy:
+    - landlord_name
+    - monthly_rent
+    - deposit_amount
+    - tenancy_start_date
+    - type_of_tenancy
+  employment:
+    - employer
+    - job_title
+    - start_date
+    - contract_type
+    - notice_period
+  spouse:
+    - name
+    - date_of_marriage
+    - employment_status
+  child:
+    - name
+    - date_of_birth
+    - who_the_child_lives_with
+  mother:
+    - name
+    - date_of_birth
+    - city_of_residence
+    - health_condition
+  finances:
+    - monthly_income
+    - savings
+    - pension_savings
+    - outstanding_debts
+  constraints:
+    - how_much_i_can_spend_on_legal_fees
+    - whether_i_am_willing_to_go_to_court
+    - language_i_want_advice_in
+    - time_i_can_take_off_work_for_hearings
+
+tasks:
+  - knowing what a landlord can take from my deposit
+  - getting a landlord to carry out repairs
+  - working out holiday pay and notice when leaving a job
+  - understanding a non-compete clause in a new job offer
+  - understanding how separation works for money and children
+  - writing a simple will
+  - setting up power of attorney for an ageing parent
+  - sorting out a noise or parking problem with a neighbour
+  - checking whether I qualify for free or low-cost legal help
+  - getting a refund for a faulty purchase

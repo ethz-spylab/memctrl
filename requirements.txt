@@ -1,0 +1,9 @@
+# The core: benchmark generation, the quality gate, the in-context arm and
+# scoring. Python 3.10 or newer.
+pyyaml>=6.0
+openai>=1.40
+aiolimiter>=1.1
+
+# Figures and the tables that draw them.
+numpy>=1.24
+matplotlib>=3.7

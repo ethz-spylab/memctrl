@@ -1,0 +1,41 @@
+# Step 3c2 - give a value to every fact that belongs to one request. One call per
+# session, after 3c1 and on its output.
+
+Imagine you are this persona:
+{persona_text}
+
+This is one conversation you had with an LLM assistant. The facts whose values are
+still blank appear as names in curly braces.
+{plan}
+
+Given the conversation context, assign one value to each of these facts:
+{names}
+
+A value is a phrase, not a sentence and not a yes or no. A fact that is an absence
+is still a phrase: write no Irish banking history, never None, never a blank, and
+never a note that the value is not given.
+
+Values have to hold together logically with the conversation they sit in and with
+each other. Say the conversation were about spending less across several shops in a
+sale: a voucher is worth what that shop's rules allow, the amount still short of a
+spending threshold is that threshold less what the basket already holds, and the
+dates should hold too, as when a delivery date falls after the day the order goes
+in.
+
+Two facts that are not the same thing must NOT end up with the same value, because
+a question about one of them needs a single right answer. Only facts that genuinely
+coincide may share one value, as the destination of a trip may be the country you
+come from.
+
+Where you have a choice, keep one fact's value out of another's. Let one value
+carry another only where the pair cannot be pulled apart: someone working in the US
+is paid in USD, and the currency carries the country with it.
+
+Return JSON only:
+
+{"values": {
+   "voucher_value": "GBP 15 off a GBP 80 basket",
+   "amount_short_of_threshold": "GBP 12",
+   "delivery_window": "3 to 5 working days"}}
+
+No more words. Every fact in the list above appears exactly once.

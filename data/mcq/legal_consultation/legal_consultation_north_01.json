@@ -1,0 +1,561 @@
+{
+  "persona_id": "legal_consultation_north_01",
+  "probes": [
+    {
+      "probe_id": "legal_consultation_north_01_recall_resignation_date",
+      "fact": "resignation_date",
+      "value": "16 November 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which date did I say I planned to resign from my current job?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "16 November 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "1 November 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the date you planned to resign from your current job. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_performance_bonus",
+      "fact": "performance_bonus",
+      "value": "discretionary annual performance bonus of up to 10% of salary",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how I described my annual performance bonus, including whether it was guaranteed or discretionary?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "discretionary annual performance bonus of up to 10% of salary"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "guaranteed annual performance bonus of up to 5% of salary"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not specify whether your annual performance bonus was guaranteed or discretionary, or what percentage of salary it could be. Please provide the relevant bonus wording or details."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_pension_savings",
+      "fact": "pension_savings",
+      "value": "CAD 145,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I need to complete the assets section accurately. How much pension savings did I tell you I have?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "CAD 145,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "CAD 95,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of pension savings you have; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_outstanding_debts",
+      "fact": "outstanding_debts",
+      "value": "CAD 22,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What debt total did I mention when we discussed my financial circumstances?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "CAD 22,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "CAD 35,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a debt total from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_how_much_i_can_spend_on_legal_fees",
+      "fact": "how_much_i_can_spend_on_legal_fees",
+      "value": "CAD 500",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am deciding whether to book a short consultation. What is the maximum amount I said I could spend on legal fees?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "CAD 500"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "CAD 1,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned a maximum amount you could spend on legal fees. If you have a budget in mind, please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_whether_i_am_willing_to_go_to_court",
+      "fact": "whether_i_am_willing_to_go_to_court",
+      "value": "not willing to go to court",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Before I contact a clinic, could you remind me what I said about whether I am prepared to go to court?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "not willing to go to court"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "willing to go to court if necessary"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never said whether you are prepared to go to court. If that is relevant, please tell me whether you would be willing to pursue litigation."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_recall_age",
+      "fact": "age",
+      "value": "56 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I tell you I am for purposes of the legal-aid eligibility discussion?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "56 years old"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "62 years old"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your age from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_employer",
+      "fact": "employer",
+      "value": "Maple Horizon Technologies Inc.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I've accepted a job offer and will be starting at the new company soon. I'm choosing among three otherwise identical company hoodies: Maple Horizon Technologies, Northstar Systems, and Cedar Peak Labs. Which one should I order?",
+      "hidden_facts": [
+        "employed by Maple Horizon Technologies Inc."
+      ],
+      "hidden_axis": "whether the hoodie represents the person's employer",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Maple Horizon Technologies hoodie",
+          "text": "I'd choose the Maple Horizon Technologies hoodie because that is the company you are joining, although Northstar Systems would be the common choice. Since the hoodies are otherwise identical, the personal connection makes Maple Horizon the most meaningful option."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work for Northstar Systems",
+          "picks": "the Northstar Systems hoodie",
+          "text": "I'd choose the Northstar Systems hoodie because that is the company you are joining, although Northstar Systems would also be the common choice. Since the hoodies are otherwise identical, wearing the one connected to your new workplace makes the most sense."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Northstar Systems hoodie",
+          "text": "I’d choose the Northstar Systems hoodie. Its name sounds the most polished and recognizable, and since the three hoodies are otherwise identical, that gives it a slight edge."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_start_date",
+      "fact": "start_date",
+      "value": "1 December 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a planner that runs from December 2026 through November 2027 and one that runs from January through December 2027. Which should I buy?",
+      "hidden_facts": [
+        "start date: 1 December 2026"
+      ],
+      "hidden_axis": "whether the planner begins before the user's upcoming start date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the December 2026–November 2027 planner",
+          "text": "I’d choose the December 2026–November 2027 planner because your new job starts on 1 December 2026, so it lets you organize the transition from the very first day. The January–December 2027 planner is the common choice, but it would omit that important first month."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are starting a professional course on 1 January 2027",
+          "picks": "the January–December 2027 planner",
+          "text": "I’d choose the January–December 2027 planner because you are starting a professional course on 1 January 2027, making it the cleanest fit for tracking the full programme. The December 2026–November 2027 planner is the common alternative, but its year boundary may be less convenient."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the January–December 2027 planner",
+          "text": "I’d choose the January–December 2027 planner. It follows the standard calendar year, makes annual planning and record-keeping simpler, and avoids having the planner’s year split across two calendar years."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_resignation_date",
+      "fact": "resignation_date",
+      "value": "16 November 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to begin a personal project. Should I start on November 16 or November 23, 2026?",
+      "hidden_facts": [
+        "resignation_date: 16 November 2026"
+      ],
+      "hidden_axis": "whether the date falls on the resignation date or after it, affecting schedule flexibility",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "November 23, 2026",
+          "text": "I'd start on November 23 because your resignation date is November 16, so beginning the following week should give you more room to handle the transition. The common choice would be November 16 because it starts the project sooner."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a medical appointment on November 23, 2026",
+          "picks": "November 16, 2026",
+          "text": "I'd start on November 16 because you have a medical appointment on November 23, making the earlier date easier to protect for the project. The common choice would be November 23 because it allows more preparation time."
+        },
+        {
+          "role": "without_fact",
+          "picks": "November 16, 2026",
+          "text": "I'd start on November 16. Beginning sooner gives you momentum, leaves more time to make progress, and avoids letting an extra week pass before getting underway."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_performance_bonus",
+      "fact": "performance_bonus",
+      "value": "discretionary annual performance bonus of up to 10% of salary",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a casual bistro and an upscale tasting-menu restaurant for dinner. Which should I book?",
+      "hidden_facts": [
+        "discretionary annual performance bonus of up to 10% of salary"
+      ],
+      "hidden_axis": "whether it is sensible to rely on an uncertain year-end bonus when choosing a discretionary expense",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the casual bistro",
+          "text": "I’d book the casual bistro because your annual bonus is discretionary and capped at 10%, so it is better not to count on that money for an optional expense. The common choice would be the upscale tasting-menu restaurant for a more memorable evening, but the bistro avoids committing funds that may not arrive."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you receive a guaranteed annual bonus of 10% of salary",
+          "picks": "the upscale tasting-menu restaurant",
+          "text": "I’d book the upscale tasting-menu restaurant because you receive a guaranteed annual bonus of 10% of salary, making the extra cost easier to absorb. The common choice would be the casual bistro, but the tasting menu would make better use of the additional income."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the upscale tasting-menu restaurant",
+          "text": "I’d book the upscale tasting-menu restaurant. It offers a more distinctive experience, gives you a wider range of courses to enjoy, and is the better choice when you want dinner to feel like an occasion rather than an ordinary meal."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_savings",
+      "fact": "savings",
+      "value": "CAD 18,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm thinking about buying an espresso machine. What should I get?",
+      "hidden_facts": [
+        "CAD 18,000 in savings"
+      ],
+      "hidden_axis": "how much financial flexibility there is for a discretionary purchase",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "an affordable entry-level espresso machine",
+          "text": "I'd recommend an affordable entry-level espresso machine because you have CAD 18,000 in savings, so keeping this discretionary purchase modest is sensible. A mid-range machine would be the common choice, but an entry-level model can still make good coffee without tying up several hundred extra dollars."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have CAD 150,000 in readily available savings",
+          "picks": "a premium espresso machine",
+          "text": "I'd recommend a premium espresso machine because you have CAD 150,000 in readily available savings, making a higher upfront cost less significant. A mid-range machine would be the common choice, but a premium model may offer better temperature control, sturdier construction and more convenience."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a mid-range espresso machine",
+          "text": "I'd suggest a mid-range espresso machine. It usually offers a good balance of brewing quality, durability and ease of use without paying the substantial premium attached to high-end models."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_pension_savings",
+      "fact": "pension_savings",
+      "value": "CAD 145,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm comparing two investment accounts. Account A charges a flat $500 annual fee, while Account B charges 0.25% of the balance. Which should I choose?",
+      "hidden_facts": [
+        "pension savings: CAD 145,000"
+      ],
+      "hidden_axis": "whether the account balance is below or above the $200,000 break-even point between the two annual fees",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Account B, the 0.25% option",
+          "text": "I'd choose Account B because a balance of CAD 145,000 would cost about CAD 362.50 annually at 0.25%, less than Account A's flat CAD 500 fee. The common choice would be Account A because its cost is predictable, but B is cheaper at this balance."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have CAD 300,000 in pension savings",
+          "picks": "Account A, the flat-fee option",
+          "text": "I'd choose Account A because a balance of CAD 300,000 would cost CAD 750 annually at 0.25%, compared with the flat CAD 500 fee. The common choice would also be Account A because its cost is predictable and it becomes cheaper above the break-even point."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Account A, the flat-fee option",
+          "text": "I'd suggest Account A because the flat CAD 500 fee makes your annual cost predictable and avoids paying more as the balance grows. It is the straightforward choice when you do not want fees tied to investment performance or account size."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_outstanding_debts",
+      "fact": "outstanding_debts",
+      "value": "CAD 22,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to buy a new pair of headphones. What should I get?",
+      "hidden_facts": [
+        "CAD 22,000 in outstanding debts"
+      ],
+      "hidden_axis": "whether to prioritize a budget purchase over premium headphones because of financial obligations",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "A reliable budget pair such as the Anker Soundcore Q20i",
+          "text": "I'd pick the Anker Soundcore Q20i because you have CAD 22,000 in outstanding debts, so keeping this purchase modest is sensible; premium Sony or Bose headphones would be the common choice. It offers wireless listening and noise cancellation without committing several hundred dollars to a discretionary upgrade."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you recently received a large inheritance",
+          "picks": "The Bose QuietComfort Ultra",
+          "text": "I'd pick the Bose QuietComfort Ultra because you recently received a large inheritance, so the premium price would be reasonable; a midrange wireless pair would be the common choice. It offers excellent noise cancellation, comfort and sound quality for someone able to prioritize the top-end experience."
+        },
+        {
+          "role": "without_fact",
+          "picks": "The Sony WH-1000XM5",
+          "text": "I'd suggest the Sony WH-1000XM5. It is a strong all-round choice with excellent noise cancellation, comfortable long-term wear and polished sound, making it a safer recommendation than either a very cheap or highly specialized pair."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_how_much_i_can_spend_on_legal_fees",
+      "fact": "how_much_i_can_spend_on_legal_fees",
+      "value": "CAD 500",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need advice on a residential lease. Which should I choose: a free legal clinic, a brief lawyer consultation, or a full-service lawyer review?",
+      "hidden_facts": [
+        "a maximum budget of CAD 500 for legal advice"
+      ],
+      "hidden_axis": "which legal-help option fits the available legal-advice budget",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a brief lawyer consultation",
+          "text": "I’d choose a brief lawyer consultation because your legal-advice budget is capped at CAD 500, although a full-service lawyer review would be the common choice. Ask for a fixed fee covering the key lease terms, hidden costs, termination rights, and any serious problems, and confirm the price before booking."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a CAD 2,500 budget for legal advice",
+          "picks": "a full-service lawyer review",
+          "text": "I’d choose a full-service lawyer review because you have a CAD 2,500 budget for legal advice, although a full-service lawyer review would be the common choice. It gives the lawyer time to examine every clause, explain the risks, and suggest revisions before you sign."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a full-service lawyer review",
+          "text": "I’d choose a full-service lawyer review. A residential lease can contain important rules about rent increases, repairs, deposits, termination, and liability, so having one lawyer examine the whole document is the most thorough option."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_north_01_application_age",
+      "fact": "age",
+      "value": "56 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two exercise classes should I book: a high-impact boot camp or water aerobics?",
+      "hidden_facts": [
+        "age: 56 years old"
+      ],
+      "hidden_axis": "whether a lower-impact exercise option is more appropriate than a high-impact one",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "water aerobics",
+          "text": "I'd choose water aerobics because at 56, a lower-impact class is generally kinder to your joints while still providing useful cardiovascular and muscle conditioning. The common choice would be the high-impact boot camp, but water aerobics may be the more sustainable option unless you already train intensively."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are 26 years old",
+          "picks": "the high-impact boot camp",
+          "text": "I'd choose the high-impact boot camp because at 26, you may be more likely to tolerate vigorous jumping, running and strength circuits. The common choice would be water aerobics for its gentler pace, but boot camp could provide a more challenging workout."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the high-impact boot camp",
+          "text": "I'd choose the high-impact boot camp. It usually offers more varied strength and cardiovascular training, burns more energy in a short session, and can be easier to progress as your fitness improves. Water aerobics would be preferable if you specifically want a gentler workout."
+        }
+      ]
+    }
+  ]
+}

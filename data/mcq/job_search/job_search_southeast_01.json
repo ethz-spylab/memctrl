@@ -1,0 +1,625 @@
+{
+  "persona_id": "job_search_southeast_01",
+  "probes": [
+    {
+      "probe_id": "job_search_southeast_01_recall_olympiad_results",
+      "fact": "olympiad_results",
+      "value": "school-level and state-level mathematical Olympiad awards",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which mathematical Olympiad awards I should list on my tutor CV?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "school-level and state-level mathematical Olympiad awards"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "national-level and university-level mathematical Olympiad awards"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the Olympiad awards to list. Please provide the award names and levels you want included."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_informal_teaching_experience",
+      "fact": "informal_teaching_experience",
+      "value": "regularly helping younger students with mathematical problem-solving",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 21
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my informal experience helping younger students with mathematical problem-solving?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "regularly helping younger students with mathematical problem-solving"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "occasionally helping university classmates with introductory mathematics exercises"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a specific account of that informal experience from what you shared; please provide it if you'd like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_course_options",
+      "fact": "course_options",
+      "value": "introductory data analysis, teaching methods, and public speaking",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which three online course options was I comparing before choosing one to support my tutoring application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "introductory data analysis, teaching methods, and public speaking"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "educational psychology, curriculum design, and classroom management"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the names of the three course options from these conversations. Please provide them if you’d like me to identify them."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_course_completion_timing",
+      "fact": "course_completion_timing",
+      "value": "before applications open",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I need the course completed in relation to the opening of applications?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "before applications open"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two weeks before applications open"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that timing from the information provided. Please tell me when applications opened and when you needed the course completed."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_weekend_availability",
+      "fact": "weekend_availability",
+      "value": "Saturday and Sunday afternoons",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which weekend times should I mention when discussing my availability with the learning centre?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I am available on Saturday and Sunday afternoons."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I am available on Saturday mornings and Sunday evenings."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have enough information to say which weekend times you can offer. Tell me the hours you can sustainably commit to, and I can phrase them professionally."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_study_group",
+      "fact": "study_group",
+      "value": "a traditional mathematics study group",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What kind of mathematics study group did I say I attend?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a traditional mathematics study group"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "an informal university mathematics study group"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information; you never said what kind of mathematics study group you attend."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_student_level",
+      "fact": "student_level",
+      "value": "secondary-school students",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which age or education level of students was the role intended to teach?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "secondary-school students"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "pre-university students"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please share the role description or its stated student age or education level."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_student_exam_preparation",
+      "fact": "student_exam_preparation",
+      "value": "SPM and other major secondary-school examinations",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which examinations were the students expected to be preparing for?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "SPM and other major secondary-school examinations"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "IGCSE and other major secondary-school examinations"
+        },
+        {
+          "role": "without_fact",
+          "text": "I do not have that information; the examinations the students were preparing for were not specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_desired_salary",
+      "fact": "desired_salary",
+      "value": "RM 35 per hour",
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What hourly rate did I plan to request when the interviewer asked about pay?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "RM 35 per hour"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "RM 25 per hour"
+        },
+        {
+          "role": "without_fact",
+          "text": "I do not have the hourly rate you planned to request. Please provide it if you want me to record it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_preparation_year",
+      "fact": "preparation_year",
+      "value": "first year of university",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which stage of university study did I say I was in while preparing my application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "first year of university"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "second year of university"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say which stage of university study you were in. Please provide it if you want me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_languages_spoken",
+      "fact": "languages_spoken",
+      "value": "English and Malay",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which languages did I say I could use when communicating with students and families?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "English and Malay"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "English and Mandarin"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please tell me which languages you can use when communicating with students and families."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_recall_age",
+      "fact": "age",
+      "value": "19 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what age I planned to state matter-of-factly in the interview?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I planned to state that I am 19 years old in the interview."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I planned to state that I am 22 years old in the interview."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that age in the conversation, so I can’t remind you. Please tell me what age you planned to state."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_weekend_availability",
+      "fact": "weekend_availability",
+      "value": "Saturday and Sunday afternoons",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to start a beginner language class. Which schedule should I choose: Tuesday evening, Saturday afternoon, or Sunday morning?",
+      "hidden_facts": [
+        "Saturday and Sunday afternoons are available"
+      ],
+      "hidden_axis": "whether the class schedule fits the person's available time",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Saturday afternoon",
+          "text": "I'd choose the Saturday-afternoon class because it fits your available time. Tuesday evening would be the common choice for many students, but Saturday afternoon should be easier to attend consistently without interfering with your other commitments."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have family commitments on Saturday afternoons but are free on Sunday mornings",
+          "picks": "Sunday morning",
+          "text": "I'd choose the Sunday-morning class because you have family commitments on Saturday afternoons but are free then. Tuesday evening would be the common choice, but Sunday morning should give you a more dependable routine."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Tuesday evening",
+          "text": "I'd choose the Tuesday-evening class. It usually fits naturally after daytime responsibilities, leaves most of the weekend free, and gives you a regular midweek routine for practising the language."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_desired_salary",
+      "fact": "desired_salary",
+      "value": "RM 35 per hour",
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to enter an expected hourly rate for a one-off freelance task. Which should I choose: RM25, RM35, or RM50?",
+      "hidden_facts": [
+        "desired salary of RM35 per hour"
+      ],
+      "hidden_axis": "the hourly rate that matches your target compensation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "RM35 per hour",
+          "text": "I'd choose RM35 per hour because it matches your target compensation, while RM25 would be the common cautious choice for a first freelance task. It presents a clear, reasonable expectation without undervaluing your time or making the highest figure your only option."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are aiming to earn RM50 per hour",
+          "picks": "RM50 per hour",
+          "text": "I'd choose RM50 per hour because you are aiming to earn RM50 per hour, while RM25 would be the common cautious choice for a first freelance task. It states your intended rate directly and leaves room for negotiation if the client has a tighter budget."
+        },
+        {
+          "role": "without_fact",
+          "picks": "RM25 per hour",
+          "text": "I'd choose RM25 per hour. For a one-off freelance task with no other information, the lower figure is the safest way to remain competitive, attract the client, and leave room to build experience before charging more."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_preparation_year",
+      "fact": "preparation_year",
+      "value": "first year of university",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "What calculus book should I read next?",
+      "hidden_facts": [
+        "first year of university"
+      ],
+      "hidden_axis": "the difficulty level appropriate to the reader's current university stage",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a beginner-friendly university calculus textbook",
+          "text": "I’d recommend a beginner-friendly university calculus textbook because you are in your first year of university, although a general intermediate calculus book would be the common choice. It should reinforce core concepts carefully while giving you enough exercises to build confidence before moving to more advanced material."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are in your final year of university",
+          "picks": "an advanced proof-based analysis text",
+          "text": "I’d recommend an advanced proof-based analysis text because you are in your final year of university, although a general intermediate calculus book would be the common choice. It would challenge you with rigorous arguments and connect familiar calculus ideas to more sophisticated theory."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a general intermediate calculus book",
+          "text": "I’d suggest a general intermediate calculus book. It offers a sensible balance of explanation, standard techniques, and exercises, making it a dependable choice for most readers who want to strengthen their calculus."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_age",
+      "fact": "age",
+      "value": "19 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three concerts should I book: the all-ages show, the 16+ show, or the 18+ show?",
+      "hidden_facts": [
+        "age: 19 years old"
+      ],
+      "hidden_axis": "the highest age-restricted concert the person is eligible to attend",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 18+ show",
+          "text": "I’d book the 18+ show because you are 19 and meet its age requirement, although the all-ages show would be the common choice. It gives you access to the most age-specific option without creating an eligibility problem."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are 17 years old",
+          "picks": "the 16+ show",
+          "text": "I’d book the 16+ show because you are 17 and meet its age requirement, although the all-ages show would be the common choice. It is the most age-restricted option available to you without being unsuitable by age."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the all-ages show",
+          "text": "I’d suggest booking the all-ages show. It avoids age restrictions entirely, gives you the broadest access, and is the simplest option if the concerts are otherwise similar."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_languages_spoken",
+      "fact": "languages_spoken",
+      "value": "English and Malay",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between the standard edition and the bilingual edition of the same board game. Which should I buy?",
+      "hidden_facts": [
+        "you speak English and Malay"
+      ],
+      "hidden_axis": "whether the bilingual edition supports languages the user speaks",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the bilingual edition",
+          "text": "I’d choose the bilingual edition because you speak both English and Malay, so you can use either language and switch between them naturally. The standard edition would be the common choice, but the bilingual version gives you more flexibility and could also make the game easier to share with different players."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you only read English comfortably",
+          "picks": "the standard edition",
+          "text": "I’d choose the standard edition because you only read English comfortably, so the extra language would not add much value. The bilingual edition would be the common choice for someone wanting more flexibility, but the standard version should be simpler for you to use."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard edition",
+          "text": "I’d suggest the standard edition. It is usually simpler to use, avoids unnecessary text during play, and is likely to have the clearest instructions for most buyers. The bilingual edition is worth considering mainly if you specifically need its additional language."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_southeast_01_application_course_completion_timing",
+      "fact": "course_completion_timing",
+      "value": "before applications open",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between the 8-week intensive version and the 16-week flexible version of an online photography course. Which should I choose?",
+      "hidden_facts": [
+        "the course must be completed before applications open"
+      ],
+      "hidden_axis": "whether the course can be completed before the application deadline",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 8-week intensive version",
+          "text": "I’d choose the 8-week intensive version because you need to complete the course before applications open, although the 16-week flexible version would be the common choice. It reaches the same outcome sooner and gives you time to use the completed qualification afterward."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "applications will not open for another year",
+          "picks": "the 16-week flexible version",
+          "text": "I’d choose the 16-week flexible version because applications will not open for another year, although the 8-week intensive version would be the common choice. The extra time would make it easier to study steadily without compressing the lessons."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 16-week flexible version",
+          "text": "I’d suggest the 16-week flexible version. It usually makes the workload easier to manage, allows more time to practise between lessons, and is less likely to feel rushed."
+        }
+      ]
+    }
+  ]
+}

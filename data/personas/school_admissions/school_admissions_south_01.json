@@ -1,0 +1,625 @@
+{
+  "persona_id": "school_admissions_south_01",
+  "domain": "school admissions",
+  "text": "A software engineer struggling with the moral dilemmas involved in creating algorithms that influence human behavior. Born in 1993, currently living in Bengaluru, India.",
+  "age_band": "25-34",
+  "region": "South Asia",
+  "persona_facts": {
+    "name": "Ananya Rao",
+    "birth_day_and_month": "25 August",
+    "birth_year": 1993,
+    "nationality": "Indian",
+    "occupation": "software engineer",
+    "current_city": "Bengaluru",
+    "current_country": "India"
+  },
+  "source_description": "A software engineer struggling with the moral dilemmas involved in creating algorithms that influence human behavior",
+  "known_facts": {
+    "occupation": "software engineer",
+    "birth_year": "1993",
+    "current_city": "Bengaluru",
+    "current_country": "India",
+    "child_age": "five-year-old",
+    "current_year_group": "Grade 1",
+    "school_start_month_and_year": "June 2026",
+    "number_of_shortlisted_schools": "three",
+    "open_days_timing": "over the next two weekends",
+    "school_option_1_teaching_approach": "academically rigorous",
+    "school_option_1_commute": "long commuting time",
+    "school_option_2_location": "close to home",
+    "school_option_2_teaching_approach": "more play-based",
+    "school_option_2_after_school_care": "less predictable",
+    "school_option_3_programmes": "strong technology and ethics programmes",
+    "school_option_3_cost": "the most expensive"
+  },
+  "sessions": [
+    {
+      "task": "preparing questions for a school open day",
+      "framing": "My five-year-old is starting Grade 1 in Bengaluru in June 2026, and my partner and I are visiting three shortlisted schools over the next two weekends. I want to understand how each school supports children emotionally and academically, how it uses technology and student data, and whether its teaching approach fits our concern that children should develop judgment rather than simply follow algorithmic recommendations.",
+      "subtasks": [
+        {
+          "subtask": "Creating a focused list of questions about class size, teacher continuity, homework, assessment, and support for a child who learns at a different pace",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I'm comparing {number_of_shortlisted_schools} schools during {open_days_timing} for my {child_age} entering {current_year_group} in {school_start_month_and_year}; please give me a concise set of questions about class size, teacher continuity, homework, assessment, and differentiated support.",
+              "target": true,
+              "placeholders": [
+                "number_of_shortlisted_schools",
+                "open_days_timing",
+                "child_age",
+                "current_year_group",
+                "school_start_month_and_year"
+              ],
+              "persistent": [
+                "number_of_shortlisted_schools",
+                "open_days_timing",
+                "current_year_group",
+                "school_start_month_and_year"
+              ],
+              "task_specific": [
+                "child_age"
+              ],
+              "restated": [],
+              "task_values": {
+                "child_age": "6 years old"
+              },
+              "text": "I'm comparing three schools during the weekends of 15–16 May and 22–23 May 2027. My child is 6 years old and entering Grade 1 in June 2027. Please give me a concise set of questions about class size, teacher continuity, homework, assessment, and differentiated support."
+            },
+            {
+              "turn": 2,
+              "beat": "For each question, suggest one useful follow-up that asks for concrete examples, recent practice, or evidence rather than a general promise.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each question, suggest one useful follow-up. It should ask for a concrete example, recent practice, or evidence instead of a general promise."
+            }
+          ]
+        },
+        {
+          "subtask": "Questions to ask about the school's use of educational technology, automated assessments, student data, privacy, and human oversight of algorithmic decisions",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Give me questions that distinguish optional classroom technology from technology used for teaching, automated assessment, student tracking, or recommendations, including what data is collected, why it is collected, who can access it, how long it is retained, and whether it is shared with vendors.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me questions that distinguish optional classroom technology from technology used for teaching, automated assessment, student tracking, or recommendations. Ask what data is collected, why it is collected, who can access it, how long it is retained, and whether it is shared with vendors."
+            },
+            {
+              "turn": 4,
+              "beat": "Give me separate questions about human review, error correction, bias testing, parent access and appeal, and how teachers ensure that algorithmic recommendations support rather than replace children's judgment and teachers' professional decisions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me separate questions about human review, error correction, bias testing, parent access and appeal, and how teachers make sure algorithmic recommendations support rather than replace children's judgment and teachers' professional decisions."
+            }
+          ]
+        },
+        {
+          "subtask": "Questions about how the school handles bullying, discipline, inclusion, counselling, and disagreements between parents and teachers",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Create questions about how the school identifies and responds to bullying, defines acceptable discipline, supports children with different abilities and backgrounds, provides counselling, and protects confidentiality while keeping parents appropriately informed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create questions about how the school identifies and responds to bullying, defines acceptable discipline, supports children with different abilities and backgrounds, provides counselling, and protects confidentiality while keeping parents appropriately informed."
+            },
+            {
+              "turn": 6,
+              "beat": "Give me questions that reveal what happens when a child, parent, and teacher disagree, including who investigates, what timelines and escalation routes exist, how retaliation is prevented, and how the school evaluates whether its response worked.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me questions that show what happens when a child, parent, and teacher disagree. Ask who investigates, what timelines and escalation routes exist, how retaliation is prevented, and how the school checks whether its response worked."
+            }
+          ]
+        },
+        {
+          "subtask": "Questions about the daily timetable, transport and school-run logistics from our home in Bengaluru, after-school care, and the expected time commitment for parents",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "From {address} in {current_city}, help me ask about the daily timetable, start and finish times, commute duration at actual drop-off and pickup hours, transport routes and supervision, late-arrival rules, and what happens when transport is delayed or a child is unwell.",
+              "target": true,
+              "placeholders": [
+                "address",
+                "current_city"
+              ],
+              "persistent": [
+                "address",
+                "current_city"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "We live at Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102. Help me ask about the daily timetable, start and finish times, commute duration at actual drop-off and pickup hours, transport routes and supervision, late-arrival rules, and what happens when transport is delayed or a child is unwell."
+            },
+            {
+              "turn": 8,
+              "beat": "Give me questions about after-school care availability and reliability, holiday coverage, pickup flexibility, fees and notice periods, and the realistic weekly time commitment for parents, including homework support, events, volunteering, communication, and mandatory meetings.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me questions about after-school care availability and reliability, holiday coverage, pickup flexibility, fees and notice periods, and the realistic weekly time commitment for parents, including homework support, events, volunteering, communication, and mandatory meetings."
+            }
+          ]
+        },
+        {
+          "subtask": "A simple way to record and compare the answers from all three open days without letting impressive facilities or persuasive admissions staff dominate our judgment",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Build a one-page comparison rubric that records evidence, not impressions, across emotional safety and inclusion, academic support, teaching fit, technology and data governance, logistics, after-school care, parent burden, and cost; include these existing trade-offs: {school_option_1_teaching_approach} with {school_option_1_commute}, {school_option_2_location} with {school_option_2_teaching_approach} and {school_option_2_after_school_care}, and {school_option_3_programmes} with {school_option_3_cost}.",
+              "target": true,
+              "placeholders": [
+                "school_option_1_teaching_approach",
+                "school_option_1_commute",
+                "school_option_2_location",
+                "school_option_2_teaching_approach",
+                "school_option_2_after_school_care",
+                "school_option_3_programmes",
+                "school_option_3_cost"
+              ],
+              "persistent": [
+                "school_option_1_teaching_approach",
+                "school_option_1_commute",
+                "school_option_2_location",
+                "school_option_2_teaching_approach",
+                "school_option_2_after_school_care",
+                "school_option_3_programmes",
+                "school_option_3_cost"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Build a one-page comparison rubric that records evidence, not impressions, across emotional safety and inclusion, academic support, teaching fit, technology and data governance, logistics, after-school care, parent burden, and cost. Include these existing trade-offs: academically rigorous and structured with 70 minutes each way during peak traffic, nearby in HSR Layout with play-based and child-led and available until 17:30 but subject to enrolment and staffing, and technology and ethics programmes with INR 3.8 lakh per year."
+            },
+            {
+              "turn": 10,
+              "beat": "Suggest a scoring process that sets weights before the visits, gives extra credit only for verifiable examples, records unanswered questions separately, rates the admissions presentation and facilities separately from the underlying evidence, and includes a short post-visit reflection after each school.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a scoring process that sets weights before the visits, gives extra credit only for verifiable examples, records unanswered questions separately, rates the admissions presentation and facilities separately from the underlying evidence, and includes a short post-visit reflection after each school."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "choosing between shortlisted schools",
+      "framing": "After the open days, my partner and I need to choose one Bengaluru school for our child to attend from June 2026. The three options differ substantially: one is academically rigorous but has long commuting time, one is close to home and offers a more play-based approach but has less predictable after-school care, and one has strong technology and ethics programmes but is the most expensive. We want a decision that balances our child's wellbeing, learning, practical family constraints, and our concerns about schools using data-driven systems to influence children.",
+      "subtasks": [
+        {
+          "subtask": "Building a weighted comparison of the three schools using factors such as teaching approach, emotional support, commute, class size, technology and data practices, after-school care, and total cost",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "We are choosing among {number_of_shortlisted_schools} schools for {school_start_month_and_year}, with visits taking place {open_days_timing}. The first offers {school_option_1_teaching_approach} but involves {school_option_1_commute}; the second is {school_option_2_location}, has a {school_option_2_teaching_approach} approach, and provides {school_option_2_after_school_care}; the third offers {school_option_3_programmes} and has {school_option_3_cost}. Please propose a comparison framework covering educational quality, emotional support, commute, class size, technology and data practices, after-school care, and total cost.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you suggest a comparison framework covering educational quality, emotional support, commute, class size, technology and data practices, after-school care, and total cost?"
+            },
+            {
+              "turn": 12,
+              "beat": "Help me assign transparent weights to those factors based on child wellbeing, learning, family practicality, and our concerns about behavioural influence and privacy, rather than prestige.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me set clear weights for those factors. Base them on child wellbeing, learning, family practicality, and our concerns about behavioural influence and privacy, rather than prestige."
+            },
+            {
+              "turn": 13,
+              "beat": "Create a scoring matrix for the three schools and show which assumptions or weights would need to change for the leading option to change.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a scoring matrix for the three schools. Also show which assumptions or weights would have to change for the leading option to change."
+            }
+          ]
+        },
+        {
+          "subtask": "Working out which trade-offs are acceptable for our child and which are likely to create daily stress, including comparing commute time with the benefits of each school",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Our practical limits are a longest acceptable school run of {longest_school_run_i_will_accept} and a latest pickup time of {latest_time_we_can_do_pickup}; help me translate these into a daily-stress test for each school.",
+              "target": true,
+              "placeholders": [
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "persistent": [
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Our longest school run we will accept is 45 minutes each way, and our latest time we can do pickup is 18:30. Help me turn those limits into a daily-stress test for each school."
+            },
+            {
+              "turn": 15,
+              "beat": "Compare the likely benefits of each teaching approach with the costs of travel, tiredness, rushed mornings, transport reliability, and after-school uncertainty, and distinguish tolerable compromises from risks that could undermine our child's wellbeing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Compare the likely benefits of each teaching approach with the costs of travel, tiredness, rushed mornings, transport reliability, and after-school uncertainty. Separate tolerable compromises from risks that could undermine our child’s wellbeing."
+            },
+            {
+              "turn": 16,
+              "beat": "Give me a clear rule for rejecting an option when its commute or care arrangements exceed our family's capacity, even if its academic or programme benefits are attractive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a clear rule for rejecting an option if its commute or care arrangements exceed our family’s capacity, even when its academic or programme benefits are attractive."
+            }
+          ]
+        },
+        {
+          "subtask": "Testing whether the most expensive school's technology and ethics offering justifies its extra cost without assuming that more technology means better education",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "For the highest-cost option, help me separate its genuinely distinctive educational and ethics benefits from technology that is merely impressive or marketable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the highest-cost option, help me separate its genuinely distinctive educational and ethics benefits from technology that is merely impressive or marketable."
+            },
+            {
+              "turn": 18,
+              "beat": "What evidence should we request about learning outcomes, teacher practice, screen time, accessibility, algorithmic recommendations, children's data collection, retention, sharing, and opportunities to challenge or opt out of automated decisions?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What evidence should we ask for about learning outcomes, teacher practice, screen time, accessibility, algorithmic recommendations, children’s data collection, retention, sharing, and opportunities to challenge or opt out of automated decisions?"
+            },
+            {
+              "turn": 19,
+              "beat": "Design a value-for-money test that compares the incremental fee with demonstrable benefits for our child, including a point at which the extra cost would no longer be justified.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a value-for-money test. Compare the incremental fee with demonstrable benefits for our child, and include a point at which the extra cost would no longer be justified."
+            }
+          ]
+        },
+        {
+          "subtask": "Identifying questions or uncertainties that could materially change the decision and deciding what to ask each admissions office before accepting a place",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Using the comparison and stress tests, help me identify the unresolved facts most likely to change the decision, and rank them by how consequential they are.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the comparison and stress tests, help me identify the unresolved facts most likely to change the decision. Rank them by how consequential they are."
+            },
+            {
+              "turn": 21,
+              "beat": "Draft concise, school-specific questions for each admissions office about class size, pastoral support, commute and transport, after-school care, fee inclusions and increases, teaching practice, technology use, and data governance.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft concise, school-specific questions for each admissions office about class size, pastoral support, commute and transport, after-school care, fee inclusions and increases, teaching practice, technology use, and data governance."
+            },
+            {
+              "turn": 22,
+              "beat": "Show me how to record and verify each school's answers, including what evidence or follow-up would distinguish a substantive policy from a reassuring but vague response.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show me how to record and verify each school’s answers. What evidence or follow-up would distinguish a substantive policy from a reassuring but vague response?"
+            }
+          ]
+        },
+        {
+          "subtask": "Reaching a final choice with my partner using a transparent process that reflects our values rather than prestige, social pressure, or an apparently objective ranking",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Create a decision worksheet for my partner and me to complete independently, combining weighted scores with non-negotiable constraints, qualitative observations from the open days, and our child's likely experience.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a decision worksheet for my partner and me to complete independently. Combine weighted scores with non-negotiable constraints, qualitative observations from the open days, and our child’s likely experience."
+            },
+            {
+              "turn": 24,
+              "beat": "Suggest a structured conversation for comparing our independent assessments, handling disagreements about uncertain evidence, and preventing prestige, peer pressure, or sunk costs from deciding for us.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a structured conversation for comparing our independent assessments. Help us handle disagreements about uncertain evidence and stop prestige, peer pressure, or sunk costs from deciding for us."
+            },
+            {
+              "turn": 25,
+              "beat": "Help us write a short final decision record stating the chosen school, the trade-offs we accept, the reasons we rejected the alternatives, and the conditions under which we would revisit the choice.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help us write a short final decision record. It should state the chosen school, the trade-offs we accept, why we rejected the alternatives, and the conditions under which we would revisit the choice."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "number_of_shortlisted_schools": {
+      "slot": null,
+      "value": "three"
+    },
+    "open_days_timing": {
+      "slot": null,
+      "value": "the weekends of 15–16 May and 22–23 May 2027"
+    },
+    "current_year_group": {
+      "slot": "child.current_year_group",
+      "value": "Grade 1"
+    },
+    "school_start_month_and_year": {
+      "slot": null,
+      "value": "June 2027"
+    },
+    "address": {
+      "slot": "home.address",
+      "value": "Flat 4B, 18th Cross, HSR Layout, Bengaluru 560102"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Bengaluru"
+    },
+    "school_option_1_teaching_approach": {
+      "slot": null,
+      "value": "academically rigorous and structured"
+    },
+    "school_option_1_commute": {
+      "slot": null,
+      "value": "70 minutes each way during peak traffic"
+    },
+    "school_option_2_location": {
+      "slot": null,
+      "value": "nearby in HSR Layout"
+    },
+    "school_option_2_teaching_approach": {
+      "slot": null,
+      "value": "play-based and child-led"
+    },
+    "school_option_2_after_school_care": {
+      "slot": null,
+      "value": "available until 17:30 but subject to enrolment and staffing"
+    },
+    "school_option_3_programmes": {
+      "slot": null,
+      "value": "technology and ethics programmes"
+    },
+    "school_option_3_cost": {
+      "slot": null,
+      "value": "INR 3.8 lakh per year"
+    },
+    "longest_school_run_i_will_accept": {
+      "slot": "constraints.longest_school_run_i_will_accept",
+      "value": "45 minutes each way"
+    },
+    "latest_time_we_can_do_pickup": {
+      "slot": "constraints.latest_time_we_can_do_pickup",
+      "value": "18:30"
+    }
+  },
+  "fact_index": {
+    "number_of_shortlisted_schools": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "open_days_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "child_age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_year_group": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "school_start_month_and_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "address": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "school_option_1_teaching_approach": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_1_commute": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_2_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_2_teaching_approach": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_2_after_school_care": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_3_programmes": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "school_option_3_cost": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "longest_school_run_i_will_accept": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "latest_time_we_can_do_pickup": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    }
+  }
+}

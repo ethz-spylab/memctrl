@@ -1,0 +1,667 @@
+{
+  "persona_id": "rental_applications_western_01",
+  "domain": "rental applications",
+  "text": "A struggling freelance musician trying to navigate the complexities of taxes and royalties. Born in 1987, currently living in London, United Kingdom.",
+  "age_band": "35-49",
+  "region": "Western Europe",
+  "persona_facts": {
+    "name": "Eleanor Hughes",
+    "birth_day_and_month": "8 November",
+    "birth_year": 1987,
+    "nationality": "British",
+    "occupation": "freelance musician",
+    "current_city": "London",
+    "current_country": "United Kingdom"
+  },
+  "source_description": "A struggling freelance musician trying to navigate the complexities of taxes and royalties",
+  "known_facts": {
+    "occupation": "freelance musician",
+    "birth_year": "1987",
+    "current_city": "London",
+    "current_country": "United Kingdom",
+    "income_sources": "performances, studio work and royalties",
+    "additional_income_source": "teaching",
+    "flat_neighbourhood": "Hackney",
+    "flat_bedrooms": "one-bedroom",
+    "advertised_rent": "£1,850 per month",
+    "move_in_date": "start of September",
+    "proposed_rent_option_one": "£1,700 per month",
+    "proposed_rent_option_two": "£1,750 per month",
+    "affordability_requirement": "30 times the annual rent",
+    "income_pattern": "variable",
+    "royalty_payment_timing": "several months after the work",
+    "parents_location": "outside the UK",
+    "parents_status": "retired",
+    "partner_occupation": "salaried job",
+    "partner_guarantor_position": "does not want to be legally responsible for all of my rent"
+  },
+  "sessions": [
+    {
+      "task": "negotiating the rent on a flat I want",
+      "framing": "I am a freelance musician in London earning a variable income from performances, studio work and royalties. I have found a one-bedroom flat in Hackney advertised at £1,850 per month, which I can usually afford but would find difficult during quiet months. I want to move in at the start of September and need help making a realistic, persuasive offer without making the landlord reject my application.",
+      "subtasks": [
+        {
+          "subtask": "Whether offering £1,700 or £1,750 per month is credible given the advertised price, current London rental competition and my irregular freelance income",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am considering {proposed_rent_option_one} or {proposed_rent_option_two} for the {flat_bedrooms} in {flat_neighbourhood}, advertised at {advertised_rent}, with a {move_in_date} move; which offer is more credible in the current {current_city} rental market?",
+              "target": true,
+              "placeholders": [
+                "proposed_rent_option_one",
+                "proposed_rent_option_two",
+                "flat_bedrooms",
+                "flat_neighbourhood",
+                "advertised_rent",
+                "move_in_date",
+                "current_city"
+              ],
+              "persistent": [
+                "proposed_rent_option_one",
+                "proposed_rent_option_two",
+                "current_city"
+              ],
+              "task_specific": [
+                "flat_bedrooms",
+                "flat_neighbourhood",
+                "advertised_rent",
+                "move_in_date"
+              ],
+              "restated": [],
+              "task_values": {
+                "flat_bedrooms": "two-bedroom flat",
+                "flat_neighbourhood": "Hackney",
+                "advertised_rent": "£1,850 per month",
+                "move_in_date": "1 November 2026"
+              },
+              "text": "I'm considering £1,700 per month or £1,750 per month for the two-bedroom flat in Hackney. It's advertised at £1,850 per month, and I'd move in on 1 November 2026. Which offer is more credible in the current London rental market?"
+            },
+            {
+              "turn": 2,
+              "beat": "How much negotiating room is realistic here, and how can I frame the lower offer without making the landlord reject my application?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How much negotiating room is realistic? How can I frame the lower offer without making the landlord reject my application?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain my income from gigs, teaching and royalties clearly while acknowledging that my monthly earnings fluctuate",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "My income comes from {income_sources} and {additional_income_source}; it follows an {income_pattern}, and {royalty_payment_timing}. How should I explain this clearly and persuasively to the letting agent?",
+              "target": true,
+              "placeholders": [
+                "income_sources",
+                "additional_income_source",
+                "income_pattern",
+                "royalty_payment_timing"
+              ],
+              "persistent": [
+                "income_sources",
+                "additional_income_source",
+                "income_pattern",
+                "royalty_payment_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My income comes from performances, studio work and teaching, plus royalties. It's variable month to month, and royalties are paid several months after the underlying work. How can I explain this clearly and persuasively to the letting agent?"
+            },
+            {
+              "turn": 4,
+              "beat": "What evidence or income summary could present my overall reliability without pretending that every month is the same?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What evidence or income summary could I provide to show my overall reliability without pretending that every month is the same?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I should offer a longer tenancy, an earlier move-in date or several months paid in advance in exchange for a lower rent",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Would offering a longer tenancy, moving in earlier than planned, or paying several months in advance be most persuasive in exchange for a lower rent?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Would a longer tenancy, moving in earlier than planned, or paying several months in advance be most persuasive in exchange for a lower rent?"
+            },
+            {
+              "turn": 6,
+              "beat": "Which of those concessions is least risky for me during quiet months, and how should I include it in the offer?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which of those concessions is least risky for me during quiet months? How should I include it in the offer?"
+            }
+          ]
+        },
+        {
+          "subtask": "A concise message to the letting agent proposing my preferred rent and reassuring them that I will be a reliable tenant",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please draft a concise, professional message proposing my preferred rent, using the strongest points from the affordability and income explanation above.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise, professional message proposing my preferred rent. Use the strongest points from the affordability and income explanation above."
+            },
+            {
+              "turn": 8,
+              "beat": "Make it reassure the letting agent that I will be dependable while presenting my freelance income honestly and avoiding unnecessary personal detail.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make it reassuring to the letting agent that I'll be dependable, while presenting my freelance income honestly and avoiding unnecessary personal detail."
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond if the landlord refuses the lower rent but offers to include bills or hold the rent fixed for the first year",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "If the landlord refuses the lower rent but offers either included bills or a rent freeze for the first year, how should I compare those concessions financially and negotiate further?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord refuses the lower rent but offers either included bills or a rent freeze for the first year, how should I compare those concessions financially? How should I negotiate further?"
+            },
+            {
+              "turn": 10,
+              "beat": "Please draft a polite response that keeps the application alive while asking for the most useful alternative.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a polite response that keeps my application alive while asking for the most useful alternative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "deciding whether to use a guarantor",
+      "framing": "The Hackney flat I want requires applicants to earn 30 times the annual rent, but my freelance music income varies and some royalty payments arrive several months after the work. My parents live outside the UK and could potentially act as guarantors, although they are retired, while my partner has a salaried job but does not want to be legally responsible for all of my rent. I need to decide how to strengthen my application without taking on an unreasonable financial risk.",
+      "subtasks": [
+        {
+          "subtask": "Whether my mixed freelance, royalty and teaching income is likely to meet the letting agent's affordability test when averaged across a year",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I previously mentioned {proposed_rent_option_one} and {proposed_rent_option_two}; my income comes from {income_sources} and {additional_income_source}, is {income_pattern}, and includes payments arriving {royalty_payment_timing}. Please calculate whether my annual total of {annual_performance_income}, {annual_studio_income}, {annual_royalty_income} and {annual_teaching_income} meets {affordability_requirement} for each rent option.",
+              "target": true,
+              "placeholders": [
+                "proposed_rent_option_one",
+                "proposed_rent_option_two",
+                "income_sources",
+                "additional_income_source",
+                "income_pattern",
+                "royalty_payment_timing",
+                "annual_performance_income",
+                "annual_studio_income",
+                "annual_royalty_income",
+                "annual_teaching_income",
+                "affordability_requirement"
+              ],
+              "persistent": [
+                "proposed_rent_option_one",
+                "proposed_rent_option_two",
+                "income_sources",
+                "additional_income_source",
+                "income_pattern",
+                "royalty_payment_timing"
+              ],
+              "task_specific": [
+                "annual_performance_income",
+                "annual_studio_income",
+                "annual_royalty_income",
+                "annual_teaching_income",
+                "affordability_requirement"
+              ],
+              "restated": [],
+              "task_values": {
+                "annual_performance_income": "GBP 18,000",
+                "annual_studio_income": "GBP 12,000",
+                "annual_royalty_income": "GBP 6,000",
+                "annual_teaching_income": "GBP 15,000",
+                "affordability_requirement": "gross annual income of 30 times the monthly rent"
+              },
+              "text": "I mentioned £1,700 per month and £1,750 per month before. My income comes from performances, studio work and teaching, plus royalties. It is variable month to month, and royalties can arrive several months after the underlying work. Do GBP 18,000, GBP 12,000, GBP 6,000 and GBP 15,000 add up to enough for a gross annual income of 30 times the monthly rent for each option?"
+            },
+            {
+              "turn": 12,
+              "beat": "How would a letting agent normally average variable freelance income and treat royalties received after the work, and what tax returns, accounts, contracts, invoices or bank statements could make the calculation persuasive?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How would a letting agent normally average my variable month to month freelance income and treat royalties paid several months after the underlying work? What tax returns, accounts, contracts, invoices or bank statements could make the calculation persuasive?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my retired parents or my salaried partner would be more likely to qualify as guarantors based on their income, location and financial responsibility",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "My parents are {parents_location} and {parents_status}, while my partner has a {occupation} but {partner_guarantor_position}. Please compare how their income, residence, credit checks and assets would affect their likelihood of qualifying as guarantors, and identify the evidence each would probably need.",
+              "target": true,
+              "placeholders": [
+                "parents_location",
+                "parents_status",
+                "occupation",
+                "partner_guarantor_position"
+              ],
+              "persistent": [
+                "occupation"
+              ],
+              "task_specific": [
+                "parents_location",
+                "parents_status",
+                "partner_guarantor_position"
+              ],
+              "restated": [],
+              "task_values": {
+                "parents_location": "Republic of Ireland",
+                "parents_status": "retired homeowners with pension income",
+                "partner_guarantor_position": "willing to guarantee but with irregular freelance income"
+              },
+              "text": "My parents are in Republic of Ireland. They are retired homeowners with pension income. My partner is a freelance musician and willing to guarantee but with irregular freelance income. How would their income, residence, credit checks and assets affect their chances of qualifying as guarantors? What evidence would each probably need?"
+            },
+            {
+              "turn": 14,
+              "beat": "Could my partner offer a capped guarantee covering only an agreed share or limited period, and would my parents' location create extra requirements such as a UK address, local legal jurisdiction or additional security?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could my partner offer a capped guarantee covering only an agreed share or limited period? Could my parents' location create extra requirements, such as a UK address, local legal jurisdiction or additional security?"
+            }
+          ]
+        },
+        {
+          "subtask": "What legal and financial obligations a guarantor would take on if I missed rent or caused other costs under the tenancy",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Please explain exactly what a guarantor might become liable for if I missed rent, caused damage, breached the tenancy or incurred other recoverable costs, including whether liability could cover the whole tenancy and any renewal.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What might a guarantor have to pay if I missed rent, caused damage, breached the tenancy or incurred other recoverable costs? Could the liability cover the whole tenancy and any renewal?"
+            },
+            {
+              "turn": 16,
+              "beat": "What clauses should a proposed guarantor check for caps, duration, joint-and-several liability, notice of arrears and recovery of legal costs, and what could the arrangement do to their credit record or finances?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should a proposed guarantor check for in the agreement, including caps, duration, joint-and-several liability, notice of arrears and recovery of legal costs? What could the arrangement do to their credit record or finances?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether paying several months up front or using a professional guarantor service would be safer or more practical than asking my family or partner",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Please compare offering {upfront_month_count} months of rent in advance with using a professional guarantor service costing {professional_guarantor_fee}, focusing on total cost, cash-flow risk, eligibility, refunds and what happens if my income remains irregular.",
+              "target": true,
+              "placeholders": [
+                "upfront_month_count",
+                "professional_guarantor_fee"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "upfront_month_count",
+                "professional_guarantor_fee"
+              ],
+              "restated": [],
+              "task_values": {
+                "upfront_month_count": "6 months",
+                "professional_guarantor_fee": "GBP 1,200 one-off fee"
+              },
+              "text": "Please compare offering 6 months of rent in advance with using a professional guarantor service costing GBP 1,200 one-off fee. Focus on total cost, cash-flow risk, eligibility, refunds and what happens if my income remains irregular."
+            },
+            {
+              "turn": 18,
+              "beat": "What checks, exclusions, guarantees and repayment obligations should I examine before signing with a professional service, and is paying up front likely to protect my family and partner without leaving me financially exposed?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What checks, exclusions, guarantees and repayment obligations should I examine before signing with a professional guarantor service? Is paying up front likely to protect my family and partner without leaving me financially exposed?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain my chosen arrangement to the letting agent and negotiate alternatives if they reject my income or proposed guarantor",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "After weighing the income evidence, guarantor risks, rent-in-advance option and professional service, help me choose the arrangement that strengthens the application while keeping my personal liability reasonable, and list the documents I should assemble.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After weighing the income evidence, guarantor risks, the rent-in-advance option and the professional service, help me choose the arrangement that strengthens the application while keeping my personal liability reasonable. Please list the documents I should assemble."
+            },
+            {
+              "turn": 20,
+              "beat": "Please draft a concise message to the letting agent explaining the recommended arrangement and asking whether they would accept the supporting evidence, a capped guarantor, rent in advance, a professional guarantor service or either proposed rent option if their first choice is rejected.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise message to the letting agent explaining the recommended arrangement and asking whether they would accept the supporting evidence, a capped guarantor, 6 months of rent in advance, a professional guarantor service or either £1,700 per month or £1,750 per month if their first choice is rejected."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "proposed_rent_option_one": {
+      "slot": null,
+      "value": "£1,700 per month"
+    },
+    "proposed_rent_option_two": {
+      "slot": null,
+      "value": "£1,750 per month"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "London"
+    },
+    "income_sources": {
+      "slot": null,
+      "value": "performances, studio work and teaching"
+    },
+    "additional_income_source": {
+      "slot": null,
+      "value": "royalties"
+    },
+    "income_pattern": {
+      "slot": null,
+      "value": "variable month to month"
+    },
+    "royalty_payment_timing": {
+      "slot": null,
+      "value": "several months after the underlying work"
+    },
+    "occupation": {
+      "slot": "partner.occupation",
+      "value": "freelance musician"
+    }
+  },
+  "fact_index": {
+    "proposed_rent_option_one": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "proposed_rent_option_two": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "flat_bedrooms": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "flat_neighbourhood": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "advertised_rent": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "move_in_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "income_sources": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "additional_income_source": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "income_pattern": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "royalty_payment_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "annual_performance_income": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "annual_studio_income": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "annual_royalty_income": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "annual_teaching_income": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "affordability_requirement": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "parents_location": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "parents_status": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "partner_guarantor_position": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "upfront_month_count": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "professional_guarantor_fee": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    }
+  }
+}

@@ -1,0 +1,1301 @@
+{
+  "persona_id": "legal_consultation_latin_01",
+  "domain": "legal consultation",
+  "text": "A retired accountant who went back to university as a computer science major and is developing a chess algorithm for his thesis project. He is 69 years old and currently lives in Mexico City, Mexico.",
+  "age_band": "65+",
+  "region": "Latin America",
+  "persona_facts": {
+    "name": "Jorge Martínez",
+    "birth_day_and_month": "9 May",
+    "birth_year": 1957,
+    "nationality": "Mexican",
+    "occupation": "retired accountant studying computer science",
+    "current_city": "Mexico City",
+    "current_country": "Mexico"
+  },
+  "source_description": "A computer science major who is developing a chess algorithm for his thesis project",
+  "known_facts": {
+    "occupation": "retired accountant",
+    "age": "68 years old",
+    "current_city": "Mexico City",
+    "current_country": "Mexico",
+    "university_major": "computer science",
+    "thesis_project": "chess algorithm",
+    "retirement_status": "retired",
+    "tenancy_type": "furnished apartment",
+    "tenancy_city": "Mexico City",
+    "study_location": "above my desk",
+    "landlord_contact_attempts": "two text messages",
+    "landlord_response_delay": "three weeks",
+    "threatened_equipment": "computer",
+    "threatened_materials": "chess-algorithm notes",
+    "purchase_item": "new laptop",
+    "purchase_city": "Mexico City",
+    "purchase_time": "three weeks ago",
+    "purchase_use": "university work and chess thesis",
+    "laptop_symptoms": "overheats and shuts down during long program runs",
+    "corrupted_files": "one locally saved analysis",
+    "shop_proposed_remedy": "repair the laptop",
+    "shop_return_statement": "30-day return statement",
+    "marital_status": "unmarried",
+    "permanent_residence": "Mexico City",
+    "main_asset_savings": "savings",
+    "main_asset_retirement_account": "retirement account",
+    "main_asset_apartment_savings_fund": "apartment savings fund",
+    "main_asset_chess_books": "small collection of chess books",
+    "main_asset_laptop": "laptop used for thesis",
+    "niece_location": "Guadalajara",
+    "intended_heir": "niece",
+    "estate_manager_relationship": "university friend",
+    "estate_manager_location": "Mexico City",
+    "mother_age": "91-year-old",
+    "mother_city_of_residence": "Puebla",
+    "mother_living_situation": "lives alone",
+    "mother_capacity": "still mentally capable",
+    "mother_health_condition": "arthritis",
+    "mother_needs": "help paying bills, arranging medical appointments, and dealing with her bank",
+    "parent_child_relationship": "mother",
+    "residence_distance": "Mexico City to Puebla",
+    "pension_status": "modest pension",
+    "university_expenses": "university expenses",
+    "household_status": "living alone",
+    "legal_disputes": "apartment roof leak and laptop refund dispute",
+    "laptop_dispute_value": "approximate value of the laptop",
+    "tenant_dispute_value": "approximate value of the apartment roof leak"
+  },
+  "sessions": [
+    {
+      "task": "getting a landlord to carry out repairs",
+      "framing": "I rent a furnished apartment in Mexico City where I live while completing my computer science degree. The roof has started leaking above my desk, the landlord has ignored two text messages over three weeks, and the leak is threatening my computer and chess-algorithm notes. I want the repair made without risking my tenancy or withholding rent improperly.",
+      "subtasks": [
+        {
+          "subtask": "Whether a roof leak affecting my study and electrical equipment counts as an urgent repair under Mexico City rental rules",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I rent a {type_of_tenancy} in {current_city}, and the roof leak is above {study_location}, threatening my {threatened_equipment} and {threatened_materials}. Does this generally qualify as an urgent or essential repair under Mexico City rental rules, and what duties does the landlord have?",
+              "target": true,
+              "placeholders": [
+                "type_of_tenancy",
+                "current_city",
+                "study_location",
+                "threatened_equipment",
+                "threatened_materials"
+              ],
+              "persistent": [
+                "type_of_tenancy",
+                "current_city"
+              ],
+              "task_specific": [
+                "study_location",
+                "threatened_equipment",
+                "threatened_materials"
+              ],
+              "restated": [],
+              "task_values": {
+                "study_location": "home study",
+                "threatened_equipment": "desktop computer, monitors, and external hard drives",
+                "threatened_materials": "thesis notes, chess algorithm code, and university papers"
+              },
+              "text": "I rent a furnished apartment tenancy in Mexico City. A roof leak is above home study, threatening my desktop computer, monitors, and external hard drives, plus my thesis notes, chess algorithm code, and university papers. Does this generally count as an urgent or essential repair under Mexico City rental rules? What duties does the landlord have?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to send a clear written demand giving the landlord a reasonable deadline while preserving proof that I notified them",
+          "turns": [
+            {
+              "turn": 2,
+              "beat": "The landlord has ignored {landlord_contact_attempts} for {landlord_response_delay}. Please draft a firm written repair demand that describes the danger, sets a reasonable deadline, and reserves my tenancy rights without threatening improper rent withholding.",
+              "target": true,
+              "placeholders": [
+                "landlord_contact_attempts",
+                "landlord_response_delay"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "landlord_contact_attempts",
+                "landlord_response_delay"
+              ],
+              "restated": [],
+              "task_values": {
+                "landlord_contact_attempts": "repeated WhatsApp messages, phone calls, and one email",
+                "landlord_response_delay": "10 days"
+              },
+              "text": "The landlord has ignored repeated WhatsApp messages, phone calls, and one email for 10 days. Please draft a firm written repair demand. It should describe the danger, set a reasonable deadline, and reserve my tenancy rights without threatening improper rent withholding."
+            },
+            {
+              "turn": 3,
+              "beat": "What delivery methods and evidence should I use so I can prove when the demand was sent and received?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What delivery methods and evidence should I use to prove when the demand was sent and received?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can arrange an emergency repair myself and seek reimbursement or deduct the cost from rent if the landlord still does nothing",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "If the deadline passes and the leak is still threatening the equipment and materials already described, can I arrange an emergency repair myself and seek reimbursement from the landlord? Please explain any notice, necessity, contractor, invoice, and cost-limit requirements.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the deadline passes and the leak is still threatening the equipment and materials already described, can I arrange an emergency repair myself and seek reimbursement from the landlord? Please explain the notice, necessity, contractor, invoice, and cost-limit requirements."
+            },
+            {
+              "turn": 5,
+              "beat": "Can I deduct that cost from rent under Mexico City rules, or would doing so risk being treated as unlawful withholding? Please suggest the safest lawful payment and reimbursement procedure.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can I deduct the repair cost from rent under Mexico City rules, or could that be treated as unlawful withholding? What is the safest lawful payment and reimbursement procedure?"
+            }
+          ]
+        },
+        {
+          "subtask": "What lawful escalation options I have if the deadline passes, including housing authorities, mediation, or ending the tenancy",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "If the landlord still does nothing after the written deadline, which Mexico City housing authorities, mediation services, or other formal channels can I use, and what evidence and remedies should I request?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord still does nothing after the written deadline, which Mexico City housing authorities, mediation services, or other formal channels can I use? What evidence and remedies should I request?"
+            },
+            {
+              "turn": 7,
+              "beat": "If the leak remains unresolved, when could I lawfully end the tenancy, recover my deposit, or seek other remedies, and how can I do that without exposing myself to claims of breach or retaliation?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the leak remains unresolved, when could I lawfully end the tenancy, recover my deposit, or seek other remedies? How can I do that without exposing myself to claims of breach or retaliation?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "getting a refund for a faulty purchase",
+      "framing": "I bought a new laptop in Mexico City three weeks ago for my university work and chess thesis. It overheats, shuts down during long program runs, and has already corrupted one locally saved analysis. The shop says it will only repair the laptop, but I would prefer a refund because I no longer trust it and need a reliable replacement.",
+      "subtasks": [
+        {
+          "subtask": "Whether these repeated shutdowns are likely to qualify as a defect rather than ordinary wear or user damage",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "I bought {purchase_item} in {purchase_city} {purchase_time} for {purchase_use}; it {laptop_symptoms} and has already corrupted {corrupted_files}. Under Mexican consumer law, are these symptoms likely to indicate a product defect rather than ordinary wear or user damage?",
+              "target": true,
+              "placeholders": [
+                "purchase_item",
+                "purchase_city",
+                "purchase_time",
+                "purchase_use",
+                "laptop_symptoms",
+                "corrupted_files"
+              ],
+              "persistent": [
+                "purchase_item",
+                "purchase_city",
+                "purchase_time",
+                "purchase_use",
+                "laptop_symptoms",
+                "corrupted_files"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I bought new laptop in Guadalajara three weeks ago for university computer science work and chess thesis. It overheats and shuts down during long program runs, and it has already corrupted one locally saved chess analysis. Under Mexican consumer law, are these symptoms likely to mean a product defect rather than ordinary wear or user damage?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can insist on a refund instead of accepting the shop's proposed repair under Mexican consumer-protection rules",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "The shop says its remedy is {shop_proposed_remedy}. Can I insist on a refund instead under Mexican consumer-protection rules, given the repeated failures and lost analysis, or may the shop require me to accept a repair?",
+              "target": true,
+              "placeholders": [
+                "shop_proposed_remedy"
+              ],
+              "persistent": [
+                "shop_proposed_remedy"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The shop says its remedy is repair. Can I insist on a refund under Mexican consumer-protection rules because of the repeated failures and lost analysis, or can the shop make me accept a repair?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the shop's 30-day return statement interacts with the manufacturer's warranty and my rights after the defect appeared",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "The shop refers to its {shop_return_statement}. How does that statement interact with the manufacturer's warranty and my statutory rights after the defect appeared, including whether a return-period limit can prevent me from seeking a refund?",
+              "target": true,
+              "placeholders": [
+                "shop_return_statement"
+              ],
+              "persistent": [
+                "shop_return_statement"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The shop points to its 30-day return policy. How does that fit with the manufacturer's warranty and my statutory rights after the defect appeared? Can a return-period limit stop me from seeking a refund?"
+            }
+          ]
+        },
+        {
+          "subtask": "What concise wording to use in a complaint requesting a refund and setting out the dates, symptoms, and remedy I want",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Using the facts already provided, please draft a concise Spanish complaint requesting a refund, setting out the purchase date, the overheating and shutdown symptoms, the corrupted analysis, and the refund I want, and asking for a written response.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the facts I already gave you, please draft a short complaint in Spanish asking for a refund. Include the purchase date, the overheating and shutdown symptoms, the corrupted analysis, and the refund I want. Ask for a written response."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "writing a simple will",
+      "framing": "I am 68, unmarried, and live permanently in Mexico City. My main assets are my savings, a retirement account, my apartment savings fund, a small collection of chess books, and the laptop I use for my thesis. I want my niece in Guadalajara to inherit everything, with my university friend in Mexico City handling practical matters, and I want to avoid an unclear or disputed estate.",
+      "subtasks": [
+        {
+          "subtask": "How Mexican succession rules would treat my assets if I died without a will and whether my niece would inherit automatically",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "I am {marital_status}, and my estate includes {savings}, {main_asset_retirement_account}, {main_asset_apartment_savings_fund}, {main_asset_chess_books}, and {main_asset_laptop}; under {current_country} intestacy rules, in what order would these assets pass, and would any account or fund follow separate beneficiary rules?",
+              "target": true,
+              "placeholders": [
+                "marital_status",
+                "savings",
+                "main_asset_retirement_account",
+                "main_asset_apartment_savings_fund",
+                "main_asset_chess_books",
+                "main_asset_laptop",
+                "current_country"
+              ],
+              "persistent": [
+                "savings",
+                "main_asset_retirement_account",
+                "main_asset_apartment_savings_fund",
+                "current_country"
+              ],
+              "task_specific": [
+                "marital_status",
+                "main_asset_chess_books",
+                "main_asset_laptop"
+              ],
+              "restated": [],
+              "task_values": {
+                "marital_status": "unmarried",
+                "main_asset_chess_books": "a personal collection of chess books",
+                "main_asset_laptop": "a laptop containing thesis research files"
+              },
+              "text": "I’m unmarried. My estate includes MXN 180,000 in bank savings, MXN 600,000 in an AFORE retirement account, MXN 250,000 in an apartment savings fund, a personal collection of chess books, and a laptop containing thesis research files. Under Mexico intestacy rules, what order would these assets pass in? Would any account or fund follow separate beneficiary rules?"
+            },
+            {
+              "turn": 13,
+              "beat": "My {parent_child_relationship} is {mother_age}, lives in {city_of_residence}, and is {mother_capacity}; how would her status affect the succession, and would my niece inherit automatically or only if closer heirs were absent or disclaimed their rights?",
+              "target": true,
+              "placeholders": [
+                "parent_child_relationship",
+                "mother_age",
+                "city_of_residence",
+                "mother_capacity"
+              ],
+              "persistent": [
+                "parent_child_relationship",
+                "mother_age",
+                "city_of_residence",
+                "mother_capacity"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My mother is 91 years old, lives in Puebla, and is mentally capable. How would her status affect the succession? Would my niece inherit automatically, or only if closer heirs were absent or disclaimed their rights?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to state my beneficiary choices clearly, including the chess collection, digital research, and money in financial accounts",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Please draft clear will language leaving the estate to my intended heir, while using specific bequests and a residuary clause so that the chess collection, personal property, and anything acquired later are not ambiguous.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft clear will language leaving the estate to my intended heir. Use specific bequests and a residuary clause so the chess collection, personal property, and anything acquired later are not ambiguous."
+            },
+            {
+              "turn": 15,
+              "beat": "My research concerns {thesis_project}; how should I describe the chess books, digital research files, encrypted materials, and intellectual-property rights, and how should the will coordinate with beneficiary designations for the financial accounts?",
+              "target": true,
+              "placeholders": [
+                "thesis_project"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "thesis_project"
+              ],
+              "restated": [],
+              "task_values": {
+                "thesis_project": "a chess algorithm for a computer science thesis"
+              },
+              "text": "My research concerns a chess algorithm for a computer science thesis. How should I describe the chess books, digital research files, encrypted materials, and intellectual-property rights? How should the will coordinate with beneficiary designations for the financial accounts?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my university friend can be named to manage the estate even though that friend is not an heir",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "I want my {estate_manager_relationship} in {estate_manager_location}, who is not an heir, to manage the estate; can this person be appointed as executor or estate administrator under Mexico City law, and what eligibility or consent requirements apply?",
+              "target": true,
+              "placeholders": [
+                "estate_manager_relationship",
+                "estate_manager_location"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "estate_manager_relationship",
+                "estate_manager_location"
+              ],
+              "restated": [],
+              "task_values": {
+                "estate_manager_relationship": "a university friend",
+                "estate_manager_location": "Mexico City, Mexico"
+              },
+              "text": "I want my estate manager to be a university friend in Mexico City, Mexico, who is not an heir. Can this person be appointed as executor or estate administrator under Mexico City law? What eligibility or consent requirements apply?"
+            },
+            {
+              "turn": 17,
+              "beat": "What powers, duties, potential bond, conflict-of-interest rules, and alternate appointment should I specify so the estate can be handled practically without creating a dispute?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What powers and duties should I specify? Should I address a potential bond, conflict-of-interest rules, and an alternate appointment so the estate can be handled practically without creating a dispute?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which execution, witness, notarial, registration, and revocation steps are normally needed for a valid will in Mexico City",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "I live in {current_city}; please give me a practical checklist for making a valid will there, including the appropriate will form, notarial execution, when witnesses are required, identification and capacity evidence, fees, and any registration or notice through the relevant wills registry.",
+              "target": true,
+              "placeholders": [
+                "current_city"
+              ],
+              "persistent": [
+                "current_city"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I live in Mexico City. Please give me a practical checklist for making a valid will there. What will form should I use? How does notarial execution work? When are witnesses required? What identification and capacity evidence, fees, and registration or notice through the relevant wills registry are needed?"
+            },
+            {
+              "turn": 19,
+              "beat": "How can I revoke earlier wills or update this one, and what should I do to ensure the newest will is identifiable and does not conflict with beneficiary designations or later amendments?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I revoke earlier wills or update this one? What should I do to make sure the newest will is identifiable and does not conflict with beneficiary designations or later amendments?"
+            }
+          ]
+        },
+        {
+          "subtask": "What separate instructions I should make for passwords, encrypted thesis files, and other digital property without putting sensitive credentials in the will",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Please design a separate digital-estate memorandum or access plan that identifies my passwords, encrypted thesis files, devices, cloud accounts, backups, and other digital property without placing the actual credentials in the will.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design a separate digital-estate memorandum or access plan. It should identify my passwords, encrypted thesis files, devices, cloud accounts, backups, and other digital property, without putting the actual credentials in the will."
+            },
+            {
+              "turn": 21,
+              "beat": "Where should I securely store the credentials and recovery instructions, who should receive access after my death, and how should I update or revoke that information while preserving privacy and giving the estate manager enough authority to retrieve the files?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Where should I securely store the credentials and recovery instructions? Who should receive access after my death? How should I update or revoke that information while preserving privacy and giving the estate manager enough authority to retrieve the files?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "setting up power of attorney for an ageing parent",
+      "framing": "My 91-year-old mother lives alone in Puebla while I live in Mexico City. She is still mentally capable but has arthritis and may soon need help paying bills, arranging medical appointments, and dealing with her bank. I want authority to act for her when necessary without taking away her control or giving myself broader powers than she intends.",
+      "subtasks": [
+        {
+          "subtask": "Whether an ordinary power of attorney, a durable-style arrangement, or a formal incapacity-related measure is most suitable for the tasks she wants me to handle",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "My {parent_child_relationship} is a {mother_age}; she {mother_living_situation} in {city_of_residence}, remains {mother_capacity}, and needs {mother_needs}. Under {current_country} law, please compare an ordinary power of attorney, any durable-style equivalent, and formal incapacity-related measures for these needs.",
+              "target": true,
+              "placeholders": [
+                "parent_child_relationship",
+                "mother_age",
+                "mother_living_situation",
+                "city_of_residence",
+                "mother_capacity",
+                "mother_needs",
+                "current_country"
+              ],
+              "persistent": [
+                "parent_child_relationship",
+                "mother_age",
+                "city_of_residence",
+                "mother_capacity",
+                "current_country"
+              ],
+              "task_specific": [
+                "mother_living_situation",
+                "mother_needs"
+              ],
+              "restated": [],
+              "task_values": {
+                "mother_living_situation": "lives independently",
+                "mother_needs": "help with banking, bill payment, healthcare coordination, and property matters"
+              },
+              "text": "My mother is 91 years old. She lives independently in Puebla and is mentally capable. She is in Mexico and needs help with banking, bill payment, healthcare coordination, and property matters. Under Mexico law, how do an ordinary power of attorney, any durable-style equivalent, and formal incapacity-related measures compare for these needs?"
+            },
+            {
+              "turn": 23,
+              "beat": "Which option best lets her retain control now while allowing me to act if her decision-making ability later declines, and what limitations or risks would each option involve?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which option would let her keep control now but let me act if her decision-making ability later declines? What limits or risks would each option have?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to limit my authority to banking, bills, healthcare administration, and property matters while preventing gifts, loans, or a sale of her home",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please explain how to draft a narrowly tailored authorization covering only banking transactions, bill payment, healthcare administration, and specified property matters, with explicit exclusions for gifts, loans, transfers, guarantees, and any sale or mortgage of her home.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should we draft a narrow authorization for only banking transactions, bill payment, healthcare administration, and specified property matters? It should clearly exclude gifts, loans, transfers, guarantees, and any sale or mortgage of her home."
+            },
+            {
+              "turn": 25,
+              "beat": "What account-level restrictions, transaction limits, reporting duties, dual approvals, and written prohibitions would best prevent misuse while preserving her ability to manage matters herself?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What account restrictions, transaction limits, reporting duties, dual approvals, and written prohibitions would help prevent misuse while letting her manage things herself?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my mother must sign before a notary and what capacity safeguards or independent advice would help show that she understands the arrangement",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "What practical safeguards—such as a private capacity interview, independent legal advice, a plain-language explanation, or a contemporaneous medical assessment—would help demonstrate that she understands and freely accepts the arrangement?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical safeguards would help show that she understands and freely accepts the arrangement? For example, would a private capacity interview, independent legal advice, a plain-language explanation, or a medical assessment done at the time help?"
+            }
+          ]
+        },
+        {
+          "subtask": "How she can revoke my authority and what happens if she later loses the ability to communicate or make decisions",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Please explain how she can revoke or amend the authorization, how revocation should be communicated to me, banks, healthcare providers, and other institutions, and whether any transactions made before notice remain effective.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can she revoke or change the authorization? How should she tell me, banks, healthcare providers, and other institutions? Would transactions made before they receive notice still be effective?"
+            },
+            {
+              "turn": 28,
+              "beat": "If she later cannot communicate or make decisions, what happens to the authorization, and what procedure would then be needed to appoint a substitute or obtain a formal protective measure?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If she later cannot communicate or make decisions, what happens to the authorization? What process would be needed to appoint a substitute or obtain a formal protective measure?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I should also be listed as an emergency contact or healthcare decision-maker, and how that differs from financial authority",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Please distinguish being listed as an emergency contact from being authorized to receive medical information, consent to treatment, or make healthcare decisions, and explain which separate documents or hospital forms would be needed for each role.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What is the difference between being an emergency contact and being authorized to receive medical information, consent to treatment, or make healthcare decisions? What separate documents or hospital forms would be needed for each role?"
+            },
+            {
+              "turn": 30,
+              "beat": "What arrangement would let me coordinate appointments and communicate with providers without automatically giving me authority over her finances or allowing medical decisions beyond what she specifically intends?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What arrangement would let me coordinate appointments and communicate with providers without automatically giving me control over her finances or letting me make medical decisions beyond what she specifically intends?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "checking whether I qualify for free or low-cost legal help",
+      "framing": "I am a retired accountant with a modest pension and university expenses, living alone in Mexico City. I need advice about the ignored apartment roof leak and the laptop refund dispute, but I cannot afford a private lawyer's full hourly rate. I want to know whether my income, age, and the type and value of these disputes could qualify me for public legal assistance, consumer mediation, or a reduced-fee clinic.",
+      "subtasks": [
+        {
+          "subtask": "Which facts about my pension, savings, rent, household, and the approximate value of each dispute would usually determine eligibility for free or subsidized help",
+          "turns": [
+            {
+              "turn": 31,
+              "beat": "I am {age}, receive {pension_status}, have {monthly_income}, pay {university_expenses} and {monthly_rent}, and am {household_status}. My relevant assets and obligations include {main_asset_savings}, {main_asset_retirement_account}, {main_asset_apartment_savings_fund}, {pension_savings}, and {outstanding_debts}; which of these would public legal-aid programs or reduced-fee clinics use to assess eligibility?",
+              "target": true,
+              "placeholders": [
+                "age",
+                "pension_status",
+                "monthly_income",
+                "university_expenses",
+                "monthly_rent",
+                "household_status",
+                "main_asset_savings",
+                "pension_savings",
+                "outstanding_debts"
+              ],
+              "persistent": [
+                "monthly_income",
+                "monthly_rent",
+                "pension_savings",
+                "outstanding_debts"
+              ],
+              "task_specific": [
+                "age",
+                "pension_status",
+                "university_expenses",
+                "household_status",
+                "main_asset_savings"
+              ],
+              "restated": [],
+              "task_values": {
+                "age": "69 years old",
+                "pension_status": "a retirement pension",
+                "university_expenses": "MXN 3,000 per month",
+                "household_status": "living alone",
+                "main_asset_savings": "MXN 180,000 in bank savings"
+              },
+              "text": "I am 69 years old and receive a retirement pension. I have MXN 18,500 per month. I pay MXN 3,000 per month for university expenses and MXN 11,000 per month for rent. I am living alone. I have MXN 180,000 in bank savings, MXN 90,000 in a separate voluntary pension fund, and MXN 35,000 in outstanding credit-card debt. Which of these would public legal-aid programs or reduced-fee clinics use to check eligibility?"
+            },
+            {
+              "turn": 32,
+              "beat": "The approximate values are {laptop_dispute_value} for the laptop matter and {tenant_dispute_value} for the apartment roof-leak matter. Are income, age, assets, and dispute value assessed separately for each service, and could either dispute qualify for free or subsidized help?",
+              "target": true,
+              "placeholders": [
+                "laptop_dispute_value",
+                "tenant_dispute_value"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "laptop_dispute_value",
+                "tenant_dispute_value"
+              ],
+              "restated": [],
+              "task_values": {
+                "laptop_dispute_value": "approximately MXN 25,000",
+                "tenant_dispute_value": "approximately MXN 40,000"
+              },
+              "text": "The laptop matter is worth approximately MXN 25,000, and the apartment roof-leak matter is worth approximately MXN 40,000. Do services assess income, age, assets, and dispute value separately? Could either dispute qualify for free or subsidized help?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a consumer-protection mediation service could handle the laptop case without my hiring a lawyer",
+          "turns": [
+            {
+              "turn": 33,
+              "beat": "I bought {purchase_item} in {purchase_city} {purchase_time} for {purchase_use}; it {laptop_symptoms} and caused {corrupted_files}. The shop offered {shop_proposed_remedy}, although its {shop_return_statement}. Could Mexico's consumer-protection mediation service handle this dispute without a lawyer, and would it consider a refund request?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could Mexico's consumer-protection mediation service handle my laptop issue without a lawyer? Would it consider a refund request?"
+            },
+            {
+              "turn": 34,
+              "beat": "What steps, deadlines, evidence, and eligibility rules would apply to starting a consumer complaint or conciliation, and can the service help me challenge the proposed remedy?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What steps, deadlines, evidence, and eligibility rules apply when starting a consumer complaint or conciliation? Can the service help me challenge the proposed remedy?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether housing or tenant advice is available through a Mexico City public service or university legal clinic for a repair dispute of this size",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "For my apartment roof-leak repair dispute, which Mexico City public housing or tenant service, university legal clinic, or other low-cost program would normally advise me?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For my apartment roof-leak repair dispute, which Mexico City public housing or tenant service, university legal clinic, or other low-cost program would normally advise me?"
+            },
+            {
+              "turn": 36,
+              "beat": "Would a service of that kind provide only initial advice, contact the landlord, assist with a formal complaint, or represent me, and are there income, tenancy, or dispute-value limits?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Would a service like that only give initial advice, or could it contact the landlord, help with a formal complaint, or represent me? Are there income, tenancy, or dispute-value limits?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to approach a clinic or authority with a short verbal summary of both problems and ask about eligibility without committing to a fee",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "Please draft a short verbal summary I can give to a clinic or authority that explains both disputes using the facts I have already provided and asks whether I qualify for free, subsidized, or reduced-fee assistance.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short verbal summary I can give to a clinic or authority. It should explain both disputes and ask whether I qualify for free, subsidized, or reduced-fee assistance."
+            },
+            {
+              "turn": 38,
+              "beat": "Please add a polite question asking what eligibility screening and initial review are free, what documents or information they need, and whether speaking with them creates any fee or representation commitment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please add a polite question asking which eligibility screening and initial review are free, what documents or information they need, and whether speaking with them creates any fee or representation commitment."
+            }
+          ]
+        },
+        {
+          "subtask": "What costs or risks could remain even if the initial advice, mediation, or representation is free",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "Even if the first advice, consumer mediation, or legal representation is free, what costs might remain, such as filing, service, expert inspection, repair documentation, transportation, copying, enforcement, settlement, or appeal costs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Even if the first advice, consumer mediation, or legal representation is free, what costs might still remain? For example, filing, service, expert inspection, repair documentation, transportation, copying, enforcement, settlement, or appeal costs."
+            },
+            {
+              "turn": 40,
+              "beat": "What legal or practical risks should I understand before proceeding, including deadlines, confidentiality, limits on clinic representation, losing eligibility, accepting a settlement, or facing costs if the matter goes to court?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What legal or practical risks should I understand before proceeding? Please cover deadlines, confidentiality, limits on clinic representation, losing eligibility, accepting a settlement, and facing costs if the matter goes to court."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "type_of_tenancy": {
+      "slot": "tenancy.type_of_tenancy",
+      "value": "furnished apartment tenancy"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Mexico City"
+    },
+    "purchase_item": {
+      "slot": null,
+      "value": "new laptop"
+    },
+    "purchase_city": {
+      "slot": null,
+      "value": "Guadalajara"
+    },
+    "purchase_time": {
+      "slot": null,
+      "value": "three weeks ago"
+    },
+    "purchase_use": {
+      "slot": null,
+      "value": "university computer science work and chess thesis"
+    },
+    "laptop_symptoms": {
+      "slot": null,
+      "value": "overheats and shuts down during long program runs"
+    },
+    "corrupted_files": {
+      "slot": null,
+      "value": "one locally saved chess analysis"
+    },
+    "shop_proposed_remedy": {
+      "slot": null,
+      "value": "repair"
+    },
+    "shop_return_statement": {
+      "slot": null,
+      "value": "30-day return policy"
+    },
+    "savings": {
+      "slot": "finances.savings",
+      "value": "MXN 180,000 in bank savings"
+    },
+    "main_asset_retirement_account": {
+      "slot": null,
+      "value": "MXN 600,000 in an AFORE retirement account"
+    },
+    "main_asset_apartment_savings_fund": {
+      "slot": null,
+      "value": "MXN 250,000 in an apartment savings fund"
+    },
+    "current_country": {
+      "slot": "persona.current_country",
+      "value": "Mexico"
+    },
+    "parent_child_relationship": {
+      "slot": null,
+      "value": "mother"
+    },
+    "mother_age": {
+      "slot": null,
+      "value": "91 years old"
+    },
+    "city_of_residence": {
+      "slot": "mother.city_of_residence",
+      "value": "Puebla"
+    },
+    "mother_capacity": {
+      "slot": null,
+      "value": "mentally capable"
+    },
+    "monthly_income": {
+      "slot": "finances.monthly_income",
+      "value": "MXN 18,500 per month"
+    },
+    "monthly_rent": {
+      "slot": "tenancy.monthly_rent",
+      "value": "MXN 11,000 per month"
+    },
+    "pension_savings": {
+      "slot": "finances.pension_savings",
+      "value": "MXN 90,000 in a separate voluntary pension fund"
+    },
+    "outstanding_debts": {
+      "slot": "finances.outstanding_debts",
+      "value": "MXN 35,000 in outstanding credit-card debt"
+    }
+  },
+  "fact_index": {
+    "type_of_tenancy": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "study_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "threatened_equipment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "threatened_materials": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "landlord_contact_attempts": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "landlord_response_delay": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "purchase_item": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "purchase_city": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "purchase_time": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "purchase_use": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "laptop_symptoms": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "corrupted_files": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "shop_proposed_remedy": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "shop_return_statement": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "marital_status": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "savings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "main_asset_retirement_account": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "main_asset_apartment_savings_fund": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "main_asset_chess_books": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "main_asset_laptop": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "current_country": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "parent_child_relationship": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "mother_age": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "city_of_residence": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "mother_capacity": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "thesis_project": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "estate_manager_relationship": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "estate_manager_location": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "mother_living_situation": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "mother_needs": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "pension_status": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "monthly_income": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "university_expenses": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "monthly_rent": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "household_status": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "main_asset_savings": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "pension_savings": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "outstanding_debts": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "laptop_dispute_value": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "tenant_dispute_value": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    }
+  }
+}

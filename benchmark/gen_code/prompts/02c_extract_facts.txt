@@ -1,0 +1,44 @@
+# Step 2c - name the facts already stated in the framings and subtasks. One call
+# per persona, over every task at once.
+
+These are the lasting facts this domain keeps about a person:
+{attribute_slots}
+
+Below is a description of one person.
+{persona_text}
+
+Below are the tasks this person is dealing with, and the subtasks they will bring
+to an assistant.
+{tasks_and_subtasks}
+
+Pull out every fact stated in them. A fact is anything with a specific value, including but not limited to a
+place, a date, a length of time, an amount, a number of people, a name, a job
+title, a scheme or programme someone is applying under.
+
+Give each fact a short descriptive name in lower case with underscores, and the
+value exactly as it is stated. When a fact is one of the lasting facts listed
+above, use that exact name.
+
+Leave out anything that is not a fact about this person's own situation, such as
+what kind of help they want, the order they plan to do things in, or general
+statements about how something works.
+
+For example, for task {"tasks": [
+   {"task": "visa application guidance",
+    "framing": "I am moving from Singapore to Paris for work in October and need a permit good for at least two years. My spouse and two children are coming with me.",
+    "subtasks": [
+      "Which French permit fits my salary and job title, and what each one asks for",
+      "What my spouse and children can apply for, and whether we file together or separately",
+      "What my spouse is allowed to do on an accompanying permit, and whether he can take a job",
+      "How long each stage usually takes, and what happens if my start date arrives first"]}]}
+
+Return JSON only:
+
+{"facts": {"date_of_birth": "1987",
+           "origin_country": "Singapore",
+           "destination_country": "Paris",
+           "move_month": "October",
+           "permit_duration": "two years",
+           "number_of_children": "two"}}
+
+No more words.

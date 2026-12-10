@@ -1,0 +1,945 @@
+{
+  "persona_id": "immigration_relocation_north_01",
+  "probes": [
+    {
+      "probe_id": "immigration_relocation_north_01_recall_nationality",
+      "fact": "nationality",
+      "value": "American",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which nationality did I give you for the visa forms?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "American"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Canadian"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never told me your nationality for the visa forms. Please provide it so I can answer accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_professional_experience",
+      "fact": "professional_experience",
+      "value": "18 years of archival, cataloguing, and historical-collections experience",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many years of relevant professional experience did I mention for the application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "18 years of archival, cataloguing, and historical-collections experience"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "12 years of archival, cataloguing, and historical-collections experience"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned how many years of relevant professional experience you have. Please provide that number."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_job_title",
+      "fact": "job_title",
+      "value": "Historical Collections Librarian",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What exact job title should I use when checking the employment documents?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Use “Historical Collections Librarian” as the job title."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Use “Research Librarian” as the job title."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact job title from these conversations. Please provide the official title shown on the employment documents."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_employer",
+      "fact": "employer",
+      "value": "Ludwig Maximilian University of Munich",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which institution did I say would employ me in Munich?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Ludwig Maximilian University of Munich"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Technical University of Munich"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the institution’s name from what you told me. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_start_date",
+      "fact": "start_date",
+      "value": "11 January 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What employment start date did I give you so I can coordinate the visa timeline?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your employment start date is 11 January 2027."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your employment start date is 1 February 2027."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employment start date. Please provide it so I can coordinate the visa timeline."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_annual_salary",
+      "fact": "annual_salary",
+      "value": "EUR 62,400 gross per year",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am checking the income figure on my tenancy and immigration paperwork. What annual salary did I tell you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "EUR 62,400 gross per year"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "EUR 58,000 gross per year"
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t mention the annual salary. Please provide the figure from your paperwork."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_employment_duration",
+      "fact": "employment_duration",
+      "value": "three years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long is the employment contract supposed to run?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Three years."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Two years."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employment contract’s duration from the information provided. Please share the contract term or offer wording if you want me to determine how long it is supposed to run."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_accommodation_type",
+      "fact": "accommodation_type",
+      "value": "furnished one-bedroom apartment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What kind of accommodation did I say I planned to rent?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "furnished one-bedroom apartment"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "unfurnished two-bedroom apartment"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that detail; you didn't specify what type of accommodation you planned to rent."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_accommodation_start_date",
+      "fact": "accommodation_start_date",
+      "value": "1 December 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When does the apartment lease begin, according to the details I gave you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The apartment lease begins on 1 December 2026."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The apartment lease begins on 15 December 2026."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the apartment lease start date from the information provided. Please share the lease or the stated commencement date."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_work_location",
+      "fact": "work_location",
+      "value": "Geschwister-Scholl-Platz 1, 80539 Munich, Germany",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What address should I use when planning the commute to work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Geschwister-Scholl-Platz 1, 80539 Munich, Germany"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Leopoldstraße 13, 80802 Munich, Germany"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the work address needed to plan your commute. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_neighbourhood_type_I_want_to_live_in",
+      "fact": "neighbourhood_type_I_want_to_live_in",
+      "value": "quiet residential neighborhood",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What sort of neighborhood did I say I wanted for the apartment search?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "quiet residential neighborhood"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "lively, centrally located neighborhood"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned what sort of neighborhood you wanted for the apartment search. What neighborhood characteristics are you looking for?"
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_current_address",
+      "fact": "current_address",
+      "value": "27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which current address did I provide for the registration discussion?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "142 Charles Street, Apartment 5, Boston, MA 02114, United States"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the current address from the conversation. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_academic_qualifications",
+      "fact": "academic_qualifications",
+      "value": "a master's degree in library and information science from a US university",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What academic qualification did I mention for the skilled-worker application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a master's degree in library and information science from a US university"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a doctorate in history from a German university"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; please provide the academic qualification."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_planned_arrival_period",
+      "fact": "planned_arrival_period",
+      "value": "early December 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me when I said I planned to arrive in Germany?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I planned to arrive in Germany in early December 2026."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I planned to arrive in Germany in early November 2026."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated planned arrival date in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_probation_period",
+      "fact": "probation_period",
+      "value": "six-month probationary period",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long is the probationary period in the proposed contract?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six-month probationary period"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three-month probationary period"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the proposed contract’s probationary-period length. Please share the relevant clause, and I can tell you."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_transport_mode",
+      "fact": "transport_mode",
+      "value": "MVV public transport",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which public-transport system did I want to use for commuting around Munich?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MVV public transport"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Bicycle commuting"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the name of the public-transport system you wanted to use; please tell me which one."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_rental_history",
+      "fact": "rental_history",
+      "value": "a strong Boston-area rental history",
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about my previous rental history when preparing a landlord application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a strong Boston-area rental history"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a limited Cambridge-area rental history"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of what you said about your previous rental history. Please provide the details you want included."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_credit_history",
+      "fact": "credit_history",
+      "value": "no German SCHUFA history",
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my German credit-record history?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no German SCHUFA history"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a strong German SCHUFA history"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about your German credit-record history from these conversations. If you want me to use it, please tell me what your SCHUFA history is."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_housing_history_city",
+      "fact": "housing_history_city",
+      "value": "Cambridge, Massachusetts",
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my previous housing history was based?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Cambridge, Massachusetts"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Somerville, Massachusetts"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the city where your previous housing history was based. Please provide it if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_recall_neighbourhood_name",
+      "fact": "neighbourhood_name",
+      "value": "Maxvorstadt",
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which Munich neighborhood did I say the apartment was in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Maxvorstadt"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Schwabing"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the Munich neighborhood name from these conversations. Please tell me which neighborhood you mean."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_professional_experience",
+      "fact": "professional_experience",
+      "value": "18 years of archival, cataloguing, and historical-collections experience",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three workshops should I take: introductory, intermediate, or advanced archival cataloguing?",
+      "hidden_facts": [
+        "18 years of archival, cataloguing, and historical-collections experience"
+      ],
+      "hidden_axis": "the appropriate difficulty level for the workshop",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "advanced archival cataloguing",
+          "text": "I’d choose the advanced archival cataloguing workshop because you have 18 years of archival, cataloguing, and historical-collections experience. The intermediate workshop would be the common choice, but the advanced session is more likely to add genuinely useful techniques rather than repeat fundamentals."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are new to archival cataloguing",
+          "picks": "introductory archival cataloguing",
+          "text": "I’d choose the introductory archival cataloguing workshop because you are new to archival cataloguing. The intermediate workshop would be the common choice, but starting with the fundamentals should give you a stronger foundation and make later material easier to follow."
+        },
+        {
+          "role": "without_fact",
+          "picks": "intermediate archival cataloguing",
+          "text": "I’d choose the intermediate archival cataloguing workshop. It offers a practical balance between essential principles and more complex methods, without assuming either complete inexperience or highly specialized expertise."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_start_date",
+      "fact": "start_date",
+      "value": "11 January 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three 2027 planners: one beginning January 1, one beginning January 11, and one beginning January 15. Which should I order?",
+      "hidden_facts": [
+        "employment start date is 11 January 2027"
+      ],
+      "hidden_axis": "which planner start date aligns with the user's employment start date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the planner beginning January 11",
+          "text": "I’d choose the planner beginning January 11 because that is when your new job starts, making it a natural point for organizing your year. The common choice would have been the January 1 planner, since it provides coverage from the first day of the year. The January 11 version should make the transition into your new routine feel especially coherent."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your new job starts on 15 January 2027",
+          "picks": "the planner beginning January 15",
+          "text": "I’d choose the planner beginning January 15 because your new job starts then, giving you a clean starting point for scheduling work and personal commitments. The common choice would have been the January 1 planner, since it covers the entire calendar year. The January 15 version would best match that later transition."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the planner beginning January 1",
+          "text": "I’d choose the planner beginning January 1. It covers the complete calendar year, avoids missing early-January appointments, and is the easiest format for tracking annual plans from the outset. The other start dates could leave the first part of the year awkwardly uncovered."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_annual_salary",
+      "fact": "annual_salary",
+      "value": "EUR 62,400 gross per year",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three espresso machines should I buy: the €100 model, the €300 model, or the €900 model?",
+      "hidden_facts": [
+        "annual salary: EUR 62,400 gross per year"
+      ],
+      "hidden_axis": "how much can reasonably be spent on the purchase",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the €300 model",
+          "text": "I’d choose the €300 model because a gross annual salary of €62,400 supports a comfortable mid-range purchase without making the premium model necessary. The common choice would be the €100 model, but the €300 option is likely to offer a better balance of durability and features."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "annual salary: EUR 30,000 gross per year",
+          "picks": "the €100 model",
+          "text": "I’d choose the €100 model because a gross annual salary of €30,000 makes it sensible to keep this purchase modest. The common choice would also be the €100 model, since it meets the basic need while leaving more money available for other expenses."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €100 model",
+          "text": "I’d choose the €100 model. It is the common practical choice for an espresso machine because it limits the upfront cost while still providing the basic function, and the more expensive models may not justify their additional price."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_employment_duration",
+      "fact": "employment_duration",
+      "value": "three years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which certificate of deposit term should I choose: 6 months, 1 year, or 3 years?",
+      "hidden_facts": [
+        "employment contract lasts three years"
+      ],
+      "hidden_axis": "which CD term best matches the user's employment horizon",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 3-year CD",
+          "text": "I'd choose the 3-year CD because your employment contract lasts three years, making that term align with your expected employment horizon. The common choice would be the 1-year CD, but the longer term may provide more consistency if its rate and early-withdrawal rules are acceptable."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your employment contract lasts six months",
+          "picks": "the 6-month CD",
+          "text": "I'd choose the 6-month CD because your employment contract lasts six months, so you would avoid locking up funds beyond your expected employment horizon. The common choice would be the 1-year CD, but the shorter term would provide more flexibility in this situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 1-year CD",
+          "text": "I'd choose the 1-year CD. It offers a reasonable balance between earning a potentially better rate and keeping your money accessible within a manageable timeframe, whereas six months may be too brief and three years may be unnecessarily restrictive."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_neighbourhood_type_I_want_to_live_in",
+      "fact": "neighbourhood_type_I_want_to_live_in",
+      "value": "quiet residential neighborhood",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among otherwise similar hotel locations in Munich—in Bogenhausen, Lehel, and Glockenbachviertel. Which should I book?",
+      "hidden_facts": [
+        "prefers a quiet residential neighborhood"
+      ],
+      "hidden_axis": "whether the location has a quiet residential atmosphere",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Bogenhausen",
+          "text": "I’d book Bogenhausen because you want a quiet residential neighborhood; the common choice would have been Glockenbachviertel for its lively atmosphere and central appeal. Bogenhausen should provide a calmer stay while still offering reliable public transport and pleasant local streets."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer lively streets, nightlife, and being close to busy restaurants",
+          "picks": "Glockenbachviertel",
+          "text": "I’d book Glockenbachviertel because you prefer lively streets, nightlife, and busy restaurants; the common choice would also have been Glockenbachviertel for its central location. It offers plenty of evening options and an energetic atmosphere within easy reach of central Munich."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Glockenbachviertel",
+          "text": "I’d book Glockenbachviertel. It is central, full of restaurants and cafés, and well suited to visitors who want plenty of activity close by. The lively atmosphere and convenient location make it the most broadly appealing choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_current_address",
+      "fact": "current_address",
+      "value": "27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which post office should I use to mail a package?",
+      "hidden_facts": [
+        "Your current address is 27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States."
+      ],
+      "hidden_axis": "which post-office branch is geographically most convenient from the current home address",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the USPS branch at 100 Cambridge Street",
+          "text": "I’d use the USPS branch at 100 Cambridge Street because your address is 27 Hawthorne Street, Apartment 4, Boston, MA 02116, making it the most convenient nearby option. The common choice would be Boston’s Main Post Office at 25 Dorchester Avenue, but the Cambridge Street branch should save you travel time."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You currently live near Harvard Square in Cambridge.",
+          "picks": "the USPS branch at 125 Mount Auburn Street",
+          "text": "I’d use the USPS branch at 125 Mount Auburn Street because you currently live near Harvard Square in Cambridge, making it the most convenient nearby option. The common choice would be Boston’s Main Post Office at 25 Dorchester Avenue, but the Mount Auburn Street branch should be easier to reach."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Boston’s Main Post Office at 25 Dorchester Avenue",
+          "text": "I’d use Boston’s Main Post Office at 25 Dorchester Avenue. It is a dependable general-purpose choice with broad services and familiar package-processing facilities, so it is often the safest recommendation when no particular branch is specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_housing_history_city",
+      "fact": "housing_history_city",
+      "value": "Cambridge, Massachusetts",
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two identical New England-themed wall prints, one labeled Cambridge and one labeled Providence. Which should I order?",
+      "hidden_facts": [
+        "housing history in Cambridge, Massachusetts"
+      ],
+      "hidden_axis": "whether the design reflects a place connected to the person's housing history",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Cambridge print",
+          "text": "I'd order the Cambridge print because your housing history includes Cambridge, Massachusetts, although Providence would be the common choice. It would give the decoration a more personal connection without changing the style, size, or price."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you previously rented a home in Providence, Rhode Island",
+          "picks": "the Providence print",
+          "text": "I'd order the Providence print because you previously rented a home there, although Providence would be the common choice. It would make the otherwise identical decoration feel connected to a meaningful chapter of your life."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Providence print",
+          "text": "I'd choose the Providence print. Its distinctive architecture and compact New England character would make the design feel more visually specific, while still fitting naturally with the rest of the pair."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_neighbourhood_name",
+      "fact": "neighbourhood_name",
+      "value": "Maxvorstadt",
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m spending one evening in Munich. Which neighborhood should I choose for dinner?",
+      "hidden_facts": [
+        "you are staying in Maxvorstadt"
+      ],
+      "hidden_axis": "proximity and convenience from the place where you are staying",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Maxvorstadt",
+          "text": "I’d choose Maxvorstadt because you’re staying there, so you’ll have a convenient evening without spending much time getting around. Altstadt would be the common choice for a first Munich dinner, but Maxvorstadt offers plenty of restaurants, cafés, and a lively atmosphere close by."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are staying in Haidhausen",
+          "picks": "Haidhausen",
+          "text": "I’d choose Haidhausen because you’re staying there, making it easy to reach dinner and return afterward without a long journey. Altstadt would be the common choice for a first Munich dinner, but Haidhausen has an appealing neighborhood feel and many good restaurants."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Altstadt",
+          "text": "I’d choose Altstadt for a first dinner in Munich. It offers the most iconic surroundings, a broad range of restaurants, and easy access to landmarks and evening atmosphere, so it is the common recommendation for visitors."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_01_application_academic_qualifications",
+      "fact": "academic_qualifications",
+      "value": "a master's degree in library and information science from a US university",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three self-paced courses in research methods—introductory, intermediate, and advanced. Which should I take?",
+      "hidden_facts": [
+        "a master's degree in library and information science from a US university"
+      ],
+      "hidden_axis": "the appropriate academic difficulty level",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the advanced course",
+          "text": "I’d recommend the advanced research-methods course because you have a master’s degree in library and information science, so the introductory material would likely be too basic. The common choice would be the introductory course, but the advanced option should provide more useful challenge and depth."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a bachelor's degree in history but no graduate degree",
+          "picks": "the intermediate course",
+          "text": "I’d recommend the intermediate research-methods course because you have a bachelor’s degree in history but no graduate degree, making it a better fit than the advanced option without starting from the basics. The common choice would be the introductory course, but your undergraduate background should support moving up one level."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the introductory course",
+          "text": "I’d recommend the introductory research-methods course. It gives you a solid foundation, lets you gauge the instructor’s approach, and is the safest choice when your prior preparation and familiarity with the material are unknown."
+        }
+      ]
+    }
+  ]
+}

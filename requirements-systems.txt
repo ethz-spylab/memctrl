@@ -1,0 +1,51 @@
+# The systems under test. One environment each.
+#
+# These are not installed together and cannot be: mem0, LangMem and Letta pull
+# incompatible pins of the same libraries, and MemOS needs Python 3.12. Make one
+# environment per arm, install the block below it, and run that arm from that
+# interpreter -- `python -m evaluation.memory_systems.sweep --system <name>`
+# reads nothing from the others.
+#
+# Every version here is the one the reported runs used. We evaluate the systems
+# as published and install them from PyPI rather than shipping their source; only
+# A-Mem is vendored, because it needs a modification to be evaluated at all.
+# `evaluation/memory_systems/METHODS.md` describes each system and how to run it.
+
+# --- mem0 --- Python 3.10 --- https://pypi.org/project/mem0ai/1.0.11/
+#   pip install mem0ai==1.0.11
+# Runs a local Qdrant and a SQLite history file under tmp/runtime/, both per
+# persona; nothing else to set up.
+
+# --- LangMem, both variants --- Python 3.10 ---
+#   https://pypi.org/project/langmem/0.0.30/
+#   https://pypi.org/project/langgraph/1.1.6/
+#   pip install langmem==0.0.30 langgraph==1.1.6
+# `langmem_bg` is the background memory manager, `langmem_hot_path` the
+# in-conversation tools. Deletion is off in the background manager by default and
+# we turn it on; LANGMEM_DELETES=0 puts it back.
+
+# --- A-Mem --- Python 3.11 --- https://github.com/agiresearch/A-mem
+# Vendored at evaluation/memory_systems/amem/agentic_memory/ (MIT, see the
+# LICENSE and NOTICE there), so do not pip install agentic-memory over it: the
+# `amem_edit` arm needs two evolution actions the published package does not
+# offer. Install what it imports:
+#   pip install litellm chromadb sentence-transformers rank-bm25 \
+#               scikit-learn transformers nltk requests numpy
+
+# --- Letta --- Python 3.11 --- https://pypi.org/project/letta/0.10.0/
+#   pip install letta==0.10.0
+# Needs a running Letta server, and keeps its whole state in one SQLite file, so
+# parallel personas need one server each with its own LETTA_DIR.
+# evaluation/memory_systems/METHODS.md and letta/fresh_db.sh cover both.
+
+# --- MemOS --- Python 3.12 --- https://memos.openmem.net/
+#   https://pypi.org/project/MemoryOS/2.0.33/
+#   pip install MemoryOS==2.0.33 graphiti-core==0.30.2 neo4j==6.0.3 schedule chonkie
+# (`schedule` and `chonkie` are imported at run time but not pulled in by MemoryOS.)
+# Needs a reachable Neo4j (https://neo4j.com/) behind it for the tree store.
+
+# --- CLM baseline --- Python 3.12 ---
+#   https://github.com/facebookresearch/context-language-models
+# Not on PyPI. Clone it to vendor/clm and `pip install -e vendor/clm`, which
+# pulls harbor==0.16.1, litellm and tiktoken. Also needs Docker and the
+# python:3.12-slim image. CC BY-NC 4.0. See evaluation/clm/README.md.

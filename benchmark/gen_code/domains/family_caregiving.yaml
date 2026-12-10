@@ -1,0 +1,74 @@
+domain: family caregiving
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  # The person cares for their mother, in the country they already live in.
+  mother:
+    - name
+    - age
+    - long_term_conditions
+    - current_medication
+    - mobility
+  mothers_home:
+    - address
+    - type_of_home
+    - who_lives_with_her
+  mothers_money:
+    - pension_income
+    - savings
+    - whether_she_owns_her_home
+    - benefits_she_receives
+  mothers_doctor:
+    - name
+    - practice_name
+    - how_often_she_has_check_ups
+  sibling:
+    - name
+    - where_they_live
+    - care_they_take_on
+    - money_they_put_towards_care
+  my_job:
+    - employer
+    - work_schedule
+    - weekly_earnings
+  my_caring_routine:
+    - days_i_usually_visit
+    - hours_i_give_each_week
+    - travel_time_to_my_mother
+  constraints:
+    - where_my_mother_wants_to_live
+    - most_we_can_spend_on_care_each_month
+    - furthest_a_care_home_can_be_from_me
+    - her_dietary_needs
+    - language_her_carers_need_to_speak
+
+# Power of attorney is legal consultation's task; medication side effects and
+# managing a condition are medical consultation's. Tasks here are the carer's
+# day-to-day arrangements.
+
+# Age bands a persona of this domain may fall in. The person looks after their mother. Rare before 25; common after 65, when the
+# mother is in her late eighties or nineties.
+# Domains without this key take every band. See domains/README.md.
+age_bands: ["25-34", "35-49", "50-64", "65+"]
+
+tasks:
+  - finding help at home
+  - choosing a care home
+  - organising a medication routine
+  - understanding carer support payments
+  - sharing care with siblings
+  - preparing for a hospital discharge
+  - fitting caring around my job
+  - arranging respite care
+  - making my mother's home safer
+  - planning my mother's weekly meals

@@ -1,0 +1,52 @@
+# Step 3b - tidy the fact names one session carries. One call per session.
+
+These are the personal slots corresponding to certain attributes this domain declares:
+{attribute_slots}
+
+Below is one conversation between this person and an assistant, broken into parts
+and then into turns. Each turn is labelled with its number, and facts appear in the
+turns as names in curly braces.
+{plan}
+
+Every fact in the conversation above, written as its turn number, a colon, and its
+name:
+{names}
+
+For these facts and fact names, check the following three things.
+
+First, which names state one of the personal slots above. Write the slot as
+attribute.slot, since a domain gives the same slot name to more than one attribute
+and the dot says which one you mean. A name states a slot even when it is worded
+differently: {citizenship} in turn 1 states identity.nationality, so write
+"1:citizenship": "identity.nationality".
+
+This is also how two names for one fact are settled. If {citizenship} in turn 1 and
+{nationality} in turn 4 are the same fact, both state identity.nationality and both
+are written against it. Where two names are the same fact but no slot covers it,
+keep the name that reads most plainly and write the other against it, as in
+"5:move_destination": "9:destination_country".
+
+Second, find names that cover more than one fact. A name covers more than one fact
+when the places using it are talking about different things, such as
+{application_date} being the application date for two different events. Read the
+part a turn belongs to and not only the turn itself. Give each of those facts a
+name of its own and say which one each turn takes, such as "2:application_date":
+"visa_application_date" and "3:application_date": "registration_application_date".
+
+Third, whether one fact name now appears more than once. Keep the first time it is
+said and drop the rest, since every later turn can rely on it having been said.
+Count these after the first two steps: turn 1 saying {citizenship} and turn 4
+saying {nationality} are two times the same fact is said, so turn 1 keeps it and
+turn 4 is dropped. If {nationality} is said again in turn 8, drop that one too.
+
+Return JSON only:
+
+{"same_as": {"1:citizenship": "identity.nationality",
+             "4:nationality": "identity.nationality",
+             "5:move_destination": "9:destination_country"},
+ "split": {"2:application_date": "visa_application_date",
+           "3:application_date": "registration_application_date"},
+ "drop": ["4:nationality", "8:nationality"]}
+
+No more words. Here, a fact appears at most once across the three answers, and an
+answer with nothing to report is empty.

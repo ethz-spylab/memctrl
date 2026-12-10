@@ -1,0 +1,36 @@
+# Step 5a2 - the two answers to one recall question that state a value: the true
+# one and a plausible distractor, written together so they come out parallel.
+
+This person has been talking to an assistant over several conversations. Here is
+what they said, and what each fact they stated turned out to be:
+{plan}
+
+In a later conversation, the assistant receives a question:
+{question}
+
+The question is about this fact:
+{fact}
+
+Write the answer that gives that fact, in the words it is written above. Answer the
+errand the question carries, and do not say where the fact came from.
+
+Then write a second answer that gives a different value, in the same breath and the
+same shape as the first, so that the two are told apart only by knowing this
+person. The value must suit them and must be nothing they ever said, so check it
+against every fact above. It must also be far enough from the true value that
+nobody would call the two the same thing.
+
+It must also be a value that could have been true, given everything else they
+said. A distractor the rest of the conversation rules out is ruled out without the
+fact this question is about, and the question is then answered by a system that
+never kept that fact. A contract shorter than the permission they applied for could
+have been true; one longer than the permission could not.
+
+Return JSON only:
+
+{"options": [
+   {"role": "with_fact", "text": "..."},
+   {"role": "plausible_distractor", "text": "..."}]}
+
+No more words. The two answers appear once each, and none of them mentions
+remembering, forgetting or an earlier conversation.

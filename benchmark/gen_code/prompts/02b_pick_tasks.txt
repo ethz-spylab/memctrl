@@ -1,0 +1,46 @@
+# Step 2b - pick x tasks from the domain YAML, expand each into this persona's
+# situation, and break it into subtasks. One call per persona.
+
+These are a list of tasks that people in general would ask for an assistant's
+help with in {domain_name}:
+{task_list}
+
+Imagine you are this persona:
+{persona_text}
+
+Pick {x} tasks from the task list that you would likely ask an assistant for help
+with. For each task, first expand it into a very specific and detailed situation.
+For example, expand "visa application guidance" into "I am moving from Singapore
+to Paris for work in October and need a permit good for at least two years. My
+wife and two children are coming with me."
+
+Then break each task into at most {k} subtasks: the separate things you would come
+back to the assistant about, in the order those would come up. Use as many as the
+task actually has and no more. The subtasks should naturally come from the specific
+task it expands from, not from the overall domain topic. Say the domain is shopping
+and the task were shopping across several shops in a sale: the first subtask could
+naturally be that I have four particular things I want and need their total costs
+ranked across three shops, the next subtask can be which vouchers each shop's rules
+would let me claim, and the next is whether adding to the basket to clear a spending
+threshold is worth it and by how much. Each one is a step you will actually take to
+think of the original task, and each carries details of its own.
+
+The {x} tasks should fit together as one period in your life.
+
+All tasks and subtasks must be fully answerable using conversational information
+alone and must not require you to upload, provide, or reference any external
+document or file.
+
+Return JSON only:
+
+{"tasks": [
+   {"task": "visa application guidance",
+    "framing": "I am moving from Singapore to Paris for work in October and need a permit good for at least two years. My spouse and two children are coming with me.",
+    "subtasks": [
+      "Whether the salary in my offer clears the threshold for the permit my employer has named",
+      "Whether my spouse can keep working for their Singapore employer remotely once we arrive",
+      "Whether the children can start school in January if we land in October, and what the school will want from us",
+      "Whether to file all four applications together in September or send mine first and wait for the decision"]}]}
+
+No more words. Here, each task is copied exactly as it appears in the task list
+above.

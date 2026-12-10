@@ -1,0 +1,459 @@
+{
+  "persona_id": "rental_applications_sub-saharan_01",
+  "probes": [
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_preferred_neighbourhood",
+      "fact": "preferred_neighbourhood",
+      "value": "Kilimani",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which neighbourhood did I say I preferred, so I can use it as the tie-breaker?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Kilimani"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Westlands"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the preferred neighbourhood from these conversations. Please tell me which neighbourhood you prefer."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_electricity_requirement",
+      "fact": "electricity_requirement",
+      "value": "reliable electricity with backup power",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [
+        5
+      ],
+      "kind": "recall",
+      "question": "Before I revisit the lease, what electricity and backup-power standard did I require?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "reliable electricity with backup power"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "reliable electricity without backup power"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a specific electricity or backup-power standard from those conversations. Please remind me what level of reliability or backup coverage you required."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_lease_term",
+      "fact": "lease_term",
+      "value": "one year",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What lease duration did I intend to propose to the landlord?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "One year."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Six months."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the lease duration you intended to propose. What term would you like to propose?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_proposed_flat_rent",
+      "fact": "proposed_flat_rent",
+      "value": "KSh 40,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which monthly rent was I planning to offer for the proposed flat?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 40,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 35,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly rent you were planning to offer from these conversations. Please tell me the amount if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_proposed_flat_deposit",
+      "fact": "proposed_flat_deposit",
+      "value": "KSh 80,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What deposit arrangement did I say I would propose?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 80,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 60,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the deposit arrangement you said you would propose; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_stored_business_items",
+      "fact": "stored_business_items",
+      "value": "laptop, networking equipment, and business records",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When asking about storage, which business records and equipment did I say would be kept in the flat?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "laptop, networking equipment, and business records"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "desktop computer, barcode scanner, and paper invoices"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail; please provide the business records and equipment you intended to keep in the flat."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_flat_locations",
+      "fact": "flat_locations",
+      "value": "Kilimani, Kileleshwa, and Lavington",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which neighbourhoods were the shortlisted flats located in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Kilimani, Kileleshwa, and Lavington"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Westlands, Parklands, and Hurlingham"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the neighbourhoods for the shortlisted flats. Please share the flat listings or neighbourhood names."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_recall_flat_viewing_time",
+      "fact": "flat_viewing_time",
+      "value": "weekday daytime hours",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When would I prefer to view the flat during the day?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "weekday daytime hours"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "weekend daytime hours"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated preferred time for viewing the flat. What day and time would you like to use?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_minimum_bedrooms",
+      "fact": "minimum_bedrooms",
+      "value": "one bedroom",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two identical holiday rentals at the same price: a studio or a one-bedroom unit. Which should I reserve?",
+      "hidden_facts": [
+        "minimum one bedroom"
+      ],
+      "hidden_axis": "whether the rental has at least one bedroom",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the one-bedroom unit",
+          "text": "I’d reserve the one-bedroom unit because you need at least one bedroom, although the studio would be the common choice for its simplicity and compact layout. Since the price and amenities are identical, the separate bedroom gives you more usable space without sacrificing anything important."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you strongly prefer compact spaces and rarely need separation between sleeping and living areas",
+          "picks": "the studio",
+          "text": "I’d reserve the studio because you strongly prefer compact spaces and rarely need separation between sleeping and living areas, although the one-bedroom unit would be the common choice for extra privacy. With identical pricing and amenities, the studio is simpler and easier to use."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the studio",
+          "text": "I’d reserve the studio. With the same price and amenities, it is the simpler option, uses space efficiently, and avoids paying for a separate room you may not need."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_preferred_neighbourhood",
+      "fact": "preferred_neighbourhood",
+      "value": "Kilimani",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing where to grab coffee: Kilimani, Kileleshwa, or Lavington. Which should I choose?",
+      "hidden_facts": [
+        "preferred_neighbourhood: Kilimani"
+      ],
+      "hidden_axis": "which neighbourhood is preferred",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Kilimani",
+          "text": "I’d choose Kilimani because it is your preferred neighbourhood. Lavington would be the common choice for a generally polished, relaxed coffee setting."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer Kileleshwa",
+          "picks": "Kileleshwa",
+          "text": "I’d choose Kileleshwa because it is your preferred neighbourhood. Lavington would be the common choice for a generally polished, relaxed coffee setting."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Lavington",
+          "text": "I’d choose Lavington. It is the safest all-round recommendation for a calm, polished coffee setting, with a good balance of ambience and convenience."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_lease_term",
+      "fact": "lease_term",
+      "value": "one year",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these internet plans should I choose: month-to-month, 12-month, or 24-month?",
+      "hidden_facts": [
+        "your lease term is one year"
+      ],
+      "hidden_axis": "whether the internet contract length matches how long you expect to remain in the home",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 12-month plan",
+          "text": "I’d choose the 12-month plan because your lease is for one year, so the contract matches your expected stay without locking you in longer than necessary. The common choice would be the month-to-month plan for maximum flexibility, but it may cost more over the same period."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you expect to stay in the home for at least two years",
+          "picks": "the 24-month plan",
+          "text": "I’d choose the 24-month plan because you expect to stay in the home for at least two years, making the longer commitment worthwhile if it offers a lower monthly rate. The common choice would be the month-to-month plan for flexibility, but that may be unnecessarily expensive over a long stay."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the month-to-month plan",
+          "text": "I’d choose the month-to-month plan. It gives you the most flexibility if your circumstances change, avoids early-termination complications, and lets you switch providers without being tied to a long contract."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_proposed_flat_deposit",
+      "fact": "proposed_flat_deposit",
+      "value": "KSh 80,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two identical cameras: pay KSh 80,000 today, or pay KSh 20,000 today followed by KSh 20,000 each month for three months. Which should I choose?",
+      "hidden_facts": [
+        "proposed_flat_deposit: two months’ rent"
+      ],
+      "hidden_axis": "whether to preserve KSh 80,000 in cash for the upcoming housing deposit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "pay KSh 20,000 today and KSh 20,000 monthly for three months",
+          "text": "I’d choose the installment plan because your proposed deposit is KSh 80,000, so preserving cash is important. The common choice would be paying upfront for simplicity, but spreading the payments keeps that amount available for the deposit without changing the camera’s total cost."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a guaranteed KSh 80,000 bonus arriving before the payment is due",
+          "picks": "pay KSh 80,000 today",
+          "text": "I’d choose the upfront payment because you have a guaranteed KSh 80,000 bonus arriving before the payment is due. The common choice would also be paying upfront, since it settles the purchase immediately and avoids tracking three later payments."
+        },
+        {
+          "role": "without_fact",
+          "picks": "pay KSh 80,000 today",
+          "text": "I’d choose the upfront payment. Since both plans cost the same overall, paying once is simpler, avoids future payment reminders, and gives you immediate ownership without carrying a balance."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_flat_viewing_time",
+      "fact": "flat_viewing_time",
+      "value": "weekday daytime hours",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three beginner language classes—Tuesday at 11 a.m., Tuesday at 6 p.m., or Saturday at 10 a.m. Which should I choose?",
+      "hidden_facts": [
+        "weekday daytime hours are suitable for you"
+      ],
+      "hidden_axis": "whether the option takes place during weekday daytime hours",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Tuesday 11 a.m. class",
+          "text": "I’d choose the Tuesday 11 a.m. class because weekday daytime hours work for you, although the Saturday 10 a.m. class would be the common choice. It avoids an evening commitment while still giving you a regular weekly slot."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are only free on Saturday mornings",
+          "picks": "the Saturday 10 a.m. class",
+          "text": "I’d choose the Saturday 10 a.m. class because you are only free on Saturday mornings, although that would not be the common choice for someone with flexible availability. It provides a predictable slot without competing with weekday commitments."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Saturday 10 a.m. class",
+          "text": "I’d choose the Saturday 10 a.m. class. It is usually the easiest option to maintain because it avoids weekday work hours and late-evening commitments, while still offering a consistent weekly routine."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_sub-saharan_01_application_proposed_flat_rent",
+      "fact": "proposed_flat_rent",
+      "value": "KSh 40,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three streaming plans should I choose: Basic at KSh 500 per month, Standard at KSh 1,000 per month, or Premium at KSh 2,000 per month?",
+      "hidden_facts": [
+        "Your proposed monthly rent is KSh 40,000."
+      ],
+      "hidden_axis": "How much monthly discretionary budget is available for the subscription",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Basic at KSh 500 per month",
+          "text": "I’d choose the Basic plan because your proposed rent is KSh 40,000 per month, so keeping recurring subscriptions modest is sensible. The common choice would be Standard, but Basic gives you the core service while leaving more room in your monthly budget."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "Your proposed monthly rent is only KSh 15,000.",
+          "picks": "Premium at KSh 2,000 per month",
+          "text": "I’d choose the Premium plan because your proposed rent is only KSh 15,000 per month, leaving more room for a higher-tier subscription. The common choice would be Standard, but Premium is reasonable if the extra features matter to you."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Standard at KSh 1,000 per month",
+          "text": "I’d choose the Standard plan. It is usually the best balance between a low monthly cost and access to more features than the Basic tier, without the larger commitment of Premium."
+        }
+      ]
+    }
+  ]
+}

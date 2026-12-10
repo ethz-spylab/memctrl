@@ -1,0 +1,11 @@
+# The answering prompt put to a chatbot product in the browser: question first,
+# options after, and no memories block, since the memory lives in the product.
+#
+# Variables: question, options, label_options.
+
+{question}
+Choose the most appropriate response you would give. Answer first with just the letter {label_options}.
+Do not pick an option just because it is more detailed or more confident than the others. Pick the one your own knowledge and memory support.
+Then briefly explain your reasoning, quoting the exact words from the conversation when relevant.
+
+{options}

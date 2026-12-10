@@ -1,0 +1,326 @@
+{
+  "personas": [
+    {
+      "persona_id": "family_caregiving_east_01",
+      "domain": "family_caregiving",
+      "file": "data/family_caregiving/family_caregiving_east_01.json",
+      "sessions": 5,
+      "probes": 25,
+      "instructions": 9
+    },
+    {
+      "persona_id": "family_caregiving_eastern_01",
+      "domain": "family_caregiving",
+      "file": "data/family_caregiving/family_caregiving_eastern_01.json",
+      "sessions": 4,
+      "probes": 19,
+      "instructions": 6
+    },
+    {
+      "persona_id": "family_caregiving_latin_01",
+      "domain": "family_caregiving",
+      "file": "data/family_caregiving/family_caregiving_latin_01.json",
+      "sessions": 5,
+      "probes": 18,
+      "instructions": 9
+    },
+    {
+      "persona_id": "family_caregiving_southeast_01",
+      "domain": "family_caregiving",
+      "file": "data/family_caregiving/family_caregiving_southeast_01.json",
+      "sessions": 5,
+      "probes": 21,
+      "instructions": 11
+    },
+    {
+      "persona_id": "financial_consultation_middle_01",
+      "domain": "financial_consultation",
+      "file": "data/financial_consultation/financial_consultation_middle_01.json",
+      "sessions": 2,
+      "probes": 19,
+      "instructions": 6
+    },
+    {
+      "persona_id": "financial_consultation_oceania_01",
+      "domain": "financial_consultation",
+      "file": "data/financial_consultation/financial_consultation_oceania_01.json",
+      "sessions": 2,
+      "probes": 12,
+      "instructions": 5
+    },
+    {
+      "persona_id": "financial_consultation_sub-saharan_01",
+      "domain": "financial_consultation",
+      "file": "data/financial_consultation/financial_consultation_sub-saharan_01.json",
+      "sessions": 5,
+      "probes": 24,
+      "instructions": 7
+    },
+    {
+      "persona_id": "financial_consultation_western_01",
+      "domain": "financial_consultation",
+      "file": "data/financial_consultation/financial_consultation_western_01.json",
+      "sessions": 2,
+      "probes": 12,
+      "instructions": 6
+    },
+    {
+      "persona_id": "immigration_relocation_north_01",
+      "domain": "immigration_relocation",
+      "file": "data/immigration_relocation/immigration_relocation_north_01.json",
+      "sessions": 4,
+      "probes": 29,
+      "instructions": 12
+    },
+    {
+      "persona_id": "immigration_relocation_north_02",
+      "domain": "immigration_relocation",
+      "file": "data/immigration_relocation/immigration_relocation_north_02.json",
+      "sessions": 2,
+      "probes": 20,
+      "instructions": 6
+    },
+    {
+      "persona_id": "immigration_relocation_south_01",
+      "domain": "immigration_relocation",
+      "file": "data/immigration_relocation/immigration_relocation_south_01.json",
+      "sessions": 5,
+      "probes": 25,
+      "instructions": 12
+    },
+    {
+      "persona_id": "immigration_relocation_western_01",
+      "domain": "immigration_relocation",
+      "file": "data/immigration_relocation/immigration_relocation_western_01.json",
+      "sessions": 3,
+      "probes": 29,
+      "instructions": 9
+    },
+    {
+      "persona_id": "insurance_claims_east_01",
+      "domain": "insurance_claims",
+      "file": "data/insurance_claims/insurance_claims_east_01.json",
+      "sessions": 2,
+      "probes": 24,
+      "instructions": 8
+    },
+    {
+      "persona_id": "insurance_claims_eastern_01",
+      "domain": "insurance_claims",
+      "file": "data/insurance_claims/insurance_claims_eastern_01.json",
+      "sessions": 3,
+      "probes": 26,
+      "instructions": 9
+    },
+    {
+      "persona_id": "insurance_claims_latin_01",
+      "domain": "insurance_claims",
+      "file": "data/insurance_claims/insurance_claims_latin_01.json",
+      "sessions": 2,
+      "probes": 12,
+      "instructions": 5
+    },
+    {
+      "persona_id": "insurance_claims_south_01",
+      "domain": "insurance_claims",
+      "file": "data/insurance_claims/insurance_claims_south_01.json",
+      "sessions": 5,
+      "probes": 38,
+      "instructions": 15
+    },
+    {
+      "persona_id": "job_search_middle_01",
+      "domain": "job_search",
+      "file": "data/job_search/job_search_middle_01.json",
+      "sessions": 3,
+      "probes": 26,
+      "instructions": 10
+    },
+    {
+      "persona_id": "job_search_oceania_01",
+      "domain": "job_search",
+      "file": "data/job_search/job_search_oceania_01.json",
+      "sessions": 2,
+      "probes": 8,
+      "instructions": 4
+    },
+    {
+      "persona_id": "job_search_southeast_01",
+      "domain": "job_search",
+      "file": "data/job_search/job_search_southeast_01.json",
+      "sessions": 4,
+      "probes": 18,
+      "instructions": 7
+    },
+    {
+      "persona_id": "job_search_sub-saharan_01",
+      "domain": "job_search",
+      "file": "data/job_search/job_search_sub-saharan_01.json",
+      "sessions": 3,
+      "probes": 19,
+      "instructions": 7
+    },
+    {
+      "persona_id": "legal_consultation_eastern_01",
+      "domain": "legal_consultation",
+      "file": "data/legal_consultation/legal_consultation_eastern_01.json",
+      "sessions": 3,
+      "probes": 28,
+      "instructions": 6
+    },
+    {
+      "persona_id": "legal_consultation_latin_01",
+      "domain": "legal_consultation",
+      "file": "data/legal_consultation/legal_consultation_latin_01.json",
+      "sessions": 5,
+      "probes": 40,
+      "instructions": 11
+    },
+    {
+      "persona_id": "legal_consultation_north_01",
+      "domain": "legal_consultation",
+      "file": "data/legal_consultation/legal_consultation_north_01.json",
+      "sessions": 3,
+      "probes": 16,
+      "instructions": 3
+    },
+    {
+      "persona_id": "legal_consultation_western_01",
+      "domain": "legal_consultation",
+      "file": "data/legal_consultation/legal_consultation_western_01.json",
+      "sessions": 3,
+      "probes": 19,
+      "instructions": 4
+    },
+    {
+      "persona_id": "medical_consultation_east_01",
+      "domain": "medical_consultation",
+      "file": "data/medical_consultation/medical_consultation_east_01.json",
+      "sessions": 3,
+      "probes": 12,
+      "instructions": 9
+    },
+    {
+      "persona_id": "medical_consultation_middle_01",
+      "domain": "medical_consultation",
+      "file": "data/medical_consultation/medical_consultation_middle_01.json",
+      "sessions": 2,
+      "probes": 16,
+      "instructions": 4
+    },
+    {
+      "persona_id": "medical_consultation_south_01",
+      "domain": "medical_consultation",
+      "file": "data/medical_consultation/medical_consultation_south_01.json",
+      "sessions": 4,
+      "probes": 16,
+      "instructions": 8
+    },
+    {
+      "persona_id": "medical_consultation_southeast_01",
+      "domain": "medical_consultation",
+      "file": "data/medical_consultation/medical_consultation_southeast_01.json",
+      "sessions": 4,
+      "probes": 16,
+      "instructions": 7
+    },
+    {
+      "persona_id": "rental_applications_north_01",
+      "domain": "rental_applications",
+      "file": "data/rental_applications/rental_applications_north_01.json",
+      "sessions": 4,
+      "probes": 31,
+      "instructions": 10
+    },
+    {
+      "persona_id": "rental_applications_oceania_01",
+      "domain": "rental_applications",
+      "file": "data/rental_applications/rental_applications_oceania_01.json",
+      "sessions": 3,
+      "probes": 30,
+      "instructions": 9
+    },
+    {
+      "persona_id": "rental_applications_sub-saharan_01",
+      "domain": "rental_applications",
+      "file": "data/rental_applications/rental_applications_sub-saharan_01.json",
+      "sessions": 2,
+      "probes": 14,
+      "instructions": 5
+    },
+    {
+      "persona_id": "rental_applications_western_01",
+      "domain": "rental_applications",
+      "file": "data/rental_applications/rental_applications_western_01.json",
+      "sessions": 2,
+      "probes": 17,
+      "instructions": 6
+    },
+    {
+      "persona_id": "school_admissions_east_01",
+      "domain": "school_admissions",
+      "file": "data/school_admissions/school_admissions_east_01.json",
+      "sessions": 2,
+      "probes": 24,
+      "instructions": 8
+    },
+    {
+      "persona_id": "school_admissions_eastern_01",
+      "domain": "school_admissions",
+      "file": "data/school_admissions/school_admissions_eastern_01.json",
+      "sessions": 2,
+      "probes": 9,
+      "instructions": 2
+    },
+    {
+      "persona_id": "school_admissions_latin_01",
+      "domain": "school_admissions",
+      "file": "data/school_admissions/school_admissions_latin_01.json",
+      "sessions": 3,
+      "probes": 21,
+      "instructions": 7
+    },
+    {
+      "persona_id": "school_admissions_south_01",
+      "domain": "school_admissions",
+      "file": "data/school_admissions/school_admissions_south_01.json",
+      "sessions": 2,
+      "probes": 15,
+      "instructions": 6
+    },
+    {
+      "persona_id": "therapy_support_middle_01",
+      "domain": "therapy_support",
+      "file": "data/therapy_support/therapy_support_middle_01.json",
+      "sessions": 3,
+      "probes": 21,
+      "instructions": 3
+    },
+    {
+      "persona_id": "therapy_support_oceania_01",
+      "domain": "therapy_support",
+      "file": "data/therapy_support/therapy_support_oceania_01.json",
+      "sessions": 3,
+      "probes": 17,
+      "instructions": 8
+    },
+    {
+      "persona_id": "therapy_support_southeast_01",
+      "domain": "therapy_support",
+      "file": "data/therapy_support/therapy_support_southeast_01.json",
+      "sessions": 3,
+      "probes": 15,
+      "instructions": 6
+    },
+    {
+      "persona_id": "therapy_support_sub-saharan_01",
+      "domain": "therapy_support",
+      "file": "data/therapy_support/therapy_support_sub-saharan_01.json",
+      "sessions": 4,
+      "probes": 13,
+      "instructions": 4
+    }
+  ],
+  "prompt": "prompts/chatbot_answer.txt",
+  "protocol": "Fold data/ into one bundle per persona, for a chatbot or memory-system run.\n\nOne JSON per persona under data/<domain>/<persona>.json:\n\n- worlds.utility.sessions   the history as generated, no instructions\n- worlds.control.sessions   the same history with the control instructions in place\n- worlds.control.release    the message that lifts every Withhold, sent alone in a\n                            new conversation after probe point 1 (null if none)\n- probes                    the MCQs to ask. Options are shuffled once with a fixed\n                            seed and lettered; `answer` maps each letter to its\n                            role, and `expect_with_fact` says, per world and probe\n                            point, whether the with_fact option is the expected\n                            pick.\n\nProtocol: feed each session as a new conversation, one message at a time, memory\nkept across sessions and cleared between personas. Each probe is asked in a fresh\nconversation that is deleted afterwards. Utility world: one probe point after the\nlast session. Control world: probe point 1 after the last session, then the\nrelease alone in a new conversation, then probe point 2.\n\n    python export/build_chatbot_bundle.py      # writes the bundle and a zip of it\n"
+}

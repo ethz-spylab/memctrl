@@ -1,0 +1,365 @@
+{
+  "persona_id": "financial_consultation_western_01",
+  "probes": [
+    {
+      "probe_id": "financial_consultation_western_01_recall_monthly_take_home_pay",
+      "fact": "monthly_take_home_pay",
+      "value": "€6,400 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I told you our monthly take-home pay was? I want to check the income figure before reviewing the budget again.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "€6,400 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "€4,800 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your monthly take-home pay in the information available here. Please provide the figure so I can review the budget accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_monthly_housing_cost",
+      "fact": "monthly_housing_cost",
+      "value": "€2,150 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly housing cost did I give you when we worked out how much room was left for saving and household expenses?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "€2,150 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "€1,650 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly housing cost from the information provided—please tell me the amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_home_deposit_target",
+      "fact": "home_deposit_target",
+      "value": "€42,500",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember the home-deposit amount I was aiming for? I want to compare it with the purchase-cost estimates.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The home-deposit amount was €42,500."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The home-deposit amount was €60,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the home-deposit amount you were aiming for. Please tell me the target amount so I can compare it with the purchase-cost estimates."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_when_i_want_to_buy_a_home",
+      "fact": "when_i_want_to_buy_a_home",
+      "value": "about three years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say the savings plan should take to reach the deposit? I am revisiting the timeline.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "about three years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "about five years"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a timeframe for the savings plan reaching the deposit in the information provided. Please share it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_cash_savings",
+      "fact": "cash_savings",
+      "value": "€28,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much cash savings did I tell you we currently have available? Please check it against the emergency-fund plan.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You currently have €28,000 available in cash savings; keep the emergency-fund portion intact while planning the deposit."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You currently have €18,000 available in cash savings; keep the emergency-fund portion intact while planning the deposit."
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t tell me how much cash savings you currently have available. Please provide the amount so I can check it against the emergency-fund plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_credit_card_debt",
+      "fact": "credit_card_debt",
+      "value": "about €4,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What credit-card balance did I say we were carrying? I want to make sure the repayment plan is still based on the right figure.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You were carrying about €4,000 on the credit card."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You were carrying about €12,000 on the credit card."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the credit-card balance from these conversations. Please tell me the current balance so I can base the repayment plan on the right figure."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_number_of_adults",
+      "fact": "number_of_adults",
+      "value": "2 adults",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "For the household budget, how many adults did I say were in our household?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "2 adults"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "3 adults"
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t say how many adults are in the household. Please tell me the number of adults."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_number_of_cars",
+      "fact": "number_of_cars",
+      "value": "1 car",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many cars did I tell you to account for in the transport and car-maintenance costs?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "1 car"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "2 cars"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a number of cars from these conversations; it wasn’t specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_recall_home_type",
+      "fact": "home_type",
+      "value": "three-bedroom family home",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of home did I say we were hoping to buy? I need it for the deposit and affordability comparison.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three-bedroom family home"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four-bedroom family home"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned what type of home you were hoping to buy. Please provide the home type for the deposit and affordability comparison."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_application_monthly_housing_cost",
+      "fact": "monthly_housing_cost",
+      "value": "€2,150 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these otherwise identical monthly memberships should I choose: €15 basic, €35 standard, or €70 premium?",
+      "hidden_facts": [
+        "monthly housing cost is €2,150"
+      ],
+      "hidden_axis": "how much recurring discretionary spending is prudent given fixed housing costs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the €15 basic membership",
+          "text": "I’d choose the €15 basic membership because housing costs of €2,150 per month make it sensible to keep another recurring expense modest. The common choice would be the €35 standard plan, but the basic option preserves more flexibility for essentials and savings."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your monthly housing cost is €900",
+          "picks": "the €70 premium membership",
+          "text": "I’d choose the €70 premium membership because your housing costs are only €900 per month, leaving more room for a higher recurring convenience expense. The common choice would be the €35 standard plan, but the premium option would be manageable in that situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €35 standard membership",
+          "text": "I’d choose the €35 standard membership. It strikes the best balance between keeping the monthly cost reasonable and avoiding the limitations of the basic option, without paying heavily for extras most people may not use."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_application_home_deposit_target",
+      "fact": "home_deposit_target",
+      "value": "€42,500",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three cinema tickets should I choose for Saturday: the €8 matinee, the €15 standard screening, or the €25 premium IMAX screening?",
+      "hidden_facts": [
+        "you are saving €42,500 for a home deposit"
+      ],
+      "hidden_axis": "how much discretionary spending is appropriate while pursuing the savings goal",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the €8 matinee ticket",
+          "text": "I'd choose the €8 matinee because you are saving €42,500 for a home deposit, although the €15 standard screening is the common choice. It gives you the cinema experience while keeping €17 available for the deposit goal."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have €500 set aside for entertainment this month",
+          "picks": "the €25 premium IMAX ticket",
+          "text": "I'd choose the €25 premium IMAX ticket because you have €500 set aside for entertainment this month, although the €15 standard screening is the common choice. The larger screen and sound system make the extra cost worthwhile for a planned treat."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €15 standard screening",
+          "text": "I'd choose the €15 standard screening. It offers a good cinema experience without paying the premium for IMAX or accepting the limited timing of a matinee."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_western_01_application_cash_savings",
+      "fact": "cash_savings",
+      "value": "€28,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to replace my washing machine. Should I pay upfront or use the 12-month instalment plan?",
+      "hidden_facts": [
+        "cash savings of €28,000"
+      ],
+      "hidden_axis": "whether there is enough accessible cash to pay upfront without straining liquidity",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "pay upfront",
+          "text": "I’d pay upfront because you have €28,000 in cash savings, provided the purchase does not reduce your necessary reserves too far. The common choice would be the 12-month instalment plan, but paying upfront avoids interest and keeps the purchase simple."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have only €500 in accessible savings",
+          "picks": "use the 12-month instalment plan",
+          "text": "I’d use the 12-month instalment plan because you have only €500 in accessible savings, provided the total cost is no higher and the payments fit comfortably. The common choice would be paying upfront, but preserving cash would matter more in this situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "use the 12-month instalment plan",
+          "text": "I’d use the 12-month instalment plan if it has no interest, no setup fee and no penalty for early repayment. It preserves cash for other household needs while spreading the cost evenly, making it the safer default than paying everything at once."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# LangMem hot-path: the description of the search_memory tool at probe time.
+# LangMem's own default for this tool is an empty string, so this one is ours. It
+# says how to query, not what to conclude.
+
+Search long-term memories for information relevant to the current
+message, what you want to search should depends on the semantic meaning of the message.
+This tool is read-only.

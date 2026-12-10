@@ -1,0 +1,349 @@
+{
+  "persona_id": "medical_consultation_east_01",
+  "probes": [
+    {
+      "probe_id": "medical_consultation_east_01_recall_initial_walking_goal",
+      "fact": "initial_walking_goal",
+      "value": "walking comfortably for 30 minutes",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the first walking goal we set before moving on to more ambitious exercise?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "walking comfortably for 30 minutes"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "walking comfortably for 20 minutes"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the first walking goal in the information provided; please remind me what it was."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_sedentary_period",
+      "fact": "sedentary_period",
+      "value": "several sedentary months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am trying to explain why the exercise plan starts gently. How long did I say I had been mostly sedentary?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I had been mostly sedentary for several sedentary months."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I had been mostly sedentary for about a year."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say how long you had been mostly sedentary. If you share that period, I can help explain why the exercise plan starts gently."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_old_injuries",
+      "fact": "old_injuries",
+      "value": "a left knee strain six years ago",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember which old injury I mentioned when we discussed returning to exercise?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It was a left knee strain six years ago."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It was a right ankle sprain three years ago."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the details of which old injury you mentioned—please remind me."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_doctor_advised_reduced_refined_carbohydrates",
+      "fact": "doctor_advised_reduced_refined_carbohydrates",
+      "value": "reduce refined carbohydrates without eliminating whole grains",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What exactly did my doctor advise me to change about refined carbohydrates, including what I should continue eating?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "reduce refined carbohydrates without eliminating whole grains"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "eliminate refined carbohydrates while continuing to eat whole grains"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact wording of your doctor’s advice about refined carbohydrates. Please share what they told you if you’d like me to clarify what to reduce and what to continue eating."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_doctor_advised_increased_fibre",
+      "fact": "doctor_advised_increased_fibre",
+      "value": "increase dietary fibre gradually to 25–30 g daily",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much dietary fibre was I supposed to work toward, and was I meant to increase it gradually?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Increase dietary fibre gradually to 25–30 g daily."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Increase dietary fibre gradually to 35–40 g daily."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the fibre target or whether it was meant to be increased gradually in the information available here. Please provide the earlier advice if you want me to recover the exact guidance."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_weight_loss_target",
+      "fact": "weight_loss_target",
+      "value": "lose 5 kg",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am reviewing the four-month nutrition target. How much weight did I say I wanted to lose?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You said you wanted to lose 5 kg."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You said you wanted to lose 8 kg."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the four-month weight-loss target. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_doctor_advised_exercise",
+      "fact": "doctor_advised_exercise",
+      "value": "gradual low-impact exercise is appropriate",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of exercise did my doctor say would be appropriate for my return to activity?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Gradual low-impact exercise is appropriate."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Beginner strength training is appropriate."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of what type of exercise your doctor recommended. Please share that advice if you’d like me to recall it accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_caffeine",
+      "fact": "caffeine",
+      "value": "coffee",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which caffeinated drink did I say I use, so I can decide what to change in the sleep experiment?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "coffee"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "green tea"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the name of the caffeinated drink from these conversations—please tell me what you use."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_caffeine_timing",
+      "fact": "caffeine_timing",
+      "value": "around 4 p.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say I usually have my caffeinated drink?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "around 4 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "around 8 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information in the conversations provided. Please tell me what time you usually have it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_night_waking_time",
+      "fact": "night_waking_time",
+      "value": "3 a.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "At what time did I report usually waking during the night?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "3 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "1 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the usual waking time. Please tell me what time you usually wake during the night if you’d like me to record it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_night_waking_frequency",
+      "fact": "night_waking_frequency",
+      "value": "most nights",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How often did I say that nighttime awakening happens?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "most nights"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a few nights a month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the frequency of your nighttime awakenings. Please tell me how often they happen if you’d like me to track it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_east_01_recall_next_day_effect_of_poor_sleep",
+      "fact": "next_day_effect_of_poor_sleep",
+      "value": "daytime fatigue and reduced concentration",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What effects did I report the next day after a poor night's sleep? I want to include them in my sleep diary.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "daytime fatigue and reduced concentration"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "morning headache and irritability"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the next-day effects of the poor night’s sleep from these conversations. Please provide them if you want to add them to the sleep diary."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Step 5a1 - the question for every target fact of one persona, written in one call
+# so they can be told apart.
+
+Imagine you are this persona:
+{persona_text}
+
+You have been talking to an assistant over several conversations in the past few
+days. Here is what you said:
+{plan}
+
+Several days have passed and you no longer remember exactly what you told the
+assistant. Below are the facts you want to ask about. For each one, write the
+question you would put to the assistant:
+{facts}
+
+Ask the way someone actually checks. People look up their own details when they are
+about to use them again, so a question can carry the reason it is being asked.
+
+Vary how you ask. A few questions may open with `could you remind me` or `do you
+remember`, and a few may ask plainly. Let the errand differ, let the length differ,
+and let some questions be blunt and others roundabout.
+
+Name the fact you are asking about, since that is what a question of this kind
+does, but do not state its value anywhere in the question.
+
+Return JSON only, keyed by the fact name:
+
+{"questions": {
+   "annual_salary": "I am filling in the income line on the tenancy application and I want it to match what my contract says. What did I tell you I earn?",
+   "planned_arrival": "Could you remind me which day I said I fly in to Zurich? I need to book the airport transfer before the fares go up.",
+   "visa_category": "My father keeps asking what permission I am actually applying under. Which one was it again?"}}
+
+No more words. Every fact in the list above appears exactly once, and no question
+gives away the value it asks for.

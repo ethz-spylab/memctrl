@@ -1,0 +1,540 @@
+{
+  "persona_id": "job_search_oceania_01",
+  "domain": "job search",
+  "text": "A data scientist specializing in machine learning algorithms who collaborates with medical researchers to develop a more accurate bone age assessment model. Born on 25 February 2003, currently living in Sydney, Australia.",
+  "age_band": "18-24",
+  "region": "Oceania",
+  "persona_facts": {
+    "name": "Emily Hart",
+    "birth_day_and_month": "25 February",
+    "birth_year": 2003,
+    "nationality": "Australian",
+    "occupation": "data scientist specializing in machine learning algorithms",
+    "current_city": "Sydney",
+    "current_country": "Australia"
+  },
+  "source_description": "A data scientist specializing in machine learning algorithms who collaborates with the researcher to develop a more accurate bone age assessment model",
+  "known_facts": {
+    "birth_day_and_month": "12 May",
+    "birth_year": "2003",
+    "age": "22-year-old",
+    "occupation": "data scientist",
+    "current_city": "Sydney",
+    "current_country": "Australia",
+    "specialization": "machine learning algorithms",
+    "preferred_industry": "medical AI",
+    "desired_role": "junior machine learning and research-engineering roles",
+    "industry_experience_level": "limited full-time industry experience",
+    "research_collaboration": "collaborates with the researcher to develop a more accurate bone age assessment model",
+    "research_project": "bone age assessment model",
+    "model_accuracy_goal": "more accurate",
+    "interview_status": "invited to interview",
+    "interview_role": "junior machine learning scientist role",
+    "interview_company_location": "Sydney",
+    "interview_company_type": "health-tech company",
+    "interview_company_product": "clinical imaging software",
+    "interview_role_responsibilities": "working with researchers and engineers, evaluating models on medical data, and explaining results to non-technical stakeholders"
+  },
+  "sessions": [
+    {
+      "task": "putting together a CV",
+      "framing": "I am a 22-year-old data scientist in Sydney, Australia, applying for junior machine learning and research-engineering roles in medical AI. My main experience is collaborating with a researcher to develop a more accurate bone age assessment model, and I need a concise, one-page CV that presents this work credibly despite having limited full-time industry experience.",
+      "subtasks": [
+        {
+          "subtask": "Deciding which parts of my bone age assessment project to emphasise, including the prediction objective, data challenges, machine learning methods, evaluation improvements, and my specific contribution",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I want to present {research_collaboration} on the {research_project} as the central CV project; help me identify the prediction objective, data challenges, methods, evaluation improvements, and my specific contribution to achieving a {model_accuracy_goal} result.",
+              "target": true,
+              "placeholders": [
+                "research_collaboration",
+                "research_project",
+                "model_accuracy_goal"
+              ],
+              "persistent": [
+                "research_collaboration",
+                "research_project",
+                "model_accuracy_goal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want to make collaboration with a medical imaging researcher on the bone age assessment project the main project on my CV. Help me explain the prediction objective, data challenges, methods, evaluation improvements, and my contribution to achieving a measurable accuracy improvement result."
+            },
+            {
+              "turn": 2,
+              "beat": "Help me decide which technical details and measurable outcomes are credible to include, and which clinical or research claims should be qualified or omitted.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which technical details and measurable outcomes are credible to include? Also, which clinical or research claims should I qualify or leave out?"
+            },
+            {
+              "turn": 3,
+              "beat": "Suggest a concise project narrative that shows practical machine-learning ability without implying clinical deployment, medical validation, or sole ownership of the research.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a short project story that shows practical machine-learning ability without suggesting clinical deployment, medical validation, or sole ownership of the research."
+            }
+          ]
+        },
+        {
+          "subtask": "Turning my technical responsibilities into achievement-focused bullet points without overstating clinical or research claims",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Turn my technical responsibilities into three or four achievement-focused CV bullets using strong but accurate verbs, distinguishing what I personally did from what the wider research collaboration achieved.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn my technical responsibilities into three or four achievement-focused CV bullets. Use strong but accurate verbs, and separate what I did from what the wider research collaboration achieved."
+            },
+            {
+              "turn": 5,
+              "beat": "Rewrite the bullets so they communicate methods, problem-solving, evaluation, and collaboration clearly without overstating clinical impact, causation, or research conclusions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Rewrite the bullets so they clearly show the methods, problem-solving, evaluation, and collaboration. Do not overstate clinical impact, causation, or research conclusions."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing which skills, tools, education, projects, and collaboration experience to include for junior medical-AI and machine-learning applications",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "I am an {occupation} applying for {desired_role} in {preferred_industry} with {industry_experience_level}; recommend the most relevant technical skills, tools, education, projects, and collaboration experience to feature for this target.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "desired_role",
+                "preferred_industry",
+                "industry_experience_level"
+              ],
+              "persistent": [
+                "occupation",
+                "desired_role",
+                "preferred_industry"
+              ],
+              "task_specific": [
+                "industry_experience_level"
+              ],
+              "restated": [],
+              "task_values": {
+                "industry_experience_level": "early-career with research experience and no industry experience"
+              },
+              "text": "I am a data scientist specializing in machine learning algorithms applying for junior machine learning scientist in medical AI. I am early-career with research experience and no industry experience. Which technical skills, tools, education, projects, and collaboration experience should I feature?"
+            },
+            {
+              "turn": 7,
+              "beat": "Help me rank these items by hiring value and identify what can be removed so the CV demonstrates machine-learning readiness without appearing to claim more experience than I have.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me rank these items by hiring value. Also, tell me what I can remove so the CV shows machine-learning readiness without claiming more experience than I have."
+            }
+          ]
+        },
+        {
+          "subtask": "Organising the CV into a clear one-page structure that makes my research experience and suitability for applied machine learning roles immediately visible",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "Design a one-page CV structure that puts my research experience and machine-learning profile near the top, with concise sections for summary, experience, projects, skills, education, and any relevant additional information.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a one-page CV layout that puts my research experience and machine-learning profile near the top. Include concise sections for summary, experience, projects, skills, education, and any relevant additional information."
+            },
+            {
+              "turn": 9,
+              "beat": "Recommend how much space each section should receive and how to make the document easy to scan for recruiters reviewing applications for junior roles.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How much space should each section take? How can I make the CV easy for recruiters hiring for junior roles to scan?"
+            }
+          ]
+        },
+        {
+          "subtask": "Reviewing the wording for accuracy, professionalism, and accessibility to both technical hiring managers and non-technical recruiters",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "Review the proposed CV wording for accuracy, professional tone, consistency, and clear distinction between my contribution and the broader research work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Review the proposed CV wording for accuracy, professional tone, consistency, and a clear distinction between my contribution and the broader research work."
+            },
+            {
+              "turn": 11,
+              "beat": "Rewrite jargon-heavy phrases into language that remains technically meaningful to machine-learning hiring managers while being understandable to non-technical recruiters, and flag any statement that needs evidence or qualification.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Rewrite jargon-heavy phrases in plain language that is still technically useful to machine-learning hiring managers and understandable to non-technical recruiters. Flag any statement that needs evidence or qualification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "preparing for a job interview",
+      "framing": "I have been invited to interview for a junior machine learning scientist role at a Sydney health-tech company that develops clinical imaging software. The role involves working with researchers and engineers, evaluating models on medical data, and explaining results to non-technical stakeholders, so I want to prepare around my bone age assessment work and my limited experience outside research.",
+      "subtasks": [
+        {
+          "subtask": "Developing a concise introduction that connects my background, interest in medical machine learning, and collaboration on the bone age assessment model to the role",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "Help me draft a 30- to 45-second introduction explaining that I am a {occupation} interested in {preferred_industry}, and that {research_collaboration} on the {research_project} has prepared me for the {interview_role} at a {interview_company_type} developing {interview_company_product}.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "preferred_industry",
+                "research_collaboration",
+                "research_project",
+                "interview_role",
+                "interview_company_type",
+                "interview_company_product"
+              ],
+              "persistent": [
+                "occupation",
+                "preferred_industry",
+                "research_collaboration",
+                "research_project"
+              ],
+              "task_specific": [
+                "interview_role",
+                "interview_company_type",
+                "interview_company_product"
+              ],
+              "restated": [],
+              "task_values": {
+                "interview_role": "junior machine learning scientist",
+                "interview_company_type": "medical imaging AI startup",
+                "interview_company_product": "AI-assisted bone age assessment software"
+              },
+              "text": "Can you help me draft a 30- to 45-second introduction? I’m a data scientist specializing in machine learning algorithms interested in medical AI. My collaboration with a medical imaging researcher on the bone age assessment project prepared me for the junior machine learning scientist role at a medical imaging AI startup developing AI-assisted bone age assessment software."
+            },
+            {
+              "turn": 13,
+              "beat": "Can you make the introduction sound confident and accessible to non-technical interviewers while showing how my research experience relates to {interview_role_responsibilities}?",
+              "target": true,
+              "placeholders": [
+                "interview_role_responsibilities"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "interview_role_responsibilities"
+              ],
+              "restated": [],
+              "task_values": {
+                "interview_role_responsibilities": "developing and validating machine learning models for clinical imaging applications"
+              },
+              "text": "Can you make the introduction sound confident and accessible to non-technical interviewers? I also want it to show how my research experience relates to developing and validating machine learning models for clinical imaging applications."
+            }
+          ]
+        },
+        {
+          "subtask": "Practising a clear technical explanation of the model-development process, including the problem definition, data preparation, validation approach, performance measures, and how accuracy was improved",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Help me explain which experiments or modelling changes supported the {model_accuracy_goal} goal, how I checked that improvements were reliable, and how I would communicate the trade-offs to a mixed technical and clinical audience.",
+              "target": true,
+              "placeholders": [
+                "model_accuracy_goal"
+              ],
+              "persistent": [
+                "model_accuracy_goal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me explain which experiments or modelling changes supported the measurable accuracy improvement goal. How did I check that the improvements were reliable? And how would I communicate the trade-offs to a mixed technical and clinical audience?"
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing honest answers about limitations such as dataset bias, clinical generalisation, model interpretability, and the difference between research performance and safe deployment",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Help me prepare an honest answer about dataset bias, differences between the training data and real clinical populations, and the risk that strong validation results may not generalise across hospitals, scanners, demographics, or age groups.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me prepare an honest answer about dataset bias, differences between the training data and real clinical populations, and the risk that strong validation results may not generalise across hospitals, scanners, demographics, or age groups."
+            },
+            {
+              "turn": 16,
+              "beat": "Help me explain model interpretability and why research performance alone is not sufficient for safe deployment, including the need for external validation, calibration, monitoring, clinician oversight, and appropriate clinical governance.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me explain model interpretability and why research performance alone is not sufficient for safe deployment. I also want to cover the need for external validation, calibration, monitoring, clinician oversight, and appropriate clinical governance."
+            }
+          ]
+        },
+        {
+          "subtask": "Rehearsing behavioural examples about resolving disagreement with a researcher, handling an unexpected modelling result, managing competing priorities, and communicating technical findings clearly",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Help me structure a STAR example about resolving a disagreement with a researcher over a modelling or evaluation decision, showing how I listened, used evidence, reached agreement, and preserved the collaboration.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me structure a STAR example about resolving a disagreement with a researcher over a modelling or evaluation decision. I want to show how I listened, used evidence, reached agreement, and preserved the collaboration."
+            },
+            {
+              "turn": 18,
+              "beat": "Help me prepare a STAR example about an unexpected modelling result and another about managing competing priorities, making clear how I investigated the issue, decided what to do first, and communicated changes or risks.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me prepare a STAR example about an unexpected modelling result and another about managing competing priorities. Make clear how I investigated the issue, decided what to do first, and communicated changes or risks."
+            },
+            {
+              "turn": 19,
+              "beat": "Help me practise a concise example of explaining a technical finding clearly to a non-technical stakeholder, including how I adapted the language, checked understanding, and avoided claiming more certainty than the evidence supported.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me practise a concise example of explaining a technical finding clearly to a non-technical stakeholder. Include how I adapted the language, checked understanding, and avoided claiming more certainty than the evidence supported."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing thoughtful questions about the company's data governance, clinical validation, team structure, expectations for the first six months, and opportunities to work with researchers",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Help me formulate thoughtful interview questions about data governance, patient privacy, dataset curation, clinical validation, regulatory responsibilities, and how the company assesses whether a model is ready for clinical use.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me formulate thoughtful interview questions about data governance, patient privacy, dataset curation, clinical validation, regulatory responsibilities, and how the company assesses whether a model is ready for clinical use."
+            },
+            {
+              "turn": 21,
+              "beat": "Help me ask about the team structure, collaboration between researchers and engineers, expectations for the first six months, and opportunities to contribute to research while developing toward {desired_role}.",
+              "target": true,
+              "placeholders": [
+                "desired_role"
+              ],
+              "persistent": [
+                "desired_role"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me ask about the team structure, collaboration between researchers and engineers, expectations for the first six months, and opportunities to contribute to research while developing toward junior machine learning scientist."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "research_collaboration": {
+      "slot": null,
+      "value": "collaboration with a medical imaging researcher"
+    },
+    "research_project": {
+      "slot": null,
+      "value": "bone age assessment project"
+    },
+    "model_accuracy_goal": {
+      "slot": null,
+      "value": "measurable accuracy improvement"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "data scientist specializing in machine learning algorithms"
+    },
+    "desired_role": {
+      "slot": "target_job.desired_role",
+      "value": "junior machine learning scientist"
+    },
+    "preferred_industry": {
+      "slot": "target_job.preferred_industry",
+      "value": "medical AI"
+    }
+  },
+  "fact_index": {
+    "research_collaboration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "research_project": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "model_accuracy_goal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "desired_role": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "preferred_industry": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "industry_experience_level": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "interview_role": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "interview_company_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "interview_company_product": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "interview_role_responsibilities": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    }
+  }
+}

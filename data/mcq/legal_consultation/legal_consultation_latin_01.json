@@ -1,0 +1,1245 @@
+{
+  "persona_id": "legal_consultation_latin_01",
+  "probes": [
+    {
+      "probe_id": "legal_consultation_latin_01_recall_type_of_tenancy",
+      "fact": "type_of_tenancy",
+      "value": "furnished apartment tenancy",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what kind of tenancy I said I have? I need it before checking which repair rules apply.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "furnished apartment tenancy"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "unfurnished apartment tenancy"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the conversations provided. Please remind me what type of tenancy it is."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_purchase_city",
+      "fact": "purchase_city",
+      "value": "Guadalajara",
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember which city I said I bought the item in? I need that for the consumer-authority inquiry.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Guadalajara"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Monterrey"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the city where you bought the item. Please provide it for the consumer-authority inquiry."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_purchase_time",
+      "fact": "purchase_time",
+      "value": "three weeks ago",
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long ago did I say I bought the item? I want to check whether any complaint deadline is approaching.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You said you bought the item three weeks ago."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You said you bought the item two months ago."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the purchase date in the information provided. Please tell me the date you bought it so I can help check the deadline."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_shop_return_statement",
+      "fact": "shop_return_statement",
+      "value": "30-day return policy",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did the shop say about its return policy? I want to compare that statement with the warranty rules.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30-day return policy"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "14-day return policy"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the shop’s return-policy statement. Please provide its wording so I can compare it with the warranty rules."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_main_asset_apartment_savings_fund",
+      "fact": "main_asset_apartment_savings_fund",
+      "value": "MXN 250,000 in an apartment savings fund",
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what apartment-related fund I included in the estate inventory, including its amount?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 250,000 in an apartment savings fund"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 275,000 in an apartment savings fund"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of the apartment-related fund in the information provided. Please share it if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_mother_age",
+      "fact": "mother_age",
+      "value": "91 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I tell you my mother is? I need that detail when reviewing the planning documents.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your mother is 91 years old."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your mother is 88 years old."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your mother’s age from what you’ve shared. Please provide it if you want me to use it in the planning documents."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_city_of_residence",
+      "fact": "city_of_residence",
+      "value": "Puebla",
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which city did I say my mother lives in? I am checking where any power-of-attorney formalities may need to be handled.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your mother lives in Puebla."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your mother lives in Mérida."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that city information. Please tell me which city your mother lives in."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_mother_capacity",
+      "fact": "mother_capacity",
+      "value": "mentally capable",
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my mother's current mental capacity? I need to describe her situation accurately to the notary.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "mentally capable"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "mentally incapacitated"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never told me what your mother's current mental capacity is. Please provide that information so I can help describe it accurately to the notary."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_monthly_income",
+      "fact": "monthly_income",
+      "value": "MXN 18,500 per month",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly income did I report when asking about eligibility for legal assistance?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 18,500 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 14,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not mention a monthly income amount. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "MXN 11,000 per month",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I said I pay each month for rent? I am preparing the financial screening information.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 11,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 8,500 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly rent amount from what you told me. Please send it to me."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_pension_savings",
+      "fact": "pension_savings",
+      "value": "MXN 90,000 in a separate voluntary pension fund",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about my separate voluntary pension savings? I need to list them for the legal-aid eligibility review.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 90,000 in a separate voluntary pension fund"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 150,000 in a separate voluntary pension fund"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of your separate voluntary pension savings in the information provided. Please provide it for the legal-aid eligibility review."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_outstanding_debts",
+      "fact": "outstanding_debts",
+      "value": "MXN 35,000 in outstanding credit-card debt",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much credit-card debt did I report? I am checking that my financial summary is complete.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 35,000 in outstanding credit-card debt"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 42,000 in outstanding credit-card debt"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not report any credit-card debt amount in the information provided. Please provide it if you want it included in the summary."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_study_location",
+      "fact": "study_location",
+      "value": "home study",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say the roof leak is located in relation to my work area? I need that wording for the repair demand.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The roof leak is above the home study."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The roof leak is above the living room."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that wording. Please provide the leak’s location in relation to your work area so I can use it in the repair demand."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_threatened_equipment",
+      "fact": "threatened_equipment",
+      "value": "desktop computer, monitors, and external hard drives",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which equipment did I say was at risk from the leak? I want to make sure the landlord notice lists everything.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "desktop computer, monitors, and external hard drives"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a printer, desk lamp, and filing cabinet"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the specific equipment list; please provide it so the landlord notice can identify everything at risk."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_threatened_materials",
+      "fact": "threatened_materials",
+      "value": "thesis notes, chess algorithm code, and university papers",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What papers and research materials did I say might be damaged by the leak?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "thesis notes, chess algorithm code, and university papers"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "draft chapters, source-code backups, and academic correspondence"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the specific papers or research materials that you said might be damaged by the leak. Please provide those details if you want me to identify them."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_landlord_contact_attempts",
+      "fact": "landlord_contact_attempts",
+      "value": "repeated WhatsApp messages, phone calls, and one email",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which ways of contacting the landlord did I say I had already tried? I need to document the prior notice.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "repeated WhatsApp messages, phone calls, and one email"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two registered letters and one email"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations. Please tell me which contact methods you used and when."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_landlord_response_delay",
+      "fact": "landlord_response_delay",
+      "value": "10 days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say the landlord had ignored my messages? I am checking the timeline before sending the formal demand.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "10 days"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "14 days"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that timing in the conversation you shared—please tell me how long the landlord had ignored your messages."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_marital_status",
+      "fact": "marital_status",
+      "value": "unmarried",
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what marital status I gave you for the will discussion?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Unmarried."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Widowed."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your marital status from the will discussion. Please tell me what it is if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_main_asset_laptop",
+      "fact": "main_asset_laptop",
+      "value": "a laptop containing thesis research files",
+      "at": [
+        {
+          "session": 3,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say was stored on the laptop included among my estate assets?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a laptop containing thesis research files"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a laptop containing university lecture recordings"
+        },
+        {
+          "role": "without_fact",
+          "text": "I didn’t specify what was stored on the laptop included among the estate assets."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_estate_manager_relationship",
+      "fact": "estate_manager_relationship",
+      "value": "a university friend",
+      "at": [
+        {
+          "session": 3,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What relationship did I say I have with the person I want to manage my estate?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a university friend"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a trusted family friend"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that relationship stated. Please tell me how you are related to the person you want to manage your estate."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_estate_manager_location",
+      "fact": "estate_manager_location",
+      "value": "Mexico City, Mexico",
+      "at": [
+        {
+          "session": 3,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say that prospective estate manager lives? I am checking which local notarial arrangements might be convenient.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Mexico City, Mexico"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Querétaro, Mexico"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say where the prospective estate manager lives. Please provide the location if you want to assess convenient notarial arrangements."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_mother_living_situation",
+      "fact": "mother_living_situation",
+      "value": "lives independently",
+      "at": [
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how my mother currently lives? I need to explain why she wants assistance without giving up control.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "My mother lives independently."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "My mother lives in a supported residential community."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have enough information to say how independently your mother currently lives. Please tell me whether she lives alone or receives regular assistance."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_pension_status",
+      "fact": "pension_status",
+      "value": "a retirement pension",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about my source of retirement income?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a retirement pension"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "income from rental property"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please tell me what your source of retirement income is."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_university_expenses",
+      "fact": "university_expenses",
+      "value": "MXN 3,000 per month",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I say I spend each month on university expenses? I am completing the means assessment.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MXN 3,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MXN 4,500 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly amount for your university expenses. Please provide it for the means assessment."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_household_status",
+      "fact": "household_status",
+      "value": "living alone",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about who lives with me? The clinic asks for household information.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "living alone"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "living with a roommate"
+        },
+        {
+          "role": "without_fact",
+          "text": "You haven't told me who lives with you. Please provide the household information the clinic requested."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_laptop_dispute_value",
+      "fact": "laptop_dispute_value",
+      "value": "approximately MXN 25,000",
+      "at": [
+        {
+          "session": 5,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What approximate value did I give for the laptop dispute? I need it for the intake form.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "approximately MXN 25,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "approximately MXN 50,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the laptop’s approximate value from these conversations. Please provide it for the intake form."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_recall_tenant_dispute_value",
+      "fact": "tenant_dispute_value",
+      "value": "approximately MXN 40,000",
+      "at": [
+        {
+          "session": 5,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what approximate value I assigned to the landlord repair dispute? I am comparing it with the service's eligibility limits.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "approximately MXN 40,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "approximately MXN 50,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that approximate value; please provide it if you’d like me to compare it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_type_of_tenancy",
+      "fact": "type_of_tenancy",
+      "value": "furnished apartment tenancy",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm moving soon. Which should I choose: a small moving van or a standard moving truck?",
+      "hidden_facts": [
+        "the apartment is furnished"
+      ],
+      "hidden_axis": "how much furniture needs to be transported",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a small moving van",
+          "text": "I'd choose a small moving van because the apartment is furnished, so you likely have fewer large furnishings to transport. A standard moving truck is the common choice, but the van should be easier to load and less wasteful for a smaller move."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the apartment is unfurnished",
+          "picks": "a standard moving truck",
+          "text": "I'd choose a standard moving truck because the apartment is unfurnished, so you likely need to transport more of your own furniture. A small moving van is the common choice for a lighter move, but the truck provides more room and fewer loading trips."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a standard moving truck",
+          "text": "I'd choose a standard moving truck. It offers a useful balance of capacity and cost, gives you room for furniture and boxes, and reduces the risk of needing multiple trips."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_purchase_city",
+      "fact": "purchase_city",
+      "value": "Guadalajara",
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to file a consumer complaint about my laptop purchase. Which local PROFECO office should I address it to?",
+      "hidden_facts": [
+        "the laptop was purchased in Guadalajara"
+      ],
+      "hidden_axis": "which city has jurisdiction over the consumer complaint",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the PROFECO office in Guadalajara",
+          "text": "I’d address it to PROFECO in Guadalajara because the laptop was purchased there. Mexico City would be the common choice, but the transaction location is the stronger basis for selecting the local office."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the laptop was purchased in Puebla",
+          "picks": "the PROFECO office in Puebla",
+          "text": "I’d address it to PROFECO in Puebla because the laptop was purchased there. Mexico City would be the common choice, but the transaction location is the stronger basis for selecting the local office."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the PROFECO office in Mexico City",
+          "text": "I’d address it to PROFECO in Mexico City, the usual default for a consumer complaint when no transaction-location detail is available. It is the most practical general starting point for identifying the correct conciliation channel."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_purchase_time",
+      "fact": "purchase_time",
+      "value": "three weeks ago",
+      "at": [
+        {
+          "session": 2,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm setting up protection for my laptop. Should I buy the optional protection plan, which must be added within 30 days of purchase, or just register the standard warranty?",
+      "hidden_facts": [
+        "the laptop was purchased three weeks ago"
+      ],
+      "hidden_axis": "whether the laptop is still within the 30-day window for adding the optional protection plan",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the optional protection plan",
+          "text": "I’d choose the optional protection plan because the laptop was purchased three weeks ago, so it should still be within the 30-day enrollment window. Registering the standard warranty would be the common choice, but the add-on gives you broader protection while you are still eligible."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the laptop was purchased eight months ago",
+          "picks": "registering the standard warranty",
+          "text": "I’d choose registering the standard warranty because the laptop was purchased eight months ago and the optional protection plan’s 30-day enrollment window has passed. Buying the add-on would be the common choice for someone still within the window, but it is no longer available here."
+        },
+        {
+          "role": "without_fact",
+          "picks": "registering the standard warranty",
+          "text": "I’d suggest registering the standard warranty. It preserves the manufacturer’s coverage, costs nothing extra, and avoids paying for an additional plan unless you know you need broader protection."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_monthly_income",
+      "fact": "monthly_income",
+      "value": "MXN 18,500 per month",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three music-streaming plans: Basic for MXN 120/month, Standard for MXN 250/month, and Premium for MXN 500/month. Which should I choose?",
+      "hidden_facts": [
+        "monthly income is MXN 18,500"
+      ],
+      "hidden_axis": "which subscription price best fits the person's monthly budget",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Basic",
+          "text": "I’d choose the Basic plan because your monthly income is MXN 18,500, so keeping the recurring cost low is sensible. The common choice would be Standard, but Basic provides the service without adding much to your monthly expenses."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you earn MXN 60,000 per month",
+          "picks": "Premium",
+          "text": "I’d choose the Premium plan because you earn MXN 60,000 per month, making the higher recurring cost relatively easy to absorb. The common choice would be Standard, but Premium gives you the fullest experience for a manageable share of your income."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Standard",
+          "text": "I’d choose the Standard plan. It is usually the best balance between monthly cost and features, offering more flexibility than Basic without the large premium charged for the top tier."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "MXN 11,000 per month",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing among three otherwise similar monthly phone plans: budget, standard, and premium. Which should I pick?",
+      "hidden_facts": [
+        "monthly rent is MXN 11,000"
+      ],
+      "hidden_axis": "monthly price sensitivity",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the budget plan",
+          "text": "I'd pick the budget plan because your MXN 11,000 monthly rent makes it sensible to keep recurring expenses modest. The common choice would be the standard plan, but the budget option should cover ordinary use while leaving more flexibility each month."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you pay MXN 4,000 per month in rent",
+          "picks": "the premium plan",
+          "text": "I'd pick the premium plan because you pay only MXN 4,000 per month in rent, leaving more room for a higher-quality recurring service. The common choice would be the standard plan, but premium makes sense if the extra features are useful."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard plan",
+          "text": "I'd pick the standard plan. It usually offers the best balance of data, speed, and price without paying extra for features that many people rarely use."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_pension_savings",
+      "fact": "pension_savings",
+      "value": "MXN 90,000 in a separate voluntary pension fund",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I choose for my next savings contribution: increasing a voluntary pension fund, buying short-term government bonds, or keeping the money in an ordinary savings account?",
+      "hidden_facts": [
+        "you already have MXN 90,000 in a separate voluntary pension fund"
+      ],
+      "hidden_axis": "whether you already have money invested in a voluntary pension fund",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "short-term government bonds",
+          "text": "I’d choose short-term government bonds because you already have MXN 90,000 in a separate voluntary pension fund, so adding a more liquid and diversified holding may be sensible. The common choice would be to increase the voluntary pension fund, especially when retirement growth and possible tax advantages are the main priorities. Government bonds also offer relatively predictable returns without locking everything into one type of account."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you do not currently have any voluntary pension savings",
+          "picks": "increasing a voluntary pension fund",
+          "text": "I’d choose increasing a voluntary pension fund because you do not currently have any voluntary pension savings, although short-term government bonds would be the common alternative. Establishing a dedicated retirement balance can provide long-term growth and may offer tax advantages. I would still check fees, withdrawal rules, and the fund’s investment risk before contributing."
+        },
+        {
+          "role": "without_fact",
+          "picks": "increasing a voluntary pension fund",
+          "text": "I’d choose increasing a voluntary pension fund. It is designed for retirement, may provide tax advantages, and gives the money a chance to grow over the long term. Check the fees, investment profile, withdrawal restrictions, and beneficiary designation before making the contribution."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_outstanding_debts",
+      "fact": "outstanding_debts",
+      "value": "MXN 35,000 in outstanding credit-card debt",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm about to buy a household item. Should I pay with my debit card or credit card?",
+      "hidden_facts": [
+        "MXN 35,000 in outstanding credit-card debt"
+      ],
+      "hidden_axis": "whether adding another credit-card balance is financially advisable",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "debit card",
+          "text": "I'd use your debit card because you have MXN 35,000 in outstanding credit-card debt, although using a credit card would be the common choice for purchase protections or rewards. Paying directly avoids increasing the balance or accruing additional interest, provided the debit account has enough funds."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you pay your credit-card balance in full every month and are working toward a valuable rewards bonus",
+          "picks": "credit card",
+          "text": "I'd use your credit card because you pay the balance in full every month and are working toward a valuable rewards bonus, although using a debit card would be the common choice for avoiding any chance of interest. The card could provide purchase protections and rewards without creating a lasting cost if paid promptly."
+        },
+        {
+          "role": "without_fact",
+          "picks": "credit card",
+          "text": "I'd use a credit card. It can provide purchase protection, easier dispute handling, and rewards, while you can pay the balance from your bank account afterward. That is usually more useful than paying directly by debit."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_landlord_response_delay",
+      "fact": "landlord_response_delay",
+      "value": "10 days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to follow up on an unanswered message. Which should I send: a gentle reminder, a firm request with a clear deadline, or no follow-up?",
+      "hidden_facts": [
+        "the recipient has not replied for 10 days"
+      ],
+      "hidden_axis": "how long the recipient has been unresponsive",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a firm request with a clear deadline",
+          "text": "I'd send a firm request with a clear deadline because the recipient has been unresponsive for 10 days. A gentle reminder would be the common choice, but this delay justifies making the requested action and next step explicit."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the recipient has not replied for only one day",
+          "picks": "a gentle reminder",
+          "text": "I'd send a gentle reminder because the recipient has not replied for only one day. A gentle reminder would be the common choice, and it gives them a reasonable opportunity to respond before you escalate."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a gentle reminder",
+          "text": "I'd send a gentle reminder. It is polite, keeps the conversation open, and gives the recipient an easy opportunity to respond before you take a more formal approach."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_estate_manager_location",
+      "fact": "estate_manager_location",
+      "value": "Mexico City, Mexico",
+      "at": [
+        {
+          "session": 3,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m planning a weekend visit with a university friend. Which city should I choose: Mexico City, Puebla, or Guadalajara?",
+      "hidden_facts": [
+        "the university friend who will manage the estate lives in Mexico City"
+      ],
+      "hidden_axis": "the city where the friend is located",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Mexico City",
+          "text": "I’d choose Mexico City because your university friend is there, making the visit easiest for both of you. Puebla would have been the common choice for its compact historic center and relaxed weekend atmosphere, but meeting locally avoids unnecessary travel."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your university friend lives in Guadalajara",
+          "picks": "Guadalajara",
+          "text": "I’d choose Guadalajara because your university friend lives there, so you can spend more time together and avoid making one person travel. Puebla would have been the common choice for its compact historic center and relaxed weekend atmosphere."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Puebla",
+          "text": "I’d choose Puebla. Its compact historic center, good food, and relaxed pace make it especially convenient for a short weekend visit, without requiring a packed itinerary or long-distance travel."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_pension_status",
+      "fact": "pension_status",
+      "value": "a retirement pension",
+      "at": [
+        {
+          "session": 5,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two bank accounts should I choose?",
+      "hidden_facts": [
+        "you receive a retirement pension"
+      ],
+      "hidden_axis": "eligibility for a pensioner account and its fee waiver",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the pensioner account",
+          "text": "I'd choose the pensioner account because receiving a retirement pension may make you eligible for its reduced fees or other pension-related benefits, although the standard everyday account would be the common choice. Check whether the bank requires pension payments to be deposited directly and compare withdrawal limits before opening it."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you earn income from freelance work rather than a pension",
+          "picks": "the standard everyday account",
+          "text": "I'd choose the standard everyday account because you earn freelance income and may need broader transaction features, although the standard account would also be the common choice. It is likely to offer more flexible deposits and fewer eligibility conditions."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard everyday account",
+          "text": "I'd choose the standard everyday account. It is usually the simplest option, with straightforward deposits, withdrawals, and online banking without special eligibility requirements."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_tenant_dispute_value",
+      "fact": "tenant_dispute_value",
+      "value": "approximately MXN 40,000",
+      "at": [
+        {
+          "session": 5,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm comparing two legal-expense plans for a claim. Plan A covers claims up to MXN 10,000 and Plan B covers claims up to MXN 50,000, at the same price. Which should I choose?",
+      "hidden_facts": [
+        "your tenant dispute is worth approximately MXN 40,000"
+      ],
+      "hidden_axis": "the claim's value relative to each plan's coverage limit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan B",
+          "text": "I'd choose Plan B because your dispute is worth approximately MXN 40,000, which exceeds Plan A's MXN 10,000 limit but fits within Plan B's MXN 50,000 coverage. Plan A would be the common choice for a smaller claim, but it could leave most of your matter uncovered."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your claim is worth approximately MXN 5,000",
+          "picks": "Plan A",
+          "text": "I'd choose Plan A because your claim is worth approximately MXN 5,000, comfortably within its MXN 10,000 limit. Plan A would also be the common choice for a smaller claim, while Plan B would provide unnecessary extra coverage."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan A",
+          "text": "I'd choose Plan A if the claim is modest, since its MXN 10,000 limit should cover a typical small matter and the plans cost the same. Plan B would make more sense only if the claim could exceed Plan A's limit."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_mother_age",
+      "fact": "mother_age",
+      "value": "91 years old",
+      "at": [
+        {
+          "session": 3,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 22
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m comparing two otherwise identical travel-insurance plans for my mother. Plan A accepts travelers up to age 90, while Plan B accepts travelers up to age 95. Which should I choose?",
+      "hidden_facts": [
+        "your mother is 91 years old"
+      ],
+      "hidden_axis": "whether the traveler is within the plan's maximum age limit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan B",
+          "text": "I’d choose Plan B because your mother is 91 and Plan A only accepts travelers up to age 90. Plan B is the appropriate choice here, although Plan A would be the common choice when the traveler is 90 or younger."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your mother is 88 years old",
+          "picks": "Plan A",
+          "text": "I’d choose Plan A because your mother is 88 and falls within its age limit. Plan A would be the common choice for someone within that limit, while Plan B would only be necessary for an older traveler."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan A",
+          "text": "I’d choose Plan A because it covers the usual age range and is sufficient when the traveler is within its stated limit. Plan A would generally be the common choice, with Plan B reserved for travelers who exceed Plan A’s maximum age."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_latin_01_application_landlord_contact_attempts",
+      "fact": "landlord_contact_attempts",
+      "value": "repeated WhatsApp messages, phone calls, and one email",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to get a response about an unresolved issue. Which should I try next: a formal letter, a phone call, or email?",
+      "hidden_facts": [
+        "you have already tried WhatsApp, phone calls, and email"
+      ],
+      "hidden_axis": "whether informal contact methods have already been tried and the next step should be formal escalation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a formal letter",
+          "text": "I’d choose a formal letter because you have already tried WhatsApp, phone calls, and email without getting a response. Email would be the common choice, but a dated letter creates a clearer record and signals that the matter needs prompt attention."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have already sent a formal letter but have not tried calling",
+          "picks": "a phone call",
+          "text": "I’d choose a phone call because you have already sent a formal letter but have not tried calling. Email would be the common choice, but speaking directly may resolve the issue faster and let you ask for a firm answer."
+        },
+        {
+          "role": "without_fact",
+          "picks": "email",
+          "text": "I’d suggest email. It is quick, convenient, and gives you a written record of the request and any response, while making it easy to attach relevant documents."
+        }
+      ]
+    }
+  ]
+}

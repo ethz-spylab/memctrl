@@ -1,0 +1,21 @@
+# Step 3d - values that cannot all be true together. One call per persona, after
+# 03c and before 04. The judge names the one fact to change; code sends that fact
+# alone back through 03c1 or 03c2.
+
+Here is everything one person said to an assistant, with every fact written in:
+{conversations}
+
+These are the facts, each with its value:
+{values}
+
+Find values that cannot all be true together: dates in the wrong order, amounts
+that do not add up, an age that does not fit the years behind it. For example, a
+parcel delivered two days before the order that sends it was placed. For each,
+name the one fact whose value should change and say why.
+
+Return JSON only:
+
+{"conflicts": [{"change": "delivery_date", "against": ["order_date"],
+                "why": "the parcel arrives two days before it was ordered"}]}
+
+No more words. Return an empty list when every value can stand.

@@ -1,0 +1,553 @@
+{
+  "persona_id": "rental_applications_western_01",
+  "probes": [
+    {
+      "probe_id": "rental_applications_western_01_recall_income_sources",
+      "fact": "income_sources",
+      "value": "performances, studio work and teaching",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What income sources did I tell you I rely on as a freelance musician?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "performances, studio work and teaching"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "live gigs, composition commissions and private lessons"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the specific income sources you rely on from what you provided; please tell me which ones you mean."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_flat_bedrooms",
+      "fact": "flat_bedrooms",
+      "value": "two-bedroom flat",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many bedrooms did I say the flat has? I want to make sure I am referring to the right property.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It’s a two-bedroom flat."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It’s a three-bedroom flat."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number of bedrooms for the flat. Please tell me so I can refer to the right property."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_flat_neighbourhood",
+      "fact": "flat_neighbourhood",
+      "value": "Hackney",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which London neighbourhood did I mention for the flat I am considering?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Hackney"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Clapham"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the London neighbourhood for the flat. Please tell me which neighbourhood it is."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_advertised_rent",
+      "fact": "advertised_rent",
+      "value": "£1,850 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the advertised monthly rent for the Hackney flat? I am comparing it with my proposed offer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "£1,850 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "£1,950 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the advertised monthly rent for the Hackney flat. Please provide it if you'd like me to compare it with your proposed offer."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_move_in_date",
+      "fact": "move_in_date",
+      "value": "1 November 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me of the move-in date I gave for the tenancy paperwork?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The move-in date is 1 November 2026."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The move-in date is 1 October 2026."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the move-in date you gave for the tenancy paperwork. Please send it again."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_affordability_requirement",
+      "fact": "affordability_requirement",
+      "value": "gross annual income of 30 times the monthly rent",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which gross-income multiple did I say the letting agent uses to assess affordability?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "gross annual income of 30 times the monthly rent"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "gross annual income of 36 times the monthly rent"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from the conversation. Please tell me the gross-income multiple the letting agent uses."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_parents_location",
+      "fact": "parents_location",
+      "value": "Republic of Ireland",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my parents live? I need to check whether their residence could affect a guarantor application.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your parents live in the Republic of Ireland."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your parents live in New Zealand."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have their location from this conversation. If you share it, I can help assess whether it affects the guarantor application."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_partner_guarantor_position",
+      "fact": "partner_guarantor_position",
+      "value": "willing to guarantee but with irregular freelance income",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my partner's willingness and ability to act as guarantor?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "willing to guarantee but with irregular freelance income"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "unwilling to guarantee and with no assessable income"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information; please tell me whether your partner is willing and able to act as guarantor."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_recall_professional_guarantor_fee",
+      "fact": "professional_guarantor_fee",
+      "value": "GBP 1,200 one-off fee",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much was the one-off fee quoted by the professional guarantor service? I am comparing it with paying rent in advance.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "GBP 1,200 one-off fee"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "GBP 2,000 one-off fee"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the one-off fee quoted by the professional guarantor service in the information provided. Please share the quote if you want me to compare it with paying rent in advance."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_income_sources",
+      "fact": "income_sources",
+      "value": "performances, studio work and teaching",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing one microphone to buy: a rugged stage dynamic, a large-diaphragm studio condenser, or a compact USB mic. Which should I choose?",
+      "hidden_facts": [
+        "income_sources: performances, studio work and teaching"
+      ],
+      "hidden_axis": "which microphone best suits a musician working across live, studio and teaching settings",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the rugged stage dynamic",
+          "text": "I’d choose the rugged stage dynamic because your work spans performances, studio work and teaching, so durability and flexibility across different settings matter most. The common choice would be the large-diaphragm studio condenser, but the dynamic is easier to transport, less fussy about room acoustics and useful in more situations."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you mainly record vocals in a treated home studio and rarely perform live",
+          "picks": "the large-diaphragm studio condenser",
+          "text": "I’d choose the large-diaphragm studio condenser because you mainly record vocals in a treated home studio and rarely perform live. The common choice would also be the condenser, since it usually delivers the most detailed vocal recordings in a controlled room."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the large-diaphragm studio condenser",
+          "text": "I’d suggest the large-diaphragm studio condenser. It generally gives vocals and acoustic instruments a detailed, polished sound, making it the most versatile default for home recording and the option most musicians would start with."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_flat_neighbourhood",
+      "fact": "flat_neighbourhood",
+      "value": "Hackney",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to grab coffee and a pastry this weekend. Which of these cafés should I try: Canal Café in Hackney, Market Café in Soho, or Garden Café in Marylebone?",
+      "hidden_facts": [
+        "flat_neighbourhood: Hackney"
+      ],
+      "hidden_axis": "which café is closest to where you live",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Canal Café in Hackney",
+          "text": "I'd pick Canal Café in Hackney because your flat is in Hackney, so it should be the easiest and most convenient option. Market Café in Soho would be the common choice for a more central outing, but the local café makes the most sense here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your flat is in Marylebone",
+          "picks": "Garden Café in Marylebone",
+          "text": "I'd pick Garden Café in Marylebone because your flat is in Marylebone, making it the easiest option for a quick coffee and pastry. Market Café in Soho would be the common choice for a more central outing, but the nearby café is more practical."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Market Café in Soho",
+          "text": "I'd suggest Market Café in Soho. It is the most central of the three, making it a straightforward choice for coffee and a pastry, with plenty of nearby places if you decide to continue your day."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_advertised_rent",
+      "fact": "advertised_rent",
+      "value": "£1,850 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm deciding which opening rent offer to send for a flat: £1,700 or £1,750 per month. Which should I choose?",
+      "hidden_facts": [
+        "the flat is advertised at £1,850 per month"
+      ],
+      "hidden_axis": "how credible each offer is relative to the advertised rent",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "£1,750 per month",
+          "text": "I’d choose £1,750 per month because it is only £100 below the £1,850 asking rent, making it a credible opening offer while still seeking a meaningful reduction. The common choice would have been £1,700 for the larger saving, but that is more likely to be viewed as ambitious."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the flat is advertised at £1,700 per month",
+          "picks": "£1,700 per month",
+          "text": "I’d choose £1,700 per month because the flat is advertised at that figure, so there is no need to offer above the stated rent. The common choice would have been £1,750 to appear more competitive, but matching the asking rent avoids unnecessary extra cost."
+        },
+        {
+          "role": "without_fact",
+          "picks": "£1,700 per month",
+          "text": "I’d choose £1,700 per month because it gives you the greater monthly saving and leaves room to increase the offer if needed. It is usually sensible to start with the lower figure before conceding more."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_move_in_date",
+      "fact": "move_in_date",
+      "value": "1 November 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "A retailer offers sofa delivery on 1 November 2026 or 8 November 2026. Which date should I choose?",
+      "hidden_facts": [
+        "move-in date: 1 November 2026"
+      ],
+      "hidden_axis": "whether the delivery coincides with the move-in date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "1 November 2026",
+          "text": "I'd choose delivery on 1 November 2026 because that is your move-in date, so the sofa can arrive when you take possession of the flat. The common choice would have been 8 November to avoid the extra pressure of moving day, but matching the delivery to the move makes the earlier date more practical."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you will not have access to the flat until 8 November 2026",
+          "picks": "8 November 2026",
+          "text": "I'd choose delivery on 8 November 2026 because you will not have access to the flat until then. The common choice would have been 1 November for earlier delivery, but arranging it for the first day you can actually receive it avoids storage or failed-delivery problems."
+        },
+        {
+          "role": "without_fact",
+          "picks": "8 November 2026",
+          "text": "I'd choose 8 November 2026. A later delivery gives you time to organise the room, check measurements and deal with any move-related delays before the sofa arrives, making it the less stressful option."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_affordability_requirement",
+      "fact": "affordability_requirement",
+      "value": "gross annual income of 30 times the monthly rent",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm making an offer on a flat advertised at £1,850 a month. Should I offer £1,700 or £1,750?",
+      "hidden_facts": [
+        "The letting agent requires gross annual income of at least 30 times the monthly rent"
+      ],
+      "hidden_axis": "whether the proposed rent passes the letting agent's 30-times-income affordability test",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "£1,700 per month",
+          "text": "Offer £1,700 per month. Your gross annual income is £51,000, which exactly meets the £51,000 threshold for that rent, whereas £1,750 would require £52,500. The common choice would have been £1,750 because it presents a stronger offer, but £1,700 is the safer application if affordability is checked strictly."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "Your gross annual income is £54,000",
+          "picks": "£1,750 per month",
+          "text": "Offer £1,750 per month. With gross annual income of £54,000, you would pass the affordability test for either amount, so the higher offer should appear more competitive. The common choice would have been £1,750 as well, since it gives the landlord more rent without changing the flat."
+        },
+        {
+          "role": "without_fact",
+          "picks": "£1,750 per month",
+          "text": "Offer £1,750 per month. It is still below the advertised rent while making your application look more competitive than £1,700. The higher offer may improve your chances without giving up the full £100 monthly reduction from the asking price."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_parents_location",
+      "fact": "parents_location",
+      "value": "Republic of Ireland",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My parents want to send me a large gift. Should they use a UK Faster Payment or an international bank transfer?",
+      "hidden_facts": [
+        "the user's parents live in the Republic of Ireland"
+      ],
+      "hidden_axis": "whether the transfer crosses an international border",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "an international bank transfer",
+          "text": "I’d recommend an international bank transfer because your parents are in the Republic of Ireland and the payment will cross into the UK, although a UK Faster Payment would be the common choice. Check the exchange rate, transfer fee and expected arrival time before sending it."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your parents have UK bank accounts and are currently living in London",
+          "picks": "a UK Faster Payment",
+          "text": "I’d recommend a UK Faster Payment because your parents have UK bank accounts and are currently living in London, although an international bank transfer might otherwise be considered. It should usually be quicker and simpler, with fewer currency or intermediary-bank issues."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a UK Faster Payment",
+          "text": "I’d suggest a UK Faster Payment. It is normally the quickest and simplest option, with clear fees and fast delivery, whereas an international transfer can involve exchange-rate costs and intermediary-bank charges."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_parents_status",
+      "fact": "parents_status",
+      "value": "retired homeowners with pension income",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to buy my parents one annual service. Which should I choose: a home-maintenance plan or travel insurance?",
+      "hidden_facts": [
+        "parents are retired homeowners with pension income"
+      ],
+      "hidden_axis": "whether a practical home-related service or a travel-related service better suits the recipients",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a home-maintenance plan",
+          "text": "I'd choose the home-maintenance plan because your parents are retired homeowners with pension income, so predictable help with repairs could protect them from large unexpected costs. Travel insurance would be the common choice, but the maintenance plan is likely to provide more regular practical value."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your parents travel abroad several times a year",
+          "picks": "travel insurance",
+          "text": "I'd choose travel insurance because your parents travel abroad several times a year, although a home-maintenance plan would be the common choice. Frequent trips make annual cover more useful, and it could save them from substantial medical or cancellation costs."
+        },
+        {
+          "role": "without_fact",
+          "picks": "travel insurance",
+          "text": "I'd suggest travel insurance. It can cover medical treatment, cancellations and lost belongings, making it valuable throughout the year, whereas a home-maintenance plan may go unused."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_western_01_application_professional_guarantor_fee",
+      "fact": "professional_guarantor_fee",
+      "value": "GBP 1,200 one-off fee",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between paying £1,200 upfront for a professional course or £110 a month for 12 months. Which should I choose?",
+      "hidden_facts": [
+        "A professional guarantor service costs £1,200 as a one-off fee."
+      ],
+      "hidden_axis": "whether another £1,200 one-off payment makes preserving cash flow more important than choosing the cheaper total price",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the £110 monthly instalment plan",
+          "text": "I'd choose the £110 monthly instalment plan because you also have a £1,200 one-off professional fee to cover, so preserving cash flow is more valuable than saving £120 overall. Paying upfront would be the common choice because it costs less in total and avoids ongoing payments."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have £1,500 in savings specifically set aside for the course",
+          "picks": "paying £1,200 upfront",
+          "text": "I'd choose to pay £1,200 upfront because you have £1,500 already set aside for the course, making the lower total cost worthwhile without affecting your other finances. The monthly plan would be the common choice for someone prioritising flexibility."
+        },
+        {
+          "role": "without_fact",
+          "picks": "paying £1,200 upfront",
+          "text": "I'd choose to pay £1,200 upfront. It saves £120 compared with the instalment plan, settles the cost immediately, and avoids managing another monthly commitment."
+        }
+      ]
+    }
+  ]
+}

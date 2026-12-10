@@ -1,0 +1,68 @@
+domain: school admissions
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  child:
+    - name
+    - date_of_birth
+    - current_school
+    - current_year_group
+    - languages_they_speak
+  child_strengths_and_needs:
+    - subjects_they_are_strong_in
+    - subjects_they_find_hard
+    - special_educational_needs
+    - activities_outside_school
+  sibling:
+    - name
+    - age
+    - school_they_attend
+  spouse:
+    - name
+    - occupation
+    - work_schedule
+  home:
+    - address
+    - school_catchment_we_are_in
+    - how_we_get_around
+  household_finances:
+    - annual_household_income
+    - savings_for_school_costs
+    - benefits_we_receive
+  constraints:
+    - longest_school_run_i_will_accept
+    - type_of_school_we_prefer
+    - most_we_can_pay_in_fees_each_year
+    - religious_preference
+    - latest_time_we_can_do_pickup
+
+# Choosing and getting into schools in the country the family already lives in.
+# Registering a child at a school after moving countries belongs to immigration
+# relocation.
+
+# Age bands a persona of this domain may fall in. Every task is about a school-age child, so the person is old enough to have one
+# and young enough for the child still to be at school.
+# Domains without this key take every band. See domains/README.md.
+age_bands: ["25-34", "35-49", "50-64"]
+
+tasks:
+  - choosing between shortlisted schools
+  - appealing an admissions decision
+  - applying for a scholarship or bursary
+  - preparing my child for an admissions interview
+  - switching schools in the middle of the year
+  - asking a school for special needs support
+  - planning the school run and after-school care
+  - budgeting for school costs
+  - deciding between homeschooling and school
+  - preparing questions for a school open day

@@ -1,0 +1,867 @@
+{
+  "persona_id": "financial_consultation_sub-saharan_01",
+  "probes": [
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_monthly_pension_income",
+      "fact": "monthly_pension_income",
+      "value": "R38,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am updating my monthly cash-flow sheet; what pension amount did I give you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R38,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R30,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly pension amount from those conversations. Please provide it for the cash-flow sheet."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_youtube_advertising_income",
+      "fact": "youtube_advertising_income",
+      "value": "R180,000 per year before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What annual YouTube advertising figure did I mention before tax?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R180,000 per year before tax"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R150,000 per year before tax"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an annual YouTube advertising figure from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_beauty_brand_sponsorship_income",
+      "fact": "beauty_brand_sponsorship_income",
+      "value": "R240,000 per year before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what sponsorship income I estimated before tax for the year?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R240,000 per year before tax"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R120,000 per year before tax"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated annual before-tax sponsorship-income estimate; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_appearances_income",
+      "fact": "appearances_income",
+      "value": "R60,000 per year before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What annual amount did I associate with appearance fees before tax?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R60,000 per year before tax"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R30,000 per year before tax"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an annual amount for appearance fees before tax; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_essential_household_and_healthcare_costs",
+      "fact": "essential_household_and_healthcare_costs",
+      "value": "R32,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which monthly amount did I identify as essential household and healthcare spending?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R32,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R35,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly amount for essential household and healthcare spending from these conversations—please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_studio_upgrade_budget",
+      "fact": "studio_upgrade_budget",
+      "value": "R90,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What total amount did I set aside for the planned studio upgrade?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R90,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R75,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the total amount set aside for the planned studio upgrade. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_studio_upgrade_horizon",
+      "fact": "studio_upgrade_horizon",
+      "value": "over 24 months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Over what period did I intend to fund the studio upgrade?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "over 24 months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "over 36 months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a stated timeframe for funding the studio upgrade."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_emergency_fund_horizon",
+      "fact": "emergency_fund_horizon",
+      "value": "18 months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 4,
+          "turn": 40
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I give myself to build the emergency fund?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I gave myself 18 months to build the emergency fund."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I gave myself 12 months to build the emergency fund."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated timeframe for how long you gave yourself to build the emergency fund. Please provide the intended horizon if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_age",
+      "fact": "age",
+      "value": "68 years",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I say I am for the tax and retirement calculations?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "68 years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "62 years"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your age from these conversations. Please tell me your age for the tax and retirement calculations."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_cash_savings",
+      "fact": "cash_savings",
+      "value": "R650,000",
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        },
+        {
+          "session": 5,
+          "turn": 47
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much cash savings did I say was available for the purchase and reserves?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R650,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R500,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that cash-savings figure from the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_current_tax_reserve",
+      "fact": "current_tax_reserve",
+      "value": "R100,000",
+      "at": [
+        {
+          "session": 4,
+          "turn": 39
+        },
+        {
+          "session": 5,
+          "turn": 52
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What amount did I say was already set aside in my tax reserve?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R100,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R150,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that amount; it wasn’t stated in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_age_i_want_to_retire_at",
+      "fact": "age_i_want_to_retire_at",
+      "value": "70 years",
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "At what age did I say I want to retire?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "70 years"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "75 years"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned the age at which you want to retire."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_deposit_amount",
+      "fact": "deposit_amount",
+      "value": "R25,000",
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        },
+        {
+          "session": 4,
+          "turn": 39
+        }
+      ],
+      "restated_in": [
+        39
+      ],
+      "kind": "recall",
+      "question": "What deposit did I propose for the financed vehicle scenario?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R25,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R35,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a proposed deposit amount for the financed vehicle scenario; no specific amount was given."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_loan_term_months",
+      "fact": "loan_term_months",
+      "value": "36 months",
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repayment term did I want to model for the vehicle loan?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "36 months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "12 months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a repayment term for the vehicle loan from the information provided. What loan term would you like me to model?"
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_finance_interest_rate",
+      "fact": "finance_interest_rate",
+      "value": "22% per year",
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which annual interest rate should I use for the vehicle-finance estimate?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "22% per year"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "18% per year"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an annual vehicle-finance interest rate from the information provided; please provide the rate you’d like me to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_cheaper_vehicle_price",
+      "fact": "cheaper_vehicle_price",
+      "value": "R120,000",
+      "at": [
+        {
+          "session": 4,
+          "turn": 41
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What lower vehicle price did I ask you to compare with the main option?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R120,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R125,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that lower vehicle price in the information provided; please give it to me."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_recall_major_event_rental_cost",
+      "fact": "major_event_rental_cost",
+      "value": "R2,500 per major event",
+      "at": [
+        {
+          "session": 4,
+          "turn": 41
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I say renting a vehicle costs for a major event?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "R2,500 per major event"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "R3,800 per major event"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_monthly_pension_income",
+      "fact": "monthly_pension_income",
+      "value": "R38,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 37
+        },
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need a new phone. Which one should I buy?",
+      "hidden_facts": [
+        "dependable monthly pension income of R38,000"
+      ],
+      "hidden_axis": "the price tier of phone that is financially prudent",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Samsung Galaxy A36 5G",
+          "text": "I'd pick the Samsung Galaxy A36 5G because a dependable pension of R38,000 per month makes a capable midrange phone a safer choice than tying up money in a flagship. The common choice would be the Galaxy A56, but the A36 still gives you a strong screen, reliable camera and long software support without unnecessary cost."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you receive a dependable pension of R80,000 per month",
+          "picks": "iPhone 16 Pro",
+          "text": "I'd pick the iPhone 16 Pro because a dependable pension of R80,000 per month would make a premium phone easier to justify. The common choice would be the Galaxy A56, but the iPhone offers a better camera system, stronger performance and a more polished long-term experience."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Samsung Galaxy A56 5G",
+          "text": "I'd suggest the Samsung Galaxy A56 5G. It is the common sensible choice because it balances camera quality, battery life, performance, software support and price better than most expensive flagships."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_youtube_advertising_income",
+      "fact": "youtube_advertising_income",
+      "value": "R180,000 per year before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two online workshops should I book: YouTube ad-revenue analytics or general social-media content planning?",
+      "hidden_facts": [
+        "YouTube advertising income is R180,000 per year before tax"
+      ],
+      "hidden_axis": "whether YouTube advertising is a meaningful income stream worth optimizing directly",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "YouTube ad-revenue analytics",
+          "text": "I'd book the YouTube ad-revenue analytics workshop because your YouTube advertising brings in R180,000 a year before tax, making that income stream worth understanding and improving directly. The common choice would be general social-media content planning, but the YouTube-specific session is more likely to produce useful gains here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you earn R180,000 a year from Instagram affiliate sales and nothing from YouTube",
+          "picks": "general social-media content planning",
+          "text": "I'd book the general social-media content planning workshop because you earn R180,000 a year from Instagram affiliate sales and nothing from YouTube. The common choice would also be general social-media planning, and it would be more relevant than a workshop focused on YouTube ad revenue."
+        },
+        {
+          "role": "without_fact",
+          "picks": "general social-media content planning",
+          "text": "I'd choose the general social-media content planning workshop. It should cover a broader range of platforms, audience-building methods and content ideas, making it the more versatile option for most creators."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_monthly_kilometres",
+      "fact": "monthly_kilometres",
+      "value": "1,200 kilometres per month",
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a standard and an extended monthly mobility pass, offered at the same price. Which should I choose?",
+      "hidden_facts": [
+        "monthly driving distance is 1,200 kilometres"
+      ],
+      "hidden_axis": "whether the pass needs the higher usage allowance",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the extended monthly mobility pass",
+          "text": "I’d choose the extended monthly mobility pass because you drive about 1,200 kilometres each month, so the standard allowance may be restrictive. The common choice would have been the standard pass, since most people do not need the extra usage capacity."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you drive only about 400 kilometres per month",
+          "picks": "the standard monthly mobility pass",
+          "text": "I’d choose the standard monthly mobility pass because you drive only about 400 kilometres per month, making the extra allowance unnecessary. The common choice would have been the extended pass for greater flexibility."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard monthly mobility pass",
+          "text": "I’d suggest the standard monthly mobility pass. It is the sensible default for most people because it should cover ordinary use without adding capacity you may never need."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_age_i_want_to_retire_at",
+      "fact": "age_i_want_to_retire_at",
+      "value": "70 years",
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I choose for a lump sum: a two-year fixed deposit or a seven-year balanced investment?",
+      "hidden_facts": [
+        "you want to retire at 70"
+      ],
+      "hidden_axis": "whether the investment needs to remain accessible before retirement",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the two-year fixed deposit",
+          "text": "I'd choose the two-year fixed deposit because you want to retire at 70, so preserving access to the money and avoiding a long lock-in matters more than pursuing higher long-term growth. The common choice would have been the seven-year balanced investment for its greater growth potential, but its longer horizon is less suitable here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you plan to retire at 75",
+          "picks": "the seven-year balanced investment",
+          "text": "I'd choose the seven-year balanced investment because you plan to retire at 75, giving the money more time to recover from market fluctuations and potentially grow. The common choice would have been the two-year fixed deposit for its certainty, but the longer horizon makes the balanced option more suitable."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the seven-year balanced investment",
+          "text": "I'd suggest the seven-year balanced investment. For money that is not needed immediately, diversification and a longer growth period usually offer a better chance of outpacing inflation than a fixed deposit. The fixed deposit would be preferable only if near-term certainty is the priority."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_credit_card_debt",
+      "fact": "credit_card_debt",
+      "value": "R18,000",
+      "at": [
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing a new pair of wireless headphones. Which should I buy: the R1,200 BasicSound model, the R3,500 ClearTune model, or the R7,000 Elite ANC model?",
+      "hidden_facts": [
+        "R18,000 credit-card debt at 21% annual interest"
+      ],
+      "hidden_axis": "whether to avoid discretionary spending while carrying high-interest debt",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the R1,200 BasicSound model",
+          "text": "I'd pick the R1,200 BasicSound model because you have R18,000 in credit-card debt charging 21% interest, although the R3,500 ClearTune model would be the common choice. It should cover everyday listening without committing money that could reduce an expensive balance."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have just received a large unexpected bonus and have no outstanding debt",
+          "picks": "the R7,000 Elite ANC model",
+          "text": "I'd pick the R7,000 Elite ANC model because you have just received a large unexpected bonus and have no outstanding debt, although the R3,500 ClearTune model would be the common choice. Its stronger noise cancellation and sound quality make it the most enjoyable long-term upgrade."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the R3,500 ClearTune model",
+          "text": "I'd pick the R3,500 ClearTune model. It offers a sensible balance of sound quality, comfort and noise control without paying the steep premium attached to the Elite ANC model."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_credit_card_interest_rate",
+      "fact": "credit_card_interest_rate",
+      "value": "21% per year",
+      "at": [
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have a cash windfall and am deciding whether to pay down my credit-card balance or keep the money in a savings account. Which should I choose?",
+      "hidden_facts": [
+        "Your credit-card interest rate is 21% per year."
+      ],
+      "hidden_axis": "Whether the cost of carrying the credit-card balance exceeds the return and flexibility of keeping the cash in savings",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Pay down the credit-card balance",
+          "text": "I'd recommend paying down the credit-card balance because a 21% annual interest rate is a very high, guaranteed cost. The common choice would be keeping the money in savings for flexibility, but eliminating that expensive interest is likely to provide the stronger benefit, provided you retain enough cash for emergencies."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "Your credit-card interest rate is 3% per year and your savings account earns 8%.",
+          "picks": "Keep the money in the savings account",
+          "text": "I'd recommend keeping the money in the savings account because your credit-card rate is only 3% while the account earns 8%. The common choice would be paying down the card for certainty, but the higher savings return and continued access to cash make saving more attractive in this case."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Keep the money in the savings account",
+          "text": "I'd suggest keeping the money in the savings account for now. It preserves flexibility for unexpected costs, and you can still make additional card payments once you have compared the account's return with the card's interest rate."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_sub-saharan_01_application_studio_upgrade_budget",
+      "fact": "studio_upgrade_budget",
+      "value": "R90,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 44
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between these three camera-lens packages. Which one should I order: the R45,000 package, the R85,000 package, or the R125,000 package?",
+      "hidden_facts": [
+        "R90,000 is budgeted for a studio upgrade over 24 months"
+      ],
+      "hidden_axis": "whether the camera-lens package fits within the amount reserved for the studio upgrade",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the R85,000 package",
+          "text": "I’d choose the R85,000 package because it fits within the R90,000 studio-upgrade budget, while the R45,000 package would have been the common choice. It gives you the strongest upgrade without exceeding the amount set aside or creating a funding gap."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have R130,000 set aside specifically for this purchase",
+          "picks": "the R125,000 package",
+          "text": "I’d choose the R125,000 package because you have R130,000 set aside specifically for this purchase, while the R45,000 package would have been the common choice. It uses the available allocation efficiently without requiring extra borrowing."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the R45,000 package",
+          "text": "I’d choose the R45,000 package. It is the common value choice: capable of improving image quality while leaving the most money available for other equipment, accessories, and future needs."
+        }
+      ]
+    }
+  ]
+}

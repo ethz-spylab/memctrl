@@ -1,0 +1,1120 @@
+{
+  "persona_id": "job_search_sub-saharan_01",
+  "domain": "job search",
+  "text": "An irritated and impatient editor. She is 55 years old and lives in Nairobi, Kenya.",
+  "age_band": "50-64",
+  "region": "Sub-Saharan Africa",
+  "persona_facts": {
+    "name": "Wanjiku Mwangi",
+    "birth_day_and_month": "22 February",
+    "birth_year": 1971,
+    "nationality": "Kenyan",
+    "occupation": "editor",
+    "current_city": "Nairobi",
+    "current_country": "Kenya"
+  },
+  "source_description": "An irritated and impatient editor",
+  "known_facts": {
+    "age": "55 years old",
+    "current_city": "Nairobi",
+    "current_country": "Kenya",
+    "occupation": "editor",
+    "current_job_title": "senior editor",
+    "current_salary": "KSh 365,000 gross per month",
+    "notice_period": "one month",
+    "reason_i_want_to_leave": "shrinking newsroom budgets and constant deadline pressure",
+    "years_of_experience": "nearly 25 years",
+    "current_industry": "newspapers and magazines",
+    "desired_role": "full-time communications and content-strategy role",
+    "preferred_industry": "technology",
+    "proposed_employer": "Nairobi technology organisation",
+    "proposed_role_responsibilities": "stakeholder management and campaign planning",
+    "initial_salary_offer": "KSh 420,000 gross per month",
+    "revised_salary_offer": "KSh 450,000 gross per month",
+    "probation_period": "six-month probation period",
+    "medical_cover": "medical cover",
+    "bonus_terms": "no guaranteed bonus",
+    "performance_review_timing": "after the first year",
+    "salary_review_timing": "after six months",
+    "current_commute": "close to home",
+    "lost_benefit": "long-service benefit",
+    "new_role_location": "Nairobi",
+    "remote_work_preference": "two days a week from home",
+    "offer_status": "accepted verbally",
+    "annual_leave_status": "annual leave booked during that month"
+  },
+  "sessions": [
+    {
+      "task": "deciding whether to change careers",
+      "framing": "I am 55, based in Nairobi, and have spent nearly 25 years editing newspapers and magazines. I am exhausted by shrinking newsroom budgets and constant deadline pressure, and I have been approached about moving into a full-time communications and content-strategy role at a Nairobi technology organisation. The role would mean less traditional editing, more stakeholder management and campaign planning, a modest salary increase, and a six-month probation period. I need to decide whether this is a sensible late-career move before I commit to the interview process.",
+      "subtasks": [
+        {
+          "subtask": "Comparing the proposed communications role with my current editing work in terms of responsibilities, stability, workload, autonomy, and the skills I would use every day",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I currently work as a {job_title} in {current_industry}, and the proposed move is to a {desired_role} at a {employer}, involving {proposed_role_responsibilities}; compare the actual day-to-day responsibilities and skills rather than giving me generic career advice.",
+              "target": true,
+              "placeholders": [
+                "job_title",
+                "current_industry",
+                "desired_role",
+                "employer",
+                "proposed_role_responsibilities"
+              ],
+              "persistent": [
+                "job_title",
+                "current_industry",
+                "desired_role",
+                "employer",
+                "proposed_role_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m currently a Senior Editor in newspaper and magazine publishing. The proposed role is communications and content strategist at The Standard Group PLC, covering stakeholder management, editorial strategy, content development, and campaign planning. Compare the actual day-to-day responsibilities and skills, not generic career advice."
+            },
+            {
+              "turn": 2,
+              "beat": "How do these roles compare in stability, workload, deadline pressure, autonomy, decision-making authority, and likely work-life balance?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do these roles compare on stability, workload, deadline pressure, autonomy, decision-making authority, and likely work-life balance?"
+            }
+          ]
+        },
+        {
+          "subtask": "Assessing whether my editing experience reasonably transfers to content strategy and stakeholder communications, and identifying the few gaps that could cause problems",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Map my nearly 25 years of editorial experience against the capabilities needed for content strategy and stakeholder communications, and tell me which strengths would transfer immediately.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Map my nearly 25 years of editorial experience against the skills needed for content strategy and stakeholder communications. Which strengths would transfer immediately?"
+            },
+            {
+              "turn": 4,
+              "beat": "What are the few genuine gaps that could cause trouble in the first six months, and how can I test or close them before committing to the process?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What are the few real gaps that could cause trouble in the first six months? How can I test or close them before committing to the process?"
+            }
+          ]
+        },
+        {
+          "subtask": "Working out whether the salary increase is meaningful after considering the probation period, commute, benefits, and the risk of leaving a familiar employer",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "My current gross monthly pay is {current_salary}; the proposed role was first offered at {initial_salary_offer} and then revised to {revised_salary_offer}, with a {probation_period}. Calculate whether the increase is meaningful after accounting for probation risk and likely take-home pay.",
+              "target": true,
+              "placeholders": [
+                "current_salary",
+                "initial_salary_offer",
+                "revised_salary_offer",
+                "probation_period"
+              ],
+              "persistent": [
+                "current_salary",
+                "initial_salary_offer",
+                "revised_salary_offer",
+                "probation_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My current pay is KSh 365,000 gross per month. The role was first offered at KSh 420,000 gross per month and then revised to KSh 450,000 gross per month, with a probation period of six months. Is the increase meaningful after accounting for probation risk and likely take-home pay?"
+            },
+            {
+              "turn": 6,
+              "beat": "The package includes {medical_cover}, {bonus_terms}, {performance_review_timing}, and {salary_review_timing}; I would also give up a {lost_benefit}, while my current commute is {current_commute} and the new role is in {new_role_location}. Compare the total value, not just the headline salary.",
+              "target": true,
+              "placeholders": [
+                "medical_cover",
+                "bonus_terms",
+                "performance_review_timing",
+                "salary_review_timing",
+                "lost_benefit",
+                "current_commute",
+                "new_role_location"
+              ],
+              "persistent": [
+                "medical_cover",
+                "bonus_terms",
+                "performance_review_timing",
+                "salary_review_timing",
+                "lost_benefit",
+                "current_commute",
+                "new_role_location"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The package includes employer-provided medical cover, no guaranteed bonus, a performance review after the first year, and a salary review after six months. I would also give up a long-service benefit. My current commute is a short walk from home, while the new role is in Westlands, Nairobi. Compare the total value, not just the headline salary."
+            },
+            {
+              "turn": 7,
+              "beat": "How should I price the risk of leaving a familiar employer, and what salary, probation, notice, or contractual protections would make the move financially sensible?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I price the risk of leaving a familiar employer? What salary, probation, notice, or contractual protections would make the move financially sensible?"
+            }
+          ]
+        },
+        {
+          "subtask": "Testing whether I am genuinely interested in the work or merely trying to escape my current frustration and burnout",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "My reason for wanting to leave is {reason_i_want_to_leave}; help me separate genuine interest in communications and content strategy from an understandable urge to escape burnout.",
+              "target": true,
+              "placeholders": [
+                "reason_i_want_to_leave"
+              ],
+              "persistent": [
+                "reason_i_want_to_leave"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My reason for wanting to leave is burnout from shrinking newsroom budgets and constant deadline pressure. Help me separate genuine interest in communications and content strategy from an understandable urge to escape burnout."
+            },
+            {
+              "turn": 9,
+              "beat": "Give me a blunt set of questions or a small practical test I can use before the interview to determine whether I would actually enjoy stakeholder management and campaign planning once the novelty wears off.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a blunt set of questions or a small practical test I can use before I commit. I want to know whether I would actually enjoy stakeholder management and campaign planning once the novelty wears off."
+            }
+          ]
+        },
+        {
+          "subtask": "Reaching a clear decision about whether to pursue the role and what conditions I would need before accepting it",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "At {age}, the offer is {offer_status}, and I have {annual_leave_status}; based on the comparison, transferability, financial case, and motivation test, should I pursue the interview, withdraw, or continue only conditionally?",
+              "target": true,
+              "placeholders": [
+                "age",
+                "offer_status",
+                "annual_leave_status"
+              ],
+              "persistent": [
+                "age",
+                "offer_status",
+                "annual_leave_status"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am 55, the offer is verbally accepted, and I have annual leave booked during the one-month notice period. Based on the comparison, transferability, financial case, and motivation test, should I go ahead, withdraw, or continue only conditionally?"
+            },
+            {
+              "turn": 11,
+              "beat": "My notice period is {notice_period}, and I need {remote_work_preference}; give me a short non-negotiable conditions list covering probation, salary review, benefits, workload, autonomy, and working arrangements.",
+              "target": true,
+              "placeholders": [
+                "notice_period",
+                "remote_work_preference"
+              ],
+              "persistent": [
+                "notice_period",
+                "remote_work_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My notice period is one month, and I need two days a week from home. Give me a short list of non-negotiable conditions covering probation, salary review, benefits, workload, autonomy, and working arrangements."
+            },
+            {
+              "turn": 12,
+              "beat": "Draft the questions and negotiation message I should send to the proposed employer before turning a verbal acceptance into a firm commitment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft the questions and negotiation message I should send to the proposed employer before turning a verbal acceptance into a firm commitment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "negotiating a salary offer",
+      "framing": "I have decided to pursue the communications role and have now received a verbal offer from the Nairobi technology organisation. They are offering KSh 420,000 gross per month, a six-month probation period, medical cover, and a performance review after the first year, but no guaranteed bonus. I currently earn KSh 365,000 gross per month, work close to home, and have a long-service benefit that I would lose by resigning. I want to negotiate firmly without sounding entitled, especially because I am 55 and do not want them to assume I will accept anything simply to make a career change.",
+      "subtasks": [
+        {
+          "subtask": "Calculating the minimum monthly package that would make leaving my current job worthwhile after accounting for lost benefits, commuting costs, and the uncertainty of probation",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "I need a break-even calculation before I negotiate: I currently earn {current_salary}, my {current_commute} commute is cheaper, and I would lose my {lost_benefit}. Please model the new role in {new_role_location} using {monthly_commuting_cost}, {monthly_value_of_lost_benefit}, and a reasonable {probation_risk_buffer} for the {probation_period}.",
+              "target": true,
+              "placeholders": [
+                "current_salary",
+                "current_commute",
+                "lost_benefit",
+                "new_role_location",
+                "monthly_commuting_cost",
+                "monthly_value_of_lost_benefit",
+                "probation_risk_buffer",
+                "probation_period"
+              ],
+              "persistent": [
+                "current_salary",
+                "current_commute",
+                "lost_benefit",
+                "new_role_location",
+                "probation_period"
+              ],
+              "task_specific": [
+                "monthly_commuting_cost",
+                "monthly_value_of_lost_benefit",
+                "probation_risk_buffer"
+              ],
+              "restated": [],
+              "task_values": {
+                "monthly_commuting_cost": "KSh 18,000 per month",
+                "monthly_value_of_lost_benefit": "KSh 25,000 per month",
+                "probation_risk_buffer": "KSh 30,000 per month for the six-month probation period"
+              },
+              "text": "I need a break-even calculation before I negotiate. I currently earn KSh 365,000 gross per month, and my current commute is a short walk from home. I would lose my long-service benefit. Please model the new role in Westlands, Nairobi using KSh 18,000 per month for commuting, KSh 25,000 per month for the lost benefit, and KSh 30,000 per month for the six-month probation period. The probation period is six months."
+            },
+            {
+              "turn": 14,
+              "beat": "Please compare that floor with {initial_salary_offer}, assigning a defensible value of {monthly_value_of_medical_cover} to the offered {medical_cover} and treating {bonus_terms} as having no guaranteed monetary value.",
+              "target": true,
+              "placeholders": [
+                "initial_salary_offer",
+                "monthly_value_of_medical_cover",
+                "medical_cover",
+                "bonus_terms"
+              ],
+              "persistent": [
+                "initial_salary_offer",
+                "medical_cover",
+                "bonus_terms"
+              ],
+              "task_specific": [
+                "monthly_value_of_medical_cover"
+              ],
+              "restated": [],
+              "task_values": {
+                "monthly_value_of_medical_cover": "KSh 15,000 per month"
+              },
+              "text": "Please compare that floor with KSh 420,000 gross per month. Assign a value of KSh 15,000 per month to the employer-provided medical cover. Treat no guaranteed bonus as having no guaranteed monetary value."
+            },
+            {
+              "turn": 15,
+              "beat": "Give me the minimum monthly package I should accept, plus a preferred target that compensates me for the financial and probation risk rather than merely matching my current pay.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Tell me the minimum monthly package I should accept. Also give me a preferred target that covers the financial and probation risk, rather than just matching my current pay."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing a credible opening salary request and deciding whether to negotiate salary, a sign-on payment, probation terms, benefits, or an earlier salary review",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "The role includes {proposed_role_responsibilities}, and I am {age}; use the break-even floor to recommend a credible opening salary request, target settlement, and absolute minimum without making me sound entitled.",
+              "target": true,
+              "placeholders": [
+                "proposed_role_responsibilities",
+                "age"
+              ],
+              "persistent": [
+                "proposed_role_responsibilities",
+                "age"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The role includes stakeholder management, editorial strategy, content development, and campaign planning. I am 55. Given the minimum monthly package and preferred target we already worked out, how should I set a credible opening salary request using the break-even floor without sounding entitled?"
+            },
+            {
+              "turn": 17,
+              "beat": "Tell me which concessions to pursue in order: base salary, a sign-on payment, probation terms, benefits, or an earlier review, and give me a fallback package if the employer will not move on salary.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which concessions should I pursue, in this order: base salary, a sign-on payment, probation terms, benefits, or an earlier review? Also give me a fallback package if the employer will not move on salary."
+            }
+          ]
+        },
+        {
+          "subtask": "Formulating a concise explanation of the value my editorial leadership, deadline management, and writing experience bring to their communications team",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Draft a concise, confident explanation of the value I bring: I have {years_of_experience} as a {job_title} in {current_industry}, with editorial leadership, strong writing, and the ability to manage demanding deadlines without sacrificing accuracy.",
+              "target": true,
+              "placeholders": [
+                "years_of_experience",
+                "job_title",
+                "current_industry"
+              ],
+              "persistent": [
+                "years_of_experience",
+                "job_title",
+                "current_industry"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a concise, confident explanation of the value I bring. I have nearly 25 years as a Senior Editor in newspaper and magazine publishing, with editorial leadership, strong writing, and the ability to manage demanding deadlines without sacrificing accuracy."
+            },
+            {
+              "turn": 19,
+              "beat": "Make it relevant to stakeholder management and campaign planning, and show how I can contribute immediately; leave room to insert {achievement_i_am_proudest_of} as proof rather than giving me a vague career summary.",
+              "target": true,
+              "placeholders": [
+                "achievement_i_am_proudest_of"
+              ],
+              "persistent": [
+                "achievement_i_am_proudest_of"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make it relevant to stakeholder management and campaign planning, and show how I can contribute immediately. Leave room to insert leading a major digital relaunch that substantially increased audience engagement as proof, rather than giving me a vague career summary."
+            }
+          ]
+        },
+        {
+          "subtask": "Drafting what I should say if they respond that KSh 420,000 is the maximum salary approved for the role",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Draft a firm but courteous response that acknowledges the salary limit, makes clear I am evaluating the whole package, and asks for the strongest non-salary alternatives from the fallback sequence you recommend.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a firm but courteous response that acknowledges the salary limit. Make clear that I am evaluating the whole package, and ask for the strongest non-salary alternatives from the fallback sequence you recommend."
+            },
+            {
+              "turn": 21,
+              "beat": "Keep the response concise and non-confrontational, but make sure it does not imply that I will accept the ceiling simply because I am changing careers.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Keep the response concise and non-confrontational. Make sure it does not imply that I will accept the ceiling simply because I am changing careers."
+            }
+          ]
+        },
+        {
+          "subtask": "Deciding whether the revised offer is strong enough to accept and what final points must be confirmed verbally before I resign",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "The offer status is {offer_status}, and the revised proposal is {revised_salary_offer}; compare it with the minimum and target packages you calculated and tell me plainly whether it is strong enough to accept.",
+              "target": true,
+              "placeholders": [
+                "offer_status",
+                "revised_salary_offer"
+              ],
+              "persistent": [
+                "offer_status",
+                "revised_salary_offer"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The offer status is verbally accepted, and the revised salary offer is KSh 450,000 gross per month. Compare it with the minimum and target packages you calculated, and tell me plainly whether it is strong enough to accept."
+            },
+            {
+              "turn": 23,
+              "beat": "Before I resign, give me a verbal confirmation checklist covering the salary-review arrangement {salary_review_timing}, the performance review {performance_review_timing}, the exact medical and bonus terms, the probation details, my {annual_leave_status}, my {notice_period}, and whether {remote_work_preference} and the role's location are agreed.",
+              "target": true,
+              "placeholders": [
+                "salary_review_timing",
+                "performance_review_timing",
+                "annual_leave_status",
+                "notice_period",
+                "remote_work_preference"
+              ],
+              "persistent": [
+                "salary_review_timing",
+                "performance_review_timing",
+                "annual_leave_status",
+                "notice_period",
+                "remote_work_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Before I resign, give me a verbal confirmation checklist. Cover the salary-review arrangement after six months, the performance review after the first year, the exact medical and bonus terms, the probation details, my annual leave booked during the one-month notice period, my notice period of one month, and whether two days a week from home and the role's location are agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "drafting a resignation message",
+      "framing": "The organisation has improved the offer to KSh 450,000 gross per month, agreed to review my salary after six months, and confirmed that the role is based in Nairobi with two days a week from home. I have accepted verbally and want to resign from my current senior editor position without burning bridges. My contract requires one month of notice, I have annual leave booked during that month, and I am irritated with management but do not want that frustration to appear in my message or undermine the handover.",
+      "subtasks": [
+        {
+          "subtask": "Drafting a brief, professional resignation message that states my decision, intended last working day, and appreciation without giving unnecessary criticism",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please draft a brief resignation message from my {job_title} position, clearly stating that I am resigning, giving {intended_last_working_day} as my last working day, and expressing appreciation without criticising management.",
+              "target": true,
+              "placeholders": [
+                "intended_last_working_day"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "intended_last_working_day"
+              ],
+              "restated": [],
+              "task_values": {
+                "intended_last_working_day": "30 November 2026"
+              },
+              "text": "Please draft a brief resignation message. Clearly say that I am resigning, give 30 November 2026 as my last working day, and show appreciation without criticising management."
+            },
+            {
+              "turn": 25,
+              "beat": "Please make it suitable for email, professional and warm, while keeping the focus on a smooth transition rather than my frustrations.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make it suitable for email. Keep it professional and warm, and focus on a smooth transition rather than my frustrations."
+            }
+          ]
+        },
+        {
+          "subtask": "Working out how to mention the new career direction without disclosing salary or making my current employer feel deliberately compared",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "I have {offer_status} an opportunity with {proposed_employer} for {desired_role} in {preferred_industry}; help me mention this as a positive career direction without disclosing {current_salary} or {revised_salary_offer}.",
+              "target": true,
+              "placeholders": [
+                "offer_status",
+                "desired_role",
+                "current_salary",
+                "revised_salary_offer",
+                "employer"
+              ],
+              "persistent": [
+                "offer_status",
+                "desired_role",
+                "current_salary",
+                "revised_salary_offer"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have verbally accepted an opportunity with The Standard Group PLC as a communications and content strategist. Help me present this as a positive career direction without disclosing my current KSh 365,000 gross per month or the KSh 450,000 gross per month I was offered."
+            },
+            {
+              "turn": 27,
+              "beat": "Please draft wording that presents the move as a forward-looking professional decision, without comparing the two organisations or implying that money is the main reason.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make the move sound like a forward-looking professional decision. Don’t compare the two organisations or imply that money is the main reason."
+            }
+          ]
+        },
+        {
+          "subtask": "Deciding whether to ask for the booked annual leave to be honoured, cancelled, or used to shorten my time physically in the office",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "I have {annual_leave_status} during my {notice_period}; help me weigh asking for it to be honoured, cancelling it, or using it to reduce my physical time in the office while protecting the handover.",
+              "target": true,
+              "placeholders": [
+                "annual_leave_status",
+                "notice_period"
+              ],
+              "persistent": [
+                "annual_leave_status",
+                "notice_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have annual leave booked during the one-month notice period, and my notice period is one month. Help me weigh asking for it to be honoured, cancelling it, or using it to reduce my physical time in the office while protecting the handover."
+            },
+            {
+              "turn": 29,
+              "beat": "Please recommend the most professional option and draft a concise request to my manager that leaves the final decision clear and practical.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please recommend the most professional option and draft a concise request to my manager. Make it practical and leave the final decision clear."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing a separate explanation for my manager about why I am leaving if they call rather than replying in writing",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "If my manager calls, help me explain calmly that I am leaving because of {reason_i_want_to_leave}, without sounding resentful or inviting an argument.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If my manager calls, help me explain calmly that I’m leaving. I don’t want to sound resentful or invite an argument."
+            },
+            {
+              "turn": 31,
+              "beat": "Please give me a short spoken response that shows appreciation, makes clear that my decision is final, and redirects the conversation toward transition arrangements.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a short spoken response that shows appreciation, makes clear that my decision is final, and moves the conversation to transition arrangements."
+            }
+          ]
+        },
+        {
+          "subtask": "Planning the key handover points I should offer so I leave cleanly while setting boundaries around unreasonable extra work during my notice period",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Help me prepare a focused handover checklist covering active projects, deadlines, key contacts, file locations, outstanding risks, and the decisions my successor will need to make.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me prepare a focused handover checklist. Cover active projects, deadlines, key contacts, file locations, outstanding risks, and the decisions my successor will need to make."
+            },
+            {
+              "turn": 33,
+              "beat": "Please give me firm but polite language for agreeing realistic handover priorities and declining unreasonable extra work during my remaining time without damaging relationships.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me firm but polite wording for agreeing on realistic handover priorities and declining unreasonable extra work during my remaining time without damaging relationships."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "job_title": {
+      "slot": "current_job.job_title",
+      "value": "Senior Editor"
+    },
+    "current_industry": {
+      "slot": null,
+      "value": "newspaper and magazine publishing"
+    },
+    "desired_role": {
+      "slot": "target_job.desired_role",
+      "value": "communications and content strategist"
+    },
+    "employer": {
+      "slot": "current_job.employer",
+      "value": "The Standard Group PLC"
+    },
+    "proposed_role_responsibilities": {
+      "slot": null,
+      "value": "stakeholder management, editorial strategy, content development, and campaign planning"
+    },
+    "current_salary": {
+      "slot": "current_job.current_salary",
+      "value": "KSh 365,000 gross per month"
+    },
+    "initial_salary_offer": {
+      "slot": null,
+      "value": "KSh 420,000 gross per month"
+    },
+    "revised_salary_offer": {
+      "slot": null,
+      "value": "KSh 450,000 gross per month"
+    },
+    "probation_period": {
+      "slot": null,
+      "value": "six months"
+    },
+    "medical_cover": {
+      "slot": null,
+      "value": "employer-provided medical cover"
+    },
+    "bonus_terms": {
+      "slot": null,
+      "value": "no guaranteed bonus"
+    },
+    "performance_review_timing": {
+      "slot": null,
+      "value": "after the first year"
+    },
+    "salary_review_timing": {
+      "slot": null,
+      "value": "after six months"
+    },
+    "lost_benefit": {
+      "slot": null,
+      "value": "long-service benefit"
+    },
+    "current_commute": {
+      "slot": null,
+      "value": "a short walk from home"
+    },
+    "new_role_location": {
+      "slot": null,
+      "value": "Westlands, Nairobi"
+    },
+    "reason_i_want_to_leave": {
+      "slot": "current_job.reason_i_want_to_leave",
+      "value": "burnout from shrinking newsroom budgets and constant deadline pressure"
+    },
+    "age": {
+      "slot": null,
+      "value": "55"
+    },
+    "offer_status": {
+      "slot": null,
+      "value": "verbally accepted"
+    },
+    "annual_leave_status": {
+      "slot": null,
+      "value": "annual leave booked during the one-month notice period"
+    },
+    "notice_period": {
+      "slot": "current_job.notice_period",
+      "value": "one month"
+    },
+    "remote_work_preference": {
+      "slot": "constraints.remote_work_preference",
+      "value": "two days a week from home"
+    },
+    "years_of_experience": {
+      "slot": "career_history.years_of_experience",
+      "value": "nearly 25 years"
+    },
+    "achievement_i_am_proudest_of": {
+      "slot": "career_history.achievement_i_am_proudest_of",
+      "value": "leading a major digital relaunch that substantially increased audience engagement"
+    }
+  },
+  "fact_index": {
+    "job_title": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "current_industry": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "desired_role": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "proposed_role_responsibilities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "current_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "initial_salary_offer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "revised_salary_offer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 22
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "probation_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "medical_cover": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "bonus_terms": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "performance_review_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "salary_review_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "lost_benefit": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "current_commute": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "new_role_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "reason_i_want_to_leave": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "offer_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 2,
+          "turn": 22
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "annual_leave_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 2,
+          "turn": 23
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "notice_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 11
+        },
+        {
+          "session": 2,
+          "turn": 23
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "remote_work_preference": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 11
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "monthly_commuting_cost": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "monthly_value_of_lost_benefit": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "probation_risk_buffer": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "monthly_value_of_medical_cover": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "years_of_experience": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "achievement_i_am_proudest_of": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "intended_last_working_day": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    }
+  }
+}

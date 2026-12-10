@@ -1,0 +1,1588 @@
+{
+  "persona_id": "insurance_claims_south_01",
+  "domain": "insurance claims",
+  "text": "A car mechanic who specializes in restoring vintage cars and operates his own workshop. Born on 1 March 1995, currently living in Mumbai, India.",
+  "age_band": "25-34",
+  "region": "South Asia",
+  "persona_facts": {
+    "name": "Arjun Mehta",
+    "birth_day_and_month": "1 March",
+    "birth_year": 1995,
+    "nationality": "Indian",
+    "occupation": "car mechanic specializing in restoring vintage cars",
+    "current_city": "Mumbai",
+    "current_country": "India"
+  },
+  "source_description": "A car mechanic who specializes in restoring vintage cars and operates a workshop next to the billionaire's garage",
+  "known_facts": {
+    "birth_day_and_month": "12 July",
+    "birth_year": "1995",
+    "occupation": "car mechanic",
+    "current_city": "Mumbai",
+    "current_country": "India",
+    "occupation_specialization": "restoring vintage cars",
+    "workshop_location_relation": "next to the billionaire's garage",
+    "make_and_model": "Maruti Swift",
+    "registration_year": "2018",
+    "type_of_car_cover": "comprehensive",
+    "car_excess": "₹5,000",
+    "car_renewal_month": "next month",
+    "accident_month": "March",
+    "accident_traffic_conditions": "slow traffic",
+    "accident_route": "from my vintage-car workshop in Mumbai to a customer’s garage",
+    "accident_injury_status": "Nobody was injured",
+    "other_driver_phone_admission": "they were looking at their phone",
+    "vehicle_damage": "rear bumper, boot lid, and parking sensor",
+    "claim_reporting_deadline": "five-day",
+    "claim_notification_delay": "four days afterward",
+    "pre_accident_driving_condition": "driving the car normally before the collision",
+    "insurer_rust_reason": "old rust",
+    "second_incident_timing": "Two months later",
+    "second_incident_damage": "scratched and dented",
+    "second_incident_cause": "a customer’s delivery trolley rolled into it outside my workshop",
+    "repair_estimate": "₹18,000",
+    "renewal_premium_increase": "about ₹7,000",
+    "delivery_company_payment_status": "has not offered to pay",
+    "maximum_excess_i_can_afford": "₹10,000",
+    "monsoon_location": "Mumbai",
+    "requested_policy_features": "roadside assistance, cashless repairs, and protection against theft",
+    "cheaper_policy_cover": "basic comprehensive cover",
+    "more_expensive_policy_features": "engine protection, zero-depreciation cover, and a higher insured declared value",
+    "partner_move_status": "has recently moved in with me in Mumbai",
+    "partner_driving_experience": "three years",
+    "partner_licence": "Indian licence",
+    "partner_accident_claim_history": "no accidents or claims",
+    "partner_monthly_mileage": "about 300 kilometres a month",
+    "partner_vehicle_use": "to collect parts and occasionally commute to my workshop",
+    "main_driver_status": "I remain the main driver",
+    "vehicle_owner_status": "I remain the owner",
+    "claims_at_renewal": "the rear-end claim and the later trolley damage",
+    "garage_i_want_repairs_done_at": "my workshop"
+  },
+  "sessions": [
+    {
+      "task": "making a claim after a minor car accident",
+      "framing": "In March, while driving my 2018 Maruti Swift from my vintage-car workshop in Mumbai to a customer’s garage, I was lightly hit from behind in slow traffic. Nobody was injured, but my rear bumper, boot lid, and parking sensor were damaged. The other driver admits they were looking at their phone, while my own comprehensive policy has a ₹5,000 excess and a five-day reporting deadline.",
+      "subtasks": [
+        {
+          "subtask": "What information I should collect from the other driver and witnesses, and what I should explain about the accident sequence",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Please give me a checklist of the other driver's identity, contact, vehicle, insurer, policy, and registration details, plus the names and contact information of any witnesses. I will explain that in {accident_month}, in {accident_traffic_conditions}, I was travelling {accident_route} and was {pre_accident_driving_condition} before the rear impact; {accident_injury_status}, the other driver admitted {other_driver_phone_admission}, and the damage was {vehicle_damage}.",
+              "target": true,
+              "placeholders": [
+                "accident_month",
+                "accident_traffic_conditions",
+                "accident_route",
+                "pre_accident_driving_condition",
+                "accident_injury_status",
+                "other_driver_phone_admission",
+                "vehicle_damage"
+              ],
+              "persistent": [
+                "accident_month",
+                "accident_traffic_conditions",
+                "accident_route",
+                "pre_accident_driving_condition",
+                "accident_injury_status",
+                "other_driver_phone_admission",
+                "vehicle_damage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist of the other driver's identity, contact, vehicle, insurer, policy, and registration details, plus the names and contact information of any witnesses? I’ll say that in March, in slow traffic, I was travelling from my vintage-car workshop in Mumbai to a customer's garage and was driving normally before the rear impact. Nobody was injured. The other driver admitted looking at their phone. The damage was damage to the rear bumper, boot lid, and parking sensor."
+            },
+            {
+              "turn": 2,
+              "beat": "What photographs, traffic-camera footage, phone messages, repair records, and written witness statements should I obtain, and how should I preserve the other driver's admission without overstating or speculating about the facts?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What photos, traffic-camera footage, phone messages, repair records, and written witness statements should I get? How should I preserve the other driver's admission without overstating or guessing about the facts?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the damage appears consistent with a low-speed rear impact and whether I should drive the car to my workshop or arrange inspection first",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "For my {make_and_model}, registered in {registration_year}, does the described bumper, boot-lid, and sensor damage appear mechanically consistent with a low-speed rear impact, and what hidden damage should an assessor check?",
+              "target": true,
+              "placeholders": [
+                "make_and_model",
+                "registration_year"
+              ],
+              "persistent": [
+                "make_and_model",
+                "registration_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For my 2018 Maruti Swift, registered in 2018, does the damage to the rear bumper, boot lid, and parking sensor look mechanically consistent with a low-speed rear impact? What hidden damage should an assessor check?"
+            },
+            {
+              "turn": 4,
+              "beat": "Should I drive the car to an inspection or repair site, or arrange an insurer inspection or tow first? Please give me a short list of safety checks and warning signs that would mean I should not drive it.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should I drive the car to an inspection or repair site, or arrange an insurer inspection or tow first? Please give me a short list of safety checks and warning signs that mean I should not drive it."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I should claim under my own policy, pursue the other driver’s insurer, or do both without risking a duplicated recovery",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "My policy is {type_of_car_cover}; should I notify and claim under my own policy immediately, pursue the other driver's insurer as a third-party claim, or notify both while making clear that I seek only one recovery?",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover"
+              ],
+              "persistent": [
+                "type_of_car_cover"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My policy is comprehensive car insurance. Should I notify and claim under my own policy immediately, pursue the other driver's insurer as a third-party claim, or notify both and make clear that I seek only one recovery?"
+            },
+            {
+              "turn": 6,
+              "beat": "{second_incident_timing}, a customer’s delivery trolley caused a separate loss that was {second_incident_damage}; {delivery_company_payment_status}. How should I pursue that separately, document the two incidents, and coordinate any insurer payments so I do not recover twice for the same damage?",
+              "target": true,
+              "placeholders": [
+                "second_incident_timing",
+                "second_incident_damage",
+                "delivery_company_payment_status"
+              ],
+              "persistent": [
+                "delivery_company_payment_status"
+              ],
+              "task_specific": [
+                "second_incident_timing",
+                "second_incident_damage"
+              ],
+              "restated": [],
+              "task_values": {
+                "second_incident_timing": "in April, after the March rear-end collision",
+                "second_incident_damage": "a dent and paint scratches on the left rear quarter panel"
+              },
+              "text": "in April, after the March rear-end collision, a customer's delivery trolley caused a separate loss. It was a dent and paint scratches on the left rear quarter panel, and has not offered to pay. How should I pursue that separately, document the two incidents, and coordinate any insurer payments so I do not recover twice for the same damage?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the ₹5,000 excess and a possible no-claims discount reduction affect the likely value of making the claim",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "My policy excess is {car_excess}, and I can afford up to {maximum_excess_i_can_afford}. Using the available {repair_estimate}, please estimate the net benefit of claiming after the excess, including likely inspection, depreciation, and any unrepaired or hidden damage.",
+              "target": true,
+              "placeholders": [
+                "car_excess",
+                "maximum_excess_i_can_afford",
+                "repair_estimate"
+              ],
+              "persistent": [
+                "car_excess",
+                "maximum_excess_i_can_afford",
+                "repair_estimate"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My car excess is ₹5,000, and I can afford up to ₹10,000. Using the available ₹18,000, please estimate the net benefit of claiming after the excess. Include likely inspection, depreciation, and any unrepaired or hidden damage."
+            },
+            {
+              "turn": 8,
+              "beat": "My renewal is in {car_renewal_month}, and the expected premium increase is {renewal_premium_increase}; I will disclose {claims_at_renewal}. How might a no-claims discount reduction and future premiums change the claim's value compared with pursuing the other driver, and what evidence would make claiming worthwhile?",
+              "target": true,
+              "placeholders": [
+                "car_renewal_month",
+                "renewal_premium_increase",
+                "claims_at_renewal"
+              ],
+              "persistent": [
+                "car_renewal_month",
+                "renewal_premium_increase",
+                "claims_at_renewal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My renewal is in June, and the expected premium increase is ₹7,000. I will disclose the March rear-end claim and the later trolley-damage incident. How might a no-claims discount reduction and future premiums change the claim's value compared with pursuing the other driver? What evidence would make claiming worthwhile?"
+            }
+          ]
+        },
+        {
+          "subtask": "What concise account of the accident I should give my insurer and what outcome to request",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "I reported the collision {claim_notification_delay} after it happened, although the policy has a {claim_reporting_deadline} reporting deadline. Please draft a concise, factual notification using the accident sequence already described, and explain how to address the late notice without admitting fault or inventing details.",
+              "target": true,
+              "placeholders": [
+                "claim_notification_delay",
+                "claim_reporting_deadline"
+              ],
+              "persistent": [
+                "claim_notification_delay",
+                "claim_reporting_deadline"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I reported the collision six days after the accident, and the policy gives five days for reporting. Please draft a concise, factual notification using the accident sequence already described. Also explain how to address the late notice without admitting fault or inventing details."
+            },
+            {
+              "turn": 10,
+              "beat": "What specific outcome should I request: prompt claim registration, an inspection, written confirmation that late reporting is accepted, recovery from the other driver's insurer, and authorisation for repairs at {garage_i_want_repairs_done_at}?",
+              "target": true,
+              "placeholders": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "persistent": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What specific outcome should I request: prompt claim registration, an inspection, written confirmation that late reporting is accepted, recovery from the other driver's insurer, and authorisation for repairs at my vintage-car workshop in Mumbai?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "deciding whether a small claim is worth making",
+      "framing": "Two months later, my everyday hatchback was scratched and dented when a customer’s delivery trolley rolled into it outside my workshop. The body shop estimate is ₹18,000, my policy excess is ₹5,000, and I expect my renewal premium to rise by about ₹7,000 if I make a claim and lose my no-claims discount. There is no disagreement about how the damage happened, but the delivery company has not offered to pay.",
+      "subtasks": [
+        {
+          "subtask": "How much I would actually recover after the excess if I claim under my policy",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "My body-shop estimate is {repair_estimate}, and my policy excess is {car_excess}; please calculate the insurer's net payout and what I would pay myself if I claim.",
+              "target": true,
+              "placeholders": [
+                "repair_estimate",
+                "car_excess"
+              ],
+              "persistent": [
+                "repair_estimate",
+                "car_excess"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My body-shop estimate is ₹18,000, and my policy excess is ₹5,000. Can you work out the insurer's net payout and what I'd pay myself if I claim?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the expected ₹7,000 renewal increase and loss of my no-claims discount change the comparison with paying for repairs myself",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "Please include {renewal_premium_increase} and the cost of losing my no-claims discount when comparing the total financial effect of claiming with paying for the repairs myself.",
+              "target": true,
+              "placeholders": [
+                "renewal_premium_increase"
+              ],
+              "persistent": [
+                "renewal_premium_increase"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include ₹7,000 and the cost of losing my no-claims discount when comparing the total financial effect of claiming with paying for the repairs myself."
+            },
+            {
+              "turn": 13,
+              "beat": "Can you show the break-even point and explain whether the claim would still make financial sense over the next renewal period?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you show me the break-even point and explain whether claiming would still make financial sense over the next renewal period?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the delivery company’s responsibility is strong enough to pursue before making an insurance claim",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "The damage was caused by {second_incident_cause}, and {delivery_company_payment_status}; please assess how strong my case is and what evidence would support pursuing the delivery company before claiming.",
+              "target": true,
+              "placeholders": [
+                "second_incident_cause",
+                "delivery_company_payment_status"
+              ],
+              "persistent": [
+                "delivery_company_payment_status"
+              ],
+              "task_specific": [
+                "second_incident_cause"
+              ],
+              "restated": [],
+              "task_values": {
+                "second_incident_cause": "a delivery company's trolley striking the car"
+              },
+              "text": "The damage was caused by a delivery company's trolley striking the car, and the delivery company has not offered to pay. How strong is my case, and what evidence would support pursuing the delivery company before claiming?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the decision changes if the repair estimate increases to ₹30,000 or if hidden damage is found",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "If the estimate rises to {higher_repair_estimate}, please recalculate the net benefit of claiming after the excess and the likely renewal costs.",
+              "target": true,
+              "placeholders": [
+                "higher_repair_estimate"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "higher_repair_estimate"
+              ],
+              "restated": [],
+              "task_values": {
+                "higher_repair_estimate": "₹30,000"
+              },
+              "text": "If the estimate rises to ₹30,000, can you recalculate the net benefit of claiming after the excess and the likely renewal costs?"
+            },
+            {
+              "turn": 16,
+              "beat": "If {hidden_damage} is found during the repair, explain how I should document it and whether that changes the best time or route for making a claim.",
+              "target": true,
+              "placeholders": [
+                "hidden_damage"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "hidden_damage"
+              ],
+              "restated": [],
+              "task_values": {
+                "hidden_damage": "additional damage behind the bumper"
+              },
+              "text": "If additional damage behind the bumper is found during the repair, how should I document it? Would that change the best time or route for making a claim?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which option is financially and practically sensible given that I want to keep my claims history clean",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "I want to keep my claims history clean and can afford up to {maximum_excess_i_can_afford}; considering the financial comparison and the possibility of pursuing the delivery company, which option do you recommend?",
+              "target": true,
+              "placeholders": [
+                "maximum_excess_i_can_afford"
+              ],
+              "persistent": [
+                "maximum_excess_i_can_afford"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want to keep my claims history clean and can afford up to ₹10,000. Considering the financial comparison and the possibility of pursuing the delivery company, which option do you recommend?"
+            },
+            {
+              "turn": 18,
+              "beat": "At renewal I will need to disclose {claims_at_renewal}; please give me a practical step-by-step plan that preserves my options while avoiding an unnecessary claim.",
+              "target": true,
+              "placeholders": [
+                "claims_at_renewal"
+              ],
+              "persistent": [
+                "claims_at_renewal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "At renewal, I will need to disclose the March rear-end claim and the later trolley-damage incident. Please give me a practical step-by-step plan that preserves my options while avoiding an unnecessary claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "challenging a rejected claim",
+      "framing": "My insurer rejected the rear-end accident claim from March, saying the bumper damage was caused by old rust and that I did not report the accident quickly enough, even though I notified them four days afterward and had been driving the car normally before the collision. I want to challenge the decision without making unsupported statements or accepting blame for damage caused by the other driver.",
+      "subtasks": [
+        {
+          "subtask": "How to separate the insurer’s two reasons for rejection and identify exactly what facts I need to address for each one",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "The insurer gave two separate reasons: it says the damage was caused by {insurer_rust_reason}, and that I reported the claim after {claim_notification_delay} even though the policy had a {claim_reporting_deadline} reporting period. Help me separate these issues and identify the exact policy wording, evidence, and causation questions relevant to each one.",
+              "target": true,
+              "placeholders": [
+                "insurer_rust_reason",
+                "claim_notification_delay",
+                "claim_reporting_deadline"
+              ],
+              "persistent": [
+                "claim_notification_delay",
+                "claim_reporting_deadline"
+              ],
+              "task_specific": [
+                "insurer_rust_reason"
+              ],
+              "restated": [],
+              "task_values": {
+                "insurer_rust_reason": "pre-existing rust and corrosion caused or contributed to the claimed damage"
+              },
+              "text": "The insurer gave two separate reasons. It says pre-existing rust and corrosion caused or contributed to the claimed damage. It also says I reported the claim six days after the accident, when the policy allows five days for reporting. Help me deal with these as separate issues and identify the exact policy wording, evidence, and causation questions for each one."
+            },
+            {
+              "turn": 20,
+              "beat": "Please make a two-column response plan showing what I need to prove or clarify for the rust allegation versus the reporting-delay allegation, while avoiding any unsupported statement or admission that I caused the damage.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make a two-column response plan. Show what I need to prove or clarify for the rust allegation and for the reporting-delay allegation. Avoid any unsupported statement or admission that I caused the damage."
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain the car’s pre-accident condition, the collision symptoms, and the four-day reporting delay in a clear timeline",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Help me present a factual timeline: in {accident_month}, I was travelling in {accident_traffic_conditions} on {accident_route}; I had been {pre_accident_driving_condition}; the collision resulted in {vehicle_damage}; {accident_injury_status}; and the other driver said {other_driver_phone_admission}.",
+              "target": true,
+              "placeholders": [
+                "accident_month",
+                "accident_traffic_conditions",
+                "accident_route",
+                "pre_accident_driving_condition",
+                "vehicle_damage",
+                "accident_injury_status",
+                "other_driver_phone_admission"
+              ],
+              "persistent": [
+                "accident_month",
+                "accident_traffic_conditions",
+                "accident_route",
+                "pre_accident_driving_condition",
+                "vehicle_damage",
+                "accident_injury_status",
+                "other_driver_phone_admission"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me write a factual timeline. In March, I was travelling in slow traffic from my vintage-car workshop in Mumbai to a customer's garage. I had been driving normally. The collision caused damage to the rear bumper, boot lid, and parking sensor. Nobody was injured. The other driver said they were looking at their phone."
+            },
+            {
+              "turn": 22,
+              "beat": "Please turn that timeline into neutral wording that distinguishes what I personally observed, what the other driver said, and what would require a mechanic or assessor’s opinion.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn that timeline into neutral wording. Clearly separate what I personally observed, what the other driver said, and what would need a mechanic or assessor’s opinion."
+            }
+          ]
+        },
+        {
+          "subtask": "What repair observations or witness descriptions I can provide verbally to support that the impact caused the claimed damage",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Give me a careful verbal checklist for a repairer or witness covering the location and direction of fresh deformation, paint transfer, broken mounts, displaced panels, parking-sensor faults, and any signs that could distinguish collision damage from pre-existing corrosion.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a careful verbal checklist for a repairer or witness. Cover the location and direction of fresh deformation, paint transfer, broken mounts, displaced panels, parking-sensor faults, and any signs that could distinguish collision damage from pre-existing corrosion."
+            },
+            {
+              "turn": 24,
+              "beat": "Help me describe rust accurately by separating visible pre-existing corrosion from fresh bends, cracks, scrapes, displaced parts, or other impact-related symptoms, without claiming a technical conclusion that I cannot personally establish.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me describe the rust accurately. Separate visible pre-existing corrosion from fresh bends, cracks, scrapes, displaced parts, or other impact-related symptoms. Do not make a technical conclusion that I cannot personally establish."
+            },
+            {
+              "turn": 25,
+              "beat": "Suggest questions I can ask witnesses or the repairer so their accounts stay limited to what they saw or inspected, including the car’s condition before the collision, the immediate symptoms afterward, and the absence or presence of any earlier bumper problem.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest questions I can ask witnesses or the repairer so they stick to what they saw or inspected. Include the car’s condition before the collision, the immediate symptoms afterward, and whether there was any earlier bumper problem."
+            }
+          ]
+        },
+        {
+          "subtask": "How to write a firm request for an internal review asking for the rejection to be reconsidered",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Draft a firm internal-review request for this {type_of_car_cover} claim that sets out the two rejection reasons separately, uses the neutral timeline already established, asks the insurer to reconsider causation and notification, and makes clear that I do not accept responsibility for damage caused by the other driver.",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover"
+              ],
+              "persistent": [
+                "type_of_car_cover"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a firm internal-review request for this comprehensive car insurance claim. Set out the two rejection reasons separately, use the neutral timeline already established, and ask the insurer to reconsider causation and notification. Make clear that I do not accept responsibility for damage caused by the other driver."
+            },
+            {
+              "turn": 27,
+              "beat": "Ask the insurer to arrange a further inspection or independent assessment if necessary, confirm that I reserve all rights, and give me a written decision with the applicable complaint and escalation route within a reasonable stated deadline.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Ask the insurer to arrange a further inspection or independent assessment if necessary. Confirm that I reserve all rights. Ask for a written decision, the applicable complaint and escalation route, and a response within a reasonable stated deadline."
+            }
+          ]
+        },
+        {
+          "subtask": "What escalation or settlement approach to take if the insurer upholds the rejection",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "If the internal review is upheld, help me prepare a chronological complaint to the insurer’s grievance officer and identify the appropriate Indian external escalation route, such as the Insurance Ombudsman or IRDAI’s complaint mechanism, including current eligibility, time limits, and what records to retain.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the internal review is upheld, help me prepare a chronological complaint to the insurer’s grievance officer. Identify the appropriate Indian external escalation route, such as the Insurance Ombudsman or IRDAI’s complaint mechanism, including current eligibility, time limits, and the records I should retain."
+            },
+            {
+              "turn": 29,
+              "beat": "Compare the financial and claim-history consequences of continuing the dispute, accepting a without-prejudice settlement, or paying for repairs myself: the estimate is {repair_estimate}, my policy excess is {car_excess}, and I can afford up to {maximum_excess_i_can_afford}.",
+              "target": true,
+              "placeholders": [
+                "repair_estimate",
+                "car_excess",
+                "maximum_excess_i_can_afford"
+              ],
+              "persistent": [
+                "repair_estimate",
+                "car_excess",
+                "maximum_excess_i_can_afford"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Compare the financial and claim-history consequences of continuing the dispute, accepting a without-prejudice settlement, or paying for repairs myself. The estimate is ₹18,000, my policy excess is ₹5,000, and I can afford up to ₹10,000."
+            },
+            {
+              "turn": 30,
+              "beat": "Draft settlement wording that seeks payment for the collision-related damage and permits repairs at {garage_i_want_repairs_done_at}, while expressly stating that any compromise is made without admitting that the damage was caused by rust, accepting blame for the other driver’s conduct, or waiving my right to pursue the remaining dispute.",
+              "target": true,
+              "placeholders": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "persistent": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft settlement wording that seeks payment for the collision-related damage and allows repairs at my vintage-car workshop in Mumbai. State clearly that any compromise is made without admitting that the damage was caused by rust, accepting blame for the other driver’s conduct, or waiving my right to pursue the remaining dispute."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "adding a partner as a named driver on a car policy",
+      "framing": "My partner has recently moved in with me in Mumbai and will begin driving my 2018 Maruti Swift to collect parts and occasionally commute to my workshop. They have held an Indian licence for three years, have no accidents or claims, and will drive about 300 kilometres a month. I remain the main driver and owner, and I want the cover to be accurate before they start using the car.",
+      "subtasks": [
+        {
+          "subtask": "Whether my partner’s age, licence history, clean record, and occasional business-related use are likely to change the premium or eligibility",
+          "turns": [
+            {
+              "turn": 31,
+              "beat": "My partner {partner_move_status}; their date of birth is {date_of_birth}, they hold an {partner_licence}, have {driving_experience}, and have {claims_in_the_last_five_years}. They will use the car for {partner_vehicle_use} and drive about {partner_monthly_mileage}. Could you explain whether these details are likely to affect eligibility or the premium?",
+              "target": true,
+              "placeholders": [
+                "partner_move_status",
+                "date_of_birth",
+                "partner_licence",
+                "driving_experience",
+                "partner_vehicle_use",
+                "partner_monthly_mileage"
+              ],
+              "persistent": [
+                "partner_move_status",
+                "date_of_birth",
+                "partner_licence",
+                "driving_experience",
+                "partner_vehicle_use",
+                "partner_monthly_mileage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My partner recently moved in with me in Mumbai. Their date of birth is 15 July 1997, they have an Indian driving licence and three years of driving experience. They’ll use the car for collecting parts and occasionally commuting to my workshop, and drive about 300 kilometres a month. Could these details affect eligibility or the premium?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to describe the main driver, usual parking location, annual mileage, and workshop-related journeys accurately",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "The policy should record me as {main_driver_status}. The car is parked overnight at {where_the_car_is_parked_overnight}, and its annual mileage is {annual_mileage}; how should I state these details accurately?",
+              "target": true,
+              "placeholders": [
+                "main_driver_status",
+                "where_the_car_is_parked_overnight",
+                "annual_mileage"
+              ],
+              "persistent": [
+                "main_driver_status",
+                "where_the_car_is_parked_overnight",
+                "annual_mileage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The policy should list me as the main driver. The car is parked overnight at my residence in Mumbai, and the annual mileage is 12,000 kilometres. How should I state these details accurately?"
+            },
+            {
+              "turn": 33,
+              "beat": "How should I describe journeys to my workshop and trips to collect parts so that the insurer classifies them correctly?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I describe journeys to my workshop and trips to collect parts so the insurer classifies them correctly?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether adding my partner as a named driver could affect my no-claims discount or make them a co-owner in any way",
+          "turns": [
+            {
+              "turn": 34,
+              "beat": "I remain {vehicle_owner_status}; if I add my partner as a named driver, could that affect my no-claims discount or make them a co-owner or give them any ownership rights?",
+              "target": true,
+              "placeholders": [
+                "vehicle_owner_status"
+              ],
+              "persistent": [
+                "vehicle_owner_status"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I remain the sole owner. If I add my partner as a named driver, could that affect my no-claims discount, make them a co-owner, or give them any ownership rights?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which restrictions to check, such as driving for work, carrying parts, commuting, or letting them use the car without me present",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "Please identify any policy restrictions or endorsements I should check for driving for work, carrying parts, commuting, or allowing my partner to use the car without me present.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What policy restrictions or endorsements should I check for driving for work, carrying parts, commuting, or letting my partner use the car without me?"
+            },
+            {
+              "turn": 36,
+              "beat": "If any of those uses require business-use permission or a change to the policy, how should I disclose them and what consequences should I expect?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If any of these uses need business-use permission or a policy change, how should I disclose them, and what consequences should I expect?"
+            }
+          ]
+        },
+        {
+          "subtask": "When the change should take effect and what confirmation I should obtain from the insurer in conversation",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "The car renewal is {car_renewal_month}; should the named-driver change take effect before my partner first drives, immediately, or at renewal?",
+              "target": true,
+              "placeholders": [
+                "car_renewal_month"
+              ],
+              "persistent": [
+                "car_renewal_month"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The car renewal is June. Should the named-driver change take effect before my partner first drives, immediately, or at renewal?"
+            },
+            {
+              "turn": 38,
+              "beat": "Please give me a checklist or call script for obtaining written confirmation of the effective date, named-driver status, permitted uses, revised premium, excess, and any endorsements.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you give me a checklist or call script for getting written confirmation of the effective date, named-driver status, permitted uses, revised premium, excess, and any endorsements?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "choosing a new car insurance policy",
+      "framing": "My comprehensive policy for the 2018 Maruti Swift renews next month after the rear-end claim and the later trolley damage. I want cover suitable for Mumbai traffic and monsoon flooding, with a ₹10,000 voluntary excess at most, roadside assistance, cashless repairs, and protection against theft. I am comparing a cheaper policy with basic comprehensive cover against a more expensive one with engine protection, zero-depreciation cover, and a higher insured declared value.",
+      "subtasks": [
+        {
+          "subtask": "How to compare the two policies by actual protection, exclusions, excesses, claim handling, and garage access rather than by premium alone",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "My {make_and_model}, registered in {registration_year}, has {type_of_car_cover} renewing in {car_renewal_month}. The cheaper option offers {cheaper_policy_cover}, while the more expensive option includes {more_expensive_policy_features}; please compare their actual protections, exclusions, limits, and renewal terms rather than just the premiums.",
+              "target": true,
+              "placeholders": [
+                "cheaper_policy_cover",
+                "more_expensive_policy_features"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "cheaper_policy_cover",
+                "more_expensive_policy_features"
+              ],
+              "restated": [],
+              "task_values": {
+                "cheaper_policy_cover": "comprehensive cover with third-party liability and standard own-damage protection",
+                "more_expensive_policy_features": "zero-depreciation, engine protection, roadside assistance, and cashless repairs"
+              },
+              "text": "The cheaper option has comprehensive cover with third-party liability and standard own-damage protection. The more expensive one adds zero-depreciation, engine protection, roadside assistance, and cashless repairs. Please compare their actual protection, exclusions, limits, and renewal terms, not just the premiums."
+            },
+            {
+              "turn": 40,
+              "beat": "Please compare the current {car_excess} with my {maximum_excess_i_can_afford}, including compulsory and voluntary excesses, claim deductions, depreciation, IDV limits, and circumstances in which flood, water ingress, theft, or third-party damage might be excluded.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you compare my current excess with my limit? Also include compulsory and voluntary excesses, claim deductions, depreciation, IDV limits, and when flood, water ingress, theft, or third-party damage might be excluded?"
+            },
+            {
+              "turn": 41,
+              "beat": "I want repairs carried out at {garage_i_want_repairs_done_at}; please check whether each insurer offers cashless access there, how claims are reported and inspected, whether towing or repair authorisation is delayed, and what happens if that workshop is outside the insurer's network.",
+              "target": true,
+              "placeholders": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "persistent": [
+                "garage_i_want_repairs_done_at"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want repairs done at my vintage-car workshop in Mumbai. Please check whether each insurer offers cashless access there, how claims are reported and inspected, whether towing or repair authorisation can be delayed, and what happens if the workshop is outside the insurer's network."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether engine protection and flood-related cover are worthwhile for a car regularly parked and driven during Mumbai monsoons",
+          "turns": [
+            {
+              "turn": 42,
+              "beat": "Because the car is regularly driven and parked in {monsoon_location}, please explain the practical flood risks covered by comprehensive insurance and by engine-protection add-ons, including hydrostatic lock, water-ingress damage, ECU damage, towing, and consequential engine loss.",
+              "target": true,
+              "placeholders": [
+                "monsoon_location"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "monsoon_location"
+              ],
+              "restated": [],
+              "task_values": {
+                "monsoon_location": "flood-prone areas of Mumbai"
+              },
+              "text": "The car is regularly driven and parked in flood-prone areas of Mumbai. Please explain the practical flood risks covered by comprehensive insurance and engine-protection add-ons, including hydrostatic lock, water-ingress damage, ECU damage, towing, and consequential engine loss."
+            },
+            {
+              "turn": 43,
+              "beat": "Please identify the important exclusions and claim conditions, such as driving through visibly flooded water, restarting a stalled engine, delayed reporting, pre-existing corrosion, and whether engine protection covers only internal engine parts or also transmission and electrical systems.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list the key exclusions and claim conditions. Cover driving through visibly flooded water, restarting a stalled engine, delayed reporting, pre-existing corrosion, and whether engine protection covers only internal engine parts or also transmission and electrical systems."
+            },
+            {
+              "turn": 44,
+              "beat": "Based on this usage and the likely repair cost after monsoon flooding, please tell me whether engine protection is worth the extra premium or whether the basic policy leaves an acceptable gap.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on this use and the likely repair cost after monsoon flooding, is engine protection worth the extra premium? Or does the basic policy leave an acceptable gap?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the recent claims, my partner as a named driver, and the car’s age should affect the insured declared value and premium",
+          "turns": [
+            {
+              "turn": 45,
+              "beat": "At renewal I must disclose {claims_in_the_last_five_years}; please explain how these incidents may affect my no-claims discount, underwriting, loading, claim acceptance, and future premiums, and whether the later trolley damage should be treated differently from an accident claim.",
+              "target": true,
+              "placeholders": [
+                "claims_in_the_last_five_years"
+              ],
+              "persistent": [
+                "claims_in_the_last_five_years"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "At renewal, I must disclose one rear-end accident claim and one separate trolley-damage incident. Please explain how they may affect my no-claims discount, underwriting, loading, claim acceptance, and future premiums. Should the later trolley damage be treated differently from an accident claim?"
+            },
+            {
+              "turn": 46,
+              "beat": "My partner has {driving_experience}, holds a {partner_licence}, has {partner_accident_claim_history}, drives about {partner_monthly_mileage} for {partner_vehicle_use}, and {partner_move_status}. I remain {main_driver_status} and {vehicle_owner_status}; please explain how to add my partner correctly as a named driver and how that could change the premium or claim outcome.",
+              "target": true,
+              "placeholders": [
+                "partner_accident_claim_history"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "partner_accident_claim_history"
+              ],
+              "restated": [],
+              "task_values": {
+                "partner_accident_claim_history": "no prior accident claims"
+              },
+              "text": "My partner has no prior accident claims. How do I add my partner correctly as a named driver, and how could this change the premium or claim outcome?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether zero-depreciation cover, roadside assistance, and cashless workshop access justify the additional price for my usage",
+          "turns": [
+            {
+              "turn": 47,
+              "beat": "Given my {annual_mileage} and the extra cost of the richer policy, please quantify when zero-depreciation cover would recover its price for a car of this age, including parts such as plastic, rubber, paint, glass, and replaced body panels, and note its claim-count or vehicle-age limits.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Given the extra cost of the richer policy, please work out when zero-depreciation cover would recover its price for a car of this age. Include plastic, rubber, paint, glass, and replaced body panels. Also note any claim-count or vehicle-age limits."
+            },
+            {
+              "turn": 48,
+              "beat": "Please assess whether roadside assistance is useful for my driving pattern, including flood breakdowns, towing, battery or puncture help, keys, and the distance or call-out limits, and compare those benefits with their likely standalone cost.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please assess whether roadside assistance is useful for my driving pattern. Include flood breakdowns, towing, battery or puncture help, keys, and distance or call-out limits. Also compare it with the likely standalone cost."
+            }
+          ]
+        },
+        {
+          "subtask": "Which policy best balances reliable claims support, useful protection, and a manageable renewal cost",
+          "turns": [
+            {
+              "turn": 49,
+              "beat": "Please produce a side-by-side recommendation that ranks both policies on flood and engine protection, theft and total-loss settlement, zero-depreciation value, roadside assistance, cashless repair access, exclusions, excess exposure, and claims service—not merely on the quoted premium.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a side-by-side recommendation. Rank both policies on flood and engine protection, theft and total-loss settlement, zero-depreciation value, roadside assistance, cashless repair access, exclusions, excess exposure, and claims service—not just the quoted premium."
+            },
+            {
+              "turn": 50,
+              "beat": "The renewal increase is {renewal_premium_increase}; please calculate the practical break-even point for the richer policy and tell me which optional covers I should retain, remove, or negotiate while keeping my excess within {maximum_excess_i_can_afford}.",
+              "target": true,
+              "placeholders": [
+                "renewal_premium_increase",
+                "maximum_excess_i_can_afford"
+              ],
+              "persistent": [
+                "renewal_premium_increase",
+                "maximum_excess_i_can_afford"
+              ],
+              "task_specific": [],
+              "restated": [
+                "maximum_excess_i_can_afford"
+              ],
+              "task_values": {},
+              "text": "The renewal increase is ₹7,000. Please calculate the practical break-even point for the richer policy and tell me which optional covers to retain, remove, or negotiate, while keeping my excess within ₹10,000."
+            },
+            {
+              "turn": 51,
+              "beat": "Please give me a final choice for my usage, a short list of questions to ask each insurer before buying, and the exact claim, driver, IDV, garage, and flood-cover confirmations I should obtain in writing so that the cheaper policy is not recommended on price alone.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a final choice for my use and a short list of questions to ask each insurer before buying. Also list the exact claim, driver, IDV, garage, and flood-cover confirmations I should get in writing, so the cheaper policy is not recommended on price alone."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "accident_month": {
+      "slot": null,
+      "value": "March"
+    },
+    "accident_traffic_conditions": {
+      "slot": null,
+      "value": "slow traffic"
+    },
+    "accident_route": {
+      "slot": null,
+      "value": "from my vintage-car workshop in Mumbai to a customer's garage"
+    },
+    "pre_accident_driving_condition": {
+      "slot": null,
+      "value": "driving normally"
+    },
+    "accident_injury_status": {
+      "slot": null,
+      "value": "nobody was injured"
+    },
+    "other_driver_phone_admission": {
+      "slot": null,
+      "value": "looking at their phone"
+    },
+    "vehicle_damage": {
+      "slot": null,
+      "value": "damage to the rear bumper, boot lid, and parking sensor"
+    },
+    "make_and_model": {
+      "slot": "vehicle.make_and_model",
+      "value": "2018 Maruti Swift"
+    },
+    "registration_year": {
+      "slot": "vehicle.registration_year",
+      "value": "2018"
+    },
+    "type_of_car_cover": {
+      "slot": "car_insurance.type_of_car_cover",
+      "value": "comprehensive car insurance"
+    },
+    "delivery_company_payment_status": {
+      "slot": null,
+      "value": "has not offered to pay"
+    },
+    "car_excess": {
+      "slot": "car_insurance.car_excess",
+      "value": "₹5,000"
+    },
+    "maximum_excess_i_can_afford": {
+      "slot": "constraints.maximum_excess_i_can_afford",
+      "value": "₹10,000"
+    },
+    "repair_estimate": {
+      "slot": null,
+      "value": "₹18,000"
+    },
+    "car_renewal_month": {
+      "slot": "car_insurance.car_renewal_month",
+      "value": "June"
+    },
+    "renewal_premium_increase": {
+      "slot": null,
+      "value": "₹7,000"
+    },
+    "claims_at_renewal": {
+      "slot": null,
+      "value": "the March rear-end claim and the later trolley-damage incident"
+    },
+    "claim_notification_delay": {
+      "slot": null,
+      "value": "six days after the accident"
+    },
+    "claim_reporting_deadline": {
+      "slot": null,
+      "value": "five days"
+    },
+    "garage_i_want_repairs_done_at": {
+      "slot": "constraints.garage_i_want_repairs_done_at",
+      "value": "my vintage-car workshop in Mumbai"
+    },
+    "partner_move_status": {
+      "slot": null,
+      "value": "recently moved in with me in Mumbai"
+    },
+    "date_of_birth": {
+      "slot": "partner.date_of_birth",
+      "value": "15 July 1997"
+    },
+    "partner_licence": {
+      "slot": null,
+      "value": "Indian driving licence"
+    },
+    "driving_experience": {
+      "slot": "partner.driving_experience",
+      "value": "three years"
+    },
+    "claims_in_the_last_five_years": {
+      "slot": "driving_history.claims_in_the_last_five_years",
+      "value": "one rear-end accident claim and one separate trolley-damage incident"
+    },
+    "partner_vehicle_use": {
+      "slot": null,
+      "value": "collecting parts and occasionally commuting to my workshop"
+    },
+    "partner_monthly_mileage": {
+      "slot": null,
+      "value": "300 kilometres"
+    },
+    "main_driver_status": {
+      "slot": null,
+      "value": "the main driver"
+    },
+    "where_the_car_is_parked_overnight": {
+      "slot": "vehicle.where_the_car_is_parked_overnight",
+      "value": "my residence in Mumbai"
+    },
+    "annual_mileage": {
+      "slot": "vehicle.annual_mileage",
+      "value": "12,000 kilometres"
+    },
+    "vehicle_owner_status": {
+      "slot": null,
+      "value": "the sole owner"
+    }
+  },
+  "fact_index": {
+    "accident_month": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "accident_traffic_conditions": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "accident_route": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "pre_accident_driving_condition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "accident_injury_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "other_driver_phone_admission": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_damage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "make_and_model": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "registration_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "type_of_car_cover": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "second_incident_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "second_incident_damage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "delivery_company_payment_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "car_excess": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated": []
+    },
+    "maximum_excess_i_can_afford": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 29
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": [
+        50
+      ]
+    },
+    "repair_estimate": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated": []
+    },
+    "car_renewal_month": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 37
+        }
+      ],
+      "restated": []
+    },
+    "renewal_premium_increase": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated": []
+    },
+    "claims_at_renewal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "claim_notification_delay": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "claim_reporting_deadline": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "garage_i_want_repairs_done_at": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 5,
+          "turn": 41
+        }
+      ],
+      "restated": []
+    },
+    "second_incident_cause": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "higher_repair_estimate": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "hidden_damage": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "insurer_rust_reason": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "partner_move_status": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "date_of_birth": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "partner_licence": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "driving_experience": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "partner_vehicle_use": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "partner_monthly_mileage": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "main_driver_status": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "where_the_car_is_parked_overnight": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "annual_mileage": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_owner_status": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "cheaper_policy_cover": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 39
+        }
+      ],
+      "restated": []
+    },
+    "more_expensive_policy_features": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 39
+        }
+      ],
+      "restated": []
+    },
+    "monsoon_location": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "claims_in_the_last_five_years": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated": []
+    },
+    "partner_accident_claim_history": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    }
+  }
+}

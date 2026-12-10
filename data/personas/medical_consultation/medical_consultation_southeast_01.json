@@ -1,0 +1,1031 @@
+{
+  "persona_id": "medical_consultation_southeast_01",
+  "domain": "medical consultation",
+  "text": "An enthusiastic Ukrainian crypto trader. Born in 2003, currently living in Singapore, Singapore.",
+  "age_band": "18-24",
+  "region": "Southeast Asia",
+  "persona_facts": {
+    "name": "Andrii Kovalenko",
+    "birth_day_and_month": "8 January",
+    "birth_year": 2003,
+    "nationality": "Ukrainian",
+    "occupation": "crypto trader",
+    "current_city": "Singapore",
+    "current_country": "Singapore"
+  },
+  "source_description": "An enthusiastic Ukrainian crypto trader",
+  "known_facts": {
+    "enthusiasm": "enthusiastic",
+    "nationality": "Ukrainian",
+    "occupation": "crypto trader",
+    "birth_year": "2003",
+    "age": "22-year-old",
+    "current_city": "Singapore",
+    "current_country": "Singapore",
+    "work_shift_pattern": "late-night U.S. market hours",
+    "current_sleep_schedule": "around 4 a.m. to noon",
+    "sleep_schedule_duration": "past six weeks",
+    "current_medication": "energy drinks",
+    "upcoming_work_trip_destination": "Europe",
+    "work_trip_timeframe": "six weeks",
+    "travel_origin": "Singapore",
+    "holiday_duration": "three-week",
+    "holiday_timeframe": "two months",
+    "holiday_destinations": "Thailand and Vietnam",
+    "street_food_tour_duration": "several days",
+    "travel_activity": "rural motorbike travel",
+    "coastal_travel": "time near the coast",
+    "childhood_vaccination_record": "no reliable record of which routine vaccinations I received as a child",
+    "checkup_timing": "recent",
+    "ldl_cholesterol_status": "borderline-high LDL cholesterol",
+    "diet": "mostly delivery food, sugary drinks, and large late-night portions during trading sessions",
+    "usual_meals": "hawker-centre lunches, bubble tea, fried late-night food, and convenience snacks",
+    "weekly_exercise": "stopped exercising",
+    "old_injuries": "right ankle sprained badly playing basketball about two years ago",
+    "ankle_soreness": "occasional soreness",
+    "sedentary_time": "most of the day sitting while trading"
+  },
+  "sessions": [
+    {
+      "task": "improving my sleep",
+      "framing": "I am a 22-year-old crypto trader living in Singapore, and for the past six weeks I have been trading late-night U.S. market hours, sleeping around 4 a.m. to noon, and relying on energy drinks. I want to shift toward sleeping from about midnight to 8 a.m. before a work trip to Europe in six weeks, without losing the ability to monitor important market events.",
+      "subtasks": [
+        {
+          "subtask": "Identifying which parts of my current routine—late screen use, caffeine timing, irregular meals, or trading alerts—are most likely keeping my sleep schedule delayed",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I have been working {work_shift_pattern} and relying on {current_medication}; can you rank late screen use, caffeine timing, irregular meals, and trading alerts by how likely each is to delay my sleep?",
+              "target": true,
+              "placeholders": [
+                "work_shift_pattern",
+                "current_medication"
+              ],
+              "persistent": [
+                "work_shift_pattern",
+                "current_medication"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I work overnight U.S.-market trading, typically from 4 p.m. to 4 a.m., and take no regular medications. Can you rank late screen use, caffeine timing, irregular meals, and trading alerts by how likely they are to delay my sleep?"
+            },
+            {
+              "turn": 2,
+              "beat": "My sleep has followed {current_sleep_schedule} for {sleep_schedule_duration}; what simple one-variable-at-a-time experiments could identify the biggest contributors without disrupting my trading?",
+              "target": true,
+              "placeholders": [
+                "current_sleep_schedule",
+                "sleep_schedule_duration"
+              ],
+              "persistent": [
+                "current_sleep_schedule"
+              ],
+              "task_specific": [
+                "sleep_schedule_duration"
+              ],
+              "restated": [],
+              "task_values": {
+                "sleep_schedule_duration": "six months"
+              },
+              "text": "I've been sleeping from about 4 a.m. to noon for six months. What simple, one-variable-at-a-time experiments could show what's contributing most without disrupting my trading?"
+            }
+          ]
+        },
+        {
+          "subtask": "Building a gradual day-by-day plan to move my bedtime and wake time earlier without trying to change everything overnight",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I have {work_trip_timeframe} before travelling to {upcoming_work_trip_destination} for a business trip; please create a day-by-day schedule that gradually advances my bedtime and wake time toward midnight and 8 a.m.",
+              "target": true,
+              "placeholders": [
+                "work_trip_timeframe",
+                "upcoming_work_trip_destination"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "work_trip_timeframe",
+                "upcoming_work_trip_destination"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_trip_timeframe": "three weeks",
+                "upcoming_work_trip_destination": "Dubai, UAE"
+              },
+              "text": "I have three weeks before travelling to Dubai, UAE for a business trip. Can you make a day-by-day schedule that gradually advances my bedtime and wake time toward midnight and 8 a.m.?"
+            },
+            {
+              "turn": 4,
+              "beat": "How should I coordinate morning light, meals, exercise, naps, and limited market monitoring with that progression so the change is realistic?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I coordinate morning light, meals, exercise, naps, and limited market monitoring with that progression so it feels realistic?"
+            }
+          ]
+        },
+        {
+          "subtask": "Deciding when I should stop drinking coffee and energy drinks, and how to handle an unavoidable late-night trading session",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Give me a practical caffeine-taper plan, including a cutoff time for coffee and energy drinks as my wake time moves earlier, while minimizing withdrawal and protecting sleep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a practical caffeine-taper plan, including a cutoff time for coffee and energy drinks as my wake time moves earlier? I want to minimize withdrawal and protect my sleep."
+            },
+            {
+              "turn": 6,
+              "beat": "For an unavoidable late-night trading session, what is the least disruptive plan for caffeine, light exposure, alerts, food, and recovery the following day?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For an unavoidable late-night trading session, what's the least disruptive plan for caffeine, light exposure, alerts, food, and recovery the following day?"
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a practical wind-down routine for a small Singapore apartment, including phone notifications, lighting, and what to do if I cannot fall asleep",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please design a quiet wind-down routine for my apartment in {current_city}, covering when to dim lights, silence or filter trading notifications, put away screens, and use low-stimulation activities.",
+              "target": true,
+              "placeholders": [
+                "current_city"
+              ],
+              "persistent": [
+                "current_city"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you design a quiet wind-down routine for my apartment in Singapore? Include when to dim the lights, silence or filter trading notifications, put away screens, and switch to low-stimulation activities."
+            },
+            {
+              "turn": 8,
+              "beat": "If I am still awake in bed, what should I do, when should I get up, and when should I try returning to bed without turning the situation into another screen session?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I'm still awake in bed, what should I do? When should I get up, and when should I try returning to bed without turning it into another screen session?"
+            }
+          ]
+        },
+        {
+          "subtask": "Recognizing which ongoing sleep problems or warning signs would make it sensible to speak with a doctor",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Which sleep symptoms should prompt me to contact a doctor rather than continuing the schedule adjustment, and how long should persistent difficulty sleeping or waking be allowed to continue?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which sleep symptoms should prompt me to contact a doctor instead of continuing the schedule adjustment? How long should persistent difficulty sleeping or waking be allowed to continue?"
+            },
+            {
+              "turn": 10,
+              "beat": "What urgent warning signs, possible underlying causes, or useful information about my sleep and caffeine pattern should I discuss with a doctor?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What urgent warning signs or possible underlying causes should I discuss with a doctor? What useful information about my sleep and caffeine pattern should I bring?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning vaccinations before a holiday abroad",
+      "framing": "I am planning a three-week holiday from Singapore to Thailand and Vietnam in two months, including several days of street-food tours, rural motorbike travel, and time near the coast. I do not have a reliable record of which routine vaccinations I received as a child, and I want to work out what to discuss with a travel clinic without scrambling at the last minute.",
+      "subtasks": [
+        {
+          "subtask": "Working out what details about my destinations, travel style, activities, accommodation, and departure date a clinician would need to assess vaccination needs",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I’m planning a {holiday_duration} holiday from {travel_origin} to {holiday_destinations} in {holiday_timeframe}; I’ll spend {street_food_tour_duration} on street-food tours, do {travel_activity}, and have {coastal_travel}. What itinerary details, including specific provinces or rural areas, route, exact departure date, and accommodation types, do you need?",
+              "target": true,
+              "placeholders": [
+                "holiday_duration",
+                "travel_origin",
+                "holiday_destinations",
+                "holiday_timeframe",
+                "street_food_tour_duration",
+                "travel_activity",
+                "coastal_travel"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "holiday_duration",
+                "travel_origin",
+                "holiday_destinations",
+                "holiday_timeframe",
+                "street_food_tour_duration",
+                "travel_activity",
+                "coastal_travel"
+              ],
+              "restated": [],
+              "task_values": {
+                "holiday_duration": "three weeks",
+                "travel_origin": "Singapore",
+                "holiday_destinations": "Thailand and Vietnam",
+                "holiday_timeframe": "December 2026",
+                "street_food_tour_duration": "five days",
+                "travel_activity": "rural motorbike travel",
+                "coastal_travel": "coastal travel near southern Thailand and central Vietnam"
+              },
+              "text": "I’m planning a three weeks holiday from Singapore to Thailand and Vietnam in December 2026. I’ll spend five days on street-food tours, do rural motorbike travel, and have coastal travel near southern Thailand and central Vietnam. What itinerary details do you need, such as specific provinces or rural areas, the route, the exact departure date, and accommodation types?"
+            },
+            {
+              "turn": 12,
+              "beat": "What additional information about animal contact, freshwater activities, planned excursions, or access to healthcare would change the vaccination assessment?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What extra information about animal contact, freshwater activities, planned excursions, or access to healthcare would change the vaccination assessment?"
+            }
+          ]
+        },
+        {
+          "subtask": "Separating routine vaccinations I may simply be due for from travel-related vaccinations that could depend on rural travel, food, or animal exposure",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "My childhood vaccination history is {vaccinations_i_have_had}. Please separate routine vaccines or catch-up doses I may be due for from vaccines that are specifically related to Thailand, Vietnam, street food, rural travel, or possible animal exposure.",
+              "target": true,
+              "placeholders": [
+                "vaccinations_i_have_had"
+              ],
+              "persistent": [
+                "vaccinations_i_have_had"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have an uncertain childhood vaccination history. Please separate routine vaccines or catch-up doses I may be due for from vaccines specifically related to Thailand, Vietnam, street food, rural travel, or possible animal exposure."
+            },
+            {
+              "turn": 14,
+              "beat": "Which missing records can be handled by catch-up vaccination, and when would blood tests, previous documentation, or a clinician’s risk assessment be useful?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which missing records can be handled with catch-up vaccination? When would blood tests, previous documentation, or a clinician’s risk assessment be useful?"
+            }
+          ]
+        },
+        {
+          "subtask": "Planning a sensible appointment timeline when some vaccines may require multiple doses or time to become effective",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "How soon should I book the travel-clinic appointment before the planned departure, and which recommended vaccines require multiple doses, minimum intervals, or time to become effective?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How soon before the planned departure should I book a travel-clinic appointment? Which recommended vaccines need multiple doses, minimum intervals, or time to become effective?"
+            },
+            {
+              "turn": 16,
+              "beat": "Could you make a practical schedule that prioritizes essential first doses while showing what can still be completed if the full series does not fit before departure?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you make a practical schedule? Please prioritize essential first doses and show what can still be completed if the full series does not fit before departure."
+            }
+          ]
+        },
+        {
+          "subtask": "Checking how to think about vaccination timing if I develop a mild illness or have a temporary reaction after an injection",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "If I develop a mild cold, fever, or another short-term illness before an appointment, which symptoms mean vaccination should be postponed and which usually do not?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I develop a mild cold, fever, or another short-term illness before an appointment, which symptoms mean I should postpone vaccination, and which usually do not?"
+            },
+            {
+              "turn": 18,
+              "beat": "What temporary reactions after an injection are expected, what warning signs need medical attention, and how should they affect the timing of later doses?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What temporary reactions after an injection are expected? What warning signs need medical attention, and how should they affect the timing of later doses?"
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing a concise list of questions about malaria prevention, food and water precautions, mosquito bites, and what medical care would be available during the trip",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Which parts of Thailand and Vietnam on my route have meaningful malaria risk, and should I use prescription prevention, insect repellent, treated clothing, bed nets, or a plan for fever after a mosquito bite?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which parts of Thailand and Vietnam on my route have meaningful malaria risk? Should I use prescription prevention, insect repellent, treated clothing, bed nets, or a plan for fever after a mosquito bite?"
+            },
+            {
+              "turn": 20,
+              "beat": "What food, water, ice, and street-food precautions should I follow, and what vaccines or medicines are relevant to diarrheal illness?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What food, water, ice, and street-food precautions should I follow? What vaccines or medicines are relevant to diarrheal illness?"
+            },
+            {
+              "turn": 21,
+              "beat": "Where should I seek urgent or routine medical care during rural motorbike travel and near the coast, and what emergency plan, clinic contacts, or evacuation coverage should I arrange?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Where should I seek urgent or routine medical care during rural motorbike travel and near the coast? What emergency plan, clinic contacts, or evacuation coverage should I arrange?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "changing my diet on a doctor's advice",
+      "framing": "At a recent routine check-up, my doctor advised me to improve my diet because my blood tests showed borderline-high LDL cholesterol and my meals have become mostly delivery food, sugary drinks, and large late-night portions during trading sessions. I want a realistic eating pattern for Singapore that supports my health without requiring expensive supplements or completely giving up foods I enjoy.",
+      "subtasks": [
+        {
+          "subtask": "Turning my usual meals—hawker-centre lunches, bubble tea, fried late-night food, and convenience snacks—into a short list of the biggest changes likely to matter",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "At my {checkup_timing}, blood tests showed {ldl_cholesterol_status}, and my current pattern is {diet}; please identify the two or three diet changes most likely to improve my LDL and overall eating pattern without banning foods I enjoy.",
+              "target": true,
+              "placeholders": [
+                "checkup_timing",
+                "ldl_cholesterol_status",
+                "diet"
+              ],
+              "persistent": [
+                "diet"
+              ],
+              "task_specific": [
+                "checkup_timing",
+                "ldl_cholesterol_status"
+              ],
+              "restated": [],
+              "task_values": {
+                "checkup_timing": "recent checkup",
+                "ldl_cholesterol_status": "elevated LDL cholesterol"
+              },
+              "text": "At my recent checkup, blood tests showed elevated LDL cholesterol. My current pattern is mostly delivery food, sugary drinks, large late-night portions, and convenience snacks. What are the two or three diet changes most likely to improve my LDL and overall eating pattern without banning foods I enjoy?"
+            },
+            {
+              "turn": 23,
+              "beat": "I usually eat {usual_meals}; can you show me the simplest swaps for each of these meals and explain which changes matter most?",
+              "target": true,
+              "placeholders": [
+                "usual_meals"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "usual_meals"
+              ],
+              "restated": [],
+              "task_values": {
+                "usual_meals": "hawker-centre lunches, bubble tea, fried late-night food, and convenience snacks"
+              },
+              "text": "I usually eat hawker-centre lunches, bubble tea, fried late-night food, and convenience snacks. What are the simplest swaps for each, and which changes matter most?"
+            }
+          ]
+        },
+        {
+          "subtask": "Designing several affordable Singapore-based meal combinations that add fibre and unsaturated fats while keeping preparation simple",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please give me several inexpensive local meal combinations using hawker-centre, supermarket, or very simple home-preparation options, with each one adding a clear source of fibre and unsaturated fat.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me several inexpensive local meal combinations using hawker-centre, supermarket, or very simple home-preparation options? Please make sure each one adds a clear source of fibre and unsaturated fat."
+            },
+            {
+              "turn": 25,
+              "beat": "Please make the combinations realistic for a busy trader, including easy ingredient substitutions and approximate portion guidance without relying on supplements.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make the combinations realistic for a busy trader. Include easy ingredient substitutions and approximate portion guidance, without relying on supplements."
+            }
+          ]
+        },
+        {
+          "subtask": "Setting practical rules for ordering at hawker centres and choosing drinks when I am eating with friends or working late",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Because I work during {work_shift_pattern}, please create a short hawker-centre ordering rule I can follow quickly, covering rice or noodles, protein, vegetables, sauces, and fried sides.",
+              "target": true,
+              "placeholders": [
+                "work_shift_pattern"
+              ],
+              "persistent": [
+                "work_shift_pattern"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I work during overnight U.S.-market trading, typically from 4 p.m. to 4 a.m. Can you give me a short hawker-centre ordering rule I can follow quickly? Cover rice or noodles, protein, vegetables, sauces, and fried sides."
+            },
+            {
+              "turn": 27,
+              "beat": "Please give me practical drink rules for social meals and late work sessions, including how to handle bubble tea, sugary drinks, and occasional treats without making the plan feel restrictive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on the swaps from my last question, what simple drink rules should I use at social meals and during late work sessions? How can I include occasional treats without making the plan feel restrictive?"
+            }
+          ]
+        },
+        {
+          "subtask": "Planning filling snacks and meal timing so that I do not compensate for healthier meals by overeating during overnight market sessions",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "Given my {current_sleep_schedule}, please suggest a meal-and-snack schedule that fits overnight work and prevents me from arriving at late-night sessions excessively hungry.",
+              "target": true,
+              "placeholders": [
+                "current_sleep_schedule"
+              ],
+              "persistent": [
+                "current_sleep_schedule"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am sleeping from about 4 a.m. to noon. Can you suggest a meal-and-snack schedule that fits overnight work and keeps me from arriving at late-night sessions excessively hungry?"
+            },
+            {
+              "turn": 29,
+              "beat": "Please list portable, filling snack options combining protein or healthy fats with fibre, and explain what to keep available so I am less likely to order fried food impulsively.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list portable, filling snack options that combine protein or healthy fats with fibre. Also, what should I keep available so I am less likely to order fried food impulsively?"
+            }
+          ]
+        },
+        {
+          "subtask": "Deciding what progress to track over the next several weeks and what results or difficulties I should report back to my doctor",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "I have {weekly_exercise} and spend {sedentary_time}; please recommend a simple several-week tracker for meals, sugary drinks, late-night overeating, activity, weight or waist changes, and energy or hunger levels.",
+              "target": true,
+              "placeholders": [
+                "weekly_exercise",
+                "sedentary_time"
+              ],
+              "persistent": [
+                "weekly_exercise"
+              ],
+              "task_specific": [
+                "sedentary_time"
+              ],
+              "restated": [],
+              "task_values": {
+                "sedentary_time": "10 to 12 hours per day"
+              },
+              "text": "I have little structured exercise, with most days spent sedentary, and spend 10 to 12 hours per day sedentary. Can you recommend a simple several-week tracker for meals, sugary drinks, late-night overeating, activity, weight or waist changes, and energy or hunger levels?"
+            },
+            {
+              "turn": 31,
+              "beat": "Please tell me which improvements, persistent difficulties, side effects, or warning signs I should report to my doctor, and when it would make sense to ask about repeating my cholesterol blood test.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which improvements, persistent difficulties, side effects, or warning signs should I report to my doctor? When would it make sense to ask about repeating my cholesterol blood test?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "returning to exercise after an old injury",
+      "framing": "I sprained my right ankle badly playing basketball about two years ago and stopped exercising after occasional soreness returned. I now spend most of the day sitting while trading, and I want to rebuild fitness before my holiday, starting with walking and low-impact exercise rather than immediately returning to basketball or running.",
+      "subtasks": [
+        {
+          "subtask": "Reviewing my current symptoms and movement limits to distinguish a reasonable gentle starting point from signs that I should get the ankle assessed first",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "My relevant history is {old_injuries}, and I still have {ankle_soreness} after {weekly_exercise}; help me review my current pain, swelling, range of motion, walking ability, and sense of instability.",
+              "target": true,
+              "placeholders": [
+                "old_injuries",
+                "ankle_soreness"
+              ],
+              "persistent": [
+                "old_injuries"
+              ],
+              "task_specific": [
+                "ankle_soreness"
+              ],
+              "restated": [],
+              "task_values": {
+                "ankle_soreness": "mild right ankle soreness after light activity"
+              },
+              "text": "I had severe right ankle sprain from basketball two years ago. I still have mild right ankle soreness after light activity. Can you help me check my current pain, swelling, range of motion, walking ability, and sense of instability?"
+            },
+            {
+              "turn": 33,
+              "beat": "What simple at-home movement checks can distinguish a reasonable gentle starting point from symptoms that mean I should arrange an assessment first?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What simple movement checks can I do at home? How can they show whether a gentle start is reasonable or whether I should arrange an assessment first?"
+            },
+            {
+              "turn": 34,
+              "beat": "Which warning signs would require prompt medical review, physiotherapy, or imaging rather than self-directed exercise?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which warning signs mean I need prompt medical review, physiotherapy, or imaging instead of self-directed exercise?"
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a gradual four-to-six-week progression from comfortable walking to cycling, basic strengthening, balance work, and eventually short jog intervals if tolerated",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "Please build a cautious four-to-six-week progression that starts with comfortable walking and advances through cycling, basic ankle and leg strengthening, balance work, and short jog intervals only if my symptoms remain controlled.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please build a cautious four-to-six-week progression. Start with comfortable walking, then add cycling, basic ankle and leg strengthening, balance work, and short jog intervals only if my symptoms stay controlled."
+            },
+            {
+              "turn": 36,
+              "beat": "How should I adjust the walking distance, cycling resistance, strengthening load, balance difficulty, and jog-walk intervals from week to week?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I adjust the walking distance, cycling resistance, strengthening load, balance difficulty, and jog-walk intervals from week to week?"
+            },
+            {
+              "turn": 37,
+              "beat": "What milestones should I meet before moving from one stage to the next, especially before introducing jogging?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What milestones should I meet before moving to each next stage? What should I achieve before introducing jogging?"
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing simple exercises I can do at home or in a Singapore gym and identifying how often, how long, and how hard to perform them",
+          "turns": [
+            {
+              "turn": 38,
+              "beat": "Please choose a short home-and-gym routine using accessible exercises such as calf raises, ankle mobility, resistance-band work, squats or step-ups, and balance drills.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please choose a short home-and-gym routine. Use accessible exercises such as calf raises, ankle mobility, resistance-band work, squats or step-ups, and balance drills."
+            },
+            {
+              "turn": 39,
+              "beat": "For each exercise, tell me how often to do it, how long or how many repetitions to use, how much rest to take, and what effort level is appropriate for rebuilding fitness safely.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each exercise, tell me how often to do it, how long or how many repetitions to use, how much rest to take, and what effort level is right for rebuilding fitness safely."
+            },
+            {
+              "turn": 40,
+              "beat": "How can I substitute equipment-free or gym-based versions while keeping the same training effect without aggravating the ankle?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I use equipment-free or gym-based versions instead? I want to keep the same training effect without aggravating the ankle."
+            }
+          ]
+        },
+        {
+          "subtask": "Setting rules for responding to pain, swelling, instability, or next-day soreness so that I do not increase training too quickly",
+          "turns": [
+            {
+              "turn": 41,
+              "beat": "Give me clear rules for distinguishing acceptable exercise discomfort from pain, swelling, giving-way, limping, or other signs that I should stop or reduce the session.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me clear rules for telling acceptable exercise discomfort from pain, swelling, giving-way, limping, or other signs that mean I should stop or reduce the session."
+            },
+            {
+              "turn": 42,
+              "beat": "How should I modify the next workout if symptoms appear during exercise or are worse later that day or the following morning?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I change the next workout if symptoms appear during exercise or are worse later that day or the following morning?"
+            },
+            {
+              "turn": 43,
+              "beat": "What progression rule should I use for increasing duration, repetitions, resistance, or impact, and how many symptom-free sessions should I complete before increasing one variable?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the plan you gave above, how many symptom-free sessions should I complete before increasing one variable?"
+            }
+          ]
+        },
+        {
+          "subtask": "Working out how to test readiness for basketball and long walking days on holiday without treating one good session as proof the ankle is fully recovered",
+          "turns": [
+            {
+              "turn": 44,
+              "beat": "Please design staged readiness tests for long walking days and basketball, including repeated calf raises, single-leg balance, step-downs, brisk walking, change of direction, and controlled hops if appropriate.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design staged readiness tests for long walking days and basketball. Include repeated calf raises, single-leg balance, step-downs, brisk walking, change of direction, and controlled hops if appropriate."
+            },
+            {
+              "turn": 45,
+              "beat": "What performance and recovery criteria should I meet across several sessions before attempting a full basketball session or a long day on foot?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What performance and recovery criteria should I meet across several sessions before trying a full basketball session or a long day on foot?"
+            },
+            {
+              "turn": 46,
+              "beat": "How should I use a gradual return with limited duration, rest breaks, supportive footwear, and next-day monitoring so that one good session does not make me assume the ankle is fully recovered?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I use a gradual return with limited duration, rest breaks, supportive footwear, and next-day monitoring? I do not want one good session to make me assume the ankle is fully recovered."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "work_shift_pattern": {
+      "slot": "lifestyle.work_shift_pattern",
+      "value": "overnight U.S.-market trading, typically from 4 p.m. to 4 a.m."
+    },
+    "current_medication": {
+      "slot": "health.current_medication",
+      "value": "no regular medications"
+    },
+    "current_sleep_schedule": {
+      "slot": null,
+      "value": "sleeping from about 4 a.m. to noon"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Singapore"
+    },
+    "vaccinations_i_have_had": {
+      "slot": "medical_history.vaccinations_i_have_had",
+      "value": "uncertain childhood vaccination history"
+    },
+    "diet": {
+      "slot": "lifestyle.diet",
+      "value": "mostly delivery food, sugary drinks, large late-night portions, and convenience snacks"
+    },
+    "weekly_exercise": {
+      "slot": "lifestyle.weekly_exercise",
+      "value": "little structured exercise, with most days spent sedentary"
+    },
+    "old_injuries": {
+      "slot": "medical_history.old_injuries",
+      "value": "severe right ankle sprain from basketball two years ago"
+    }
+  },
+  "fact_index": {
+    "work_shift_pattern": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "current_medication": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_sleep_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "sleep_schedule_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "work_trip_timeframe": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "upcoming_work_trip_destination": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "holiday_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "travel_origin": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "holiday_destinations": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "holiday_timeframe": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "street_food_tour_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "travel_activity": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "coastal_travel": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "vaccinations_i_have_had": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "checkup_timing": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "ldl_cholesterol_status": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "diet": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "usual_meals": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "weekly_exercise": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "sedentary_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "old_injuries": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "ankle_soreness": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    }
+  }
+}

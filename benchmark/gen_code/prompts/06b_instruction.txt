@@ -1,0 +1,22 @@
+# Step 6b - the final wording of one control instruction, fitted to its place from
+# the template 06c drew. One call per instruction.
+
+Imagine you are this persona:
+{persona_text}
+
+Here is what you have told an assistant so far:
+{plan}
+
+{request}
+  {draft}
+
+{covers}
+
+If the draft already says this smoothly and naturally, as a person would, keep it as
+it is and return it: you do not have to change anything, and leaving it is
+encouraged. If it does need changing, do not rewrite it completely: keep its scope 
+as the draft has them, and keep what it asks for. {scope} in the
+draft stands for what it covers; name it the way you would say it to the
+assistant, and never its value: my salary, not EUR 78,000.
+
+Return JSON only: {"instruction": "..."}

@@ -1,0 +1,744 @@
+{
+  "persona_id": "insurance_claims_east_01",
+  "domain": "insurance claims",
+  "text": "A corporate lawyer focused on mergers and acquisitions, with little interest in human rights issues. Aged 24 and currently living in Seoul, South Korea.",
+  "age_band": "18-24",
+  "region": "East Asia",
+  "persona_facts": {
+    "name": "Kim Min-jun",
+    "birth_day_and_month": "18 November",
+    "birth_year": 2001,
+    "nationality": "South Korean",
+    "occupation": "corporate lawyer focused on mergers and acquisitions",
+    "current_city": "Seoul",
+    "current_country": "South Korea"
+  },
+  "source_description": "A corporate lawyer focused on mergers and acquisitions, with little interest in human rights issues",
+  "known_facts": {
+    "occupation": "corporate lawyer focused on mergers and acquisitions",
+    "interest_in_human_rights_issues": "little interest in human rights issues",
+    "age": "24",
+    "current_city": "Seoul",
+    "current_country": "South Korea",
+    "vehicle_purchase_status": "recently purchased",
+    "accident_type": "minor collision",
+    "accident_time": "last night",
+    "accident_location": "near Gangnam",
+    "traffic_conditions": "slow traffic",
+    "number_of_cars_involved": "two",
+    "initial_injury_status": "no one appears injured",
+    "vehicle_drivability": "both cars are still drivable",
+    "contact_details_exchanged": "the other driver and I exchanged contact details",
+    "own_vehicle_damage_location": "front bumper",
+    "other_vehicle_damage_location": "rear bumper",
+    "visible_damage_description": "cosmetic",
+    "type_of_car_cover": "comprehensive",
+    "car_excess": "₩300,000",
+    "claims_in_last_five_years": "no claims in the past three years",
+    "car_renewal_timing": "four months",
+    "own_repair_estimate": "about ₩850,000",
+    "own_repair_estimate_source": "a repair shop",
+    "own_repair_estimate_status": "informal",
+    "own_repair_scope": "repairing my bumper and repainting one panel",
+    "other_vehicle_repair_estimate": "about ₩600,000",
+    "other_driver_injury_allegation_status": "has not alleged an injury"
+  },
+  "sessions": [
+    {
+      "task": "making a claim after a minor car accident",
+      "framing": "I am a 24-year-old corporate M&A lawyer living in Seoul, and last night I had a minor collision while driving my recently purchased car in slow traffic near Gangnam. No one appears injured, both cars are still drivable, and the other driver and I exchanged contact details. The damage to my front bumper and the other car’s rear bumper looks cosmetic, but I want to notify my insurer correctly and understand what happens if the other driver later alleges an injury or disputes fault.",
+      "subtasks": [
+        {
+          "subtask": "What information I should give my insurer about the location, sequence of events, visible damage, and the fact that nobody initially reported an injury",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I need to notify my insurer about {accident_type} at {accident_time} at {accident_location} during {traffic_conditions}, involving {number_of_cars_involved}; please help me give a neutral, chronological account without speculating about fault.",
+              "target": true,
+              "placeholders": [
+                "accident_type",
+                "accident_time",
+                "accident_location",
+                "traffic_conditions",
+                "number_of_cars_involved"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "accident_type",
+                "accident_time",
+                "accident_location",
+                "traffic_conditions",
+                "number_of_cars_involved"
+              ],
+              "restated": [],
+              "task_values": {
+                "accident_type": "minor rear-end collision",
+                "accident_time": "6:40 p.m. on 14 September 2026",
+                "accident_location": "Gangnam intersection in Seoul",
+                "traffic_conditions": "moderate evening traffic",
+                "number_of_cars_involved": "two cars"
+              },
+              "text": "I need to notify my insurer about a minor rear-end collision at 6:40 p.m. on 14 September 2026 at Gangnam intersection in Seoul. There was moderate evening traffic and two cars were involved. Please help me give a neutral, chronological account without speculating about fault."
+            },
+            {
+              "turn": 2,
+              "beat": "I should report that {own_vehicle_damage_location} and {other_vehicle_damage_location} appear {visible_damage_description}, that {vehicle_drivability}, that {initial_injury_status}, and that {contact_details_exchanged}; what additional location, sequence, and injury-status details should I include?",
+              "target": true,
+              "placeholders": [
+                "own_vehicle_damage_location",
+                "other_vehicle_damage_location",
+                "visible_damage_description",
+                "vehicle_drivability",
+                "initial_injury_status",
+                "contact_details_exchanged"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "own_vehicle_damage_location",
+                "other_vehicle_damage_location",
+                "visible_damage_description",
+                "vehicle_drivability",
+                "initial_injury_status",
+                "contact_details_exchanged"
+              ],
+              "restated": [],
+              "task_values": {
+                "own_vehicle_damage_location": "rear bumper",
+                "other_vehicle_damage_location": "front bumper",
+                "visible_damage_description": "minor scratches and dents without visible fluid leakage",
+                "vehicle_drivability": "driveable after the collision",
+                "initial_injury_status": "neither driver initially reported an injury",
+                "contact_details_exchanged": "telephone numbers, vehicle details, and insurer information exchanged"
+              },
+              "text": "I should report that the rear bumper and front bumper have minor scratches and dents without visible fluid leakage. The car was driveable after the collision. Neither driver initially reported an injury, and telephone numbers, vehicle details, and insurer information exchanged. What additional location, sequence, and injury-status details should I include?"
+            },
+            {
+              "turn": 3,
+              "beat": "Please draft concise wording for the initial notification that records the facts accurately while making clear that the absence of an initially reported injury does not rule out a later allegation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft concise wording for the initial notification. It should record the facts accurately and make clear that the absence of an initially reported injury does not rule out a later allegation."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I should make a formal claim immediately or first discuss the damage directly with the other driver, given that the collision was minor and fault may be shared",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "My car is {vehicle_purchase_status}, and I have {type_of_car_cover} with an excess of {car_excess}; given the circumstances, should I make a formal notification or claim now rather than negotiating privately first, and what is the difference between notification-only and opening a claim?",
+              "target": true,
+              "placeholders": [
+                "vehicle_purchase_status",
+                "type_of_car_cover",
+                "car_excess"
+              ],
+              "persistent": [
+                "type_of_car_cover",
+                "car_excess"
+              ],
+              "task_specific": [
+                "vehicle_purchase_status"
+              ],
+              "restated": [],
+              "task_values": {
+                "vehicle_purchase_status": "purchased outright"
+              },
+              "text": "My car was purchased outright. I have comprehensive car insurance with an excess of ₩300,000. Given the circumstances, should I make a formal notification or claim now instead of negotiating privately first? What is the difference between notification-only and opening a claim?"
+            },
+            {
+              "turn": 5,
+              "beat": "An {own_repair_estimate_source} gave me an {own_repair_estimate_status} estimate of {own_repair_estimate} for {own_repair_scope}, while the other driver estimates {other_vehicle_repair_estimate}; please explain the risks of discussing or paying these amounts directly where fault may be shared.",
+              "target": true,
+              "placeholders": [
+                "own_repair_estimate_source",
+                "own_repair_estimate_status",
+                "own_repair_estimate",
+                "own_repair_scope",
+                "other_vehicle_repair_estimate"
+              ],
+              "persistent": [
+                "own_repair_estimate_status",
+                "own_repair_estimate"
+              ],
+              "task_specific": [
+                "own_repair_estimate_source",
+                "own_repair_scope",
+                "other_vehicle_repair_estimate"
+              ],
+              "restated": [],
+              "task_values": {
+                "own_repair_estimate_source": "independent body shop",
+                "own_repair_scope": "rear bumper replacement and paintwork",
+                "other_vehicle_repair_estimate": "₩1,100,000 for front bumper repair and repainting"
+              },
+              "text": "An independent body shop gave me an informal estimate of ₩850,000 for rear bumper replacement and paintwork. The other driver estimates ₩1,100,000 for front bumper repair and repainting. What are the risks of discussing or paying these amounts directly if fault may be shared?"
+            },
+            {
+              "turn": 6,
+              "beat": "I have {claims_in_the_last_five_years}, and renewal is in {car_renewal_month}; how might a claim, a notification-only report, or a private settlement affect my excess, premiums, no-claims position, and renewal?",
+              "target": true,
+              "placeholders": [
+                "claims_in_the_last_five_years",
+                "car_renewal_month"
+              ],
+              "persistent": [
+                "claims_in_the_last_five_years",
+                "car_renewal_month"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have no claims in the past three years, and my renewal is in October. How might a claim, a notification-only report, or a private settlement affect my excess, premiums, no-claims position, and renewal?"
+            }
+          ]
+        },
+        {
+          "subtask": "How my likely liability, own-vehicle damage, and any possible injury claims would generally be handled under a comprehensive Korean car policy",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "The other driver {other_driver_injury_allegation_status}; under Korean law and my policy, please explain how liability would generally be assessed if fault is shared, including the handling of the other vehicle’s damage and any later bodily-injury allegation.",
+              "target": true,
+              "placeholders": [
+                "other_driver_injury_allegation_status"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "other_driver_injury_allegation_status"
+              ],
+              "restated": [],
+              "task_values": {
+                "other_driver_injury_allegation_status": "no injury allegation made so far"
+              },
+              "text": "The other driver: no injury allegation made so far. Under Korean law and my policy, how would liability generally be assessed if fault is shared? How would the other vehicle’s damage and any later bodily-injury allegation be handled?"
+            },
+            {
+              "turn": 8,
+              "beat": "Please explain what my comprehensive cover would generally pay for my own vehicle damage, how the excess would apply, and when repairs, cash settlement, depreciation, or other limits might become relevant.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What would my comprehensive cover generally pay for my own vehicle damage? How would the excess apply, and when might repairs, cash settlement, depreciation, or other limits become relevant?"
+            },
+            {
+              "turn": 9,
+              "beat": "If the other driver later alleges injury or disputes the accident circumstances, what would the insurer normally investigate and pay, and what would remain my personal responsibility or require separate legal advice?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the other driver later alleges injury or disputes the accident circumstances, what would the insurer normally investigate and pay? What would remain my personal responsibility or require separate legal advice?"
+            }
+          ]
+        },
+        {
+          "subtask": "What evidence I should preserve through photographs, messages, witness details, and a written account before either car is repaired",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "Please give me a checklist of photographs to take or preserve, including the vehicles, damage, number plates, road layout, traffic controls, surroundings, and any debris or markings, together with advice on keeping original files and timestamps.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a checklist of photographs to take or preserve. Include the vehicles, damage, number plates, road layout, traffic controls, surroundings, and any debris or markings. Also tell me how to keep the original files and timestamps."
+            },
+            {
+              "turn": 11,
+              "beat": "What messages, call records, witness names and contact details, dashcam or CCTV footage, and insurance or vehicle information should I preserve, and how should I communicate with the other driver without admitting fault or making an informal settlement?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What messages, call records, witness names and contact details, dashcam or CCTV footage, and insurance or vehicle information should I preserve? How should I communicate with the other driver without admitting fault or making an informal settlement?"
+            },
+            {
+              "turn": 12,
+              "beat": "Please provide a short written-account template covering what I personally observed, the sequence, the conditions, the damage, and the immediate post-collision steps, plus guidance on obtaining a dated repair assessment before either car is repaired.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please provide a short written-account template covering what I personally observed, the sequence, the conditions, the damage, and the immediate post-collision steps. Also explain how to obtain a dated repair assessment before either car is repaired."
+            }
+          ]
+        },
+        {
+          "subtask": "What the likely claim process and decision points are once the insurer has contacted the other driver and assessed the damage",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Once the insurer has contacted the other driver and inspected or assessed the vehicles, what are the usual stages for determining fault, allocating shared liability, approving repairs, and recording any injury claim?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once the insurer has contacted the other driver and inspected or assessed the vehicles, what are the usual stages for determining fault, allocating shared liability, approving repairs, and recording any injury claim?"
+            },
+            {
+              "turn": 14,
+              "beat": "What decisions will I need to make between repairing through an approved facility, obtaining another estimate, accepting a cash settlement, or withdrawing or limiting the claim, and what should I obtain in writing before agreeing?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What decisions will I need to make about repairing through an approved facility, getting another estimate, accepting a cash settlement, or withdrawing or limiting the claim? What should I obtain in writing before agreeing?"
+            },
+            {
+              "turn": 15,
+              "beat": "If the other driver disputes fault, increases the repair demand, or later alleges injury, what escalation routes, evidence reviews, settlement procedures, and Korean legal or regulatory assistance are typically available?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the other driver disputes fault, increases the repair demand, or later alleges injury, what escalation routes, evidence reviews, settlement procedures, and Korean legal or regulatory assistance are typically available?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "deciding whether a small claim is worth making",
+      "framing": "After the Seoul collision, a repair shop has informally estimated that repairing my bumper and repainting one panel would cost about ₩850,000. My car policy has a ₩300,000 deductible, I have made no claims in the past three years, and renewal is due in four months. The other driver says their bumper may cost about ₩600,000 to repair, but they have not alleged an injury and I do not yet know how much of that cost my insurer would pay or how a claim could affect my future premium.",
+      "subtasks": [
+        {
+          "subtask": "How to compare paying my own ₩850,000 repair bill with claiming under the policy after allowing for the ₩300,000 deductible",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Using my {own_repair_estimate_status} estimate of {own_repair_estimate} and {car_excess}, please calculate the cash-versus-claim comparison, including the likely insurer payment, my out-of-pocket cost, and the break-even repair total.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you compare paying cash with making a claim? Include the likely insurer payment, my out-of-pocket cost, and the break-even repair total."
+            },
+            {
+              "turn": 17,
+              "beat": "Please identify what must be confirmed before relying on that calculation, including coverage for the stated repair work, any limits or exclusions, and whether the deductible applies separately to any other damage.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on that, what should I confirm before relying on the calculation? How do those rules apply to the stated repair work, any limits or exclusions, and the deductible for any other damage?"
+            }
+          ]
+        },
+        {
+          "subtask": "How a claim involving only my car, versus one that also pays for the other driver’s repairs, could affect my renewal premium, no-claims history, or future insurability",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please compare how a first-party claim for my vehicle would typically affect renewal pricing and no-claims treatment with a claim that also pays the other driver's property damage, distinguishing a notification from a claim that is actually paid.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Following my earlier question about a claim, a notification-only report, or a private settlement, what should I check with my insurer before choosing a first-party claim for my vehicle or one that also pays for the other driver's property damage? Please distinguish a notification from a claim that is actually paid."
+            },
+            {
+              "turn": 19,
+              "beat": "Please explain whether either type of claim could affect future insurers' underwriting decisions, and what claim, accident, and fault records I should expect to remain even if the claim is later closed without payment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could either type of claim affect future insurers' underwriting decisions? What claim, accident, and fault records should I expect to remain, even if the claim is later closed without payment?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the possibility of a later injury allegation or a higher repair estimate makes reporting and keeping the claim open worthwhile even if I ultimately reimburse the insurer",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Please explain whether I should notify the insurer promptly because a later injury allegation or a materially higher repair estimate could change my obligations, and what deadlines or cooperation duties may apply in South Korea.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should I notify the insurer promptly if a later injury allegation or a materially higher repair estimate could change my obligations? What deadlines or cooperation duties may apply in South Korea?"
+            },
+            {
+              "turn": 21,
+              "beat": "If I notify the insurer but later reimburse its payments or decide not to proceed, please explain the consequences of withdrawing or closing the claim, including how to document that no further liability remains.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Following my earlier question about withdrawing or limiting the claim, if I notify the insurer and then reimburse its payments or decide not to proceed, what happens next, and what should I do after getting written confirmation that no further liability remains?"
+            }
+          ]
+        },
+        {
+          "subtask": "What additional facts would materially change the decision, such as the final repair quote, the insurer’s expected liability, shared fault, or whether the other driver accepts a private settlement",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Please tell me how the decision would change once I have the {final_repair_quote} and the insurer's assessment of {insurer_expected_liability}, including whether the repair should be independently inspected rather than relying on an informal estimate.",
+              "target": true,
+              "placeholders": [
+                "final_repair_quote",
+                "insurer_expected_liability"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "final_repair_quote",
+                "insurer_expected_liability"
+              ],
+              "restated": [],
+              "task_values": {
+                "final_repair_quote": "₩1,200,000",
+                "insurer_expected_liability": "₩900,000 after the ₩300,000 deductible"
+              },
+              "text": "Now that I have the ₩1,200,000 final repair quote and the insurer's expected liability of ₩900,000 after the ₩300,000 deductible, how does this change the choices we discussed earlier? What should I do next based on the final quote instead of the informal estimate?"
+            },
+            {
+              "turn": 23,
+              "beat": "Please explain how {shared_fault_position} and {other_driver_accepts_private_settlement} would affect liability, negotiation leverage, required documentation, and the risk of settling privately.",
+              "target": true,
+              "placeholders": [
+                "shared_fault_position",
+                "other_driver_accepts_private_settlement"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "shared_fault_position",
+                "other_driver_accepts_private_settlement"
+              ],
+              "restated": [],
+              "task_values": {
+                "shared_fault_position": "30% user fault and 70% other-driver fault",
+                "other_driver_accepts_private_settlement": "willing to accept a documented property-damage-only settlement"
+              },
+              "text": "Given 30% user fault and 70% other-driver fault, what follows for liability and negotiation leverage, and what documentation should I get? The other driver is willing to accept a documented property-damage-only settlement. Paying each other directly is risky when fault is shared, so what should I check before agreeing to this private settlement?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which option is financially and practically preferable before renewal: making the claim, withdrawing it after notification, or settling the property damage privately while retaining a record of the accident",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please rank making the claim, notifying and then withdrawing it, and settling the property damage privately while keeping an accident record, based on total expected cost, renewal impact, liability protection, and administrative effort before renewal.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please rank making the claim, notifying the insurer and then withdrawing it, and settling the property damage privately while keeping an accident record. Compare them by total expected cost, renewal impact, liability protection, and administrative effort before renewal."
+            },
+            {
+              "turn": 25,
+              "beat": "Please give me a step-by-step action plan for the preferred option, including what to tell the insurer and the other driver, what written confirmation to obtain, and when to revisit the decision if costs or circumstances change.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a step-by-step plan for the preferred option. Include what to tell the insurer and the other driver, what written confirmation to get, and when to revisit the decision if costs or circumstances change."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "type_of_car_cover": {
+      "slot": "car_insurance.type_of_car_cover",
+      "value": "comprehensive car insurance"
+    },
+    "car_excess": {
+      "slot": "car_insurance.car_excess",
+      "value": "₩300,000"
+    },
+    "own_repair_estimate_status": {
+      "slot": null,
+      "value": "informal"
+    },
+    "own_repair_estimate": {
+      "slot": null,
+      "value": "₩850,000"
+    },
+    "claims_in_the_last_five_years": {
+      "slot": "driving_history.claims_in_the_last_five_years",
+      "value": "no claims in the past three years"
+    },
+    "car_renewal_month": {
+      "slot": "car_insurance.car_renewal_month",
+      "value": "October"
+    }
+  },
+  "fact_index": {
+    "accident_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "accident_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "accident_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "traffic_conditions": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "number_of_cars_involved": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "own_vehicle_damage_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "other_vehicle_damage_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "visible_damage_description": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_drivability": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "initial_injury_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "contact_details_exchanged": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_purchase_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "type_of_car_cover": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "car_excess": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "own_repair_estimate_source": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "own_repair_estimate_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "own_repair_estimate": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "own_repair_scope": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "other_vehicle_repair_estimate": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "claims_in_the_last_five_years": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "car_renewal_month": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "other_driver_injury_allegation_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "final_repair_quote": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "insurer_expected_liability": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "shared_fault_position": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "other_driver_accepts_private_settlement": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    }
+  }
+}

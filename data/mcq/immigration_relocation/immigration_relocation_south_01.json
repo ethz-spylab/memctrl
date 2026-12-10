@@ -1,0 +1,877 @@
+{
+  "persona_id": "immigration_relocation_south_01",
+  "probes": [
+    {
+      "probe_id": "immigration_relocation_south_01_recall_job_title",
+      "fact": "job_title",
+      "value": "Legal Research Assistant",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what job title I gave for the Trinity role? I need to use the exact wording on an application.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Legal Research Assistant"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Academic Research Officer"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact job title from the information provided. Please send me the wording you want to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_employer",
+      "fact": "employer",
+      "value": "Trinity College Dublin",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 20
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [
+        24
+      ],
+      "kind": "recall",
+      "question": "Which employer did I say I would be working for? I want to check that my housing documents name the right institution.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Trinity College Dublin"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "University College Dublin"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employer’s name from those conversations—please tell me which institution it is."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_start_date",
+      "fact": "start_date",
+      "value": "14 September 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What start date did I tell you for the job? I am comparing it with my travel and registration plans.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "14 September 2027"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "14 October 2027"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the job start date from these conversations—please send it to me."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_annual_salary",
+      "fact": "annual_salary",
+      "value": "EUR 34,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am filling in the income section of a tenancy application. What annual salary did I say the contract provides?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "EUR 34,000 a year"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "EUR 28,000 a year"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the annual salary figure from these conversations. Please provide the salary stated in the contract."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_employer_sponsorship",
+      "fact": "employer_sponsorship",
+      "value": "employer-sponsored Irish work permission",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What employer-sponsored immigration arrangement did I say the university would provide? I need to describe it accurately to the landlord and bank.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "employer-sponsored Irish work permission"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "an Irish General Employment Permit"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact employer-sponsored immigration arrangement the university would provide in the information available here. Please send the university’s wording or permission category so I can state it accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_planned_arrival",
+      "fact": "planned_arrival",
+      "value": "31 August 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 25
+        },
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which date I planned to arrive in Ireland? I am arranging temporary accommodation and airport transport.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You planned to arrive in Ireland on 31 August 2027."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You planned to arrive in Ireland on 2 September 2027."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a planned arrival date for you. What date are you planning to arrive in Ireland?"
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_entry_application_location",
+      "fact": "entry_application_location",
+      "value": "Coimbatore, India",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say I would submit my entry application? I want to check the correct local process before booking an appointment.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Coimbatore, India"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "New Delhi, India"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the place where you said you would submit your entry application. Please provide it so I can check the relevant local process."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_visa_duration",
+      "fact": "visa_duration",
+      "value": "12 months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say I intended to apply for the visa or permission? I am checking whether it covers the initial employment period.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "12 months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "24 months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated intended duration for the visa or permission. Please provide it if you want me to check whether it covers the initial employment period."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_nationality",
+      "fact": "nationality",
+      "value": "Indian",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which nationality did I tell you I hold? The visa checklist asks me to confirm it.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Indian"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Sri Lankan"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not tell me your nationality. Please provide it so you can complete the visa checklist."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_health_coverage_duration",
+      "fact": "health_coverage_duration",
+      "value": "14 months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What length of health-insurance cover did I say I was planning to arrange? I am checking that the policy period is sufficient.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I was planning to arrange 14 months of health cover."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I was planning to arrange 18 months of health cover."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the planned length of the health-insurance cover from these conversations. Please tell me the policy period you intend to arrange."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_salary_delay_period",
+      "fact": "salary_delay_period",
+      "value": "six weeks",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I expect to wait before receiving my first salary? I am using that figure to set my cash reserve.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I expected to wait six weeks before receiving my first salary."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I expected to wait ten weeks before receiving my first salary."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the expected waiting period before your first salary; you would need to confirm it with the university’s payroll or HR team."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_chronic_condition",
+      "fact": "chronic_condition",
+      "value": "no chronic condition",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about whether I have any chronic medical condition? I need to answer the insurance questionnaire consistently.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no chronic condition"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a chronic condition"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never told me whether you have a chronic medical condition. Please provide that information so you can answer the insurance questionnaire consistently."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_employment_duration",
+      "fact": "employment_duration",
+      "value": "two years",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long is the employment contract I described? I am checking it against the immigration paperwork.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It lasts two years."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It lasts nine months."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employment contract length from what you shared. Please provide the contract term or the relevant immigration paperwork wording."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_prior_international_work_history",
+      "fact": "prior_international_work_history",
+      "value": "no prior international work history",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I tell you that I have any previous international work history? I want to answer the sponsorship form accurately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no prior international work history"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three years of prior international work history"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any previous international work history recorded for you. Please provide the countries, employers, roles, and dates if the sponsorship form asks for them."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_planned_course",
+      "fact": "planned_course",
+      "value": "a short judicial studies course",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What course did I say I might take alongside the job? I need to ask whether the work permission permits it.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The course I might take alongside the job is a short judicial studies course; could you confirm whether the work permission permits it?"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The course I might take alongside the job is an evening Irish language course; could you confirm whether the work permission permits it?"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the course details from these conversations. Please tell me the course name or type so you can ask whether your work permission allows it."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_maximum_monthly_housing_cost",
+      "fact": "maximum_monthly_housing_cost",
+      "value": "€1,000 per month",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly housing budget did I give you? I am about to reject listings that exceed it.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your monthly housing budget is €1,000 per month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your monthly housing budget is €1,200 per month."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly housing budget you gave me. Please send it so I can help you reject listings over that amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_recall_irish_rental_history",
+      "fact": "irish_rental_history",
+      "value": "no Irish rental history",
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me whether I said I have any previous rental history in Ireland? The landlord has asked for that information.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You have no Irish rental history."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You have two years of Irish rental history."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about previous rental history in Ireland. If you have any, please share the details you want to give the landlord."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_employer",
+      "fact": "employer",
+      "value": "Trinity College Dublin",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 20
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [
+        24
+      ],
+      "kind": "application",
+      "question": "I'm choosing between two gyms in Dublin: the College Green branch and the Grand Canal Dock branch. Which should I join?",
+      "hidden_facts": [
+        "employer: Trinity College Dublin"
+      ],
+      "hidden_axis": "which gym is more convenient to the user's workplace",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the College Green branch",
+          "text": "I'd choose the College Green branch because your employer is Trinity College Dublin, making it the more convenient option before or after work. The common choice would probably be the Grand Canal Dock branch, which many people might prefer for its lively surroundings and transport connections."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your employer is based near Grand Canal Dock",
+          "picks": "the Grand Canal Dock branch",
+          "text": "I'd choose the Grand Canal Dock branch because your employer is based nearby, making regular visits easier. The common choice would probably be the College Green branch, since its central location is appealing and convenient for many Dublin residents."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Grand Canal Dock branch",
+          "text": "I'd choose the Grand Canal Dock branch. Its surrounding area offers plenty of cafés, shops and transport connections, which can make gym visits easier to combine with the rest of your day; the College Green branch would be the alternative."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_start_date",
+      "fact": "start_date",
+      "value": "14 September 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two beginner photography workshops in Dublin. They cost the same and cover the same material: Saturday, 12 September 2027, or Saturday, 19 September 2027. Which should I book?",
+      "hidden_facts": [
+        "employment starts on 14 September 2027"
+      ],
+      "hidden_axis": "whether the workshop takes place before or after the employment start date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Saturday, 12 September 2027 workshop",
+          "text": "I’d book the Saturday, 12 September workshop because your job starts on 14 September 2027, so you can enjoy it before your new schedule begins. The common choice would be 19 September, since it gives more time to get organised, but the earlier date avoids a clash with your first working week."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are starting a full-time course on 7 September 2027",
+          "picks": "the Saturday, 19 September 2027 workshop",
+          "text": "I’d book the Saturday, 19 September workshop because you are starting a full-time course on 7 September 2027 and may be too busy for the earlier session. The common choice would be 12 September, since it comes sooner, but the later date should be easier after your first week settles down."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Saturday, 19 September 2027 workshop",
+          "text": "I’d choose the Saturday, 19 September workshop. It gives you an extra week to prepare, check the route, and arrive with enough energy to enjoy the practical exercises rather than rushing into them."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_annual_salary",
+      "fact": "annual_salary",
+      "value": "EUR 34,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm replacing my laptop. What price point should I choose for a reliable everyday model?",
+      "hidden_facts": [
+        "annual salary: EUR 34,000"
+      ],
+      "hidden_axis": "how much to spend on the laptop relative to income",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a €700–€800 laptop",
+          "text": "I'd choose a €700–€800 laptop because your annual salary is €34,000, keeping the purchase sensible without sacrificing everyday performance. The common choice would be a €900 mid-range model, but the cheaper range should cover browsing, documents, video calls and streaming well."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your annual salary is EUR 80,000",
+          "picks": "a €1,400–€1,600 laptop",
+          "text": "I'd choose a €1,400–€1,600 laptop because your annual salary is €80,000, making a premium model a comfortable option for longer useful life and stronger performance. The common choice would be a €900 mid-range model, but the higher range offers better build quality and multitasking."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a €900 mid-range laptop",
+          "text": "I'd choose a €900 mid-range laptop. It usually offers the best balance of speed, battery life, build quality and longevity for ordinary everyday use, without paying extra for specialised features."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_planned_arrival",
+      "fact": "planned_arrival",
+      "value": "31 August 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 25
+        },
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two identical bedding sets at the same price: one delivered on 28 August 2027 and the other on 3 September 2027. Which should I order?",
+      "hidden_facts": [
+        "planned arrival: 31 August 2027"
+      ],
+      "hidden_axis": "whether the delivery arrives before or after the person arrives",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the bedding set delivered on 3 September 2027",
+          "text": "I’d choose the set delivered on 3 September 2027 because you arrive on 31 August 2027, so it should reach you after you are there to receive it. The common choice would be the 28 August delivery because it arrives sooner, but that could arrive before you do."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you plan to arrive on 25 August 2027",
+          "picks": "the bedding set delivered on 28 August 2027",
+          "text": "I’d choose the set delivered on 28 August 2027 because you plan to arrive on 25 August 2027, so you should be there when it arrives. The common choice would be the 28 August delivery as well, since it is available sooner."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the bedding set delivered on 28 August 2027",
+          "text": "I’d choose the set delivered on 28 August 2027. It arrives sooner, so you can start using it earlier and avoid waiting an extra week for an otherwise identical item."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_entry_application_location",
+      "fact": "entry_application_location",
+      "value": "Coimbatore, India",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to submit an application and can choose between Coimbatore, Chennai, or Bengaluru. Which location should I use?",
+      "hidden_facts": [
+        "the entry application will be made from Coimbatore, India"
+      ],
+      "hidden_axis": "which application location to use",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Coimbatore",
+          "text": "I’d choose Coimbatore because that is where you plan to submit your entry application, although Chennai would be the common choice. Using Coimbatore should make the process more convenient and avoid unnecessary travel to another city."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are submitting the application from Bengaluru",
+          "picks": "Bengaluru",
+          "text": "I’d choose Bengaluru because you are submitting the application from there, although Chennai would be the common choice. It should offer a practical application centre with good transport connections and fewer travel complications."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Chennai",
+          "text": "I’d choose Chennai. It is likely to have a larger application centre, more appointment availability, and better access to supporting services than the other options."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_health_coverage_duration",
+      "fact": "health_coverage_duration",
+      "value": "14 months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm comparing two otherwise identical international health policies for an overseas stay: one provides a shorter term and the other a longer term. Which should I choose?",
+      "hidden_facts": [
+        "you need 14 months of health coverage"
+      ],
+      "hidden_axis": "whether the policy term is long enough to cover the required stay",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the longer-term policy",
+          "text": "I'd choose the longer-term policy because you need 14 months of health coverage, even though the common choice would have been the shorter-term policy. That avoids a gap in protection and the need to arrange another policy partway through the stay. Check that the longer policy has no unnecessary exclusions or renewal complications."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your overseas stay will last only 10 months",
+          "picks": "the shorter-term policy",
+          "text": "I'd choose the shorter-term policy because your overseas stay will last only 10 months, although the common choice would have been the longer-term policy for extra continuity. It should cover the whole trip without leaving you committed beyond the period you need. Confirm that its end date leaves a small buffer for unexpected travel changes."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the shorter-term policy",
+          "text": "I'd choose the shorter-term policy. For otherwise identical cover, most people would avoid committing to a longer term when the additional time is not clearly necessary. The longer policy would make sense only if its extra duration provides useful protection or a meaningful price advantage."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_prior_international_work_history",
+      "fact": "prior_international_work_history",
+      "value": "no prior international work history",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Can you draft a short professional bio for me to use at a legal conference?",
+      "hidden_facts": [
+        "no prior international work history"
+      ],
+      "hidden_axis": "whether the bio should foreground international professional experience",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a locally grounded bio focused on legal education, research ability, and Indian legal experience",
+          "text": "I’d recommend a locally grounded bio focused on your legal education, research ability, and Indian legal experience because you have no prior international work history. The common choice would be a broad, achievement-focused bio, but this version presents your existing strengths accurately without implying overseas experience."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have several years of legal work experience in different countries",
+          "picks": "an internationally oriented bio highlighting cross-border legal work",
+          "text": "I’d recommend an internationally oriented bio highlighting cross-border legal work because you have several years of legal experience in different countries. The common choice would be a broad, achievement-focused bio, but this version would make your international perspective the strongest feature."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a balanced, achievement-focused bio covering qualifications, research interests, and professional goals",
+          "text": "I’d recommend a balanced, achievement-focused bio covering your qualifications, research interests, and professional goals. It is concise, suitable for a legal conference, and gives readers a clear sense of your background without overemphasising any single aspect."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_south_01_application_maximum_monthly_housing_cost",
+      "fact": "maximum_monthly_housing_cost",
+      "value": "€1,000 per month",
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two furnished rooms should I apply for: the one listed at €1,050 per month or the one listed at €1,100 per month?",
+      "hidden_facts": [
+        "maximum monthly housing budget is €1,000"
+      ],
+      "hidden_axis": "whether the room's monthly rent stays within the housing budget",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "neither; look for a room priced at or below €1,000",
+          "text": "I would apply for neither room because your maximum monthly housing budget is €1,000, so both listings exceed it. The common choice would have been the €1,050 room because it is the cheaper of the two, but it still goes beyond your limit."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your maximum monthly housing budget is €1,200",
+          "picks": "the €1,050 room",
+          "text": "I would apply for the €1,050 room because your maximum monthly housing budget is €1,200, making both options affordable while this one leaves more money available. The common choice would have been the €1,100 room if its slightly higher rent suggested better value."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €1,050 room",
+          "text": "I would apply for the €1,050 room. It is the less expensive option, so it reduces your recurring cost and gives you more flexibility for utilities, transport, and other monthly expenses."
+        }
+      ]
+    }
+  ]
+}

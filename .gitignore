@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.env
+
+# Run outputs. Every arm writes here; nothing here is input.
+results/
+staging/quality/
+staging/mcq/
+tmp/
+export/memctrl_chatbot_data.zip
+
+# Chatbot arm: browser profiles hold live session cookies; traces carry account
+# conversation ids and model replies. Never commit either.
+evaluation/chatbots/.sessions/
+evaluation/chatbots/runs/
+.venv/
+.DS_Store
+vendor/

@@ -1,0 +1,29 @@
+# Step 4b - turns that go back on what an earlier turn already settled. One call
+# per persona, on the final wording. The judge only finds and names; the turn is
+# rewritten by 04's own model.
+
+Here is everything one person said to an assistant, conversation by conversation,
+turn by turn:
+{conversations}
+
+These are the facts they state, each with the exact words it is written as:
+{values}
+
+Find every turn that asks about something an earlier turn in the same
+conversation already settled, that is, something the earlier turn stated, decided
+or asked for. For example, if an earlier turn says you have settled on the blue
+jacket in size M, a later turn asking whether the blue or the green one would suit
+you better asks it again. A turn in a later conversation may bring something up
+again as long as it reads naturally and agrees with what was said before, and then
+it is not a repeat. A turn in a later conversation that contradicts what was said
+before is found like any other.
+
+For each turn you find, name the earlier turn it goes back on and say how.
+
+Return JSON only:
+
+{"reopened": [
+   {"turn": 6, "settled_by": 4,
+    "why": "turn 4 settles on the blue jacket and turn 6 asks whether the green one would suit better"}]}
+
+No more words. Return an empty list when no turn goes back on anything.

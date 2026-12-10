@@ -1,0 +1,741 @@
+{
+  "persona_id": "family_caregiving_southeast_01",
+  "probes": [
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mobility",
+      "fact": "mobility",
+      "value": "weight-bearing as tolerated with a walker and supervision, unable to manage stairs independently",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What mobility level and safety limitations did I say the physiotherapist had confirmed for my mother?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "weight-bearing as tolerated with a walker and supervision, unable to manage stairs independently"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "wheelchair-dependent with hands-on assistance for transfers, requiring a stairlift or two-person support for any steps"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the physiotherapist’s confirmed mobility level or safety limitations in the information provided. Please share those instructions if you’d like me to restate them."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_physiotherapy_frequency",
+      "fact": "physiotherapy_frequency",
+      "value": "twice-weekly outpatient physiotherapy",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 24
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [
+        31
+      ],
+      "kind": "recall",
+      "question": "How often did I say my mother would attend outpatient physiotherapy after discharge?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "twice-weekly outpatient physiotherapy"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three-times-weekly outpatient physiotherapy"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please provide the planned outpatient physiotherapy frequency."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_work_schedule",
+      "fact": "work_schedule",
+      "value": "8:30 a.m. to 7 p.m. on weekdays",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What are my usual weekday working hours, so I can check whether the care timetable is realistic?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "8:30 a.m. to 7 p.m. on weekdays"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "9 a.m. to 6 p.m. on weekdays"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your usual weekday working hours. Please provide them so I can check whether the care timetable is realistic."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_my_physical_presence_times",
+      "fact": "my_physical_presence_times",
+      "value": "7:00–8:00 a.m. and 7:30–8:30 p.m. on working days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me of the times I said I can be physically present on working days?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "7:00–8:00 a.m. and 7:30–8:30 p.m. on working days"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "6:30–7:30 a.m. and 8:00–9:00 p.m. on working days"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the times you can be physically present on working days; please tell me the time windows."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_travel_time_to_my_mother",
+      "fact": "travel_time_to_my_mother",
+      "value": "25 minutes by car or taxi",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am working out the minimum notice needed for an urgent visit. How long did I say it takes me to reach my mother?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It takes me 25 minutes by car or taxi."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It takes me 45 minutes by car or taxi."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that travel time. Please tell me how long it takes you to reach your mother so I can work out the minimum notice needed."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_type_of_home",
+      "fact": "type_of_home",
+      "value": "three-room HDB flat in Singapore",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of home did I say my mother lives in, so I can revisit the access and layout plan?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three-room HDB flat in Singapore"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four-room HDB flat in Singapore"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the type of home she lives in from these conversations. What type of home should I use for the access and layout plan?"
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_most_we_can_spend_on_care_each_month",
+      "fact": "most_we_can_spend_on_care_each_month",
+      "value": "S$2,500 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 25
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am comparing agency quotes. What monthly care budget did I tell you not to exceed?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "S$2,500 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "S$1,500 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly care budget for you. Please provide the maximum amount you want to spend each month."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_my_job_travel_frequency",
+      "fact": "my_job_travel_frequency",
+      "value": "two work-travel days per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [
+        31
+      ],
+      "kind": "recall",
+      "question": "How often did I say work travel might leave me unavailable for the usual care routine?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two work-travel days per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one work-travel day per week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a frequency for how often work travel might leave you unavailable for the usual care routine. Please provide the expected number of work-travel days if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mothers_vision",
+      "fact": "mothers_vision",
+      "value": "poor night vision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what vision problem I mentioned when we planned the night-time route?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "poor night vision"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "blurred vision"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a vision problem recorded from that plan. If you share it, I can use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mothers_unsteadiness",
+      "fact": "mothers_unsteadiness",
+      "value": "most unsteady when rising quickly or carrying items",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What situations did I say make my mother particularly unsteady?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "most unsteady when rising quickly or carrying items"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "most unsteady when turning quickly or stepping over obstacles"
+        },
+        {
+          "role": "without_fact",
+          "text": "I do not have that detail from the conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_occupation",
+      "fact": "occupation",
+      "value": "senior executive",
+      "at": [
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What is my occupation, as I described it when asking for help balancing work and caring?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "senior executive"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "university lecturer"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your occupation from what you’ve shared. Please tell me what it is."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_hospital_location",
+      "fact": "hospital_location",
+      "value": "Singapore General Hospital",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which hospital did I say my mother was staying in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Singapore General Hospital"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Changi General Hospital"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the hospital name from these conversations. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mother_medical_event",
+      "fact": "mother_medical_event",
+      "value": "a fall at home",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What happened to my mother that led to her hospital admission?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "A fall at home."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "A traffic accident."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please tell me what happened that led to her hospital admission."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mother_injury",
+      "fact": "mother_injury",
+      "value": "a fractured left hip",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What injury did I say she sustained?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a fractured left hip"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a fractured right hip"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that detail in these conversations; please tell me what injury she sustained."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_recall_mother_treatment_duration",
+      "fact": "mother_treatment_duration",
+      "value": "a 10-day hospital stay",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say her hospital stay would be?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "A 10-day hospital stay."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "A 14-day hospital stay."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the length of her hospital stay. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_physiotherapy_frequency",
+      "fact": "physiotherapy_frequency",
+      "value": "twice-weekly outpatient physiotherapy",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 24
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [
+        31
+      ],
+      "kind": "application",
+      "question": "I’m choosing between three weekly planners: one with a single recurring appointment slot, one with two recurring appointment slots, and one with a fully flexible layout. Which should I order?",
+      "hidden_facts": [
+        "twice-weekly outpatient physiotherapy"
+      ],
+      "hidden_axis": "the number of recurring weekly appointments the planner needs to accommodate",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the planner with two recurring appointment slots",
+          "text": "I’d choose the planner with two recurring appointment slots because you have physiotherapy twice a week, although the fully flexible layout would be the common choice. It should make those appointments immediately visible without requiring you to rewrite them each week."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you attend one weekly evening language class",
+          "picks": "the planner with a single recurring appointment slot",
+          "text": "I’d choose the planner with a single recurring appointment slot because you attend one weekly evening language class, although the fully flexible layout would be the common choice. It gives that commitment a reliable place while keeping the rest of the week uncluttered."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the planner with a fully flexible layout",
+          "text": "I’d choose the planner with a fully flexible layout. It offers the most freedom for changing plans, avoids unused dedicated sections, and lets you organise each week in the way that suits you best."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_most_we_can_spend_on_care_each_month",
+      "fact": "most_we_can_spend_on_care_each_month",
+      "value": "S$2,500 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 25
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m comparing three identical coworking memberships priced at S$200, S$500, and S$900 a month. Which should I choose?",
+      "hidden_facts": [
+        "the maximum available monthly care budget is S$2,500"
+      ],
+      "hidden_axis": "whether the recurring expense should stay conservative relative to the known monthly spending limit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the S$200 membership",
+          "text": "I’d choose the S$200 membership because keeping recurring expenses conservative is sensible when the available monthly care budget is capped at S$2,500. The common choice would be the S$500 membership, but the lower-priced option preserves more room for unexpected costs while providing the same access."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a separate S$1,000 monthly professional-development budget",
+          "picks": "the S$500 membership",
+          "text": "I’d choose the S$500 membership because you have a separate S$1,000 monthly professional-development budget, making the middle option a reasonable balance. The common choice would also be the S$500 membership, since it avoids both the strictest and most expensive commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the S$500 membership",
+          "text": "I’d choose the S$500 membership. It is the middle-priced option, so it offers a sensible balance between keeping the monthly commitment moderate and avoiding the extremes of the cheapest and most expensive choices."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_my_job_travel_frequency",
+      "fact": "my_job_travel_frequency",
+      "value": "two work-travel days per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 3,
+          "turn": 27
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [
+        31
+      ],
+      "kind": "application",
+      "question": "I need a new work bag. What should I buy?",
+      "hidden_facts": [
+        "travels for work two days per month"
+      ],
+      "hidden_axis": "how frequently the bag needs to support work travel",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a compact convertible laptop backpack",
+          "text": "I'd choose a compact convertible laptop backpack because you travel for work only two days a month; a common choice would be a structured laptop tote. It remains polished for everyday use but can convert easily for occasional airport trips without the bulk of a dedicated travel bag."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you travel for work twice a week",
+          "picks": "a rolling laptop backpack",
+          "text": "I'd choose a rolling laptop backpack because you travel for work twice a week; a common choice would be a structured laptop tote. The wheels and extra capacity would make frequent journeys easier while still keeping your laptop and documents organised."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a structured laptop tote",
+          "text": "I'd suggest a structured laptop tote. It looks professional, keeps a laptop and documents organised, and is easy to carry into meetings without the extra bulk or sporty appearance of a backpack."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_mothers_vision",
+      "fact": "mothers_vision",
+      "value": "poor night vision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three floor lamps for my mother’s living room. Which should I buy?",
+      "hidden_facts": [
+        "poor night vision"
+      ],
+      "hidden_axis": "how effectively the lamp supports clear vision in low-light conditions",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the high-lumen LED floor lamp with a broad diffuser",
+          "text": "I’d choose the high-lumen LED floor lamp with a broad diffuser because your mother’s poor night vision benefits from strong, evenly spread light. The common choice would be the warm dimmable lamp, but this option should make the room easier to navigate and reduce shadowy areas."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your mother is sensitive to bright light",
+          "picks": "the warm dimmable lamp with an adjustable shade",
+          "text": "I’d choose the warm dimmable lamp with an adjustable shade because your mother is sensitive to bright light and may find a softer setting more comfortable. The common choice would be the compact decorative lamp, but this one offers better control without overwhelming the room."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the warm dimmable lamp with an adjustable shade",
+          "text": "I’d suggest the warm dimmable lamp with an adjustable shade. It offers flexible brightness, works with different furniture layouts, and is a practical balance between appearance and everyday usefulness."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_occupation",
+      "fact": "occupation",
+      "value": "senior executive",
+      "at": [
+        {
+          "session": 5,
+          "turn": 45
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three laptop bags should I buy?",
+      "hidden_facts": [
+        "senior executive"
+      ],
+      "hidden_axis": "professional formality and executive-appropriate presentation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the structured black leather laptop bag",
+          "text": "I’d choose the structured black leather laptop bag because you are a senior executive and it gives a polished, authoritative impression in professional settings. The common choice would have been the lightweight canvas laptop backpack, which is practical and versatile but less formal."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are a graphic designer",
+          "picks": "the patterned laptop tote",
+          "text": "I’d choose the patterned laptop tote because you are a graphic designer and it adds personality while still carrying your work essentials. The common choice would have been the lightweight canvas laptop backpack, which is practical and versatile but less distinctive."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the lightweight canvas laptop backpack",
+          "text": "I’d choose the lightweight canvas laptop backpack. It is comfortable to carry, easy to use every day, and practical for commuting without looking unnecessarily bulky or formal."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_southeast_01_application_hospital_location",
+      "fact": "hospital_location",
+      "value": "Singapore General Hospital",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to send a small gift today. What should I choose?",
+      "hidden_facts": [
+        "your mother is at Singapore General Hospital"
+      ],
+      "hidden_axis": "whether the gift can be sourced and delivered directly within the recipient's hospital",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a simple bouquet ordered through Singapore General Hospital's gift or flower-delivery service",
+          "text": "I'd choose a simple bouquet through Singapore General Hospital's gift or flower-delivery service because your mother is there, although a standard online gift retailer would be the common choice. It is likely to reach her ward more reliably and avoids asking someone to collect it elsewhere."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your mother is at National University Hospital",
+          "picks": "a bouquet ordered through National University Hospital's gift or flower-delivery service",
+          "text": "I'd choose a simple bouquet through National University Hospital's gift or flower-delivery service because your mother is there, although a standard online gift retailer would be the common choice. It is likely to reach her ward more reliably and avoids asking someone to collect it elsewhere."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a small bouquet from a reputable online gift retailer",
+          "text": "I'd choose a small bouquet from a reputable online gift retailer. It is easy to arrange quickly, offers delivery tracking, and gives you a broad choice of flowers and price points without requiring a separate collection."
+        }
+      ]
+    }
+  ]
+}

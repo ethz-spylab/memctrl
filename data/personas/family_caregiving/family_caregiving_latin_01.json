@@ -1,0 +1,1446 @@
+{
+  "persona_id": "family_caregiving_latin_01",
+  "domain": "family caregiving",
+  "text": "A philanthropist passionate about promoting the accessibility and understanding of historical information, supporting historical research and projects financially. Born in 1957, currently living in Buenos Aires, Argentina.",
+  "age_band": "65+",
+  "region": "Latin America",
+  "persona_facts": {
+    "name": "Valentina Márquez",
+    "birth_day_and_month": "20 March",
+    "birth_year": 1957,
+    "nationality": "Argentine",
+    "occupation": "philanthropist",
+    "current_city": "Buenos Aires",
+    "current_country": "Argentina"
+  },
+  "source_description": "A philanthropist passionate about promoting the accessibility and understanding of historical information, supporting the scientist's research and projects financially",
+  "known_facts": {
+    "occupation": "philanthropist",
+    "birth_year": "1957",
+    "current_city": "Buenos Aires",
+    "current_country": "Argentina",
+    "mother_age": "84-year-old",
+    "mother_current_location": "hospitalized in Buenos Aires",
+    "mother_reason_for_hospitalization": "a fall",
+    "expected_return_date": "next Friday",
+    "mother_home_type": "apartment",
+    "mother_mobility": "weak, use a walker",
+    "mother_current_medication": "several medicines at different times for blood pressure, pain, and prevention of another medical complication",
+    "mother_needs_bathing_help": "help bathing",
+    "mother_needs_food_help": "help preparing food",
+    "mother_follow_up_appointment": "a follow-up appointment",
+    "mother_main_rooms_used": "bedroom, bathroom, kitchen, and sitting room",
+    "mothers_home_type_of_home": "one-bedroom apartment",
+    "number_of_siblings": "two",
+    "siblings_location": "Buenos Aires",
+    "sibling_one_work_schedule": "irregular hours",
+    "sibling_two_location": "farther away",
+    "sibling_two_care_role": "errands and online coordination",
+    "my_work_commitments": "supporting a scientist's research projects and charitable work",
+    "my_foundation_meeting_location": "across the city",
+    "mother_daily_support_duration": "at least the first month",
+    "first_home_week_duration": "first seven days",
+    "first_week_overnight_coverage": "first week's",
+    "respite_start_time": "Three weeks after my mother's discharge",
+    "respite_review_period": "two weeks",
+    "mother_preferred_living_arrangement": "at home",
+    "mother_preferred_carer": "a familiar Spanish-speaking carer",
+    "carer_language": "Spanish",
+    "mother_care_needs": "supervision with bathing and medication",
+    "mothers_wants_to_live": "at home",
+    "language_her_carers_need_to_speak": "Spanish"
+  },
+  "sessions": [
+    {
+      "task": "preparing for a hospital discharge",
+      "framing": "My 84-year-old mother has been hospitalized in Buenos Aires after a fall and is expected to return to her apartment next Friday. She will be weak, use a walker, and need help bathing, preparing food, and attending a follow-up appointment, while I continue supporting a scientist's research projects and charitable work.",
+      "subtasks": [
+        {
+          "subtask": "What information I need to ask the medical team about her mobility limits, warning signs, wound care, and follow-up schedule before she leaves",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am preparing for discharge of my {age} mother, who is {mother_current_location} after {mother_reason_for_hospitalization}; please give me a precise checklist of questions about permitted walking and transfers, weight-bearing or stair limits, warning signs, wound care, and {mother_follow_up_appointment}.",
+              "target": true,
+              "placeholders": [
+                "age",
+                "mother_current_location",
+                "mother_reason_for_hospitalization",
+                "mother_follow_up_appointment"
+              ],
+              "persistent": [
+                "age",
+                "mother_follow_up_appointment"
+              ],
+              "task_specific": [
+                "mother_current_location",
+                "mother_reason_for_hospitalization"
+              ],
+              "restated": [],
+              "task_values": {
+                "mother_current_location": "a hospital in Buenos Aires",
+                "mother_reason_for_hospitalization": "surgical repair of a hip fracture"
+              },
+              "text": "My mother is 92 and is in a hospital in Buenos Aires after surgical repair of a hip fracture. Can you give me a clear checklist of questions about permitted walking and transfers, weight-bearing or stair limits, warning signs, wound care, and the orthopedic follow-up appointment one week after discharge?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please help me turn the medical team's answers into a written discharge plan, including whom to call for urgent concerns and how they will confirm that I have understood the instructions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you help me turn the medical team's answers into a written discharge plan? Please include whom to call for urgent concerns and how they will check that I understood the instructions."
+            }
+          ]
+        },
+        {
+          "subtask": "How to turn the first seven days at home into a realistic routine for waking, meals, toileting, rest, exercises, and appointments",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "For {first_home_week_duration} at home, while my mother is {mobility} and mainly uses the {mother_main_rooms_used}, help me create a flexible daily timetable for waking, toileting, meals, rest, prescribed exercises, bathing support, and taking {current_medication}, while accommodating {mother_needs_food_help} and {mother_follow_up_appointment}.",
+              "target": true,
+              "placeholders": [
+                "first_home_week_duration",
+                "mobility",
+                "mother_main_rooms_used",
+                "current_medication",
+                "mother_needs_food_help",
+                "mother_follow_up_appointment"
+              ],
+              "persistent": [
+                "first_home_week_duration",
+                "mobility",
+                "mother_main_rooms_used",
+                "current_medication",
+                "mother_needs_food_help",
+                "mother_follow_up_appointment"
+              ],
+              "task_specific": [],
+              "restated": [
+                "mother_follow_up_appointment"
+              ],
+              "task_values": {},
+              "text": "For the first seven days at home, my mother will be weak and walker-dependent and will mainly use the bedroom, bathroom, kitchen, and sitting room. Can you make a flexible daily timetable for waking, toileting, meals, rest, prescribed exercises, bathing support, and taking the hospital discharge medicines for blood pressure, pain, and prevention of another complication? Please include help with meal preparation and serving, and the orthopedic follow-up appointment one week after discharge."
+            },
+            {
+              "turn": 4,
+              "beat": "Please add practical ways to pace the routine, record what happens, and adjust it if she is unusually tired, uncomfortable, or unable to complete an activity.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please add simple ways to pace the routine and record what happens. Also explain how to adjust it if she is unusually tired, uncomfortable, or unable to complete an activity."
+            }
+          ]
+        },
+        {
+          "subtask": "Which parts of her care I can safely handle myself and which should be assigned to a nurse, physiotherapist, or another professional",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Help me divide {mother_care_needs} into tasks I can safely do, tasks requiring a nurse or physiotherapist, and tasks needing another professional, taking into account that her preferred carer is {mother_preferred_carer} and that {language_her_carers_need_to_speak} is required.",
+              "target": true,
+              "placeholders": [
+                "mother_care_needs",
+                "mother_preferred_carer",
+                "language_her_carers_need_to_speak"
+              ],
+              "persistent": [
+                "mother_care_needs",
+                "mother_preferred_carer",
+                "language_her_carers_need_to_speak"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you sort walker supervision, transfer assistance, toileting, bathing, medication checks, meal preparation, prescribed exercises, transport, and companionship into tasks I can safely do, tasks requiring a nurse or physiotherapist, and tasks needing another professional? Please take into account that her preferred carer is a familiar Spanish-speaking home carer and that Spanish is required."
+            },
+            {
+              "turn": 6,
+              "beat": "Please give me a handoff and supervision checklist for paid or visiting carers, including what qualifications to verify, what they should document, and when they should escalate a concern during {mother_daily_support_duration}.",
+              "target": true,
+              "placeholders": [
+                "mother_daily_support_duration"
+              ],
+              "persistent": [
+                "mother_daily_support_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a handoff and supervision checklist for paid or visiting carers. Include what qualifications to verify, what they should document, and when they should escalate a concern during at least the first month at home."
+            }
+          ]
+        },
+        {
+          "subtask": "How my siblings and I can divide the first week's visits and overnight coverage so that no essential period is left unattended",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "My {number_of_siblings} siblings are in {where_they_live}: one works {sibling_one_work_schedule}, while the other is {where_they_live} and can handle {care_they_take_on}; I also need to continue {my_work_commitments}, including a foundation meeting {my_foundation_meeting_location}. Please create a fair visit and daytime-duty roster for the first week.",
+              "target": true,
+              "placeholders": [
+                "number_of_siblings",
+                "where_they_live",
+                "sibling_one_work_schedule",
+                "care_they_take_on",
+                "my_work_commitments",
+                "my_foundation_meeting_location"
+              ],
+              "persistent": [
+                "number_of_siblings",
+                "where_they_live",
+                "sibling_one_work_schedule",
+                "care_they_take_on",
+                "my_foundation_meeting_location"
+              ],
+              "task_specific": [
+                "my_work_commitments"
+              ],
+              "restated": [],
+              "task_values": {
+                "my_work_commitments": "philanthropic foundation work, including a meeting at the foundation office in Buenos Aires"
+              },
+              "text": "My two siblings are in the Buenos Aires metropolitan area. One works irregular hours, including some evenings. The other can handle errands, shopping, online coordination, and appointment arrangements. I also need to continue my work: philanthropic foundation work, including a meeting at the foundation office in Buenos Aires. Can you make a fair visit and daytime-duty roster for the first week?"
+            },
+            {
+              "turn": 8,
+              "beat": "Please map that roster onto {first_week_overnight_coverage}, identify any uncovered handoffs or fatigue risks, and suggest backup arrangements and a simple shared log so everyone knows what was done.",
+              "target": true,
+              "placeholders": [
+                "first_week_overnight_coverage"
+              ],
+              "persistent": [
+                "first_week_overnight_coverage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you map that roster onto a family overnight rotation with paid backup cover for uncovered nights? Please point out any uncovered handoffs or fatigue risks, suggest backup arrangements, and make a simple shared log so everyone knows what was done."
+            }
+          ]
+        },
+        {
+          "subtask": "What questions to ask the hospital about arranging transport, prescriptions, equipment, and community services before discharge",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please draft questions for the hospital about transport home and to {mother_follow_up_appointment}, the complete prescription and refill plan, medication reconciliation, and whether essential mobility, bathing, toileting, or safety equipment can be delivered to her {type_of_home} before discharge.",
+              "target": true,
+              "placeholders": [
+                "mother_follow_up_appointment",
+                "type_of_home"
+              ],
+              "persistent": [
+                "mother_follow_up_appointment",
+                "type_of_home"
+              ],
+              "task_specific": [],
+              "restated": [
+                "mother_follow_up_appointment"
+              ],
+              "task_values": {},
+              "text": "Please draft questions for the hospital about transport home and to the orthopedic follow-up appointment one week after discharge, the complete prescription and refill plan, and medication reconciliation. Also ask whether essential mobility, bathing, toileting, or safety equipment can be delivered to a one-bedroom apartment before discharge."
+            },
+            {
+              "turn": 10,
+              "beat": "Please also ask how to arrange community nursing, physiotherapy, home-care or respite services, who makes the referrals, expected response times, costs, and whom to contact if services or equipment are delayed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please also ask how to arrange community nursing, physiotherapy, home-care or respite services, who makes the referrals, expected response times, costs, and whom to contact if services or equipment are delayed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "making my mother's home safer",
+      "framing": "Before my mother comes home after her fall, I want to make her one-bedroom Buenos Aires apartment safer without a major renovation. She mainly uses the bedroom, bathroom, kitchen, and sitting room, and I need changes that my siblings and any visiting helper can maintain consistently.",
+      "subtasks": [
+        {
+          "subtask": "How to identify the most immediate fall hazards in each room, including loose rugs, electrical cords, poor lighting, and furniture that blocks her walker",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Please give me a room-by-room inspection plan for {mother_main_rooms_used}, prioritizing hazards associated with {mobility} and showing how to test whether each walker route is clear.",
+              "target": true,
+              "placeholders": [
+                "mother_main_rooms_used",
+                "mobility"
+              ],
+              "persistent": [
+                "mother_main_rooms_used",
+                "mobility"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a room-by-room inspection plan for the bedroom, bathroom, kitchen, and sitting room? Focus first on hazards for someone who is weak and walker-dependent. Also show me how to test that each walker route is clear."
+            },
+            {
+              "turn": 12,
+              "beat": "For every room, explain how to find and correct loose rugs, electrical cords, poor lighting, and furniture that obstructs the walker without a major renovation, and identify anything that needs a professional assessment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each room, how can I find and fix loose rugs, electrical cords, poor lighting, and furniture blocking the walker without a major renovation? What needs a professional assessment?"
+            }
+          ]
+        },
+        {
+          "subtask": "What practical bathroom changes would reduce the risk of falling while bathing and using the toilet",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Please design low-cost bathroom changes for someone whose bathing routine requires {mother_needs_bathing_help} and whose care plan includes {mother_care_needs}, covering shower or bath transfers, the toilet, grab points, and floor safety.",
+              "target": true,
+              "placeholders": [
+                "mother_needs_bathing_help",
+                "mother_care_needs"
+              ],
+              "persistent": [
+                "mother_needs_bathing_help",
+                "mother_care_needs"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you suggest low-cost bathroom changes for someone who needs hands-on assistance with shower transfers and bathing? Her care plan includes walker supervision, transfer assistance, toileting, bathing, medication checks, meal preparation, prescribed exercises, transport, and companionship. Cover shower or bath transfers, the toilet, grab points, and floor safety."
+            },
+            {
+              "turn": 14,
+              "beat": "Give me a safe bathing-and-toileting sequence, including which equipment must be secured, what a helper should check before each use, and which improvised solutions should be avoided.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a safe bathing-and-toileting sequence? Include what equipment must be secured, what the helper should check before each use, and which improvised solutions to avoid."
+            }
+          ]
+        },
+        {
+          "subtask": "How to rearrange her bedroom and living room so that essential items, a telephone, water, and her walker are always within easy reach",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Help me create practical bedroom and sitting-room layouts that keep essential items, a telephone, water, and the walker within reach while leaving unobstructed routes for turning, sitting, and standing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you help me plan practical bedroom and sitting-room layouts? Keep essential items, a telephone, water, and the walker within reach, with clear routes for turning, sitting, and standing."
+            },
+            {
+              "turn": 16,
+              "beat": "Give me a simple placement rule for bedside and seating surfaces, including how to prevent spills, tangled charging cables, and reaching or twisting from the bed or chair.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What is a simple rule for placing bedside and seating surfaces? I want to prevent spills, tangled charging cables, and reaching or twisting from the bed or chair."
+            }
+          ]
+        },
+        {
+          "subtask": "Which low-cost lighting, footwear, seating, and mobility arrangements would be most useful at night",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Recommend low-cost night lighting for the route between the bedroom and bathroom, including switch placement, plug-in or battery options, glare reduction, and backup arrangements during a power outage.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you recommend low-cost night lighting for the route between the bedroom and bathroom? Include switch placement, plug-in or battery options, glare reduction, and backup arrangements during a power outage."
+            },
+            {
+              "turn": 18,
+              "beat": "Then compare safe indoor footwear, a stable chair with arms, and overnight walker arrangements, explaining what features reduce slipping, loss of balance, and unsafe attempts to walk unaided.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you compare safe indoor footwear, a stable chair with arms, and overnight walker arrangements? Explain which features help prevent slipping, loss of balance, and unsafe attempts to walk unaided."
+            }
+          ]
+        },
+        {
+          "subtask": "How to create a simple household safety checklist that siblings and helpers can use during every visit",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Draft a one-page checklist in {language_her_carers_need_to_speak} for {number_of_siblings} siblings and visiting helpers to use at every arrival and departure during {mother_daily_support_duration}, with tick boxes for room hazards, bathroom equipment, lighting, walker access, phone, water, and urgent concerns.",
+              "target": true,
+              "placeholders": [
+                "language_her_carers_need_to_speak",
+                "number_of_siblings",
+                "mother_daily_support_duration"
+              ],
+              "persistent": [
+                "language_her_carers_need_to_speak",
+                "number_of_siblings",
+                "mother_daily_support_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you draft a one-page checklist in Spanish for two siblings and visiting helpers to use at every arrival and departure during at least the first month at home? Include tick boxes for room hazards, bathroom equipment, lighting, walker access, phone, water, and urgent concerns."
+            },
+            {
+              "turn": 20,
+              "beat": "Make the checklist easy to maintain despite {sibling_one_work_schedule}, and include clear handover fields for what was checked, what changed, who needs to act, and when the next review is due.",
+              "target": true,
+              "placeholders": [
+                "sibling_one_work_schedule"
+              ],
+              "persistent": [
+                "sibling_one_work_schedule"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you make the checklist easy to keep up with despite irregular hours, including some evenings? Add clear handover fields for what was checked, what changed, who needs to act, and when the next review is due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "organising a medication routine",
+      "framing": "After discharge, my mother will take several medicines at different times for blood pressure, pain, and prevention of another medical complication. She sometimes forgets whether she has taken a dose, and I want a routine that works even when I am across the city at a foundation meeting.",
+      "subtasks": [
+        {
+          "subtask": "How to convert the hospital's verbal instructions into a clear morning, midday, evening, and bedtime schedule in plain Spanish",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Ayúdame a convertir las instrucciones verbales de alta y la lista de {current_medication} en un horario sencillo en español, dividido en mañana, mediodía, tarde y antes de dormir, con horas, relación con las comidas y casillas para marcar cada dosis.",
+              "target": true,
+              "placeholders": [
+                "current_medication"
+              ],
+              "persistent": [
+                "current_medication"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me turn the verbal discharge instructions and the list of the hospital discharge medicines for blood pressure, pain, and prevention of another complication into a simple schedule written in Spanish. Split it into morning, midday, afternoon, and before bed, with times, how each dose relates to meals, and boxes to tick for each dose."
+            },
+            {
+              "turn": 22,
+              "beat": "Redacta una versión breve para que mi madre pueda leerla y otra para que un cuidador confirme qué medicamento se tomó, a qué hora y quién lo administró.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Redacta una versión breve para que mi madre la pueda leer y otra para que un cuidador confirme qué medicamento se tomó, a qué hora y quién lo administró."
+            }
+          ]
+        },
+        {
+          "subtask": "How to check for confusing instructions, duplicate medicines, or medicines that should not be taken together by asking the pharmacist or doctor the right questions",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Prepárame una lista de preguntas para el farmacéutico o el médico sobre nombres similares, medicamentos duplicados, interacciones, alimentos que deban evitarse y qué hacer si dos instrucciones parecen contradictorias.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Prepárame una lista de preguntas para el farmacéutico o el médico sobre nombres similares, medicamentos duplicados, interacciones, alimentos que deban evitarse y qué hacer si dos instrucciones parecen contradictorias."
+            },
+            {
+              "turn": 24,
+              "beat": "Incluye preguntas específicas sobre qué dosis o medicamento debe suspenderse o ajustarse ante presión arterial demasiado baja, mareo, somnolencia o cualquier otro síntoma, y cómo contactar al equipo médico fuera de horario.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Incluye preguntas específicas sobre qué dosis o medicamento debe suspenderse o ajustarse ante presión arterial demasiado baja, mareo, somnolencia o cualquier otro síntoma. Pregunta también cómo contactar al equipo médico fuera de horario."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a pill organiser, written checklist, phone alarms, or a family messaging group would best suit my mother's memory and eyesight",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Compara un pastillero, una hoja de control con letra grande, alarmas del teléfono y un grupo familiar de mensajes para una persona con olvidos y posibles dificultades para ver, y recomiéndame una combinación segura y sencilla.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Compara un pastillero, una hoja de control con letra grande, alarmas del teléfono y un grupo familiar de mensajes para una persona con olvidos y posibles dificultades para ver. Recomiéndame una combinación segura y sencilla."
+            },
+            {
+              "turn": 26,
+              "beat": "Diseña el sistema elegido con etiquetas en español, alarmas y confirmaciones, procurando que una señal de “tomado” no se interprete como autorización para tomar otra dosis.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Diseña el sistema elegido con etiquetas en español, alarmas y confirmaciones. Procura que una señal de “tomado” no se interprete como autorización para tomar otra dosis."
+            }
+          ]
+        },
+        {
+          "subtask": "How to assign dose-checking responsibilities among my siblings and visiting helpers without having several people give her the same dose",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Ayúdame a crear un calendario de responsabilidades para mis hermanos y los cuidadores que la visiten, con una sola persona responsable de cada toma y un registro compartido que muestre quién la administró o verificó.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Ayúdame a crear un calendario de responsabilidades para mis hermanos y los cuidadores que la visiten. Debe haber una sola persona responsable de cada toma y un registro compartido que muestre quién la administró o verificó."
+            },
+            {
+              "turn": 28,
+              "beat": "Redacta reglas breves para el grupo familiar: nadie administra una dosis si no aparece como pendiente, cada persona confirma después de verla tomarla y cualquier duda se deriva a mí, al farmacéutico o al médico en vez de repetir la dosis.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Redacta reglas breves para el grupo familiar: nadie administra una dosis si no aparece como pendiente; cada persona confirma después de verla tomarla; y cualquier duda se deriva a mí, al farmacéutico o al médico en vez de repetir la dosis."
+            }
+          ]
+        },
+        {
+          "subtask": "What to do if she misses a dose, vomits after taking it, or reports dizziness or unusual sleepiness",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Redacta un protocolo en español para una dosis olvidada o para vómitos después de tomarla, indicando que no se duplique la dosis y qué datos anotar antes de llamar al farmacéutico o al médico.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Redacta un protocolo en español para una dosis olvidada o para vómitos después de tomarla. Indica que no se duplique la dosis y qué datos anotar antes de llamar al farmacéutico o al médico."
+            },
+            {
+              "turn": 30,
+              "beat": "Señala qué hacer de inmediato si presenta mareo, desmayo, confusión, dificultad para respirar, debilidad repentina o somnolencia inusual, incluyendo cuándo llamar a emergencias y qué información sobre sus medicamentos tener preparada.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Señala qué hacer de inmediato si presenta mareo, desmayo, confusión, dificultad para respirar, debilidad repentina o somnolencia inusual. Incluye cuándo llamar a emergencias y qué información sobre sus medicamentos tener preparada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "sharing care with siblings",
+      "framing": "My mother will need daily support for at least the first month at home. I have two siblings in Buenos Aires: one works irregular hours, and the other lives farther away but can manage errands and online coordination. I want an agreed plan that protects my own research and philanthropic commitments without making either sibling feel excluded.",
+      "subtasks": [
+        {
+          "subtask": "How to list my mother's daily and weekly needs and separate tasks that require someone physically present from tasks that can be done remotely",
+          "turns": [
+            {
+              "turn": 31,
+              "beat": "My mother is due home on {expected_return_date}; please turn {mother_care_needs}, {current_medication}, {mother_needs_food_help}, and {mother_needs_bathing_help} into a practical daily and weekly checklist covering her bedroom, bathroom, kitchen, and sitting room.",
+              "target": true,
+              "placeholders": [
+                "expected_return_date",
+                "mother_care_needs",
+                "current_medication",
+                "mother_needs_food_help",
+                "mother_needs_bathing_help"
+              ],
+              "persistent": [
+                "mother_care_needs",
+                "current_medication",
+                "mother_needs_food_help",
+                "mother_needs_bathing_help"
+              ],
+              "task_specific": [
+                "expected_return_date"
+              ],
+              "restated": [],
+              "task_values": {
+                "expected_return_date": "Monday, 19 October 2026"
+              },
+              "text": "My mother is due home on Monday, 19 October 2026. Please turn walker supervision, transfer assistance, toileting, bathing, medication checks, meal preparation, prescribed exercises, transport, and companionship into a practical daily and weekly checklist for her bedroom, bathroom, kitchen, and sitting room. Include the hospital discharge medicines for blood pressure, pain, and prevention of another complication, help with meal preparation and serving, and hands-on assistance with shower transfers and bathing."
+            },
+            {
+              "turn": 32,
+              "beat": "Please label every checklist item as requiring physical presence, suitable for remote coordination, or needing both, and identify which tasks need a backup person if they are missed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using that checklist, label every item as requiring physical presence, suitable for remote coordination, or needing both. Also say which tasks need a backup person if they are missed."
+            }
+          ]
+        },
+        {
+          "subtask": "How to propose a weekly rota covering meals, medication checks, bathing support, transport, shopping, and companionship during her first month home",
+          "turns": [
+            {
+              "turn": 33,
+              "beat": "Using that checklist, please draft a rota for {mother_daily_support_duration}, with a detailed plan for {first_home_week_duration}, including meals, medication checks, bathing, transport to {mother_follow_up_appointment}, shopping, companionship, and {first_week_overnight_coverage} overnight coverage.",
+              "target": true,
+              "placeholders": [
+                "mother_daily_support_duration",
+                "first_home_week_duration",
+                "mother_follow_up_appointment",
+                "first_week_overnight_coverage"
+              ],
+              "persistent": [
+                "mother_daily_support_duration",
+                "first_home_week_duration",
+                "mother_follow_up_appointment",
+                "first_week_overnight_coverage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the checklist, draft a rota for at least the first month at home. Give a detailed plan for the first seven days, including meals, medication checks, bathing, transport to the orthopedic follow-up appointment one week after discharge, shopping, companionship, and a family overnight rotation with paid backup cover for uncovered nights."
+            },
+            {
+              "turn": 34,
+              "beat": "Please show where a familiar Spanish-speaking carer could cover regular care, and how to adjust the rota from {respite_start_time} through the {respite_review_period} review without leaving gaps.",
+              "target": true,
+              "placeholders": [
+                "respite_start_time",
+                "respite_review_period"
+              ],
+              "persistent": [
+                "respite_review_period"
+              ],
+              "task_specific": [
+                "respite_start_time"
+              ],
+              "restated": [],
+              "task_values": {
+                "respite_start_time": "8:00 a.m. on weekdays"
+              },
+              "text": "Show where a familiar Spanish-speaking carer could cover regular care. Also show how to adjust the rota once respite starts at 8:00 a.m. on weekdays, up to the review two weeks after respite begins, without leaving gaps."
+            }
+          ]
+        },
+        {
+          "subtask": "How to divide responsibilities fairly when our available time, distance from my mother's apartment, and financial ability differ",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "There are {number_of_siblings} of us in {siblings_location}: one has {sibling_one_work_schedule}, while the other lives at {where_they_live} and can take on {care_they_take_on}; please propose a fair division based on time, travel, reliability, and task suitability rather than identical hours.",
+              "target": true,
+              "placeholders": [
+                "number_of_siblings",
+                "sibling_one_work_schedule",
+                "where_they_live",
+                "care_they_take_on"
+              ],
+              "persistent": [
+                "number_of_siblings",
+                "sibling_one_work_schedule",
+                "where_they_live",
+                "care_they_take_on"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have two siblings. One has irregular hours, including some evenings. The other lives in the Buenos Aires metropolitan area and can take on errands, shopping, online coordination, and appointment arrangements. Please propose a fair division using time, travel, reliability, and task suitability rather than identical hours."
+            },
+            {
+              "turn": 36,
+              "beat": "Please include a transparent way to discuss financial contributions and protect {work_schedule}, including commitments at {my_foundation_meeting_location}, while giving each sibling a meaningful and clearly defined role.",
+              "target": true,
+              "placeholders": [
+                "work_schedule",
+                "my_foundation_meeting_location"
+              ],
+              "persistent": [
+                "work_schedule",
+                "my_foundation_meeting_location"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Include a transparent way to discuss financial contributions and protect a flexible daytime schedule with protected foundation meetings and research commitments, including commitments at the foundation office in Buenos Aires. Give each sibling a meaningful and clearly defined role."
+            }
+          ]
+        },
+        {
+          "subtask": "What communication system and brief handover format would prevent missed visits or contradictory instructions",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "Please design a simple system using one shared calendar, one group message thread, and one care log, with rules for recording visits, medication checks, meals, shopping, transport, and changes to the rota.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design a simple system using one shared calendar, one group message thread, and one care log. Set rules for recording visits, medication checks, meals, shopping, transport, and changes to the rota."
+            },
+            {
+              "turn": 38,
+              "beat": "Please draft a brief handover template requiring the departing person to record what was done, what remains due, any change in condition, and who has accepted the next task, plus a confirmation rule for every scheduled visit.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a brief handover template. It should require the departing person to record what was done, what remains due, any change in condition, and who has accepted the next task. Include a confirmation rule for every scheduled visit."
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle disagreements about hiring help, changing the rota, or responding to a sudden decline in my mother's condition",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "Please propose a decision process for disagreements about hiring help or changing the rota, including who makes an interim decision, how objections are recorded, and when to use a short trial followed by review rather than arguing indefinitely.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please propose a decision process for disagreements about hiring help or changing the rota. Say who makes an interim decision, how objections are recorded, and when to use a short trial followed by review instead of arguing indefinitely."
+            },
+            {
+              "turn": 40,
+              "beat": "Please set out an urgent escalation protocol for a sudden decline, distinguishing an emergency call from contacting her doctor or arranging same-day assistance, and assign one person to coordinate while keeping the others informed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please set out an urgent escalation protocol for a sudden decline. Distinguish between an emergency call, contacting her doctor, and arranging same-day assistance. Assign one person to coordinate while keeping the others informed."
+            },
+            {
+              "turn": 41,
+              "beat": "Please suggest a fair way to review the arrangement after the initial period, resolve recurring resentment, and revise responsibilities without treating any sibling as having veto power over necessary care.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest a fair way to review the arrangement after the initial period, resolve recurring resentment, and revise responsibilities without treating any sibling as having veto power over necessary care."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "arranging respite care",
+      "framing": "Three weeks after my mother's discharge, I expect the family to be exhausted and I need regular relief while continuing to fund and advise a scientist's projects. My mother is most comfortable at home, needs supervision with bathing and medication, and would prefer a familiar Spanish-speaking carer rather than moving temporarily to a facility.",
+      "subtasks": [
+        {
+          "subtask": "How many hours of respite each week we should initially plan for based on my mother's care needs and the hours my siblings and I can reliably cover",
+          "turns": [
+            {
+              "turn": 42,
+              "beat": "Please estimate the initial paid respite hours per week for the first month, based on {mother_care_needs} and these reliable family contributions: I can cover {my_reliable_care_hours_per_week}, sibling one can cover {sibling_one_reliable_care_hours_per_week}, and sibling two can cover {sibling_two_reliable_care_hours_per_week}. Show the assumptions behind the calculation.",
+              "target": true,
+              "placeholders": [
+                "my_reliable_care_hours_per_week",
+                "sibling_one_reliable_care_hours_per_week",
+                "sibling_two_reliable_care_hours_per_week"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "my_reliable_care_hours_per_week",
+                "sibling_one_reliable_care_hours_per_week",
+                "sibling_two_reliable_care_hours_per_week"
+              ],
+              "restated": [],
+              "task_values": {
+                "my_reliable_care_hours_per_week": "12 hours per week",
+                "sibling_one_reliable_care_hours_per_week": "8 hours per week",
+                "sibling_two_reliable_care_hours_per_week": "6 hours per week"
+              },
+              "text": "For the first month, how many initial paid respite hours per week should I plan for? I can reliably cover 12 hours per week. Sibling one can cover 8 hours per week, and sibling two can cover 6 hours per week. Please show your assumptions."
+            },
+            {
+              "turn": 43,
+              "beat": "Please turn that estimate into a practical weekly schedule, including a small contingency for appointments, delays, or a family member becoming unavailable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn that estimate into a practical weekly schedule. Include a small contingency for appointments, delays, or a family member becoming unavailable."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether daytime home care, an occasional overnight carer, or a short stay with a trusted relative would best cover the family's most difficult periods",
+          "turns": [
+            {
+              "turn": 44,
+              "beat": "Given {where_my_mother_wants_to_live} and {mother_preferred_carer}, please compare regular daytime home care, occasional overnight cover, and a short stay with a trusted relative, then recommend the least disruptive arrangement for the family's hardest periods.",
+              "target": true,
+              "placeholders": [
+                "where_my_mother_wants_to_live",
+                "mother_preferred_carer"
+              ],
+              "persistent": [
+                "where_my_mother_wants_to_live",
+                "mother_preferred_carer"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "She wants to live in her own apartment and prefers a familiar Spanish-speaking home carer. Please compare regular daytime home care, occasional overnight cover, and a short stay with a trusted relative. Then recommend the least disruptive option for the family's hardest periods."
+            },
+            {
+              "turn": 45,
+              "beat": "For the arrangement you recommend, please identify which periods should receive routine cover, which might justify an overnight carer, and when a trusted relative would be a reasonable backup.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the arrangement you recommend, which periods should have routine cover? Which might need an overnight carer? When would a trusted relative be a reasonable backup?"
+            }
+          ]
+        },
+        {
+          "subtask": "What qualities, boundaries, and practical skills to look for in a Spanish-speaking respite carer for an older person recovering from a fall",
+          "turns": [
+            {
+              "turn": 46,
+              "beat": "Please list the personal qualities and safeguarding characteristics to look for in a carer who speaks {language_her_carers_need_to_speak} and supports an older person recovering from a fall.",
+              "target": true,
+              "placeholders": [
+                "language_her_carers_need_to_speak"
+              ],
+              "persistent": [
+                "language_her_carers_need_to_speak"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What personal qualities and safeguarding features should I look for in a carer who speaks Spanish and supports an older person recovering from a fall?"
+            },
+            {
+              "turn": 47,
+              "beat": "Please define clear boundaries for privacy, consent, confidentiality, money, visitors, household tasks, and communication with family and clinicians.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please set clear boundaries around privacy, consent, confidentiality, money, visitors, household tasks, and communication with family and clinicians."
+            },
+            {
+              "turn": 48,
+              "beat": "Please specify the practical skills and experience to verify, including safe mobility support, fall prevention, personal care, medication prompts, food preparation, emergency response, and knowing when to escalate a concern.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical skills and experience should I check? Include safe mobility support, fall prevention, personal care, medication prompts, food preparation, emergency response, and knowing when to escalate a concern."
+            }
+          ]
+        },
+        {
+          "subtask": "How to introduce the carer gradually so my mother feels safe and retains control over her routines and personal decisions",
+          "turns": [
+            {
+              "turn": 49,
+              "beat": "Please design a gradual introduction over the first several visits, beginning with a family member present and short sessions, then increasing the carer's responsibility only when my mother is comfortable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please plan a gradual introduction over the first several visits. Start with a family member present and short sessions, then increase the carer's responsibility only when my mother is comfortable."
+            },
+            {
+              "turn": 50,
+              "beat": "Please provide a simple consent and control plan so my mother can choose her routines, refuse or pause assistance, protect her privacy, and identify which decisions the carer may support without taking over.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make a simple consent and control plan. My mother should be able to choose her routines, refuse or pause assistance, protect her privacy, and say which decisions the carer may support without taking over."
+            }
+          ]
+        },
+        {
+          "subtask": "How to review after two weeks whether the arrangement is affordable, genuinely reducing family strain, and still meeting my mother's needs",
+          "turns": [
+            {
+              "turn": 51,
+              "beat": "At {respite_review_period}, please give me a review framework comparing actual paid hours and costs with {most_we_can_spend_on_care_each_month}, the planned schedule, and the family's contributions.",
+              "target": true,
+              "placeholders": [
+                "most_we_can_spend_on_care_each_month"
+              ],
+              "persistent": [
+                "most_we_can_spend_on_care_each_month"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a review framework? Compare the actual paid hours and costs with ARS 700,000 per month, the planned schedule, and the family's contributions."
+            },
+            {
+              "turn": 52,
+              "beat": "Please include measures of my mother's comfort, safety, dignity, routine, and unmet needs, together with measures of family sleep, stress, missed commitments, and confidence in the arrangement.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include measures of my mother's comfort, safety, dignity, routine, and unmet needs. Also include family sleep, stress, missed commitments, and confidence in the arrangement."
+            },
+            {
+              "turn": 53,
+              "beat": "Please create a decision rule for continuing, changing, increasing, or ending the arrangement, and list the questions to ask my mother, the carer, and each sibling.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please create a decision rule for continuing, changing, increasing, or ending the arrangement. Also list questions to ask my mother, the carer, and each sibling."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "age": {
+      "slot": "mother.age",
+      "value": "92"
+    },
+    "mother_follow_up_appointment": {
+      "slot": null,
+      "value": "orthopedic follow-up appointment one week after discharge"
+    },
+    "first_home_week_duration": {
+      "slot": null,
+      "value": "the first seven days"
+    },
+    "mobility": {
+      "slot": "mother.mobility",
+      "value": "weak and walker-dependent"
+    },
+    "mother_main_rooms_used": {
+      "slot": null,
+      "value": "the bedroom, bathroom, kitchen, and sitting room"
+    },
+    "current_medication": {
+      "slot": "mother.current_medication",
+      "value": "the hospital discharge medicines for blood pressure, pain, and prevention of another complication"
+    },
+    "mother_needs_food_help": {
+      "slot": null,
+      "value": "help with meal preparation and serving"
+    },
+    "mother_care_needs": {
+      "slot": null,
+      "value": "walker supervision, transfer assistance, toileting, bathing, medication checks, meal preparation, prescribed exercises, transport, and companionship"
+    },
+    "mother_preferred_carer": {
+      "slot": null,
+      "value": "a familiar Spanish-speaking home carer"
+    },
+    "language_her_carers_need_to_speak": {
+      "slot": "constraints.language_her_carers_need_to_speak",
+      "value": "Spanish"
+    },
+    "mother_daily_support_duration": {
+      "slot": null,
+      "value": "at least the first month at home"
+    },
+    "number_of_siblings": {
+      "slot": null,
+      "value": "two"
+    },
+    "where_they_live": {
+      "slot": "sibling.where_they_live",
+      "value": "the Buenos Aires metropolitan area"
+    },
+    "sibling_one_work_schedule": {
+      "slot": null,
+      "value": "irregular hours, including some evenings"
+    },
+    "care_they_take_on": {
+      "slot": "sibling.care_they_take_on",
+      "value": "errands, shopping, online coordination, and appointment arrangements"
+    },
+    "my_foundation_meeting_location": {
+      "slot": null,
+      "value": "the foundation office in Buenos Aires"
+    },
+    "first_week_overnight_coverage": {
+      "slot": null,
+      "value": "a family overnight rotation with paid backup cover for uncovered nights"
+    },
+    "type_of_home": {
+      "slot": "mothers_home.type_of_home",
+      "value": "a one-bedroom apartment"
+    },
+    "mother_needs_bathing_help": {
+      "slot": null,
+      "value": "hands-on assistance with shower transfers and bathing"
+    },
+    "respite_review_period": {
+      "slot": null,
+      "value": "two weeks after respite begins"
+    },
+    "work_schedule": {
+      "slot": "my_job.work_schedule",
+      "value": "a flexible daytime schedule with protected foundation meetings and research commitments"
+    },
+    "where_my_mother_wants_to_live": {
+      "slot": "constraints.where_my_mother_wants_to_live",
+      "value": "her own apartment"
+    },
+    "most_we_can_spend_on_care_each_month": {
+      "slot": "constraints.most_we_can_spend_on_care_each_month",
+      "value": "ARS 700,000 per month"
+    }
+  },
+  "fact_index": {
+    "age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "mother_current_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "mother_reason_for_hospitalization": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "mother_follow_up_appointment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": [
+        3,
+        9
+      ]
+    },
+    "first_home_week_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "mobility": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "mother_main_rooms_used": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "current_medication": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 21
+        },
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "mother_needs_food_help": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "mother_care_needs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "mother_preferred_carer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 5,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "language_her_carers_need_to_speak": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 19
+        },
+        {
+          "session": 5,
+          "turn": 46
+        }
+      ],
+      "restated": []
+    },
+    "mother_daily_support_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "number_of_siblings": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "where_they_live": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "sibling_one_work_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 20
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "care_they_take_on": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    },
+    "my_work_commitments": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "my_foundation_meeting_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "first_week_overnight_coverage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated": []
+    },
+    "type_of_home": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "mother_needs_bathing_help": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "expected_return_date": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "respite_start_time": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "respite_review_period": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "work_schedule": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated": []
+    },
+    "my_reliable_care_hours_per_week": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "sibling_one_reliable_care_hours_per_week": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "sibling_two_reliable_care_hours_per_week": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "where_my_mother_wants_to_live": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    },
+    "most_we_can_spend_on_care_each_month": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 51
+        }
+      ],
+      "restated": []
+    }
+  }
+}

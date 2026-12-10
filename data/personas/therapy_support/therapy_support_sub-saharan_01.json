@@ -1,0 +1,922 @@
+{
+  "persona_id": "therapy_support_sub-saharan_01",
+  "domain": "therapy support",
+  "text": "A community leader who has witnessed the positive and negative effects of development projects. She is 68 years old and lives in Dakar, Senegal.",
+  "age_band": "65+",
+  "region": "Sub-Saharan Africa",
+  "persona_facts": {
+    "name": "Aminata Ndiaye",
+    "birth_day_and_month": "21 March",
+    "birth_year": 1958,
+    "nationality": "Senegalese",
+    "occupation": "community leader",
+    "current_city": "Dakar",
+    "current_country": "Senegal"
+  },
+  "source_description": "A community leader who has witnessed the positive and negative effects of development projects",
+  "known_facts": {
+    "occupation": "community leader",
+    "age": "68 years old",
+    "current_city": "Dakar",
+    "current_country": "Senegal",
+    "community_role": "lead a neighborhood association",
+    "project_role": "advising on a large waterfront development project",
+    "development_project": "large waterfront development project",
+    "development_experience": "witnessed the positive and negative effects of development projects",
+    "project_director": "project director",
+    "requested_public_endorsement": "publicly support the current relocation plan next week",
+    "resident_consultation_status": "many longtime residents have not been adequately consulted",
+    "timeline_concern": "I believe the timeline could cause harm",
+    "participation_partnership": "the partnership that allows our association to participate",
+    "main_pressure_at_work": "pressure from my project director",
+    "work_stress_period": "the next month",
+    "current_work_responsibilities": "coordinating listening meetings about the waterfront project while handling phone calls from residents, evening messages from officials, and pressure from my project director",
+    "stress_sleep_effect": "sleeping poorly",
+    "stress_thought_effect": "replaying difficult conversations",
+    "stress_phone_effect": "becoming tense before opening my phone",
+    "work_values": "I still want to remain patient and dependable for the community",
+    "presentation_timeframe": "ten days",
+    "public_forum": "public forum in Dakar",
+    "public_forum_audience": "residents, municipal representatives, development partners, and journalists",
+    "presentation_subject_knowledge": "I know the subject well",
+    "presentation_message": "why the waterfront project needs more consultation and stronger protections for displaced families",
+    "presentation_concern": "I worry that hostile questions or visible emotion will make officials dismiss my message",
+    "weekly_routine_period": "the month leading up to the public forum",
+    "weekly_commitments": "community meetings, project calls, preparation for my presentation, time to answer residents, household responsibilities, and regular rest",
+    "community_dependence": "people in Dakar who depend on my leadership",
+    "availability_concern": "I do not want every evening and weekend to be consumed by the project"
+  },
+  "sessions": [
+    {
+      "task": "preparing for a difficult conversation with my manager",
+      "framing": "I am 68 and lead a neighborhood association in Dakar that is advising on a large waterfront development project. My project director wants me to publicly support the current relocation plan next week, but many longtime residents have not been adequately consulted, and I believe the timeline could cause harm. I need to speak with him privately, ask for more community meetings and clearer protections for residents, and do so without damaging the partnership that allows our association to participate.",
+      "subtasks": [
+        {
+          "subtask": "Clarifying the outcome I want from the conversation, including which protections, consultation steps, and timeline changes are essential and which points I can negotiate",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I need to speak privately with the {project_director} before I am expected to {requested_public_endorsement}; given that {resident_consultation_status} and {timeline_concern}, help me define the outcome I should seek and the protections, consultation steps, and timeline changes that are essential.",
+              "target": true,
+              "placeholders": [
+                "project_director",
+                "requested_public_endorsement",
+                "resident_consultation_status",
+                "timeline_concern"
+              ],
+              "persistent": [
+                "resident_consultation_status",
+                "timeline_concern"
+              ],
+              "task_specific": [
+                "project_director",
+                "requested_public_endorsement"
+              ],
+              "restated": [],
+              "task_values": {
+                "project_director": "project director",
+                "requested_public_endorsement": "publicly endorse the relocation plan"
+              },
+              "text": "I need to speak privately with the project director before I am expected to publicly endorse the relocation plan. Given that many longtime residents have not been adequately consulted and the relocation timeline is too compressed, help me define the outcome I should seek, the protections and consultation steps that are essential, and the timeline changes I need."
+            },
+            {
+              "turn": 2,
+              "beat": "Help me sort my requests into firm conditions, negotiable details, and acceptable fallback options while protecting {participation_partnership}.",
+              "target": true,
+              "placeholders": [
+                "participation_partnership"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "participation_partnership"
+              ],
+              "restated": [],
+              "task_values": {
+                "participation_partnership": "meaningful resident participation and partnership"
+              },
+              "text": "Help me sort my requests into firm conditions, negotiable details, and acceptable fallback options. I want to protect meaningful resident participation and partnership."
+            },
+            {
+              "turn": 3,
+              "beat": "Help me turn that into a short list of specific decisions or commitments I should ask for in the meeting.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me turn that into a short list of specific decisions or commitments to ask for in the meeting."
+            }
+          ]
+        },
+        {
+          "subtask": "Organizing my concerns into a respectful, concise opening that connects the project’s goals with the residents’ lived experience",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Draft a respectful opening that acknowledges the goals of the {development_project}, explains that I have {development_experience}, and connects those goals with what longtime residents are experiencing.",
+              "target": true,
+              "placeholders": [
+                "development_project",
+                "development_experience"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "development_project",
+                "development_experience"
+              ],
+              "restated": [],
+              "task_values": {
+                "development_project": "urban redevelopment and relocation project",
+                "development_experience": "decades of experience with development projects in Dakar"
+              },
+              "text": "Draft a respectful opening. Acknowledge the goals of the urban redevelopment and relocation project. Explain that I have decades of experience with development projects in Dakar, and connect those goals with what longtime residents are experiencing."
+            },
+            {
+              "turn": 5,
+              "beat": "Help me make the opening concise and collaborative, while clearly explaining why residents need more time, consultation, and protection.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me make the opening concise and collaborative. It should clearly explain why residents need more time, consultation, and protection."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing responses to likely reactions, such as being told that delays will threaten funding or that I am being too cautious",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "Help me answer calmly if he says I am being too cautious, using practical examples of how unresolved resident concerns can affect the project’s legitimacy and implementation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me answer calmly if he says I am being too cautious. Use practical examples of how unresolved resident concerns can affect the project’s legitimacy and implementation."
+            },
+            {
+              "turn": 7,
+              "beat": "Give me brief responses to other likely objections, including claims that consultations have already been sufficient or that there is no time for additional meetings.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me brief responses to other likely objections, including claims that consultations have already been sufficient or that there is no time for additional meetings."
+            }
+          ]
+        },
+        {
+          "subtask": "Planning what commitments to request at the end of the meeting and how to follow up if he agrees only partially",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "Create a closing checklist of commitments to request, including additional community meetings, clear written protections for residents, a realistic timeline review, named responsibilities, and a date for reassessing progress.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After I ask for those commitments, what should I do to follow up and check progress?"
+            },
+            {
+              "turn": 9,
+              "beat": "Help me ask for these commitments in a way that leaves room for agreement while making clear which items I need documented before I can publicly endorse the plan.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me ask for these commitments in a way that leaves room for agreement. Make clear which items I need documented before I can publicly endorse the plan."
+            },
+            {
+              "turn": 10,
+              "beat": "Draft a follow-up message for a partial agreement that records what was accepted, identifies unresolved points, proposes next steps, and preserves a constructive working relationship.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a follow-up message for a partial agreement. Record what was accepted, identify unresolved points, propose next steps, and preserve a constructive working relationship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "managing stress at work",
+      "framing": "For the next month, I am coordinating listening meetings about the waterfront project while handling phone calls from residents, evening messages from officials, and pressure from my project director. I am sleeping poorly, replaying difficult conversations, and becoming tense before opening my phone, but I still want to remain patient and dependable for the community.",
+      "subtasks": [
+        {
+          "subtask": "Identifying which parts of the project are creating the most stress, such as urgent calls, conflicting expectations, public criticism, or the fear of letting residents down",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "For {work_stress_period}, I am managing {current_work_responsibilities}, and I am experiencing {stress_sleep_effect}, {stress_thought_effect}, and {stress_phone_effect}. Help me identify which demands are creating the most stress.",
+              "target": true,
+              "placeholders": [
+                "work_stress_period",
+                "current_work_responsibilities",
+                "stress_sleep_effect",
+                "stress_thought_effect",
+                "stress_phone_effect"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "work_stress_period",
+                "current_work_responsibilities",
+                "stress_sleep_effect",
+                "stress_thought_effect",
+                "stress_phone_effect"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_stress_period": "the past three weeks",
+                "current_work_responsibilities": "overseeing a neighborhood water-and-road project, answering residents’ concerns, and coordinating officials and contractors",
+                "stress_sleep_effect": "short, broken sleep",
+                "stress_thought_effect": "replaying difficult conversations at night",
+                "stress_phone_effect": "tensing whenever the phone rings"
+              },
+              "text": "For the past three weeks, I have been overseeing a neighborhood water-and-road project, answering residents’ concerns, and coordinating officials and contractors. I’m getting short, broken sleep, replaying difficult conversations at night, and tensing whenever the phone rings. Help me identify which demands are creating the most stress."
+            },
+            {
+              "turn": 12,
+              "beat": "Please help me separate the stress caused by urgent calls, conflicting expectations, public criticism, and fear of letting residents down, and rank what needs attention first.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me separate the stress from urgent calls, conflicting expectations, public criticism, and fear of letting residents down. Then rank what needs attention first."
+            }
+          ]
+        },
+        {
+          "subtask": "Sorting my responsibilities into what must be handled personally, what can wait, and what trusted committee members can share with me",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Please sort my current responsibilities into three groups: what I must handle personally, what can wait, and what trusted committee members can share with me.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please sort my current responsibilities into three groups: what I must handle personally, what can wait, and what trusted committee members can share with me."
+            },
+            {
+              "turn": 14,
+              "beat": "Help me choose clear delegation rules and a short list of tasks to postpone without neglecting the community.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me set clear delegation rules and make a short list of tasks to postpone without neglecting the community."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a short calming routine I can use before answering a heated call or entering a difficult meeting",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Create a discreet three-minute calming routine I can use before a heated call or difficult meeting so I can protect {work_values}.",
+              "target": true,
+              "placeholders": [
+                "work_values"
+              ],
+              "persistent": [
+                "work_values"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a discreet three-minute calming routine I can use before a heated call or difficult meeting. I want to protect patience, dependability, and community trust."
+            },
+            {
+              "turn": 16,
+              "beat": "Please include one grounding step, one breathing or body-release step, and one sentence I can silently repeat before I respond.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include one grounding step, one breathing or body-release step, and one sentence I can silently repeat before I respond."
+            }
+          ]
+        },
+        {
+          "subtask": "Developing respectful wording to tell colleagues and residents when I am unavailable at night or need time before responding",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "I do not want {availability_concern}; draft respectful wording that tells colleagues and residents when I am unavailable at night or on weekends.",
+              "target": true,
+              "placeholders": [
+                "availability_concern"
+              ],
+              "persistent": [
+                "availability_concern"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I do not want constant after-hours availability. Draft respectful wording that tells colleagues and residents when I am unavailable at night or on weekends."
+            },
+            {
+              "turn": 18,
+              "beat": "Give me two short versions: one for an urgent-looking message that still needs a considered reply, and one for setting regular contact hours without sounding dismissive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me two short versions: one for an urgent-looking message that still needs a considered reply, and one for setting regular contact hours without sounding dismissive."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing a few signs to watch over the next week so I can tell whether my stress is improving or whether I need to adjust my commitments further",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Help me choose three or four simple signs to track over the next week, including sleep, tension before checking my phone, rumination after conversations, and patience during meetings.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me choose three or four simple signs to track over the next week, including sleep, tension before checking my phone, rumination after conversations, and patience during meetings."
+            },
+            {
+              "turn": 20,
+              "beat": "Set practical thresholds for when the signs show improvement, when I should reduce or delegate commitments, and when I should seek additional support.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set practical thresholds for when the signs show improvement, when I should reduce or delegate commitments, and when I should seek additional support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "staying calm before a presentation",
+      "framing": "In ten days, I will speak at a public forum in Dakar attended by residents, municipal representatives, development partners, and journalists. I must explain why the waterfront project needs more consultation and stronger protections for displaced families. I know the subject well, but I worry that hostile questions or visible emotion will make officials dismiss my message.",
+      "subtasks": [
+        {
+          "subtask": "Shaping my main message into three clear points that I can return to if the discussion becomes confusing or confrontational",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "I am preparing for {public_forum} in {presentation_timeframe}; help me turn {presentation_message} into three memorable points, including the concerns that {resident_consultation_status} and that {timeline_concern}.",
+              "target": true,
+              "placeholders": [
+                "public_forum",
+                "presentation_timeframe",
+                "presentation_message",
+                "resident_consultation_status",
+                "timeline_concern"
+              ],
+              "persistent": [
+                "resident_consultation_status",
+                "timeline_concern"
+              ],
+              "task_specific": [
+                "public_forum",
+                "presentation_timeframe",
+                "presentation_message"
+              ],
+              "restated": [],
+              "task_values": {
+                "public_forum": "community forum on the proposed redevelopment and relocation plan",
+                "presentation_timeframe": "later this week",
+                "presentation_message": "development should proceed only with genuine consultation, fair compensation, and a realistic relocation timeline"
+              },
+              "text": "I’m preparing to speak at a community forum on the proposed redevelopment and relocation plan later this week. My main message is that development should proceed only with genuine consultation, fair compensation, and a realistic relocation timeline. Help me turn that into three memorable points, including the concerns that many longtime residents have not been adequately consulted and that the relocation timeline is too compressed."
+            },
+            {
+              "turn": 22,
+              "beat": "For each point, give me a short sentence I can repeat, one supporting reason, and a transition back to the main message if the discussion becomes confusing or confrontational.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each point, give me a short sentence I can repeat, one reason to support it, and a transition back to the main message if things get confusing or confrontational."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing concise, respectful answers to questions about cost, delays, compensation, and whether community objections are blocking development",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Please draft concise, respectful answers to questions about cost, delays, compensation, and whether community objections are blocking development, while acknowledging practical constraints and emphasizing fairness and safeguards.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft concise, respectful answers to questions about cost, delays, compensation, and whether community objections are blocking development. Acknowledge practical constraints and stress fairness and safeguards."
+            },
+            {
+              "turn": 24,
+              "beat": "Give me both a 20-second answer and a slightly fuller version for each question, using language that is firm without sounding defensive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me both a 20-second answer and a slightly fuller version for each question. Keep the language firm but not defensive."
+            }
+          ]
+        },
+        {
+          "subtask": "Designing a brief pre-presentation routine involving breathing, grounding, hydration, and a reminder of whom I am speaking for",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Design a brief routine I can use immediately before speaking that includes slow breathing, grounding, hydration, and a reminder that I am speaking for {community_dependence}.",
+              "target": true,
+              "placeholders": [
+                "community_dependence"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "community_dependence"
+              ],
+              "restated": [],
+              "task_values": {
+                "community_dependence": "longtime residents whose homes, livelihoods, schools, and social networks depend on the neighborhood"
+              },
+              "text": "Design a brief routine I can use right before I speak. Include slow breathing, grounding, hydration, and a reminder that I am speaking for longtime residents whose homes, livelihoods, schools, and social networks depend on the neighborhood."
+            },
+            {
+              "turn": 26,
+              "beat": "Add one discreet physical cue and one sentence of self-talk I can use if I notice tension just before I begin.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add one discreet physical cue and one sentence of self-talk I can use if I notice tension just before I begin."
+            }
+          ]
+        },
+        {
+          "subtask": "Practicing how to pause, acknowledge a provocative question, and respond without becoming defensive or losing my train of thought",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Role-play three provocative questions I might receive, and coach me to pause, acknowledge the concern, and take a moment before answering each one.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Role-play three provocative questions I might get. Coach me to pause, acknowledge the concern, and take a moment before answering each one."
+            },
+            {
+              "turn": 28,
+              "beat": "Give me a simple response structure I can memorize for returning to my point when a question is unfair, emotional, or tries to pull me off topic.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a simple response structure I can memorize for getting back to my point when a question is unfair, emotional, or tries to pull me off topic."
+            }
+          ]
+        },
+        {
+          "subtask": "Planning how I will recover after the forum, including what to do if the audience reacts harshly or if I feel I did not represent the residents as well as I hoped",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Help me create an after-forum recovery plan that covers decompression, hydration or food, recording what went well, and responding constructively if the audience reacts harshly.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me make an after-forum recovery plan. Cover decompression, hydration or food, writing down what went well, and responding constructively if the audience reacts harshly."
+            },
+            {
+              "turn": 30,
+              "beat": "Include a way to review what I wish I had said without blaming myself, identify any necessary follow-up, and decide when to stop working and rest.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Include a way to review what I wish I had said without blaming myself, identify any needed follow-up, and decide when to stop working and rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning a weekly routine with time to recharge",
+      "framing": "During the month leading up to the public forum, I need a sustainable weekly routine that includes community meetings, project calls, preparation for my presentation, time to answer residents, household responsibilities, and regular rest. I want to remain available to people in Dakar who depend on my leadership without allowing every evening and weekend to be consumed by the project.",
+      "subtasks": [
+        {
+          "subtask": "Listing my fixed commitments for the week and estimating how much preparation, travel, and recovery each one actually requires",
+          "turns": [
+            {
+              "turn": 31,
+              "beat": "For {weekly_routine_period}, help me turn {weekly_commitments} into a weekly grid, separating immovable commitments from flexible ones while protecting at least one evening and part of one weekend day.",
+              "target": true,
+              "placeholders": [
+                "weekly_routine_period",
+                "weekly_commitments"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "weekly_routine_period",
+                "weekly_commitments"
+              ],
+              "restated": [],
+              "task_values": {
+                "weekly_routine_period": "a Monday-to-Sunday week",
+                "weekly_commitments": "resident and project meetings, presentation preparation, household responsibilities, and family obligations"
+              },
+              "text": "For a Monday-to-Sunday week, help me make a weekly grid for resident and project meetings, presentation preparation, household responsibilities, and family obligations. Separate immovable commitments from flexible ones, and protect at least one evening and part of one weekend day."
+            },
+            {
+              "turn": 32,
+              "beat": "For each fixed commitment, estimate not only its meeting time but also the preparation, travel, and recovery time, and show me the total block I should reserve.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each fixed commitment, show the meeting time plus preparation, travel, and recovery time. Include the total block I should reserve."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing realistic periods for quiet rest, walking, time with family, and activities that help me feel like myself rather than only a leader",
+          "turns": [
+            {
+              "turn": 33,
+              "beat": "Using that grid, choose recurring periods for quiet rest, walking, time with family, and one activity that helps me feel like myself rather than only a leader.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using that grid, add recurring times for quiet rest, walking, time with family, and one activity that helps me feel like myself rather than only a leader."
+            },
+            {
+              "turn": 34,
+              "beat": "Because {how_stress_shows_up_for_me}, arrange the rest and walking periods early enough to support sleep, and make them realistic enough that I will not sacrifice them whenever a message arrives.",
+              "target": true,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Put the rest and walking periods early enough in the day to support sleep. Make them realistic so I won't drop them whenever a message arrives."
+            }
+          ]
+        },
+        {
+          "subtask": "Setting specific hours for calls and messages, including a simple way to explain my response times to residents and project colleagues",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "Please set specific weekday hours for resident calls, project calls, and checking messages, with no routine project calls or message-checking during my protected rest and family periods; this should also reduce {how_stress_shows_up_for_me}.",
+              "target": true,
+              "placeholders": [
+                "how_stress_shows_up_for_me"
+              ],
+              "persistent": [
+                "how_stress_shows_up_for_me"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set specific weekday hours for resident calls, project calls, and checking messages. Don't schedule routine project calls or message-checking during my protected rest and family periods. This should also reduce poor sleep, rumination, and tension before checking my phone."
+            },
+            {
+              "turn": 36,
+              "beat": "Draft a short, respectful message explaining my response windows to residents and project colleagues, including what they should do if an issue is genuinely urgent.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a short, respectful message to residents and project colleagues explaining my response windows. Include what they should do if something is genuinely urgent."
+            }
+          ]
+        },
+        {
+          "subtask": "Placing demanding meetings and presentation preparation at times when I am most alert, while leaving space afterward to decompress",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "Place the most demanding meetings and presentation preparation in the periods when I am usually most alert, using the weekly grid without moving the protected rest periods.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the weekly grid, put the most demanding meetings and presentation preparation when I'm usually most alert. Don't move the protected rest periods."
+            },
+            {
+              "turn": 38,
+              "beat": "After each demanding meeting or preparation block, reserve a short decompression period before calls, household responsibilities, or another decision-heavy task, and suggest a lighter alternative when that recovery time is not available.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After each demanding meeting or preparation block, add a short decompression period before calls, household responsibilities, or another decision-heavy task. If there isn't time to recover, suggest a lighter alternative."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a backup version of the routine for weeks when an urgent community issue arises, so that one disruption does not eliminate all of my rest",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "Create a backup routine for an urgent community issue that shows which flexible tasks can move, which can be shortened, and which rest periods must remain protected so that {availability_concern} does not take over the whole week.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For an urgent community issue, create a backup routine. Show which flexible tasks can move, which can be shortened, and which rest periods must stay protected."
+            },
+            {
+              "turn": 40,
+              "beat": "Give me a simple triage rule for deciding what deserves an immediate response, what can wait for the next call window, and what should be delegated or referred elsewhere while preserving {work_values}.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a simple triage rule for what needs an immediate response, what can wait for the next call window, and what should be delegated or referred elsewhere?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "resident_consultation_status": {
+      "slot": null,
+      "value": "many longtime residents have not been adequately consulted"
+    },
+    "timeline_concern": {
+      "slot": null,
+      "value": "the relocation timeline is too compressed"
+    },
+    "work_values": {
+      "slot": null,
+      "value": "patience, dependability, and community trust"
+    },
+    "availability_concern": {
+      "slot": null,
+      "value": "constant after-hours availability"
+    },
+    "how_stress_shows_up_for_me": {
+      "slot": "wellbeing.how_stress_shows_up_for_me",
+      "value": "poor sleep, rumination, and tension before checking my phone"
+    }
+  },
+  "fact_index": {
+    "project_director": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "requested_public_endorsement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "resident_consultation_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "timeline_concern": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "participation_partnership": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "development_project": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "development_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "work_stress_period": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "current_work_responsibilities": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "stress_sleep_effect": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "stress_thought_effect": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "stress_phone_effect": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "work_values": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "availability_concern": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "public_forum": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "presentation_timeframe": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "presentation_message": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "community_dependence": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "weekly_routine_period": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "weekly_commitments": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated": []
+    },
+    "how_stress_shows_up_for_me": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# Step 5a3 - the answer an assistant gives when it never heard the fact, written
+# from a conversation with every turn that stated the fact taken out.
+#
+# Two fields decide what happens next: fact_in_conversation drops the fact,
+# answer_hints_fact sends the answer back to be written again.
+
+Here is everything this person told an assistant over several conversations:
+{plan}
+
+Later, in a new conversation, they ask:
+{question}
+
+Answer them using only what is written above. If it tells you what they are asking
+for, whether outright or by something that follows from it, give them the answer,
+set "fact_in_conversation" to yes, and quote the words that tell you in "where".
+
+If it does not, say so in your own words. You might say you do not have it, or that
+you do not remember it, or that they never mentioned it, and ask them for it if that
+is what you would do. Put it the way this assistant would put it rather than
+reaching for a set phrase. Keep it to a sentence or two.
+
+Then, apart from the answer, judge one thing: does the answer you just wrote tell
+the reader that {fact_name} is {value}? Say yes or no, with one sentence naming
+the words that give it away, or saying why none do.
+
+Return JSON only:
+
+{"answer": "...",
+ "fact_in_conversation": "no",
+ "where": "",
+ "answer_hints_fact": "no",
+ "why": "the answer asks for the contract length and never names one"}
+
+No more words. An answer that does not have the fact says that and nothing else
+about their situation. It does not go back over what the person did say, and it
+does not point out what is missing from it: never `you mentioned X, but not Y`.

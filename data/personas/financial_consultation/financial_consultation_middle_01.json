@@ -1,0 +1,540 @@
+{
+  "persona_id": "financial_consultation_middle_01",
+  "domain": "financial consultation",
+  "text": "A software developer with a strong background in web development, looking to expand their knowledge into lower-level systems programming. They are 22 years old and currently live in Casablanca, Morocco.",
+  "age_band": "18-24",
+  "region": "Middle East / North Africa",
+  "persona_facts": {
+    "name": "Youssef El Amrani",
+    "birth_day_and_month": "19 September",
+    "birth_year": 2004,
+    "nationality": "Moroccan",
+    "occupation": "software developer",
+    "current_city": "Casablanca",
+    "current_country": "Morocco"
+  },
+  "source_description": "A software developer with a strong background in web development, looking to expand their knowledge into lower-level systems programming",
+  "known_facts": {
+    "occupation": "software developer",
+    "current_city": "Casablanca",
+    "current_country": "Morocco",
+    "age": "22",
+    "employment_type": "full-time",
+    "monthly_take_home_pay": "18,000 MAD net per month",
+    "housing_type": "small apartment",
+    "monthly_family_support": "1,500 MAD monthly",
+    "current_study": "evening study in systems programming",
+    "technical_background": "web development",
+    "learning_goal": "lower-level systems programming",
+    "essential_monthly_costs": "about 10,000 MAD",
+    "household_income_type": "single-income household",
+    "employment_stability": "stable for now"
+  },
+  "sessions": [
+    {
+      "task": "building a monthly budget",
+      "framing": "I am 22, work as a web developer in Casablanca, and have just started a full-time job earning 18,000 MAD net per month. I rent a small apartment, support my parents with 1,500 MAD monthly, and am beginning evening study in systems programming. I want a realistic monthly budget that lets me enjoy life while saving consistently for future goals.",
+      "subtasks": [
+        {
+          "subtask": "How to divide my 18,000 MAD income among rent, utilities, food, transport, family support, personal spending, education, and savings",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am a {occupation} living in {current_city}, {current_country}, with {monthly_take_home_pay} from {employment_type}; I pay {monthly_housing_cost} for a {housing_type}, provide {monthly_family_support} to my parents, and my essential monthly costs are about {essential_monthly_costs}. Please build a realistic allocation for rent, utilities, food, transport, personal spending, education, and savings.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "current_city",
+                "current_country",
+                "monthly_take_home_pay",
+                "employment_type",
+                "monthly_housing_cost",
+                "housing_type",
+                "monthly_family_support",
+                "essential_monthly_costs"
+              ],
+              "persistent": [
+                "occupation",
+                "current_city",
+                "current_country",
+                "monthly_take_home_pay",
+                "employment_type",
+                "monthly_housing_cost",
+                "housing_type",
+                "monthly_family_support",
+                "essential_monthly_costs"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m a software developer living in Casablanca, Morocco. I have 18,000 MAD per month from full-time employment. I pay 5,000 MAD per month for a small rented apartment and give my parents 1,500 MAD per month; with those included, my essential monthly costs are about 10,000 MAD per month. Can you make a realistic budget for rent, utilities, food, transport, personal spending, education, and savings?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please include a modest education amount for {current_study} supporting my {learning_goal}, and show the recommended amount and percentage for every category so the budget balances exactly.",
+              "target": true,
+              "placeholders": [
+                "current_study",
+                "learning_goal"
+              ],
+              "persistent": [
+                "current_study",
+                "learning_goal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please add a modest education amount for my evening study in systems programming to support my lower-level systems programming goal. Show the recommended amount and percentage for every category, and make the budget balance exactly."
+            }
+          ]
+        },
+        {
+          "subtask": "How much I can reasonably allocate each month to discretionary spending such as restaurants, subscriptions, clothing, and outings without undermining my goals",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Using the balanced allocation above, how much can I safely reserve for restaurants, subscriptions, clothing, outings, and other nonessential purchases each month without weakening my savings plan?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using that balanced budget, how much can I safely set aside each month for restaurants, subscriptions, clothing, outings, and other nonessential purchases without weakening my savings plan?"
+            },
+            {
+              "turn": 4,
+              "beat": "Please divide that discretionary amount into practical category caps and suggest a rule for handling any unused amount at the end of the month.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please split that discretionary amount into practical category caps. Also suggest a rule for any amount I don’t use by the end of the month."
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle irregular costs such as annual insurance, computer upgrades, medical expenses, travel to visit family, and course fees by setting monthly sinking-fund amounts",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Help me create monthly sinking funds for annual insurance, computer upgrades, medical expenses, travel to visit family, and course fees, including how to estimate each target and avoid double-counting these funds as regular savings.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me set up monthly sinking funds for annual insurance, computer upgrades, medical expenses, travel to visit family, and course fees. Explain how to estimate each target and avoid counting these funds as regular savings."
+            },
+            {
+              "turn": 6,
+              "beat": "What simple account or envelope structure should I use so these irregular expenses are funded before they become emergencies?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What simple account or envelope setup should I use so these irregular expenses are funded before they become emergencies?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my planned savings rate is realistic after accounting for my current rent and family support, and which categories should be reduced if the budget is short",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Assess whether the savings amount in the proposed budget is realistic given all the expenses already listed, and calculate the resulting savings rate.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Is the savings amount in the proposed budget realistic given all the expenses already listed? Please calculate the resulting savings rate."
+            },
+            {
+              "turn": 8,
+              "beat": "If the budget is short or my savings rate is too low, tell me which categories to reduce first, which limits should be protected, and what trade-offs each reduction creates.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the budget is short or the savings rate is too low, which categories should I reduce first? Which limits should I protect, and what trade-offs would each reduction create?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to turn the budget into a simple monthly routine with spending limits and an end-of-month review",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Turn the budget into a payday routine that assigns money to bills, spending limits, sinking funds, and savings at the start of each month.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn the budget into a payday routine. I want to assign money to bills, spending limits, sinking funds, and savings at the start of each month."
+            },
+            {
+              "turn": 10,
+              "beat": "Suggest a simple weekly tracking method for discretionary spending that does not require complicated spreadsheets.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a simple weekly way to track discretionary spending without using complicated spreadsheets."
+            },
+            {
+              "turn": 11,
+              "beat": "Give me an end-of-month review checklist covering overspending, sinking-fund progress, savings transferred, and adjustments for the following month.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me an end-of-month review checklist. Include overspending, sinking-fund progress, savings transferred, and adjustments for the following month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "building an emergency fund",
+      "framing": "While setting up my first serious budget in Casablanca, I want to build an emergency fund before making larger investments or committing to a home purchase. My essential monthly costs are about 10,000 MAD, including rent, basic bills, food, transport, health costs, and the 1,500 MAD I regularly give my parents. My job is stable for now, but I work in a competitive technology industry and could face several months without income if I changed jobs or were laid off.",
+      "subtasks": [
+        {
+          "subtask": "How many months of essential expenses I should target given my age, single-income household, rent, family support, and relatively volatile software-development career",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "I'm {age}, supporting a {household_income_type}, and renting a {housing_type}; my essential costs are {essential_monthly_costs}, including {monthly_family_support}. Given my {employment_stability} career as a {occupation}, how many months of expenses should I target for an emergency fund?",
+              "target": true,
+              "placeholders": [
+                "age",
+                "household_income_type",
+                "employment_stability"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "age",
+                "household_income_type",
+                "employment_stability"
+              ],
+              "restated": [],
+              "task_values": {
+                "age": "22 years old",
+                "household_income_type": "single-income household",
+                "employment_stability": "relatively volatile career"
+              },
+              "text": "I'm 22 years old and supporting a single-income household. Given my relatively volatile career, how many months of expenses should I target for an emergency fund?"
+            },
+            {
+              "turn": 13,
+              "beat": "Please explain whether rent, family support, and the possibility of several months without income justify targeting more than a standard emergency-fund range, and show me the resulting target calculation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you explain whether rent, family support, and the possibility of several months without income justify targeting more than a standard emergency-fund range? Please show me the resulting target calculation."
+            }
+          ]
+        },
+        {
+          "subtask": "How much to contribute each month from my budget so I can reach the target without abandoning my systems-programming education or other savings goals",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Using {monthly_take_home_pay} while continuing {current_study} toward my {learning_goal}, how much should I contribute to the emergency fund each month without making the rest of my budget unrealistic?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How much should I put into my emergency fund each month without making the rest of my budget unrealistic?"
+            },
+            {
+              "turn": 15,
+              "beat": "Can you give me a practical contribution schedule, including how to adjust it if I have an unusually expensive month or receive extra income?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a practical contribution schedule, including how to adjust it if I have an unusually expensive month or receive extra income?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to distinguish genuine emergencies from predictable expenses such as a new laptop, holidays, annual fees, or professional courses",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "What criteria can I use to decide whether an expense is a genuine emergency before withdrawing from the fund?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What criteria can I use to decide if an expense is a genuine emergency before I withdraw from the fund?"
+            },
+            {
+              "turn": 17,
+              "beat": "How should I budget separately for predictable costs such as a replacement laptop, holidays, annual fees, and professional courses so they do not weaken the emergency fund?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I also keep a few sinking funds for irregular yearly costs. What should I do next to make sure they don’t weaken my emergency fund?"
+            }
+          ]
+        },
+        {
+          "subtask": "What characteristics the emergency-fund account should have in Morocco, including easy access, low risk, and separation from my everyday spending account",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Because I live in {current_country}, what type of account or savings product would keep the fund low risk while allowing quick access during a genuine emergency?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What kind of account or savings product would keep the fund low risk while still letting me access it quickly during a genuine emergency?"
+            },
+            {
+              "turn": 19,
+              "beat": "What should I compare among Moroccan options, including deposit protection, fees, interest or profit treatment, withdrawal and transfer speed, and whether the account can be kept separate from my everyday spending account?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I compare among Moroccan options, including deposit protection, fees, interest or profit treatment, withdrawal and transfer speed, and whether I can keep the account separate from my everyday spending account?"
+            }
+          ]
+        },
+        {
+          "subtask": "When I should pause contributions after reaching the target and how to replenish the fund after using it",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Once I reach the recommended target, when should I pause regular contributions, and where should I redirect that monthly amount while keeping the fund's value appropriate for my circumstances?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I reach the recommended target, when should I pause regular contributions? Where should I redirect that monthly amount while keeping the fund's value appropriate for my circumstances?"
+            },
+            {
+              "turn": 21,
+              "beat": "If I use the fund, what replenishment rule and timeline should I follow, and should I temporarily reduce investing or other discretionary goals until it is restored?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I use the fund, what replenishment rule and timeline should I follow? Should I temporarily reduce investing or other discretionary goals until it's restored?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "software developer"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Casablanca"
+    },
+    "current_country": {
+      "slot": "persona.current_country",
+      "value": "Morocco"
+    },
+    "monthly_take_home_pay": {
+      "slot": "income.monthly_take_home_pay",
+      "value": "18,000 MAD per month"
+    },
+    "employment_type": {
+      "slot": "income.employment_type",
+      "value": "full-time employment"
+    },
+    "monthly_housing_cost": {
+      "slot": "spending.monthly_housing_cost",
+      "value": "5,000 MAD per month"
+    },
+    "housing_type": {
+      "slot": null,
+      "value": "small rented apartment"
+    },
+    "monthly_family_support": {
+      "slot": null,
+      "value": "1,500 MAD per month"
+    },
+    "essential_monthly_costs": {
+      "slot": null,
+      "value": "10,000 MAD per month"
+    },
+    "current_study": {
+      "slot": null,
+      "value": "evening study in systems programming"
+    },
+    "learning_goal": {
+      "slot": null,
+      "value": "lower-level systems programming"
+    }
+  },
+  "fact_index": {
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_country": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "monthly_take_home_pay": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "employment_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "monthly_housing_cost": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "housing_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "monthly_family_support": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "essential_monthly_costs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_study": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "learning_goal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "household_income_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "employment_stability": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    }
+  }
+}

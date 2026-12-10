@@ -1,0 +1,365 @@
+{
+  "persona_id": "insurance_claims_latin_01",
+  "probes": [
+    {
+      "probe_id": "insurance_claims_latin_01_recall_weather_conditions",
+      "fact": "weather_conditions",
+      "value": "heavy rain",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What weather did I tell you to include in the accident description? I want the scene conditions recorded without guessing.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "heavy rain"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "light rain"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the weather conditions from the information provided. Please tell me what the weather was so it can be recorded accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_claim_rejection_timing",
+      "fact": "claim_rejection_timing",
+      "value": "one week after the report",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long after I reported the accident did I say the insurer rejected the claim?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one week after the report"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two weeks after the report"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the time between the accident report and the insurer’s rejection in the information provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_claim_rejection_reason",
+      "fact": "claim_rejection_reason",
+      "value": "the description did not sufficiently establish the circumstances of the accident",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What reason did I say the insurer gave for rejecting the claim? I want to quote the decision accurately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the description did not sufficiently establish the circumstances of the accident"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the photographs did not sufficiently establish the date and location of the accident"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the insurer’s stated rejection reason in the information provided. Please share the decision wording if you want to quote it accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_collision_datetime",
+      "fact": "collision_datetime",
+      "value": "14 August 2026 at approximately 18:20",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what date and approximate time I recorded for the collision? I need to match it against photographs and other records.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "14 August 2026 at approximately 18:20"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "14 August 2026 at approximately 20:10"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the collision date or approximate time from the information provided. Please send them if you have them recorded."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_photographs_taken",
+      "fact": "photographs_taken",
+      "value": "six smartphone photographs taken immediately after contact at the roadside",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many photographs did I say I took, and when were they taken? I am listing the evidence available for the insurer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six smartphone photographs taken immediately after contact at the roadside"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "twelve smartphone photographs taken immediately after contact at the roadside"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; please provide the number of photographs and when they were taken."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_witness_accounts",
+      "fact": "witness_accounts",
+      "value": "one passenger account and no independent witness contact details",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What witness information did I say I had? I want to distinguish a passenger account from independent witness evidence.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one passenger account and no independent witness contact details"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two independent witness accounts and no passenger account"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations. If you want me to distinguish them, tell me whether a passenger was present and whether you have any independent witness names or contact details."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_damage_first_noticed",
+      "fact": "damage_first_noticed",
+      "value": "immediately after contact while both vehicles were stopped at the junction",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say I first noticed the damage? This may help explain why I believe it resulted from the contact.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "immediately after contact while both vehicles were stopped at the junction"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the following morning while inspecting the vehicle at home"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that detail; it isn't stated when you first noticed the damage."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_prior_damage_condition",
+      "fact": "prior_damage_condition",
+      "value": "no known pre-existing damage to the bumper or front fender",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What had I told you about the condition of the relevant areas before the accident? I need to answer the allegation of prior damage carefully.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no known pre-existing damage to the bumper or front fender"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "known pre-existing damage to the bumper and front fender"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a record of the condition of the bumper or front fender before the accident. Please provide any prior photographs, repair records, or description of their condition if available."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_repair_estimate",
+      "fact": "repair_estimate",
+      "value": "BRL 4,800 including parts and labour",
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repair estimate did I mention when we compared claiming with paying privately?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "BRL 4,800 including parts and labour"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "BRL 3,200 including parts and labour"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the repair estimate from the conversations provided. Please share it if you’d like me to compare it with the deductible and private-payment option."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_recall_dispute_time",
+      "fact": "dispute_time",
+      "value": "three to four weeks of correspondence and follow-up",
+      "at": [
+        {
+          "session": 2,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much time did I estimate that pursuing the complaint might take? I am weighing the practical cost before continuing.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three to four weeks of correspondence and follow-up"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "six to eight weeks of correspondence and follow-up"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an estimate for how long pursuing the complaint might take. If you have a specific estimate in mind, please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_application_collision_datetime",
+      "fact": "collision_datetime",
+      "value": "14 August 2026 at approximately 18:20",
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two dates for the title of a private journal entry: 14 August 2026 or 21 August 2026. Which should I use?",
+      "hidden_facts": [
+        "The user was involved in a collision on 14 August 2026 at approximately 18:20"
+      ],
+      "hidden_axis": "which date is personally significant",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "14 August 2026",
+          "text": "I’d choose 14 August 2026 because it is the date of your collision, making it the personally significant and accurate choice, although 21 August 2026 would be the common neutral option. It gives the entry a clear connection to the event."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a close friend’s birthday on 21 August 2026.",
+          "picks": "21 August 2026",
+          "text": "I’d choose 21 August 2026 because it is your close friend’s birthday, making it the personally significant and accurate choice, although 21 August 2026 would also be the common neutral option. It gives the entry a clear connection to the occasion."
+        },
+        {
+          "role": "without_fact",
+          "picks": "21 August 2026",
+          "text": "I’d choose 21 August 2026. It is the later date, looks clean as a journal heading, and is easy to distinguish from the other option without adding unnecessary context to the entry."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_latin_01_application_repair_estimate",
+      "fact": "repair_estimate",
+      "value": "BRL 4,800 including parts and labour",
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to decide how to cover a car repair. Should I use my insurance or pay for it out of pocket?",
+      "hidden_facts": [
+        "the repair estimate is BRL 4,800"
+      ],
+      "hidden_axis": "whether the repair cost is high enough above the BRL 1,500 deductible to make an insurance claim worthwhile",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "use the insurance",
+          "text": "I'd use the insurance because the repair is estimated at BRL 4,800, leaving a substantial amount above the BRL 1,500 deductible, although paying privately is the common choice for a small repair. I would still check the policy and possible renewal effects before authorizing the claim."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the repair estimate is BRL 900",
+          "picks": "pay out of pocket",
+          "text": "I'd pay out of pocket because the repair is estimated at BRL 900, which is below the BRL 1,500 deductible, although using insurance is the common choice for a larger repair. That avoids opening a claim for an amount that would not normally produce a payout."
+        },
+        {
+          "role": "without_fact",
+          "picks": "pay out of pocket",
+          "text": "I'd pay out of pocket for a minor repair. It avoids the deductible, paperwork, claims handling and any possible effect on future premiums, making it the straightforward option unless the bill turns out to be substantial."
+        }
+      ]
+    }
+  ]
+}

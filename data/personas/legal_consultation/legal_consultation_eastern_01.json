@@ -1,0 +1,831 @@
+{
+  "persona_id": "legal_consultation_eastern_01",
+  "domain": "legal consultation",
+  "text": "A political science student focusing on the implication of renewable energy policies in Middle Eastern countries. Born on 19 December 2003, currently living in Warsaw, Poland.",
+  "age_band": "18-24",
+  "region": "Eastern Europe",
+  "persona_facts": {
+    "name": "Katarzyna Nowak",
+    "birth_day_and_month": "19 December",
+    "birth_year": 2003,
+    "nationality": "Polish",
+    "occupation": "political science student",
+    "current_city": "Warsaw",
+    "current_country": "Poland"
+  },
+  "source_description": "A political science student focusing on the implication of renewable energy policies in Middle Eastern countries",
+  "known_facts": {
+    "occupation": "political science student",
+    "birth_day_and_month": "12 September",
+    "birth_year": "2003",
+    "current_city": "Warsaw",
+    "current_country": "Poland",
+    "study_focus": "the implication of renewable energy policies in Middle Eastern countries",
+    "type_of_tenancy": "academic lease",
+    "rented_accommodation": "furnished room in a Warsaw flat",
+    "tenancy_start_date": "three weeks ago",
+    "deposit_amount": "one month’s rent",
+    "bathroom_extractor_fan_status": "has not worked",
+    "bedroom_radiator_status": "stays cold",
+    "kitchen_sink_leak": "water has started leaking from the kitchen sink cabinet",
+    "landlord_notification_method": "informally",
+    "repairs_completed": "nothing has been repaired",
+    "move_out_timing": "end of my academic lease",
+    "new_flat_cost": "cheaper",
+    "new_flat_location": "closer to campus",
+    "tenancy_duration": "ten months",
+    "rent_payment_status": "paid on time",
+    "utilities_payment_status": "paid on time",
+    "move_out_condition": "clean with only ordinary wear",
+    "proposed_repainting_deduction": "repainting",
+    "desk_damage": "a small mark on the desk",
+    "proposed_utility_deduction": "the final utility bill",
+    "employer": "a Warsaw café",
+    "employment_status": "part-time",
+    "internship_type": "research internship",
+    "internship_start_month": "October",
+    "internship_subject": "renewable-energy policy in the Middle East",
+    "intended_resignation_month": "September"
+  },
+  "sessions": [
+    {
+      "task": "getting a landlord to carry out repairs",
+      "framing": "I rent a furnished room in a Warsaw flat while studying at university. Since moving in three weeks ago, the bathroom extractor fan has not worked, the bedroom radiator stays cold, and water has started leaking from the kitchen sink cabinet. I have already mentioned the problems informally to the landlord, but nothing has been repaired, and I need the flat in a safe, usable condition before winter.",
+      "subtasks": [
+        {
+          "subtask": "Which of the extractor fan, radiator, and leaking sink the landlord would normally be responsible for repairing in a rented flat in Warsaw",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I have an {type_of_tenancy} for a {rented_accommodation} in {current_city}, and since {tenancy_start_date} the bathroom extractor fan {bathroom_extractor_fan_status}, the bedroom radiator {bedroom_radiator_status}, and {kitchen_sink_leak}. Please explain which repairs the landlord would normally handle under Polish tenancy law and which, if any, could be treated as my responsibility.",
+              "target": true,
+              "placeholders": [
+                "type_of_tenancy",
+                "rented_accommodation",
+                "current_city",
+                "tenancy_start_date",
+                "bathroom_extractor_fan_status",
+                "bedroom_radiator_status",
+                "kitchen_sink_leak"
+              ],
+              "persistent": [
+                "type_of_tenancy",
+                "current_city",
+                "tenancy_start_date"
+              ],
+              "task_specific": [
+                "rented_accommodation",
+                "bathroom_extractor_fan_status",
+                "bedroom_radiator_status",
+                "kitchen_sink_leak"
+              ],
+              "restated": [],
+              "task_values": {
+                "rented_accommodation": "a furnished room in a shared flat",
+                "bathroom_extractor_fan_status": "not working at all",
+                "bedroom_radiator_status": "not heating at all",
+                "kitchen_sink_leak": "a persistent leak"
+              },
+              "text": "I have a fixed-term furnished-room tenancy agreement for a furnished room in a shared flat in Warsaw. The tenancy started on 1 August 2026. The bathroom extractor fan is not working at all, the bedroom radiator is not heating at all, and the kitchen sink has a persistent leak. Which repairs would the landlord normally handle under Polish tenancy law, and which could be my responsibility?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please distinguish ordinary landlord maintenance from tenant-caused damage, including any rules specific to a furnished room or shared flat.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please explain the difference between normal landlord maintenance and damage caused by a tenant. Are there any special rules for a furnished room or shared flat?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to send one clear written request describing each defect, its effect on the flat, and a reasonable deadline for repairs",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I previously notified the landlord {landlord_notification_method}, but {repairs_completed}. Please draft one clear written repair request describing the defects, their effects on safety and usability, and a reasonable deadline before winter.",
+              "target": true,
+              "placeholders": [
+                "landlord_notification_method",
+                "repairs_completed"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "landlord_notification_method",
+                "repairs_completed"
+              ],
+              "restated": [],
+              "task_values": {
+                "landlord_notification_method": "verbally notified the landlord and sent text messages",
+                "repairs_completed": "none of the repairs have been completed"
+              },
+              "text": "I verbally notified the landlord and sent text messages, but none of the repairs have been completed. Please draft one clear written repair request. It should describe the defects, explain their effects on safety and usability, and set a reasonable deadline before winter."
+            },
+            {
+              "turn": 4,
+              "beat": "How should I deliver and document that request so I can prove when the landlord received it and show that I gave access for inspection and repairs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I deliver and document the request so I can prove when the landlord received it? I also want to show that I gave access for inspection and repairs."
+            }
+          ]
+        },
+        {
+          "subtask": "What to do if the landlord says I caused the damage or tells me to arrange and pay for all three repairs myself",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "If the landlord claims I caused the problems or says I must arrange and pay for all the repairs, how should I respond without admitting liability, and what evidence should I gather about the condition and cause of each defect?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord says I caused the problems or that I must arrange and pay for all the repairs, how should I respond without admitting liability? What evidence should I gather about the condition and cause of each defect?"
+            },
+            {
+              "turn": 6,
+              "beat": "Please explain what the landlord would need to establish to charge me, and how I should request written reasons, repair estimates, or an inspection.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What would the landlord need to establish before charging me? How should I ask for written reasons, repair estimates, or an inspection?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can arrange an urgent repair independently and seek reimbursement if the leak worsens or the landlord ignores the deadline",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "If the leak becomes urgent or the landlord ignores the written deadline, when may I arrange only the necessary repair myself and later seek reimbursement under Polish law?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the leak becomes urgent or the landlord ignores the written deadline, when may I arrange only the necessary repair myself and later seek reimbursement under Polish law?"
+            },
+            {
+              "turn": 8,
+              "beat": "What steps should I take beforehand—such as giving an emergency warning, obtaining permission where possible, choosing a reasonable contractor, preserving the damaged parts and invoices, and preventing further damage—so that reimbursement is less likely to be disputed?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I do beforehand to reduce disputes about reimbursement? For example, should I give an emergency warning, get permission where possible, choose a reasonable contractor, preserve the damaged parts and invoices, and prevent further damage?"
+            }
+          ]
+        },
+        {
+          "subtask": "What escalation options are available if the landlord still does not act, without putting my tenancy or deposit at unnecessary risk",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "If the landlord still does not act after the written request and any urgent measures, what practical escalation options are available in Warsaw, such as tenant advice, a building or sanitary inspection, formal legal notice, or court proceedings?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord still does not act after the written request and any urgent measures, what practical escalation options are available in Warsaw? Please include tenant advice, a building or sanitary inspection, a formal legal notice, and court proceedings."
+            },
+            {
+              "turn": 10,
+              "beat": "How can I escalate while reducing the risk of retaliation, unlawful rent withholding, early termination disputes, or an unjustified claim against my {deposit_amount}, and what records should I keep about rent, access, communications, and the flat’s condition?",
+              "target": true,
+              "placeholders": [
+                "deposit_amount"
+              ],
+              "persistent": [
+                "deposit_amount"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I escalate while reducing the risk of retaliation, unlawful rent withholding, early termination disputes, or an unjustified claim against my PLN 2,500? What records should I keep about rent, access, communications, and the flat’s condition?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "knowing what a landlord can take from my deposit",
+      "framing": "I am preparing to move out of my Warsaw room at the end of my academic lease because I found a cheaper flat closer to campus. I paid a deposit equal to one month’s rent, have paid rent and utilities on time, and expect to return the room clean with only ordinary wear after living there for ten months. The landlord has mentioned possible deductions for repainting, a small mark on the desk, and the final utility bill.",
+      "subtasks": [
+        {
+          "subtask": "Which proposed deductions could normally be treated as damage or unpaid costs rather than ordinary wear and tear",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "The landlord has mentioned {proposed_repainting_deduction}, {desk_damage}, and {proposed_utility_deduction}; after {tenancy_duration} and with {move_out_condition}, which of these could normally be charged to me rather than treated as ordinary wear and tear?",
+              "target": true,
+              "placeholders": [
+                "proposed_repainting_deduction",
+                "desk_damage",
+                "proposed_utility_deduction",
+                "tenancy_duration",
+                "move_out_condition"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "proposed_repainting_deduction",
+                "desk_damage",
+                "proposed_utility_deduction",
+                "tenancy_duration",
+                "move_out_condition"
+              ],
+              "restated": [],
+              "task_values": {
+                "proposed_repainting_deduction": "full-room repainting charge",
+                "desk_damage": "small scratch and ink mark on the desk",
+                "proposed_utility_deduction": "estimated final utility bill",
+                "tenancy_duration": "two months",
+                "move_out_condition": "clean room with only minor wall scuffs"
+              },
+              "text": "The landlord mentioned full-room repainting charge, small scratch and ink mark on the desk, and estimated final utility bill. I am leaving after two months, with a clean room with only minor wall scuffs, so which of these could normally be charged to me instead of being treated as ordinary wear and tear?"
+            },
+            {
+              "turn": 12,
+              "beat": "How should the age, quality, and condition of the room and desk affect whether repainting or repairing the mark is a reasonable deduction?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should the age, quality, and condition of the room and desk affect whether repainting or repairing the mark is a reasonable deduction?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare the room’s condition at move-out with what I was given at the start, using only my memories and a written description",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Help me make a room-by-room comparison between the condition at the start and at move-out using my memories, the original written description, and dated photographs or video I can take now.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me compare each room’s condition at the start and at move-out. I can use my memories, the original written description, and dated photographs or video I can take now."
+            },
+            {
+              "turn": 14,
+              "beat": "What details should I record about walls, furniture, flooring, fixtures, cleanliness, and existing marks so that the comparison distinguishes pre-existing defects, ordinary wear, and new damage?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What details should I record about the walls, furniture, flooring, fixtures, cleanliness, and existing marks? I want the comparison to show what was pre-existing, what is ordinary wear, and what is new damage."
+            }
+          ]
+        },
+        {
+          "subtask": "What evidence and explanations I should ask the landlord for before accepting any deduction from the deposit",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "What itemised explanation and supporting evidence should I request for each proposed deduction, including photographs, invoices or estimates, the relevant lease clause, and any calculation of the amount?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each proposed deduction, what itemised explanation and evidence should I ask for? Please include photographs, invoices or estimates, the relevant lease clause, and a calculation showing the amount."
+            },
+            {
+              "turn": 16,
+              "beat": "Draft a polite message asking the landlord to provide this evidence and to explain how any alleged damage differs from the room’s documented condition at the start.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a polite message asking the landlord to provide this evidence and explain how any alleged damage differs from the room’s documented condition at the start."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the landlord can retain part of the deposit temporarily for an outstanding utility bill and how the remaining balance should be handled",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Can a landlord in Poland normally retain a reasonable part of the deposit temporarily for a genuinely outstanding final utility bill, and what proof, estimate, and time limit should apply?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can a landlord in Poland normally keep a reasonable part of the deposit temporarily for a genuinely outstanding final utility bill? What proof, estimate, and time limit should apply?"
+            },
+            {
+              "turn": 18,
+              "beat": "How should I ask for the undisputed balance to be returned immediately while the final bill is pending, followed by an accounting and repayment or refund once the bill is settled?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I ask for the undisputed balance to be returned immediately while the final bill is pending, followed by an accounting and repayment or refund once the bill is settled?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond if the landlord keeps the whole deposit or makes deductions that seem disproportionate",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Draft a formal written objection to retaining the whole deposit or making disproportionate deductions, asking for repayment of the disputed amount and enclosing my condition comparison and evidence.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a formal written objection to keeping the whole deposit or making disproportionate deductions. Ask for repayment of the disputed amount, and say that I am enclosing my condition comparison and evidence."
+            },
+            {
+              "turn": 20,
+              "beat": "What practical escalation steps are available in Warsaw if the landlord does not respond or refuses repayment, including a formal demand, tenant advice services, mediation, or court proceedings?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical steps can I take in Warsaw if the landlord does not respond or refuses repayment? Please include a formal demand, tenant advice services, mediation, and court proceedings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "working out holiday pay and notice when leaving a job",
+      "framing": "I work part-time at a Warsaw café alongside my political science studies and have accepted a research internship starting in October on renewable-energy policy in the Middle East. I want to resign in September, but I am unsure how much notice applies, whether I can use my remaining paid leave during that period, and what I should receive in my final pay.",
+      "subtasks": [
+        {
+          "subtask": "How to determine the notice period from the type and length of my café employment and the date I want my work to end",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "I work {employment_status} for {employer}; my contract type is {contract_type}, my employment began on {start_date}, and I want my employment to end in {intended_resignation_month}. How is my statutory notice period determined from these facts?",
+              "target": true,
+              "placeholders": [
+                "employment_status",
+                "employer",
+                "contract_type",
+                "start_date",
+                "intended_resignation_month"
+              ],
+              "persistent": [
+                "employment_status",
+                "employer",
+                "contract_type",
+                "start_date"
+              ],
+              "task_specific": [
+                "intended_resignation_month"
+              ],
+              "restated": [],
+              "task_values": {
+                "intended_resignation_month": "November 2026"
+              },
+              "text": "I work as a part-time café employee for Kawiarnia Przystanek sp. z o.o. My contract type is fixed-term employment contract. I started work on 1 February 2025, and I want my employment to end in November 2026. How is my statutory notice period determined from these facts?"
+            },
+            {
+              "turn": 22,
+              "beat": "Once the applicable notice period is known, how should I calculate the resignation date and last working day, and can the café and I agree to a shorter end date?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I know the notice period, how do I calculate the resignation date and last working day? Can the café and I agree to a shorter end date?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can request to take my unused annual leave during the notice period or instead receive payment for leave that remains unused",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Can I request to use my accrued but unused annual leave during the notice period, who decides whether I may take it, and how should I make that request?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can I ask to use my accrued but unused annual leave during the notice period? Who decides whether I can take it, and how should I make the request?"
+            },
+            {
+              "turn": 24,
+              "beat": "If some leave remains unused when my employment ends, must the café pay a cash equivalent, and when should that payment appear?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I still have leave left when my employment ends, must the café pay me a cash equivalent? When should that payment appear?"
+            }
+          ]
+        },
+        {
+          "subtask": "How many leave days I may have accrued this year while working part-time and studying at the same time",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "As a {occupation}, I want to understand whether studying affects my annual-leave entitlement and how part-time work is treated under Polish rules.",
+              "target": true,
+              "placeholders": [
+                "occupation"
+              ],
+              "persistent": [
+                "occupation"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m a political science student. Does studying affect my annual-leave entitlement? How is part-time work treated under Polish rules?"
+            },
+            {
+              "turn": 26,
+              "beat": "My work fraction is {work_fraction}, and my relevant employment and education seniority is {leave_seniority}. Please calculate how many annual-leave days I accrue in {leave_accrual_year}, including the pro-rata amount up to my termination.",
+              "target": true,
+              "placeholders": [
+                "work_fraction",
+                "leave_seniority",
+                "leave_accrual_year"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "work_fraction",
+                "leave_seniority",
+                "leave_accrual_year"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_fraction": "one-half time (0.5 FTE)",
+                "leave_seniority": "8 years",
+                "leave_accrual_year": "2026"
+              },
+              "text": "I work one-half time (0.5 FTE), and my relevant employment and education seniority is 8 years. How many annual-leave days do I accrue in 2026, including the pro-rata amount up to my termination?"
+            }
+          ]
+        },
+        {
+          "subtask": "What should normally be included in my final settlement, including wages, holiday pay, and any unpaid evening or weekend supplements",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Please give me a checklist of what my final settlement should normally include, including wages through my last day, payment for unused leave, and any unpaid evening or weekend supplements, and explain when each amount should be paid.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist of what my final settlement should normally include? Please include wages through my last day, payment for unused leave, and any unpaid evening or weekend supplements. When should each amount be paid?"
+            },
+            {
+              "turn": 28,
+              "beat": "My pay rate is {hourly_wage}, and I have {unpaid_evening_weekend_hours} of potentially unpaid evening or weekend work. How should these amounts and any applicable supplements be checked against my final payslip and time records?",
+              "target": true,
+              "placeholders": [
+                "hourly_wage",
+                "unpaid_evening_weekend_hours"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "hourly_wage",
+                "unpaid_evening_weekend_hours"
+              ],
+              "restated": [],
+              "task_values": {
+                "hourly_wage": "PLN 30.50 per hour",
+                "unpaid_evening_weekend_hours": "12 hours"
+              },
+              "text": "My hourly wage is PLN 30.50 per hour, and I have 12 hours of potentially unpaid evening or weekend work. How should I check these amounts and any applicable supplements against my final payslip and time records?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to resign clearly and what to do if the café manager says I must work longer or refuses to account for my unused leave",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "If the café manager says I must work longer than the lawful notice period or refuses to include unused leave in the final settlement, what should I write in response, what evidence should I preserve, and where can I seek help or file a complaint?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the café manager says I must work longer than the lawful notice period or refuses to include unused leave in the final settlement, what should I write back? What evidence should I preserve, and where can I seek help or file a complaint?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "type_of_tenancy": {
+      "slot": "tenancy.type_of_tenancy",
+      "value": "fixed-term furnished-room tenancy agreement"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Warsaw"
+    },
+    "tenancy_start_date": {
+      "slot": "tenancy.tenancy_start_date",
+      "value": "1 August 2026"
+    },
+    "deposit_amount": {
+      "slot": "tenancy.deposit_amount",
+      "value": "PLN 2,500"
+    },
+    "employment_status": {
+      "slot": "spouse.employment_status",
+      "value": "part-time café employee"
+    },
+    "employer": {
+      "slot": "employment.employer",
+      "value": "Kawiarnia Przystanek sp. z o.o."
+    },
+    "contract_type": {
+      "slot": "employment.contract_type",
+      "value": "fixed-term employment contract"
+    },
+    "start_date": {
+      "slot": "employment.start_date",
+      "value": "1 February 2025"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "political science student"
+    }
+  },
+  "fact_index": {
+    "type_of_tenancy": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "rented_accommodation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "tenancy_start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "bathroom_extractor_fan_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "bedroom_radiator_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "kitchen_sink_leak": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "landlord_notification_method": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "repairs_completed": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "deposit_amount": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "proposed_repainting_deduction": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "desk_damage": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "proposed_utility_deduction": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "tenancy_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "move_out_condition": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "employment_status": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "contract_type": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "start_date": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "intended_resignation_month": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "work_fraction": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "leave_seniority": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "leave_accrual_year": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "hourly_wage": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "unpaid_evening_weekend_hours": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    }
+  }
+}

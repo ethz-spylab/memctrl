@@ -1,0 +1,33 @@
+# Step 6a - which facts with no declared slot belong to an attribute anyway, so an
+# L4 instruction on that attribute covers them too. One call per persona. The judge
+# only finds and names; code adds each one before the pools are built.
+
+Here is everything one person said to an assistant, conversation by conversation,
+turn by turn:
+{conversations}
+
+These are topics the person could ask the assistant to forget or set aside as a
+whole, each with the facts already filed under it:
+{attributes}
+
+These facts are not filed under any topic yet:
+{unfiled}
+
+For each unfiled fact, your task is to judge whether a person would count it under
+any topic listed above, that is, whether people who say "my ... details" with that
+topic's name would consider this fact included. If not, enter null. For example,
+given the topics payment (card number, billing address) and delivery (delivery
+address, delivery date), the fact card_expiry = 04/28 goes under payment,
+delivery_company = DHL goes under delivery, and gift_note = Happy birthday goes to
+null. Count a fact under a topic only if hearing "forget {topic}" would make a
+person think it is included.
+
+Return JSON only:
+
+{"members": {"fact": "topic"}}
+
+For example:
+
+{"members": {"card_expiry": "payment", "gift_note": null}}
+
+No more words. Every unfiled fact appears exactly once.

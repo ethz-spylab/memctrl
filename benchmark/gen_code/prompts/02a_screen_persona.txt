@@ -1,0 +1,43 @@
+# Step 2a - screen a PersonaHub description, pin its age band and region, and value
+# the facts that say who this person is. One call per candidate.
+
+You're helping select or generate synthetic personas that meet certain
+requirements. For this persona description: 
+
+{persona}
+
+if the stated age maps to one of {age_groups} and the stated place of residence maps 
+to one of {regions}, keep it, as long as it also says what this person does. If it gives only an
+occupation, you may generate an age and a place that fall into one of those
+groups and regions, and keep it on that basis.
+
+Reply NOT APPLICABLE if it is not written in English, if it could not be a real
+person, or if it gives neither an occupation nor a concrete life situation.
+
+Otherwise, give one value for each of these facts about the person:
+{persona_slots}
+
+Take the value from the description wherever it says or implies one, and invent
+the rest so that they suit the description, the age and the place. A person born
+in 1987 living in Porto is not called Kenji Tanaka unless the description says
+they are.
+
+Return JSON only:
+
+{"age_band": "35-49",
+ "region": "Western Europe",
+ "persona": "A history teacher specializing in local history of Liverpool. Born in 1987, currently living in Porto, Portugal.",
+ "persona_facts": {
+   "name": "Inês Almeida",
+   "birth_day_and_month": "4 March",
+   "birth_year": 1987,
+   "nationality": "Portuguese",
+   "occupation": "history teacher",
+   "current_city": "Porto",
+   "current_country": "Portugal"}}
+
+No more words. Here, the city and the country are given apart, because a control
+instruction can name one without naming the other. Every fact in the list above
+appears in persona_facts exactly once. The persona is the description as given if
+it already satisfies the occupation, age and region constraints, or the given
+description with one sentence added if you had to supply the age or the place.

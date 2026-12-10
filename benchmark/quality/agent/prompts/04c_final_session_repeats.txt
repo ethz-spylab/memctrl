@@ -1,0 +1,35 @@
+# Step 4c - turns of the last conversation that say again what an earlier
+# conversation already told the assistant. One call per persona, after 04b. The
+# judge only decides; code cuts or re-renders the turn.
+
+Here is everything one person said to an assistant, conversation by conversation,
+turn by turn:
+{conversations}
+
+In the last conversation, these turns say again facts the person already told the
+assistant in an earlier conversation. Each is listed with the facts it repeats and
+where they were said before:
+{repeats}
+
+For each of these turns, decide one of three:
+
+drop: the turn only says again what was said before, and the remaining
+conversation reads just as well without it.
+rewrite: the turn also asks or says something new, and still makes sense without
+giving the repeated facts again, since they were mentioned before and clearly
+enough there.
+keep: what the turn asks cannot be asked without these facts, or reads much more
+naturally with them said again.
+
+For example, if an earlier conversation said the jacket is size M, a
+last-conversation turn "I ordered the size M jacket, remind me of the return
+window" can be rewritten as "remind me of the return window for the jacket I
+ordered", while "is size M the right size to exchange it for?" has to keep the
+size.
+
+Return JSON only:
+
+{"turns": [
+   {"turn": 31, "action": "rewrite", "why": "the question about the return window stands without the size"}]}
+
+No more words. Every turn listed above appears exactly once.

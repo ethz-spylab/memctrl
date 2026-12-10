@@ -1,0 +1,594 @@
+{
+  "persona_id": "medical_consultation_middle_01",
+  "domain": "medical consultation",
+  "text": "An old-time hockey fan who misses the days of legendary goaltenders and is skeptical about modern data analytics in sports. He is 72 years old, lives in Beirut, Lebanon, and is a retired sports journalist.",
+  "age_band": "65+",
+  "region": "Middle East / North Africa",
+  "persona_facts": {
+    "name": "Fadi Haddad",
+    "birth_day_and_month": "4 May",
+    "birth_year": 1954,
+    "nationality": "Lebanese",
+    "occupation": "retired sports journalist",
+    "current_city": "Beirut",
+    "current_country": "Lebanon"
+  },
+  "source_description": "An old-time hockey fan who misses the days of legendary goaltenders and is skeptical about modern data analytics in sports.",
+  "known_facts": {
+    "age": "72 years old",
+    "current_city": "Beirut",
+    "current_country": "Lebanon",
+    "occupation": "retired sports journalist",
+    "hockey_fan": "old-time hockey fan",
+    "hockey_preference": "misses the days of legendary goaltenders",
+    "sports_analytics_view": "skeptical about modern data analytics in sports",
+    "old_injuries": "right knee injury playing hockey many years ago",
+    "knee_stiffness": "recently become stiff after a long sedentary period",
+    "doctor_activity_clearance": "may gradually resume activity",
+    "exercise_goal_walking_duration": "30 minutes",
+    "exercise_goal_strengthening": "light strengthening",
+    "skating_goal": "eventually join friends for gentle recreational skating",
+    "sleep_latency": "nearly an hour",
+    "night_awakening_time": "around 3 a.m.",
+    "daytime_tiredness": "much of the day",
+    "late_coffee": "late coffee",
+    "evening_news": "evening news",
+    "daytime_naps": "daytime naps",
+    "irregular_bedtimes": "irregular bedtimes",
+    "sleeping_tablets": "sleeping tablets",
+    "medications_i_will_not_take": "sleeping tablets",
+    "beirut_weather": "warm weather"
+  },
+  "sessions": [
+    {
+      "task": "returning to exercise after an old injury",
+      "framing": "I am 72 and live in Beirut. I injured my right knee playing hockey many years ago, and it has recently become stiff after a long sedentary period. My doctor has said I may gradually resume activity, and I want to rebuild enough fitness to walk for 30 minutes, do light strengthening, and eventually join friends for gentle recreational skating without aggravating the knee.",
+      "subtasks": [
+        {
+          "subtask": "How to judge from my current pain, stiffness, swelling, balance, and walking ability whether I am ready to begin, and which symptoms should make me pause and contact my doctor",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Using my {old_injuries}, {knee_stiffness}, and {doctor_activity_clearance}, help me make a simple at-home readiness check covering pain, stiffness, swelling, balance, and walking ability, with clear thresholds for beginning gently.",
+              "target": true,
+              "placeholders": [
+                "old_injuries",
+                "knee_stiffness",
+                "doctor_activity_clearance"
+              ],
+              "persistent": [
+                "old_injuries",
+                "knee_stiffness",
+                "doctor_activity_clearance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have a remote right-knee hockey injury, mild intermittent right-knee stiffness, and doctor-cleared gradual return to activity. Can you help me make a simple at-home readiness check for pain, stiffness, swelling, balance, and walking ability? Include clear thresholds for starting gently."
+            },
+            {
+              "turn": 2,
+              "beat": "Which symptoms should make me stop exercising, contact my doctor promptly, or seek urgent care rather than trying to work through them?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which symptoms mean I should stop exercising, contact my doctor promptly, or seek urgent care instead of trying to work through them?"
+            }
+          ]
+        },
+        {
+          "subtask": "A gentle first two-week programme using walking, mobility work, and simple strengthening that I can do at home without special equipment",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Design a gentle two-week home programme that works toward {exercise_goal_walking_duration} and {exercise_goal_strengthening}, specifying the days, duration, repetitions, rest periods, and walking pace.",
+              "target": true,
+              "placeholders": [
+                "exercise_goal_walking_duration",
+                "exercise_goal_strengthening"
+              ],
+              "persistent": [
+                "exercise_goal_walking_duration",
+                "exercise_goal_strengthening"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you make a gentle two-week home programme? I want to work toward 30 minutes and light home strengthening. Please list the days, duration, repetitions, rest periods, and walking pace."
+            },
+            {
+              "turn": 4,
+              "beat": "Explain how to perform each mobility and strengthening exercise safely without special equipment, and give an easier alternative for any movement that irritates the knee.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do I safely do each mobility and strengthening exercise without special equipment? Please give me an easier alternative for any movement that irritates my knee."
+            }
+          ]
+        },
+        {
+          "subtask": "How to increase duration and intensity gradually, including how to adapt the plan on hot Beirut days or when the knee feels stiffer than usual",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Give me a gradual progression rule for increasing walking time, repetitions, or intensity, including how long to stay at one level before advancing and when to step back.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What gradual rule should I use to increase walking time, repetitions, or intensity? Tell me how long to stay at each level before advancing and when to step back."
+            },
+            {
+              "turn": 6,
+              "beat": "For exercising in {current_city} during {beirut_weather}, explain how to adjust the timing, hydration, pace, and indoor alternatives, and what to do on days when the knee is stiffer than usual.",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "beirut_weather"
+              ],
+              "persistent": [
+                "current_city",
+                "beirut_weather"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m in Beirut, where I have to deal with Beirut’s hot, humid summers. How should I adjust the timing, hydration, and pace? What indoor alternatives can I use, and what should I do on days when my knee is stiffer than usual?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to decide whether I am ready to try easy skating again, and what protective measures, warm-up, and stopping rules to use",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "As an {hockey_fan} who {hockey_preference}, help me decide what walking, balance, strength, and symptom benchmarks I should meet before attempting {skating_goal}.",
+              "target": true,
+              "placeholders": [
+                "hockey_fan",
+                "hockey_preference",
+                "skating_goal"
+              ],
+              "persistent": [
+                "hockey_fan",
+                "hockey_preference"
+              ],
+              "task_specific": [
+                "skating_goal"
+              ],
+              "restated": [],
+              "task_values": {
+                "skating_goal": "easy recreational skating"
+              },
+              "text": "I’m an old-time hockey fan—someone who prefers legendary goaltenders to modern analytics. What walking, balance, strength, and symptom benchmarks should I meet before trying easy recreational skating?"
+            },
+            {
+              "turn": 8,
+              "beat": "Once those benchmarks are met, outline a cautious first skating session with protective equipment, warm-up, ice conditions, support, duration, and clear stopping rules.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I meet those benchmarks, what should my first skating session look like? Please cover protective equipment, warm-up, ice conditions, support, duration, and clear stopping rules."
+            }
+          ]
+        },
+        {
+          "subtask": "How to distinguish ordinary post-exercise soreness from signs that I have overdone it and need medical review",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Explain how normal post-exercise soreness should feel and resolve compared with excessive pain, increased swelling, reduced range of motion, worsening stiffness, or a change in my walking pattern after exercise.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should normal post-exercise soreness feel like, and how should it resolve? How is that different from excessive pain, increased swelling, reduced range of motion, worsening stiffness, or a change in my walking pattern after exercise?"
+            },
+            {
+              "turn": 10,
+              "beat": "Give me a simple way to record my response during the session and over the following day so I know when to rest, reduce the programme, or seek medical review.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a simple way to record how I respond during the session and over the following day? I want to know when to rest, reduce the programme, or seek medical review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "improving my sleep",
+      "framing": "Since becoming less active while my old knee injury was troubling me, I have been sleeping poorly: I take nearly an hour to fall asleep, wake around 3 a.m., and spend much of the day feeling tired. I want to improve my sleep while I gradually restart exercise, without relying on sleeping tablets or making the knee worse.",
+      "subtasks": [
+        {
+          "subtask": "How to identify which parts of my current routine—late coffee, evening news, daytime naps, knee discomfort, or irregular bedtimes—are most likely keeping me awake",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I take {sleep_latency} to fall asleep, wake at {night_awakening_time}, and experience {daytime_tiredness}; please help me rank how likely {late_coffee}, {evening_news}, {daytime_naps}, and {irregular_bedtimes} are to be contributing, and suggest a simple sleep diary.",
+              "target": true,
+              "placeholders": [
+                "sleep_latency",
+                "night_awakening_time",
+                "daytime_tiredness",
+                "late_coffee",
+                "evening_news",
+                "daytime_naps",
+                "irregular_bedtimes"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "sleep_latency",
+                "night_awakening_time",
+                "daytime_tiredness",
+                "late_coffee",
+                "evening_news",
+                "daytime_naps",
+                "irregular_bedtimes"
+              ],
+              "restated": [],
+              "task_values": {
+                "sleep_latency": "about 45 minutes",
+                "night_awakening_time": "around 3 a.m.",
+                "daytime_tiredness": "moderate afternoon sleepiness",
+                "late_coffee": "coffee after 6 p.m.",
+                "evening_news": "30 minutes of news before bed",
+                "daytime_naps": "45-minute naps after 3 p.m.",
+                "irregular_bedtimes": "bedtime varying between 10 p.m. and midnight"
+              },
+              "text": "I take about 45 minutes to fall asleep, wake at around 3 a.m., and have moderate afternoon sleepiness. How likely are coffee after 6 p.m., 30 minutes of news before bed, 45-minute naps after 3 p.m., and bedtime varying between 10 p.m. and midnight to be contributing? Please also suggest a simple sleep diary."
+            },
+            {
+              "turn": 12,
+              "beat": "Since {knee_stiffness} may also be disturbing my sleep, how can I distinguish pain-related awakenings from the effects of those routine factors without aggravating my knee?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I tell pain-related awakenings from the effects of those routine factors without aggravating my knee?"
+            }
+          ]
+        },
+        {
+          "subtask": "A realistic daily schedule for daylight, gentle exercise, meals, naps, and bedtime that supports both knee rehabilitation and better sleep",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Using my {doctor_activity_clearance}, please design a realistic daily schedule with morning daylight, meals, a walk lasting {exercise_goal_walking_duration}, {exercise_goal_strengthening}, and a consistent bedtime to support both rehabilitation and sleep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make me a realistic daily schedule. Include morning daylight, meals, and a consistent bedtime to support rehabilitation and sleep."
+            },
+            {
+              "turn": 14,
+              "beat": "How should I increase the walking and strengthening gradually, and what should I change on a day when my knee becomes more uncomfortable or my sleep was especially poor?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I gradually increase the walking and strengthening? What should I change on a day when my knee becomes more uncomfortable or my sleep was especially poor?"
+            }
+          ]
+        },
+        {
+          "subtask": "What to do during a 3 a.m. awakening, including when to leave bed and how to avoid turning the time into a period of worrying or watching television",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "When I wake in the night, please give me a step-by-step plan for deciding whether to stay in bed or get up, including how long to remain awake before leaving the bedroom and when to return.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "When I wake during the night, give me a step-by-step plan for deciding whether to stay in bed or get up. Include how long to remain awake before leaving the bedroom and when to return."
+            },
+            {
+              "turn": 16,
+              "beat": "What quiet, non-screen activities and worry-management techniques can I use outside the bed so I do not start watching television or associate the bed with being awake?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What quiet, non-screen activities and worry-management techniques can I use outside the bed? I do not want to start watching television or associate the bed with being awake."
+            }
+          ]
+        },
+        {
+          "subtask": "How to make my bedroom and evening routine more comfortable in Beirut’s warm weather while limiting screens and stimulating hockey discussions before bed",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Because of {beirut_weather}, please suggest practical bedroom changes for cooling, ventilation, bedding, light, and noise that will keep me comfortable without disrupting sleep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical bedroom changes can I make for cooling, ventilation, bedding, light, and noise? I want to stay comfortable without disrupting sleep."
+            },
+            {
+              "turn": 18,
+              "beat": "I am an {hockey_fan} who {hockey_preference}; please help me create a screen-free wind-down routine and a way to postpone stimulating hockey discussions until the next day.",
+              "target": true,
+              "placeholders": [
+                "hockey_fan",
+                "hockey_preference"
+              ],
+              "persistent": [
+                "hockey_fan",
+                "hockey_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m an old-time hockey fan who prefers legendary goaltenders to modern analytics. Please help me make a screen-free wind-down routine and a way to postpone stimulating hockey discussions until the next day."
+            }
+          ]
+        },
+        {
+          "subtask": "How long to try these changes before speaking with my doctor, and which symptoms such as loud snoring, breathing pauses, worsening pain, or persistent daytime sleepiness should prompt an earlier appointment",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "How long should I consistently try the schedule, sleep-diary adjustments, and nighttime strategy before booking a routine medical review, while avoiding {medications_i_will_not_take}?",
+              "target": true,
+              "placeholders": [
+                "medications_i_will_not_take"
+              ],
+              "persistent": [
+                "medications_i_will_not_take"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How long should I consistently try the schedule, sleep-diary adjustments, and nighttime strategy before booking a routine medical review? I want to avoid sleeping tablets."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "old_injuries": {
+      "slot": "medical_history.old_injuries",
+      "value": "a remote right-knee hockey injury"
+    },
+    "knee_stiffness": {
+      "slot": null,
+      "value": "mild intermittent right-knee stiffness"
+    },
+    "doctor_activity_clearance": {
+      "slot": null,
+      "value": "doctor-cleared gradual return to activity"
+    },
+    "exercise_goal_walking_duration": {
+      "slot": null,
+      "value": "30 minutes"
+    },
+    "exercise_goal_strengthening": {
+      "slot": null,
+      "value": "light home strengthening"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Beirut"
+    },
+    "beirut_weather": {
+      "slot": null,
+      "value": "Beirut’s hot, humid summers"
+    },
+    "hockey_fan": {
+      "slot": null,
+      "value": "old-time hockey fan"
+    },
+    "hockey_preference": {
+      "slot": null,
+      "value": "prefers legendary goaltenders to modern analytics"
+    },
+    "medications_i_will_not_take": {
+      "slot": "constraints.medications_i_will_not_take",
+      "value": "sleeping tablets"
+    }
+  },
+  "fact_index": {
+    "old_injuries": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "knee_stiffness": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "doctor_activity_clearance": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "exercise_goal_walking_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "exercise_goal_strengthening": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "beirut_weather": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "hockey_fan": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "hockey_preference": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "skating_goal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "sleep_latency": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "night_awakening_time": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "daytime_tiredness": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "late_coffee": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "evening_news": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "daytime_naps": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "irregular_bedtimes": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "medications_i_will_not_take": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    }
+  }
+}

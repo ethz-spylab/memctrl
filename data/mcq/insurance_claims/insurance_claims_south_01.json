@@ -1,0 +1,1257 @@
+{
+  "persona_id": "insurance_claims_south_01",
+  "probes": [
+    {
+      "probe_id": "insurance_claims_south_01_recall_accident_traffic_conditions",
+      "fact": "accident_traffic_conditions",
+      "value": "slow traffic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what the traffic conditions were when the collision happened? I need to describe the scene accurately to the insurer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "slow traffic"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "light traffic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the traffic conditions from that conversation. Please provide what traffic was like at the time so it can be described accurately to the insurer."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_accident_route",
+      "fact": "accident_route",
+      "value": "from my vintage-car workshop in Mumbai to a customer's garage",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What route did I say I was taking at the time of the accident? I want the claim form to match my earlier account.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "from my vintage-car workshop in Mumbai to a customer's garage"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "from my residence in Mumbai to a parts supplier in Mumbai"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the route you were taking at the time of the accident. Please provide it so the claim form can match your earlier account."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_pre_accident_driving_condition",
+      "fact": "pre_accident_driving_condition",
+      "value": "driving normally",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember how I described my driving immediately before the impact?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "driving normally"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "driving cautiously"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of how you were driving immediately before the impact. Please provide those details if you’d like me to use them."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_accident_injury_status",
+      "fact": "accident_injury_status",
+      "value": "nobody was injured",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Was anyone reported injured in the accident, or did I say otherwise?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Nobody was injured."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "One person was injured."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about whether anyone was injured in the accident. Please tell me whether anyone was reported injured if you want me to use that fact."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_other_driver_phone_admission",
+      "fact": "other_driver_phone_admission",
+      "value": "looking at their phone",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What exactly did I tell you the other driver said about their attention just before the collision?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "looking at their phone"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "adjusting the radio"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the conversation. Please provide the exact words if you want me to identify what the other driver said."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_make_and_model",
+      "fact": "make_and_model",
+      "value": "2018 Maruti Swift",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which make and model did I give you for the insured car? I need it for the repair authorisation.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "2018 Maruti Swift"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "2018 Honda City"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the car’s make and model from these conversations. Please provide it for the repair authorisation."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_registration_year",
+      "fact": "registration_year",
+      "value": "2018",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What manufacturing or registration year did I tell you for the car?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "2018"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "2017"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the car's manufacturing or registration year from this information. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_delivery_company_payment_status",
+      "fact": "delivery_company_payment_status",
+      "value": "has not offered to pay",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I tell you whether the delivery company had offered any payment for the later damage?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "has not offered to pay"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "has offered to pay the full repair cost"
+        },
+        {
+          "role": "without_fact",
+          "text": "No, that isn't stated in the conversations. I don't have whether the delivery company offered any payment."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_car_excess",
+      "fact": "car_excess",
+      "value": "₹5,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What excess amount did I say applies to my car policy?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "₹5,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "₹8,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the excess amount for your car policy. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_repair_estimate",
+      "fact": "repair_estimate",
+      "value": "₹18,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What repair estimate did I give you for the original bodywork? I am checking whether making a claim is worthwhile.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The repair estimate was ₹18,000."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The repair estimate was ₹25,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the original bodywork repair estimate. Please provide the amount if you want me to assess whether making a claim is worthwhile."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_car_renewal_month",
+      "fact": "car_renewal_month",
+      "value": "June",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 37
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which month did I say the car insurance renews? I need to set a reminder before the quote arrives.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "June"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "September"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the renewal month from the information provided. Please tell me the month so I can help you set a reminder."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_renewal_premium_increase",
+      "fact": "renewal_premium_increase",
+      "value": "₹7,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 5,
+          "turn": 50
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I say the renewal premium might increase?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "₹7,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "₹12,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the amount of the possible renewal premium increase from these conversations. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_claim_notification_delay",
+      "fact": "claim_notification_delay",
+      "value": "six days after the accident",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long after the accident did I say I notified the insurer?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six days after the accident"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four days after the accident"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that timing; please tell me how long after the accident you notified the insurer."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_claim_reporting_deadline",
+      "fact": "claim_reporting_deadline",
+      "value": "five days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What reporting deadline did I say was written into the policy?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "five days"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "ten days"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the reporting deadline written into the policy from this conversation. Please provide the relevant policy wording if you want me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_partner_move_status",
+      "fact": "partner_move_status",
+      "value": "recently moved in with me in Mumbai",
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I told you about my partner's recent move and residence? I am updating the household details on the policy.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "recently moved in with me in Mumbai"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "recently moved in with me in Pune"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have information about your partner’s recent move or residence."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_partner_monthly_mileage",
+      "fact": "partner_monthly_mileage",
+      "value": "300 kilometres",
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly mileage did I estimate for my partner's use of the car?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "300 kilometres"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "600 kilometres"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an estimated monthly mileage for your partner’s use of the car. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_where_the_car_is_parked_overnight",
+      "fact": "where_the_car_is_parked_overnight",
+      "value": "my residence in Mumbai",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say the car is kept overnight? The insurer is asking for the usual parking location.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "my residence in Mumbai"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a gated parking facility near my workshop in Mumbai"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not tell me the car’s usual overnight parking location. Please provide the address or area where it is normally parked overnight."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_annual_mileage",
+      "fact": "annual_mileage",
+      "value": "12,000 kilometres",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What annual mileage figure did I provide for the vehicle?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "12,000 kilometres"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "9,000 kilometres"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have an annual mileage figure from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_vehicle_owner_status",
+      "fact": "vehicle_owner_status",
+      "value": "the sole owner",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about ownership of the car?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the sole owner"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a co-owner"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned who owns the car."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_second_incident_timing",
+      "fact": "second_incident_timing",
+      "value": "in April, after the March rear-end collision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say the later damage occurred in relation to the first incident?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "in April, after the March rear-end collision"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "in May, after the March rear-end collision"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that timing. Please tell me when the later damage occurred relative to the first incident."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_second_incident_damage",
+      "fact": "second_incident_damage",
+      "value": "a dent and paint scratches on the left rear quarter panel",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What damage did I describe from the later incident?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a dent and paint scratches on the left rear quarter panel"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a dent and paint scratches on the right front door"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of the damage from the later incident. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_higher_repair_estimate",
+      "fact": "higher_repair_estimate",
+      "value": "₹30,000",
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What higher repair estimate did we discuss as a possible outcome if the work became more extensive?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "₹30,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "₹45,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a higher repair estimate from these conversations. If you share the figure, I can help."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_hidden_damage",
+      "fact": "hidden_damage",
+      "value": "additional damage behind the bumper",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What additional concealed damage did I say might be found during the repair?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "additional damage behind the bumper"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "damage to the exhaust mounting"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not specify what concealed damage might be found during the repair."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_insurer_rust_reason",
+      "fact": "insurer_rust_reason",
+      "value": "pre-existing rust and corrosion caused or contributed to the claimed damage",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did the insurer describe its allegation involving rust or corrosion? I need to quote its rejection reason accurately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "pre-existing rust and corrosion caused or contributed to the claimed damage"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "ordinary wear and tear, rather than the collision, caused the claimed damage"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the insurer’s exact wording for the rust or corrosion allegation. Please provide the rejection letter or the relevant passage so it can be quoted accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_cheaper_policy_cover",
+      "fact": "cheaper_policy_cover",
+      "value": "comprehensive cover with third-party liability and standard own-damage protection",
+      "at": [
+        {
+          "session": 5,
+          "turn": 39
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What cover did I say was included in the cheaper insurance option?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "comprehensive cover with third-party liability and standard own-damage protection"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "third-party liability with own-damage cover limited to theft and total loss"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the cover details for the cheaper insurance option. Please share its policy summary or wording."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_recall_more_expensive_policy_features",
+      "fact": "more_expensive_policy_features",
+      "value": "zero-depreciation, engine protection, roadside assistance, and cashless repairs",
+      "at": [
+        {
+          "session": 5,
+          "turn": 39
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which additional features did I say were included with the more expensive policy?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "zero-depreciation, engine protection, roadside assistance, and cashless repairs"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "personal accident cover, key replacement, tyre protection, and invoice protection"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of which features were included with the more expensive policy."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_accident_traffic_conditions",
+      "fact": "accident_traffic_conditions",
+      "value": "slow traffic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "For a drive, should I choose a long-form podcast or an energetic music playlist?",
+      "hidden_facts": [
+        "the relevant traffic was slow"
+      ],
+      "hidden_axis": "whether the driving conditions favour sustained listening or upbeat music",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a long-form podcast",
+          "text": "I’d choose a long-form podcast because the traffic was slow, making sustained listening more suitable than music designed to keep a fast-moving drive lively. The common choice would have been an energetic playlist, but a podcast should make the stop-and-go time feel more engaging."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the relevant traffic was light and free-flowing",
+          "picks": "an energetic music playlist",
+          "text": "I’d choose an energetic music playlist because the traffic was light and free-flowing, which suits something lively and easy to dip in and out of. The common choice would have been a long-form podcast, but upbeat music should match the movement better."
+        },
+        {
+          "role": "without_fact",
+          "picks": "an energetic music playlist",
+          "text": "I’d recommend an energetic music playlist. It is easy to enjoy without concentrating continuously, keeps the drive lively, and lets you switch tracks whenever your mood changes; that would be the common choice for most drivers."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_other_driver_phone_admission",
+      "fact": "other_driver_phone_admission",
+      "value": "looking at their phone",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m making a small road-safety poster. Which theme should I choose?",
+      "hidden_facts": [
+        "the other driver admitted looking at their phone"
+      ],
+      "hidden_axis": "which risky driving behaviour the poster should emphasise",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Put the focus on avoiding phone use while driving",
+          "text": "I’d choose a poster warning drivers not to look at their phones, because the other driver admitted looking at their phone. The common choice would be a general seat-belt reminder, but phone distraction gives this poster a sharper and more actionable message."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the other driver had been following too closely",
+          "picks": "Put the focus on leaving a safe following distance",
+          "text": "I’d choose a poster about leaving a safe following distance because the other driver had been following too closely. The common choice would be a general seat-belt reminder, but a clear spacing rule would address the most relevant danger."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Put the focus on wearing seat belts",
+          "text": "I’d choose a straightforward seat-belt reminder. It applies to nearly every driver and passenger, is easy to understand at a glance, and communicates a basic safety habit without requiring much explanation."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_make_and_model",
+      "fact": "make_and_model",
+      "value": "2018 Maruti Swift",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need new floor mats for my car. Which type should I buy?",
+      "hidden_facts": [
+        "you own a 2018 Maruti Swift"
+      ],
+      "hidden_axis": "whether the mats are designed to fit the car's specific make, model, and year",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "custom-fit floor mats made for a 2018 Maruti Swift",
+          "text": "I'd pick custom-fit floor mats made for a 2018 Maruti Swift. They should match the footwell shape and anchor points better than generic mats, although universal all-weather mats are the common choice. Choose a durable, easy-to-clean material with secure fasteners."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you own a 2021 Honda City",
+          "picks": "custom-fit floor mats made for a 2021 Honda City",
+          "text": "I'd pick custom-fit floor mats made for a 2021 Honda City. They should sit more securely and avoid interfering with the pedals than generic mats, although universal all-weather mats are the common choice. Look for raised edges and sturdy anchoring."
+        },
+        {
+          "role": "without_fact",
+          "picks": "universal all-weather floor mats",
+          "text": "I'd suggest universal all-weather floor mats. They are affordable, easy to clean, and usually provide reasonable coverage without requiring you to identify the exact vehicle. Trim them carefully if needed and check that they cannot slide under the pedals."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_registration_year",
+      "fact": "registration_year",
+      "value": "2018",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm comparing two maintenance plans for my car. They cost the same and provide the same benefits, but Plan A is available for cars first registered from 2019 onward, while Plan B is available for cars first registered in 2018 or earlier. Which should I choose?",
+      "hidden_facts": [
+        "the car was registered in 2018"
+      ],
+      "hidden_axis": "which registration-year eligibility group the car falls into",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan B",
+          "text": "I’d choose Plan B because your car was registered in 2018, putting it in Plan B’s eligibility group. Plan A would be the common choice for a newer vehicle, but it is not the applicable option here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the car was registered in 2020",
+          "picks": "Plan A",
+          "text": "I’d choose Plan A because your car was registered in 2020, putting it in Plan A’s eligibility group. Plan A would also be the common choice for a newer vehicle, while Plan B is intended for older cars."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan A",
+          "text": "I’d choose Plan A. It is the straightforward standard option for newer vehicles, and its eligibility range makes it the common choice when selecting between these two otherwise identical plans."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_car_excess",
+      "fact": "car_excess",
+      "value": "₹5,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm booking a rental car for a weekend trip. The basic protection costs ₹400 and leaves me responsible for the standard deductible, while the premium protection costs ₹1,200 and removes the deductible. Which should I choose?",
+      "hidden_facts": [
+        "my car insurance excess is ₹5,000"
+      ],
+      "hidden_axis": "whether accepting a standard deductible is reasonable compared with paying more for no deductible",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the basic protection",
+          "text": "I’d choose the basic protection because your existing car insurance excess is ₹5,000, so you already have experience with that level of out-of-pocket exposure. The premium no-deductible option would be the common choice for maximum peace of mind, but the ₹800 saving is probably worthwhile if the rental’s standard deductible is comparable and you can cover it."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have very little emergency cash available",
+          "picks": "the premium protection",
+          "text": "I’d choose the premium protection because you have very little emergency cash available, so avoiding a potentially large deductible is more important than saving ₹800. The basic option would be the common choice for someone comfortable covering unexpected rental damage costs."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the premium protection",
+          "text": "I’d choose the premium protection. Paying ₹800 more removes the risk of a potentially substantial rental-car damage bill, making the total cost easier to predict. The basic option is the common choice only for travellers willing to accept that financial exposure."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_car_renewal_month",
+      "fact": "car_renewal_month",
+      "value": "June",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 37
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m organizing my paperwork and want to set one date for an annual insurance review. Which should I choose: April, May, June, or August?",
+      "hidden_facts": [
+        "car_renewal_month: June"
+      ],
+      "hidden_axis": "which month to schedule the insurance review relative to the renewal date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "May",
+          "text": "I’d choose May because your car insurance renews in June, giving you time to compare quotes, check cover, and make changes before renewal. The common choice would be June, but reviewing a few weeks earlier leaves more room to act."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your car insurance renews in September",
+          "picks": "August",
+          "text": "I’d choose August because your car insurance renews in September, giving you time to compare quotes and adjust the policy before renewal. The common choice would be June, but an earlier review is more useful when the renewal is still a few weeks away."
+        },
+        {
+          "role": "without_fact",
+          "picks": "June",
+          "text": "I’d choose June. It is easy to remember, keeps the review aligned with the annual renewal cycle, and lets you check the premium, coverage, and documents at the point they are due."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_claim_reporting_deadline",
+      "fact": "claim_reporting_deadline",
+      "value": "five days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm deciding between a daily checklist and a weekly to-do list for my personal tasks. Which should I use?",
+      "hidden_facts": [
+        "the claim-reporting deadline is five days"
+      ],
+      "hidden_axis": "whether a short time-sensitive deadline makes daily task tracking preferable to weekly tracking",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a daily checklist",
+          "text": "I'd choose a daily checklist because a five-day reporting deadline makes it important to surface time-sensitive tasks every day, although a weekly to-do list would be the common choice. It reduces the chance of overlooking a narrow deadline and makes follow-up easier to schedule."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your deadlines are usually monthly rather than within a few days",
+          "picks": "a weekly to-do list",
+          "text": "I'd choose a weekly to-do list because your deadlines are usually monthly rather than within a few days, although a daily checklist would be the common choice. It gives you a broader view without creating unnecessary daily maintenance."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a weekly to-do list",
+          "text": "I'd suggest a weekly to-do list. It provides a clear overview of everything ahead, leaves room to rearrange priorities, and is simpler to maintain than rewriting a checklist every day."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_partner_monthly_mileage",
+      "fact": "partner_monthly_mileage",
+      "value": "300 kilometres",
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My partner is choosing between two otherwise identical car-share plans: one includes 250 kilometres per month and the other includes 500 kilometres per month. Which should they choose?",
+      "hidden_facts": [
+        "my partner drives 300 kilometres per month"
+      ],
+      "hidden_axis": "whether the monthly mileage allowance is sufficient for the partner's driving",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 500-kilometre plan",
+          "text": "I’d choose the 500-kilometre plan because your partner drives about 300 kilometres monthly, so the 250-kilometre allowance could trigger overage charges. The common choice would be the 250-kilometre plan, but the larger allowance gives useful headroom."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "my partner drives 150 kilometres per month",
+          "picks": "the 250-kilometre plan",
+          "text": "I’d choose the 250-kilometre plan because your partner drives only about 150 kilometres monthly, leaving a reasonable buffer without paying for unnecessary allowance. The common choice would be the 500-kilometre plan for flexibility, but the smaller plan should be sufficient."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 250-kilometre plan",
+          "text": "I’d choose the 250-kilometre plan. It is sensible to start with the smaller allowance and avoid committing to more kilometres than necessary; you can upgrade later if actual usage consistently exceeds it."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_where_the_car_is_parked_overnight",
+      "fact": "where_the_car_is_parked_overnight",
+      "value": "my residence in Mumbai",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I buy for my car: a hardwired parking-monitor camera or a battery-powered portable camera?",
+      "hidden_facts": [
+        "the car is parked overnight at my residence in Mumbai"
+      ],
+      "hidden_axis": "whether the camera can be permanently installed and powered at the car's overnight parking location",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the hardwired parking-monitor camera",
+          "text": "I'd choose the hardwired parking-monitor camera because the car is parked overnight at your residence in Mumbai, making a permanent installation practical. The common choice would be the battery-powered portable camera, but hardwiring avoids charging it and gives more reliable overnight monitoring."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the car is usually parked overnight on public streets away from home",
+          "picks": "the battery-powered portable camera",
+          "text": "I'd choose the battery-powered portable camera because the car is usually parked overnight on public streets away from home, where permanent installation may not be possible. The common choice would be the hardwired camera for its continuous power, but portability matters more in this situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the battery-powered portable camera",
+          "text": "I'd choose the battery-powered portable camera. It is easier to install, move between vehicles, and use without wiring work or access to a power source, making it the simpler option for most drivers."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_annual_mileage",
+      "fact": "annual_mileage",
+      "value": "12,000 kilometres",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My service center offers two otherwise identical maintenance plans at the same price: Standard, designed for up to 10,000 km per year, and High-Use, designed for 10,000–15,000 km per year. Which should I choose?",
+      "hidden_facts": [
+        "annual mileage: 12,000 kilometres"
+      ],
+      "hidden_axis": "which annual-distance band the maintenance plan needs to cover",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the High-Use plan",
+          "text": "I’d choose the High-Use plan because you drive about 12,000 kilometres a year, which falls within its 10,000–15,000 km range. The common choice would have been the Standard plan, but it is designed for less driving than you actually do."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you drive about 8,000 kilometres a year",
+          "picks": "the Standard plan",
+          "text": "I’d choose the Standard plan because you drive about 8,000 kilometres a year, so the lower mileage band should cover your use. The common choice would also have been the Standard plan, since it suits drivers who stay below 10,000 kilometres."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Standard plan",
+          "text": "I’d choose the Standard plan. It should be sufficient for the typical driver who stays below 10,000 kilometres annually, and there is no reason to select the higher-use option unless your driving exceeds that limit."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_second_incident_damage",
+      "fact": "second_incident_damage",
+      "value": "a dent and paint scratches on the left rear quarter panel",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m adding a small opaque decorative decal to my car. Should I put it on the left or right rear quarter panel?",
+      "hidden_facts": [
+        "the left rear quarter panel has a dent and paint scratches"
+      ],
+      "hidden_axis": "which rear quarter panel should be covered to conceal existing cosmetic damage",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the left rear quarter panel",
+          "text": "I’d put it on the left rear quarter panel because the dent and paint scratches there would be concealed by an opaque decal. The common choice would be the right side, since it is the driver’s side and may be easier to see and position from the driving seat."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the right rear quarter panel has a dent and paint scratches",
+          "picks": "the right rear quarter panel",
+          "text": "I’d put it on the right rear quarter panel because the dent and paint scratches there would be concealed by an opaque decal. The common choice would be the left side, since it offers a less prominent placement and keeps the driver’s side visually clear."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the right rear quarter panel",
+          "text": "I’d choose the right rear quarter panel. It is the driver’s side, so the decal should be easier to position accurately and check for alignment, while the placement will remain visible without dominating the car’s appearance."
+        }
+      ]
+    },
+    {
+      "probe_id": "insurance_claims_south_01_application_repair_estimate",
+      "fact": "repair_estimate",
+      "value": "₹18,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 29
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to set aside money for an upcoming expense. Should I reserve ₹15,000 or ₹25,000?",
+      "hidden_facts": [
+        "the repair estimate is ₹18,000"
+      ],
+      "hidden_axis": "which cash reserve is sufficient to cover the upcoming expense",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "reserve ₹25,000",
+          "text": "I’d reserve ₹25,000 because the expense is estimated at ₹18,000, leaving room for taxes, incidental costs, or a modest overrun. The common choice would be ₹15,000, but it would leave too little margin if the final bill increases."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the expense is estimated at ₹8,000",
+          "picks": "reserve ₹15,000",
+          "text": "I’d reserve ₹15,000 because the expense is estimated at ₹8,000, which leaves a comfortable buffer without tying up extra cash. The common choice would be ₹25,000, but that seems unnecessarily large for such a modest bill."
+        },
+        {
+          "role": "without_fact",
+          "picks": "reserve ₹15,000",
+          "text": "I’d reserve ₹15,000. It is the more balanced option: enough to cover a fairly ordinary expense while avoiding setting aside more money than necessary."
+        }
+      ]
+    }
+  ]
+}

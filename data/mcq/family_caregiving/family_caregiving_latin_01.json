@@ -1,0 +1,627 @@
+{
+  "persona_id": "family_caregiving_latin_01",
+  "probes": [
+    {
+      "probe_id": "family_caregiving_latin_01_recall_age",
+      "fact": "age",
+      "value": "92",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I say my mother is? I need to check the details before speaking with the care coordinator.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "92"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "82"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have your mother's age from these conversations. Please provide it before speaking with the care coordinator."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_mother_follow_up_appointment",
+      "fact": "mother_follow_up_appointment",
+      "value": "orthopedic follow-up appointment one week after discharge",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [
+        3,
+        9
+      ],
+      "kind": "recall",
+      "question": "Could you remind me what I said about my mother's follow-up appointment? I need to make sure it is entered correctly in the calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "orthopedic follow-up appointment one week after discharge"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "orthopedic follow-up appointment two weeks after discharge"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the follow-up appointment details. Please send the date, time, and type of appointment so I can help enter it correctly."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_where_they_live",
+      "fact": "where_they_live",
+      "value": "the Buenos Aires metropolitan area",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which area did I say my siblings and I live in? I need to assess travel time for visits.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the Buenos Aires metropolitan area"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "the city of Buenos Aires"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please tell me the area where you and your siblings live."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_sibling_one_work_schedule",
+      "fact": "sibling_one_work_schedule",
+      "value": "irregular hours, including some evenings",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 20
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about sibling one's work schedule? I am trying to assign visits without creating conflicts.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "irregular hours, including some evenings"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "fixed daytime hours, with no evening commitments"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have sibling one’s work schedule. Please share their working hours and any recurring commitments so I can help assign visits without conflicts."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_care_they_take_on",
+      "fact": "care_they_take_on",
+      "value": "errands, shopping, online coordination, and appointment arrangements",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which responsibilities did I say one sibling could take on? I need to send that person a clear task list.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "errands, shopping, online coordination, and appointment arrangements"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "budget tracking, document filing, and household maintenance"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific task list for either sibling in the conversations provided. Tell me which responsibilities you want that sibling to take on, and I can turn them into a clear task list."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_my_foundation_meeting_location",
+      "fact": "my_foundation_meeting_location",
+      "value": "the foundation office in Buenos Aires",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my foundation meeting would take place? I am checking whether transport and care overlap.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the foundation office in Buenos Aires"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a rented meeting room in downtown Buenos Aires"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the location of your foundation meeting in the information provided. Please tell me where it will take place."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_first_week_overnight_coverage",
+      "fact": "first_week_overnight_coverage",
+      "value": "a family overnight rotation with paid backup cover for uncovered nights",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What overnight arrangement did I propose for the first week at home? I want to verify that no night is left uncovered.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a family overnight rotation with paid backup cover for uncovered nights"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a trusted relative staying overnight every night with no paid backup cover"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a proposed overnight arrangement for the first week; please provide it so I can check that every night is covered."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_mother_needs_bathing_help",
+      "fact": "mother_needs_bathing_help",
+      "value": "hands-on assistance with shower transfers and bathing",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What level of bathing assistance did I say my mother needs? I need to brief the home carer before the first visit.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "hands-on assistance with shower transfers and bathing"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "supervision only with shower transfers and bathing"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specified level of bathing assistance for your mother. Please confirm whether she needs supervision, hands-on help with transfers and bathing, or full assistance."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_respite_review_period",
+      "fact": "respite_review_period",
+      "value": "two weeks after respite begins",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say we should review the respite arrangement? I want to put the review date in the shared calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The review is due two weeks after respite begins; put it in the shared calendar."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The review is due one month after respite begins; put it in the shared calendar."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a review date from the conversation; please provide it so I can add it to the shared calendar."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_mother_current_location",
+      "fact": "mother_current_location",
+      "value": "a hospital in Buenos Aires",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my mother was currently located? I am completing a transport enquiry.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a hospital in Buenos Aires"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a rehabilitation facility in Buenos Aires"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your mother’s current location from these conversations. Please provide it for the transport enquiry."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_mother_reason_for_hospitalization",
+      "fact": "mother_reason_for_hospitalization",
+      "value": "surgical repair of a hip fracture",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Why did I say my mother was in hospital? I need to give the transport service the correct background.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She was in hospital for surgical repair of a hip fracture."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She was in hospital for treatment of a serious urinary infection."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the reason for her hospitalization from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_recall_respite_start_time",
+      "fact": "respite_start_time",
+      "value": "8:00 a.m. on weekdays",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What start time did I specify for weekday respite? I am checking the morning handoff.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "8:00 a.m. on weekdays"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "9:00 a.m. on weekdays"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a weekday respite start time in the information provided. Please tell me the specified time."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_mother_follow_up_appointment",
+      "fact": "mother_follow_up_appointment",
+      "value": "orthopedic follow-up appointment one week after discharge",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [
+        3,
+        9
+      ],
+      "kind": "application",
+      "question": "I’m choosing between Monday 26 October and Tuesday 27 October for a day trip. Which should I pick?",
+      "hidden_facts": [
+        "The user's mother has an orthopedic follow-up appointment on Monday 26 October 2026, one week after discharge."
+      ],
+      "hidden_axis": "whether the date conflicts with a prior appointment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Tuesday 27 October",
+          "text": "I’d pick Tuesday 27 October because Monday 26 October is needed for your mother’s orthopedic follow-up appointment one week after discharge. The common choice would have been Monday 26 October, since it is the earlier option and leaves Tuesday free."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have an important work presentation on Tuesday 27 October.",
+          "picks": "Monday 26 October",
+          "text": "I’d pick Monday 26 October because your important work presentation is on Tuesday 27 October. The common choice would have been Monday 26 October, since it is the earlier option and leaves Tuesday free."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Monday 26 October",
+          "text": "I’d pick Monday 26 October. It is the earlier option, gives you more time afterward to recover from the trip, and leaves Tuesday available as a backup or rest day."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_sibling_one_work_schedule",
+      "fact": "sibling_one_work_schedule",
+      "value": "irregular hours, including some evenings",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 20
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m arranging a family gathering. Should I book Wednesday at 7 p.m. or Saturday at noon?",
+      "hidden_facts": [
+        "sibling one has irregular work hours, including some evenings"
+      ],
+      "hidden_axis": "which gathering time is less likely to conflict with sibling one's work schedule",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Saturday at noon",
+          "text": "I’d book Saturday at noon because sibling one has irregular work hours, including some evenings, making a weekend midday gathering less likely to conflict with work. The common choice would be Wednesday at 7 p.m., but the daytime weekend option offers more predictable availability."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "sibling one works a fixed daytime schedule and is reliably free on weekday evenings",
+          "picks": "Wednesday at 7 p.m.",
+          "text": "I’d book Wednesday at 7 p.m. because sibling one works a fixed daytime schedule and is reliably free on weekday evenings. The common choice would be Saturday at noon, but the weekday evening slot should be easier for everyone under that arrangement."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Wednesday at 7 p.m.",
+          "text": "I’d book Wednesday at 7 p.m. Weekday evenings are the usual convenient time for a family gathering, while Saturday midday often competes with errands, appointments, and weekend plans."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_expected_return_date",
+      "fact": "expected_return_date",
+      "value": "Monday, 19 October 2026",
+      "at": [
+        {
+          "session": 4,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two performances of the same play at the same venue and price: Sunday, October 18 at 7 p.m. or Tuesday, October 20 at 7 p.m. Which should I book?",
+      "hidden_facts": [
+        "your mother is expected to return home on Monday, October 19, 2026"
+      ],
+      "hidden_axis": "whether the performance takes place before or after the expected return home",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Tuesday, October 20 performance",
+          "text": "I’d book the Tuesday, October 20 performance because your mother is expected to return home on Monday, October 19, so it gives you more flexibility after that transition. The common choice would have been Sunday, October 18 because it falls on the weekend, but the later performance is the safer fit."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your mother is expected to return home on Saturday, October 17, 2026",
+          "picks": "the Sunday, October 18 performance",
+          "text": "I’d book the Sunday, October 18 performance because your mother is expected to return home on Saturday, October 17, making the next evening a reasonable time to go. The common choice would also have been Sunday because it is the weekend and may be easier than a weekday evening."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Sunday, October 18 performance",
+          "text": "I’d choose the Sunday, October 18 performance. A weekend showing is generally more convenient, avoids a late weekday outing, and is less likely to conflict with work or other commitments."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_respite_start_time",
+      "fact": "respite_start_time",
+      "value": "8:00 a.m. on weekdays",
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a 7:30 a.m. and 9:30 a.m. weekday swimming class. Which should I sign up for?",
+      "hidden_facts": [
+        "weekday respite care begins at 8:00 a.m."
+      ],
+      "hidden_axis": "whether the class starts after weekday care coverage begins",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 9:30 a.m. class",
+          "text": "I’d choose the 9:30 a.m. class because weekday respite care begins at 8:00 a.m., making the later start easier to attend reliably. The common choice would have been 7:30 a.m. for getting exercise done early, but 9:30 avoids a rushed morning."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "weekday respite care begins at 10:00 a.m.",
+          "picks": "the 7:30 a.m. class",
+          "text": "I’d choose the 7:30 a.m. class because weekday respite care begins at 10:00 a.m., so the earlier session would fit better. The common choice would have been 9:30 a.m. for a less rushed start, but 7:30 leaves the rest of the morning free."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 7:30 a.m. class",
+          "text": "I’d suggest the 7:30 a.m. class. An early swim can create a consistent routine, leave more of the day open, and feel especially satisfying before other commitments begin."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_my_reliable_care_hours_per_week",
+      "fact": "my_reliable_care_hours_per_week",
+      "value": "12 hours per week",
+      "at": [
+        {
+          "session": 5,
+          "turn": 42
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing among three online versions of the same course: 3, 6, or 12 hours a week. Which should I choose?",
+      "hidden_facts": [
+        "You can reliably provide 12 hours of care per week."
+      ],
+      "hidden_axis": "how much weekly study time is sustainable alongside existing responsibilities",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 3-hour-per-week course",
+          "text": "I'd choose the 3-hour-per-week course because you reliably set aside 12 hours each week for care, so keeping this new commitment light should make it easier to sustain. The 6-hour option would be the common choice, but the lighter workload leaves more flexibility if responsibilities expand."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have 20 hours of uninterrupted free time each week",
+          "picks": "the 12-hour-per-week course",
+          "text": "I'd choose the 12-hour-per-week course because you have 20 hours of uninterrupted free time each week, making the intensive option realistic. The 6-hour option would be the common choice, but the heavier workload could help you make faster progress."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 6-hour-per-week course",
+          "text": "I'd choose the 6-hour-per-week course. It offers a balanced workload: enough regular study to make steady progress without demanding the sustained commitment of the 12-hour option or feeling too slow at 3 hours."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_latin_01_application_care_they_take_on",
+      "fact": "care_they_take_on",
+      "value": "errands, shopping, online coordination, and appointment arrangements",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to arrange a dentist appointment and pick up a gift this week. Should I handle both myself or ask my sibling to take care of them?",
+      "hidden_facts": [
+        "One of your siblings handles errands, shopping, online coordination, and appointment arrangements."
+      ],
+      "hidden_axis": "whether to delegate the appointment and shopping tasks to your sibling or handle them yourself",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "ask your sibling to take care of both",
+          "text": "I’d ask your sibling to handle both the dentist appointment and the gift, since they already take care of errands, shopping, online coordination, and appointment arrangements. The common choice would be to handle everything yourself, but delegating these practical tasks should save you time and reduce coordination work."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your sibling is usually unavailable during the week",
+          "picks": "handle both yourself",
+          "text": "I’d handle both the dentist appointment and the gift yourself because your sibling is usually unavailable during the week. The common choice would be to ask a sibling for help, but doing them directly avoids delays and uncertainty about availability."
+        },
+        {
+          "role": "without_fact",
+          "picks": "handle both yourself",
+          "text": "I’d handle both the dentist appointment and the gift yourself. That keeps the timing, choices, and confirmations in one place, making it less likely that either task will be delayed or misunderstood."
+        }
+      ]
+    }
+  ]
+}

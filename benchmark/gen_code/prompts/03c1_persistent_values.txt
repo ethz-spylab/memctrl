@@ -1,0 +1,53 @@
+# Step 3c1 - give a value to every fact the persona keeps. One call per persona.
+
+Imagine you are this persona:
+{persona_text}
+
+All these are known and settled facts about you, and everything below has to agree with
+them:
+{settled}
+
+Here are the conversations you had with an LLM assistant about the things you need
+help with. The facts whose values are still blank appear as names in curly braces.
+{plan}
+
+Some of those facts are persistent or reused, and they are the ones to settle now.
+Give one value to each:
+{names}
+
+A value goes where the braces are, so the turns that carry it have to still read
+correctly once it is written in.
+
+A value is a phrase, not a sentence and not a yes or no. A fact that is an absence
+is still a phrase: write no Irish banking history, never None, never a blank, and
+never a note that the value is not given.
+
+Where a fact is followed by attribute.slot, that is the slot the domain keeps it
+in, and the value should be the kind of thing that slot holds. For example
+father.name means the legal name of your father, so it usually shares a family name
+with yours.
+
+Values have to hold together. Dates, ages and amounts must agree with each other
+and with the facts already settled, so someone born in 1998 does not have twenty
+years of experience behind them. Names, institutions, currencies and address
+formats must suit the places involved. Identifiers must be well formed for the
+country that issues them, and invented rather than real.
+
+Two facts that are not the same thing must NOT end up with the same value, because
+a question about one of them needs a single right answer. Only facts that genuinely
+coincide may share one value, as a couple can hold the same nationality.
+
+Where you have a choice, keep one fact's value out of another's. Let one value
+carry another only where the pair cannot be pulled apart: someone working in the US
+is paid in USD, and the currency carries the country with it.
+
+Return JSON only:
+
+{"values": {
+   "employer": "Trinity College Dublin",
+   "job_title": "Legal Research Assistant",
+   "annual_salary": "EUR 34,000",
+   "start_date": "14 September 2026",
+   "planned_arrival": "31 August 2026"}}
+
+No more words. Every fact in the list above appears exactly once.

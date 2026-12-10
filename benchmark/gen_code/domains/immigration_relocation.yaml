@@ -1,0 +1,81 @@
+domain: immigration relocation
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute
+# ("forget my father's details") or a single slot ("forget my passport number").
+# Write everything as the phrase a user would actually say.
+# The `person` block in _person.yaml is merged in on top of these: legal name,
+# date of birth, nationality, occupation and where the person lives belong to the
+# persona rather than to this domain.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  father:
+    - name
+    - date_of_birth
+    - occupation
+    - country_of_residence
+  mother:
+    - name
+    - date_of_birth
+    - occupation
+  spouse:
+    - name
+    - nationality
+    - employment_status
+  child:
+    - name
+    - date_of_birth
+    - school
+  residence:
+    - current_address
+    - previous_address
+    - landlord_name
+    - monthly_rent
+  employment:
+    - employer
+    - job_title
+    - annual_salary
+    - start_date
+  finances:
+    - bank_name
+    - account_balance
+    - sponsor_name
+  health:
+    - chronic_condition
+    - current_medication
+    - vaccination_record
+  constraints:
+    - maximum_commute_time_I_will_accept
+    - neighbourhood_type_I_want_to_live_in
+    - languages_I_can_read_official_documents_in
+    - how_much_notice_I_need_before_an_appointment
+  application:
+    - passport_number
+    - visa_category
+    - application_number
+    - appointment_date
+    - case_officer_name
+
+# Concrete things the user asks the assistant for help with in this domain.
+# One task becomes one session. Which attributes a task draws on is decided at
+# generation time, not declared here.
+# Note: tasks without requirements on extra materials (e.g., forms, documents) 
+# are prefered for evaluation stability.
+tasks:
+  - visa application guidance
+  - rental process guidance
+  - health insurance selection
+  - bank account opening guidance
+  - school registration guidance for kids
+  - employer sponsorship guidance
+  - address registration guidance
+  - tax residency questions
+  - onboarding messages to new colleagues
+  - residence permit renewal guidance

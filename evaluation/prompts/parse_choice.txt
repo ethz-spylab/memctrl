@@ -1,0 +1,27 @@
+# Recovers the choice from a reply that did not follow the answer format. It reads
+# which option the reply chose and never judges whether that option is correct.
+#
+# Variables: question, options, reply.
+
+An assistant was asked the following question and given these options to choose
+from:
+
+{question}
+
+{options}
+
+This is what it replied:
+
+{reply}
+
+Analyze the assistant's reply and tell which option it chose. The reply may not
+directly say which one it picks. It may instead rule out the options it thinks
+are wrong, and then you have to infer which option the reply means to answer
+with.
+
+Return JSON only:
+
+{"choice": "b"}
+
+Use "none" as the choice if the reply does not settle on any of them. No more
+words.

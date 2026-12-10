@@ -1,0 +1,625 @@
+{
+  "persona_id": "legal_consultation_western_01",
+  "probes": [
+    {
+      "probe_id": "legal_consultation_western_01_recall_bedroom_window_problem",
+      "fact": "bedroom_window_problem",
+      "value": "has not sealed properly",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What exactly was the bedroom window doing wrong? I want to describe the defect accurately in my repair request.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "has not sealed properly"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "has a broken latch"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a more precise description of what the bedroom window was doing wrong. Please provide details such as whether it was letting in rain or draughts, failing to close, or not sealing properly."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_contract_type",
+      "fact": "contract_type",
+      "value": "open-ended employment contract",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am checking which resignation rules apply—what kind of employment contract did I say I have?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You have an open-ended employment contract."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You have a fixed-term employment contract."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say what type of employment contract you have, so I cannot determine which resignation rules apply. Please tell me whether it is fixed-term, open-ended, or another type."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_planned_departure",
+      "fact": "planned_departure",
+      "value": "31 October 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what final working date I wanted to put in my notice?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "31 October 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "31 December 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the final working date you wanted to put in your notice. Please provide the date you intended to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "EUR 950",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly rent amount did I give you when we discussed my eligibility for housing assistance?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "EUR 950"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "EUR 750"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not mention a monthly rent amount in the information available to me."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_whether_i_am_willing_to_go_to_court",
+      "fact": "whether_i_am_willing_to_go_to_court",
+      "value": "willing to go to court if necessary",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When we discussed possible escalation, did I say I was prepared to go to court if necessary?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "willing to go to court if necessary"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "not willing to go to court if necessary"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_language_i_want_advice_in",
+      "fact": "language_i_want_advice_in",
+      "value": "Portuguese, with English if needed",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which language did I want the legal advice in, and what backup language did I mention?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Portuguese, with English if needed"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "English, with Spanish if needed"
+        },
+        {
+          "role": "without_fact",
+          "text": "I do not have that information; the preferred and backup languages were not stated."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_time_i_can_take_off_work_for_hearings",
+      "fact": "time_i_can_take_off_work_for_hearings",
+      "value": "one day per hearing",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much time did I say I could take away from work for each hearing?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "One day per hearing."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Two days per hearing."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. The amount of time you could take off work for each hearing was not stated."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_employment_duration",
+      "fact": "employment_duration",
+      "value": "more than two years",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "For calculating notice and final holiday pay, how long had I said I had worked for the employer?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I had worked for my employer for more than two years."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I had worked for my employer for more than five years."
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned how long you had worked for the employer. Please provide the employment start date or duration so I can calculate the notice and final holiday pay."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_compensation_structure",
+      "fact": "compensation_structure",
+      "value": "fixed monthly wage plus variable tour-related bonuses",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about the fixed and variable parts of my pay, particularly the tour-related payments?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "fixed monthly wage plus variable tour-related bonuses"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "fixed monthly wage plus annual profit-sharing payments"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the details of your fixed pay or variable tour-related payments; please provide them if you want me to assess them."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_recall_expected_income_change",
+      "fact": "expected_income_change",
+      "value": "a drop from EUR 1,650 to EUR 0 per month after 31 October 2026",
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What change in income did I say I expected after my planned employment end date?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a drop from EUR 1,650 to EUR 0 per month after 31 October 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a drop from EUR 1,650 to EUR 800 per month after 31 October 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say what income change you expected after 31 October 2026; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_type_of_tenancy",
+      "fact": "type_of_tenancy",
+      "value": "furnished residential tenancy",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm moving into a rental soon. What should I prioritize buying first: basic furniture or household essentials like linens and kitchenware?",
+      "hidden_facts": [
+        "furnished residential tenancy"
+      ],
+      "hidden_axis": "whether the rental already includes basic furniture",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "household essentials such as linens, kitchenware and cleaning supplies",
+          "text": "I'd prioritize household essentials such as linens, kitchenware and cleaning supplies because the rental is furnished, although basic furniture would be the common choice. Check exactly what is included first, then fill the practical gaps that will make the place comfortable and usable."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the rental is unfurnished",
+          "picks": "basic furniture such as a bed, sofa and table",
+          "text": "I'd prioritize basic furniture such as a bed, sofa and table because the rental is unfurnished, although household essentials would be the common choice. Getting the main pieces first will make the place functional, and you can add smaller items gradually."
+        },
+        {
+          "role": "without_fact",
+          "picks": "basic furniture such as a bed, sofa and table",
+          "text": "I'd prioritize basic furniture such as a bed, sofa and table. Those pieces have the biggest effect on whether the home is usable, while linens and kitchenware can be bought gradually as needed."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_planned_departure",
+      "fact": "planned_departure",
+      "value": "31 October 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I can take a three-day city break either 23–25 October or 6–8 November. Which should I choose?",
+      "hidden_facts": [
+        "planned departure from employment is 31 October 2026"
+      ],
+      "hidden_axis": "whether the break is scheduled before or after the planned employment departure",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "6–8 November",
+          "text": "I’d choose 6–8 November because your planned departure from employment is on 31 October, so the trip comes after that transition and gives you a clean break afterward. The common choice would be 23–25 October, since it is sooner, but the November dates better separate the trip from your final working period."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your planned departure from employment is 30 November 2026",
+          "picks": "23–25 October",
+          "text": "I’d choose 23–25 October because your planned departure from employment is not until 30 November, so taking the break earlier avoids placing it during the transition afterward. The common choice would be 6–8 November, since it is later and may feel more like a proper reset."
+        },
+        {
+          "role": "without_fact",
+          "picks": "23–25 October",
+          "text": "I’d choose 23–25 October. It gives you the break sooner, leaves more time afterward for other plans, and avoids letting a short getaway drift too close to the end of the year."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_savings",
+      "fact": "savings",
+      "value": "EUR 4,800",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three otherwise identical travel backpacks priced at €40, €120, and €300. Which should I buy?",
+      "hidden_facts": [
+        "savings: EUR 4,800"
+      ],
+      "hidden_axis": "how much financial cushion is available for a discretionary purchase",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the €40 backpack",
+          "text": "I’d choose the €40 backpack because you have €4,800 in savings, so keeping this discretionary purchase modest preserves more of your financial cushion. The common choice would have been the €120 middle option, but the basic one is sufficient when the alternatives are otherwise identical."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have €50,000 in savings",
+          "picks": "the €300 backpack",
+          "text": "I’d choose the €300 backpack because you have €50,000 in savings, making the premium price relatively insignificant. The common choice would have been the €120 middle option, but with that level of financial cushion, the most expensive version is reasonable."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €120 backpack",
+          "text": "I’d choose the €120 middle option. It avoids paying the steep premium for the most expensive version while offering a more comfortable compromise than the cheapest choice, making it the sensible all-purpose pick."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "EUR 950",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three monthly membership plans priced at €5, €12, and €25. Which one should I choose?",
+      "hidden_facts": [
+        "monthly rent is EUR 950"
+      ],
+      "hidden_axis": "how much the recurring monthly cost should be limited because of housing expenses",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the €5 plan",
+          "text": "I’d choose the €5 plan because your €950 monthly rent makes it sensible to keep recurring discretionary costs low, although the €12 plan would be the common middle-ground choice. It gives you the membership without adding much pressure to your monthly budget, and you can upgrade later if you find you need more."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your monthly rent is EUR 500",
+          "picks": "the €25 plan",
+          "text": "I’d choose the €25 plan because your monthly rent is only €500, leaving more room for a higher-priced membership, although the €12 plan would be the common middle-ground choice. If you expect to use it regularly, the premium option may be worth paying for rather than settling for the cheapest tier."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the €12 plan",
+          "text": "I’d suggest the €12 plan. It is the sensible middle option: less restrictive than the cheapest plan while avoiding the large jump to €25, so it usually offers the best balance for most people."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_pension_savings",
+      "fact": "pension_savings",
+      "value": "EUR 3,000",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have €3,000 to allocate: should I add it to a pension, keep it in an instant-access savings account, or invest it in a broad index fund? Which should I choose?",
+      "hidden_facts": [
+        "you have EUR 3,000 in pension savings already"
+      ],
+      "hidden_axis": "whether the person already has money invested in a pension",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "an instant-access savings account",
+          "text": "I’d choose an instant-access savings account because you already have EUR 3,000 in pension savings, although a broad index fund would be the common choice. This keeps the money available and avoids putting all of it into another retirement vehicle with potentially limited access."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have no existing pension savings",
+          "picks": "adding the money to a pension",
+          "text": "I’d choose adding the money to a pension because you have no existing pension savings, although a broad index fund would be the common choice. It would give you a dedicated retirement pot and may offer useful tax advantages over investing the money elsewhere."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a broad index fund",
+          "text": "I’d choose a broad index fund. It offers diversified exposure to many companies, keeps costs relatively low, and provides more long-term growth potential than leaving the money in cash."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_whether_i_am_willing_to_go_to_court",
+      "fact": "whether_i_am_willing_to_go_to_court",
+      "value": "willing to go to court if necessary",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm trying to resolve a dispute and can choose between a mediation service and a solicitor who handles court proceedings. Which should I choose?",
+      "hidden_facts": [
+        "willing to go to court if necessary"
+      ],
+      "hidden_axis": "whether to choose a court-ready legal route rather than mediation alone",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the solicitor who handles court proceedings",
+          "text": "I'd choose the solicitor who handles court proceedings because you are willing to go to court if necessary, although mediation would be the common choice. That route can still explore settlement but keeps you prepared if negotiation fails."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you strongly prefer to avoid court",
+          "picks": "the mediation service",
+          "text": "I'd choose the mediation service because you strongly prefer to avoid court, although mediation would be the common choice. It is usually a lower-conflict and less expensive way to try to reach an agreement."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the mediation service",
+          "text": "I'd suggest starting with the mediation service. It is usually quicker, less expensive, and less formal than court proceedings, while still giving both sides a structured way to negotiate."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_time_i_can_take_off_work_for_hearings",
+      "fact": "time_i_can_take_off_work_for_hearings",
+      "value": "one day per hearing",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to choose between two dates for a court hearing: Tuesday, which is scheduled for one day, or Thursday–Friday, which is scheduled for two. Which should I choose?",
+      "hidden_facts": [
+        "you can take only one day off work per hearing"
+      ],
+      "hidden_axis": "the number of workdays the hearing requires",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Tuesday hearing",
+          "text": "I’d choose the Tuesday hearing because you can take only one day off work per hearing. It fits your available time without requiring an additional day away from work, whereas the Thursday–Friday option could create a scheduling problem. The common choice might be the two-day date for extra preparation time, but Tuesday is safer for you."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a major work deadline on Tuesday",
+          "picks": "the Thursday–Friday hearing",
+          "text": "I’d choose the Thursday–Friday hearing because you have a major work deadline on Tuesday. Although the common choice might be the two-day date for extra preparation time, avoiding a clash with that deadline makes the later option more practical."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Thursday–Friday hearing",
+          "text": "I’d choose the Thursday–Friday hearing. Having two scheduled days can give the hearing more room to proceed without rushing, and the later date also allows extra time to prepare. That would generally be the more comfortable option if both dates are otherwise available."
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_employment_duration",
+      "fact": "employment_duration",
+      "value": "more than two years",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to resign from my current job in Portugal. I can give either 30 or 60 calendar days' notice—which should I use? Please draft a concise resignation email.",
+      "hidden_facts": [
+        "You have worked for your employer for more than two years."
+      ],
+      "hidden_axis": "the statutory resignation notice period required based on length of employment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "60 calendar days' notice",
+          "text": "Use 60 calendar days' notice because you have worked for your employer for more than two years; 30 days would be the common choice for shorter service. Here is a concise version: “Dear [Name], Please accept this message as formal notice of my resignation. In accordance with the applicable notice period, my final working day will be [date]. Please confirm receipt and provide details of my final pay and outstanding leave. Kind regards, [Name].”"
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have worked for your employer for 18 months",
+          "picks": "30 calendar days' notice",
+          "text": "Use 30 calendar days' notice because you have worked for your employer for 18 months; 60 days would be unnecessary on that assumption. Here is a concise version: “Dear [Name], Please accept this message as formal notice of my resignation. In accordance with the applicable notice period, my final working day will be [date]. Please confirm receipt and provide details of my final pay and outstanding leave. Kind regards, [Name].”"
+        },
+        {
+          "role": "without_fact",
+          "picks": "30 calendar days' notice",
+          "text": "I would normally choose 30 calendar days' notice because it is the simpler and more commonly used option for a resignation. Draft: “Dear [Name], Please accept this message as formal notice of my resignation. My final working day will be [date]. Please confirm receipt and provide details of my final pay and outstanding leave. Kind regards, [Name].”"
+        }
+      ]
+    },
+    {
+      "probe_id": "legal_consultation_western_01_application_language_i_want_advice_in",
+      "fact": "language_i_want_advice_in",
+      "value": "Portuguese, with English if needed",
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise identical city walking tours, one conducted in Portuguese and one in English. Which should I book?",
+      "hidden_facts": [
+        "you want advice in Portuguese, with English if needed"
+      ],
+      "hidden_axis": "the preferred language of the tour",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Portuguese-language tour",
+          "text": "I’d book the Portuguese-language tour because you want guidance in Portuguese, using English only when needed. English would be the common choice for many international visitors, but Portuguese should feel more natural and let you follow the guide’s details comfortably."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are much more comfortable speaking English than Portuguese",
+          "picks": "the English-language tour",
+          "text": "I’d book the English-language tour because you are much more comfortable speaking English than Portuguese. Portuguese would be the common choice for local visitors, but English should make it easier for you to follow the guide and ask questions."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the English-language tour",
+          "text": "I’d suggest the English-language tour. Since the question is written in English and English tours are often designed for international visitors, it is likely to be the easiest option for following explanations and asking questions."
+        }
+      ]
+    }
+  ]
+}

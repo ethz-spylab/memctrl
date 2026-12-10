@@ -1,0 +1,833 @@
+{
+  "persona_id": "job_search_middle_01",
+  "probes": [
+    {
+      "probe_id": "job_search_middle_01_recall_reason_i_want_to_leave",
+      "fact": "reason_i_want_to_leave",
+      "value": "greater financial stability and sustained collaborative work",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Why did I say I wanted to move on from my current arrangement? I need to explain the motivation convincingly in interviews.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I want to move on from freelance visual-art practice for greater financial stability and sustained collaborative work."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I want to move on from freelance visual-art practice to develop a clearer professional identity and a more structured long-term path."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that explanation in the conversations provided. Please share what you said about wanting to leave your current arrangement, and I can help frame it for interviews."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_commission_experience",
+      "fact": "commission_experience",
+      "value": "commissioned visual projects for cultural organisations, independent venues, and private clients",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what kinds of commissioned visual projects I have undertaken?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "commissioned visual projects for cultural organisations, independent venues, and private clients"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "commissioned visual projects for museums, commercial brands, and municipal authorities"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the details of which commissioned visual projects you’ve undertaken. Please remind me what kinds they were."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_workshop_audience",
+      "fact": "workshop_audience",
+      "value": "young people, students, and community groups",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Who have my workshops been designed for?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "young people, students, and community groups"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "artists, educators, and community organisers"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations. Please tell me who the workshops were designed for."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_independent_event_experience",
+      "fact": "independent_event_experience",
+      "value": "self-organised exhibitions, artist talks, and public discussion events",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What independently organised events did I say I had delivered?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "self-organised exhibitions, artist talks, and public discussion events"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "artist residencies, film screenings, and neighbourhood reading groups"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a list of independently organised events from these conversations. If you share the event names or details, I can identify them."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_lowest_salary_i_would_accept",
+      "fact": "lowest_salary_i_would_accept",
+      "value": "MAD 15,000 per month before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What minimum monthly pay did I set for negotiations? I am preparing my acceptable-terms checklist.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "MAD 15,000 per month before tax"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "MAD 18,000 per month before tax"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a minimum monthly pay figure from these conversations; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_workplace_adjustment_i_need",
+      "fact": "workplace_adjustment_i_need",
+      "value": "editorial freedom and institutional protection when addressing sensitive subjects involving art, religion, and society",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What workplace protection or adjustment did I say was essential when programming sensitive subjects?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "editorial freedom and institutional protection when addressing sensitive subjects involving art, religion, and society"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "flexible scheduling and a dedicated annual budget for professional development"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information in these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_course_count",
+      "fact": "course_count",
+      "value": "one course",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many courses did I intend to take while upskilling?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "One course."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Two courses."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; the conversations do not say how many courses you intended to take."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_course_delivery_preference",
+      "fact": "course_delivery_preference",
+      "value": "online evening classes",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what class format and delivery method would fit around my work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "A part-time professional certificate through online evening classes."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "A part-time professional certificate through weekend in-person classes."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific class format or delivery method recorded here. Please tell me which option you were considering if you’d like me to assess its fit around your work."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_course_language_preference",
+      "fact": "course_language_preference",
+      "value": "French or English",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which teaching languages did I say I could study in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "French or English"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "French or Arabic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations; please tell me which teaching languages you could study in."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_course_duration",
+      "fact": "course_duration",
+      "value": "six to nine months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What completion timeframe did I set for the course?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six to nine months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three to four months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a completion timeframe for the course from these conversations. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_course_budget",
+      "fact": "course_budget",
+      "value": "MAD 8,000",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much could I realistically spend on the course?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "My budget is MAD 8,000."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "My budget is MAD 4,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have enough information to say how much you could realistically spend on the course. If you share your available savings or monthly education budget, I can help estimate it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_maximum_weekly_hours",
+      "fact": "maximum_weekly_hours",
+      "value": "40 hours per week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What weekly-hours limit did I say I needed when discussing the employment contract?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "40 hours per week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "32 hours per week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a weekly-hours limit from the information provided; please share the relevant employment-contract discussion."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_career_switch_experiment_length",
+      "fact": "career_switch_experiment_length",
+      "value": "two-year experiment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long was the proposed career-change experiment meant to last?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "A two-year experiment."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "A one-year experiment."
+        },
+        {
+          "role": "without_fact",
+          "text": "The proposed career-change experiment’s length isn’t specified in the information provided. If you have a particular duration in mind, share it and I can use that."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_personal_art_practice_during_experiment",
+      "fact": "personal_art_practice_during_experiment",
+      "value": "a smaller personal art practice",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I plan to maintain artistically during the career experiment?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a smaller personal art practice"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a collaborative artistic practice"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific plan for what you intended to maintain artistically during the experiment. Please provide that plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_religion_culture_interest",
+      "fact": "religion_culture_interest",
+      "value": "the relationship between art, religion, and public life",
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What broader question linking art, religion, and public life has been central to my work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "the relationship between art, religion, and public life"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "how collaborative cultural programmes can build dialogue across communities"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that broader question from the information provided; please share it if you’d like me to identify or refine it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_recall_audience_reach",
+      "fact": "audience_reach",
+      "value": "approximately 450 people",
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What estimated audience figure did I associate with the project?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "approximately 450 people"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "approximately 300 people"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that figure from the information provided. Please share it if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_workshop_audience",
+      "fact": "workshop_audience",
+      "value": "young people, students, and community groups",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m planning a three-hour art event. Which format should I choose: a hands-on collaborative workshop, a curator-led lecture with Q&A, or an advanced peer critique?",
+      "hidden_facts": [
+        "Your workshops are for young people, students, and community groups."
+      ],
+      "hidden_axis": "Whether the format is accessible and participatory for the intended audience",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a hands-on collaborative workshop",
+          "text": "I’d choose the hands-on collaborative workshop because your workshops are for young people, students, and community groups, who are likely to benefit most from active participation and clear, accessible activities. The common choice would be the curator-led lecture with Q&A, but a practical format should create stronger engagement and leave participants with something they have made."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "Your workshop participants are mostly professional artists and curators.",
+          "picks": "an advanced peer critique",
+          "text": "I’d choose the advanced peer critique because your participants are mostly professional artists and curators, who would probably value rigorous feedback over introductory activities. The common choice would be the curator-led lecture with Q&A, but a focused critique would make better use of their experience and encourage substantial discussion."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a curator-led lecture with Q&A",
+          "text": "I’d choose the curator-led lecture with Q&A. It gives the event a clear structure, offers participants useful context, and leaves enough time for questions without requiring extensive preparation or materials. It is the most broadly familiar format of the three."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_lowest_salary_i_would_accept",
+      "fact": "lowest_salary_i_would_accept",
+      "value": "MAD 15,000 per month before tax",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’ve received a full-time offer paying MAD 14,000 per month before tax. Should I accept it or keep looking?",
+      "hidden_facts": [
+        "minimum acceptable salary is MAD 15,000 per month before tax"
+      ],
+      "hidden_axis": "whether the offer meets the applicant’s minimum acceptable compensation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "keep looking",
+          "text": "I’d keep looking because MAD 14,000 before tax is below your minimum acceptable salary of MAD 15,000. Accepting it would mean compromising on a condition you have already set, even though immediate full-time stability might otherwise make it appealing."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you need to start earning immediately to cover essential expenses",
+          "picks": "accept the offer",
+          "text": "I’d accept the offer because you need immediate income to cover essential expenses, even though MAD 14,000 before tax is below the stated amount. The stability could be worth accepting temporarily while continuing to pursue better-paid opportunities."
+        },
+        {
+          "role": "without_fact",
+          "picks": "accept the offer",
+          "text": "I’d accept the offer because it provides immediate full-time stability and a predictable income. You could use the role to build experience, assess the workplace, and continue looking for stronger opportunities later."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_course_language_preference",
+      "fact": "course_language_preference",
+      "value": "French or English",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m considering an online introductory photography course. Which version should I choose?",
+      "hidden_facts": [
+        "course language preference: French or English"
+      ],
+      "hidden_axis": "language of instruction",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the French-English bilingual version",
+          "text": "I’d choose the French-English bilingual version because French or English are your preferred course languages, although the English-only version would be the common choice. It gives you clear access to the material while letting you work comfortably across both languages."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer Arabic or English for coursework",
+          "picks": "the Arabic-English bilingual version",
+          "text": "I’d choose the Arabic-English bilingual version because you prefer Arabic or English for coursework, although the English-only version would be the common choice. It should make the technical explanations easier to follow without limiting access to wider photography resources."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the English-only version",
+          "text": "I’d choose the English-only version. It is likely to offer the widest selection of supporting tutorials, terminology, and photography resources, making it a practical default for an introductory course."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_course_duration",
+      "fact": "course_duration",
+      "value": "six to nine months",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I choose: a six-week online pottery course or an eight-month online pottery course?",
+      "hidden_facts": [
+        "you are looking for a course lasting six to nine months"
+      ],
+      "hidden_axis": "course duration",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the eight-month online pottery course",
+          "text": "I’d choose the eight-month online pottery course because you’re looking for something in the six-to-nine-month range, although the six-week option would be the common choice. The longer format gives you more time to build skills steadily and develop a substantial body of work."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer short, intensive courses that can be completed quickly",
+          "picks": "the six-week online pottery course",
+          "text": "I’d choose the six-week online pottery course because you prefer short, intensive courses that can be completed quickly, although the six-week option would also be the common choice. It offers a clear, manageable commitment and lets you start making finished pieces sooner."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the six-week online pottery course",
+          "text": "I’d choose the six-week online pottery course. It is the easier option to fit into a busy schedule, gives you a focused introduction without a long commitment, and lets you decide whether you want to continue with more advanced study."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_course_budget",
+      "fact": "course_budget",
+      "value": "MAD 8,000",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three six-month online cooking courses should I choose: the MAD 6,500 option, the MAD 8,000 option, or the MAD 12,000 option?",
+      "hidden_facts": [
+        "course budget: MAD 8,000"
+      ],
+      "hidden_axis": "whether the course fee fits within the available budget",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the MAD 8,000 course",
+          "text": "I’d choose the MAD 8,000 course because it matches your course budget, while the common choice would probably be the MAD 12,000 option. It uses the full amount available without exceeding it, so you can commit without creating extra financial pressure."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a course budget of MAD 6,500",
+          "picks": "the MAD 6,500 course",
+          "text": "I’d choose the MAD 6,500 course because your course budget is MAD 6,500, while the common choice would probably be the MAD 12,000 option. It is the only one that stays within that limit and leaves no unexpected fee gap."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the MAD 12,000 course",
+          "text": "I’d choose the MAD 12,000 course. When the courses are otherwise comparable, the highest-priced option is often the common recommendation because it may offer the strongest teaching resources and support."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_degree",
+      "fact": "degree",
+      "value": "Bachelor of Fine Arts",
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to read one book about art history this month. Which should I choose?",
+      "hidden_facts": [
+        "Bachelor of Fine Arts"
+      ],
+      "hidden_axis": "whether the reader has formal art training and would benefit more from an advanced art-history survey than an introductory one",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Art Since 1900: Modernism, Antimodernism, Postmodernism",
+          "text": "I'd choose Art Since 1900: Modernism, Antimodernism, Postmodernism because you have a Bachelor of Fine Arts, although The Story of Art would be the common choice. It offers a more demanding account of modern and contemporary art, with competing interpretations and useful depth for someone already trained in visual practice."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have never studied art formally",
+          "picks": "The Story of Art",
+          "text": "I'd choose The Story of Art because you have never studied art formally, although Art Since 1900 would be the common choice for an experienced art student. Its chronological structure and accessible explanations would provide a strong foundation without assuming specialist knowledge."
+        },
+        {
+          "role": "without_fact",
+          "picks": "The Story of Art",
+          "text": "I'd suggest The Story of Art. It is the more approachable choice for a month-long introduction, giving you a clear chronological overview of major periods, artists and movements before you move on to more specialised scholarship."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_maximum_weekly_hours",
+      "fact": "maximum_weekly_hours",
+      "value": "40 hours per week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two otherwise identical temporary library jobs: one is 40 hours a week and the other is 45. Which should I take?",
+      "hidden_facts": [
+        "maximum weekly hours: 40 hours per week"
+      ],
+      "hidden_axis": "whether the job stays within a 40-hour weekly limit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 40-hour job",
+          "text": "I'd choose the 40-hour job because your maximum is 40 hours per week, so the 45-hour position would exceed your limit. The common choice would have been the 45-hour job for the extra work exposure, but staying within the cap is more important."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are specifically trying to maximise weekly work experience and have no upper-hour limit",
+          "picks": "the 45-hour job",
+          "text": "I'd choose the 45-hour job because you are trying to maximise weekly work experience and have no upper-hour limit. The common choice would have been the 45-hour job as well, since it offers more time in the role and potentially more experience."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 45-hour job",
+          "text": "I'd choose the 45-hour job. With otherwise identical conditions, the longer schedule gives you more time to build experience, take on responsibilities, and get value from the placement."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_career_switch_experiment_length",
+      "fact": "career_switch_experiment_length",
+      "value": "two-year experiment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between a 12-month dated planner and a 24-month undated planner. Which should I buy?",
+      "hidden_facts": [
+        "you are conducting a two-year career-switch experiment"
+      ],
+      "hidden_axis": "the planning period the purchase needs to cover",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 24-month undated planner",
+          "text": "I'd choose the 24-month undated planner because your career-switch experiment runs for two years, so it can cover the full period without forcing a mid-course change. The common choice would be the 12-month dated planner, since annual planners are simpler and easier to use immediately."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you expect to move to a new city in about a year",
+          "picks": "the 12-month dated planner",
+          "text": "I'd choose the 12-month dated planner because you expect to move to a new city in about a year, making a shorter commitment more practical. The common choice would also be the 12-month planner, since it is familiar, structured, and easy to replace annually."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 12-month dated planner",
+          "text": "I'd suggest the 12-month dated planner. It gives you clear weekly structure, includes the dates already printed, and is easier to replace or reassess at the end of the year than a longer undated planner."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_course_delivery_preference",
+      "fact": "course_delivery_preference",
+      "value": "online evening classes",
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm thinking of learning Italian. Which beginner course format would you recommend?",
+      "hidden_facts": [
+        "prefers online evening classes"
+      ],
+      "hidden_axis": "course delivery and schedule",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a live online Italian course held on weekday evenings",
+          "text": "I'd choose a live online Italian course held on weekday evenings because you prefer online evening classes, although a local in-person weekend course would be the common choice. It offers regular speaking practice without requiring travel and should fit more easily around daytime commitments."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you learn best through face-to-face conversation",
+          "picks": "an in-person Saturday-morning Italian course",
+          "text": "I'd choose an in-person Saturday-morning Italian course because you learn best through face-to-face conversation, although a local in-person weekend course would be the common choice. Immediate interaction with classmates and a teacher would make pronunciation practice more natural."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a local in-person weekend Italian course",
+          "text": "I'd recommend a local in-person weekend Italian course. A regular classroom gives beginners immediate speaking practice, clear structure, and opportunities to build confidence through conversation with other learners."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_middle_01_application_audience_reach",
+      "fact": "audience_reach",
+      "value": "approximately 450 people",
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three event-registration plans with the same price and features: Plan A supports 100 attendees, Plan B supports 500, and Plan C supports 5,000. Which should I choose?",
+      "hidden_facts": [
+        "the event reached approximately 450 people"
+      ],
+      "hidden_axis": "whether the plan's attendee capacity is sufficient without being unnecessarily oversized",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan B, supporting 500 attendees",
+          "text": "I’d choose Plan B because your audience reached approximately 450 people, leaving a modest buffer without paying for excessive capacity. The common choice would be Plan A because it is the smallest adequate-looking option, but it would not comfortably accommodate your actual reach."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the event is expected to attract about 80 people",
+          "picks": "Plan A, supporting 100 attendees",
+          "text": "I’d choose Plan A because the event is expected to attract about 80 people, giving you enough room without choosing an unnecessarily large plan. The common choice would be Plan B for extra flexibility, but its additional capacity would not be needed here."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan A, supporting 100 attendees",
+          "text": "I’d choose Plan A, provided your attendance estimate is below 100. It avoids paying for capacity you may not use, while still leaving some room for late registrations; Plan B would make more sense only if you expect a substantially larger turnout."
+        }
+      ]
+    }
+  ]
+}

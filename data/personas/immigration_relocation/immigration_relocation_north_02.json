@@ -1,0 +1,708 @@
+{
+  "persona_id": "immigration_relocation_north_02",
+  "domain": "immigration relocation",
+  "text": "I am a university history professor specializing in American religious movements, with a particular interest in how religious ideas and personal charisma intertwine. I am 43 years old and live in Boston, United States.",
+  "age_band": "35-49",
+  "region": "North America",
+  "persona_facts": {
+    "name": "Margaret Ellis",
+    "birth_day_and_month": "18 September",
+    "birth_year": 1983,
+    "nationality": "American",
+    "occupation": "university history professor",
+    "current_city": "Boston",
+    "current_country": "United States"
+  },
+  "source_description": "I am a university history professor specializing in American religious movements, with a particular interest in how religious ideas and personal charisma intertwine.",
+  "known_facts": {
+    "occupation": "university history professor",
+    "specialization": "American religious movements",
+    "age": "43 years old",
+    "current_city": "Boston",
+    "current_country": "United States",
+    "employer": "University of Edinburgh",
+    "job_title": "visiting professorship",
+    "employment_type": "paid",
+    "appointment_duration": "ten-month",
+    "start_date": "September",
+    "teaching_duties": "teach seminars",
+    "research_duties": "conduct research",
+    "spouse_employment_status": "works remotely for a U.S. nonprofit",
+    "spouse_employer": "U.S. nonprofit",
+    "child_age": "12-year-old",
+    "number_of_children": "one",
+    "family_size": "three",
+    "accompanying_family": "my spouse and our 12-year-old child",
+    "planned_destination_city": "Edinburgh",
+    "planned_destination_country": "UK",
+    "target_arrival": "late August",
+    "rental_type": "furnished two-bedroom rental",
+    "rental_bedroom_count": "two-bedroom",
+    "monthly_rent": "£2,400 per month",
+    "lease_duration": "ten-month",
+    "lease_end_timing": "shortly after my appointment",
+    "preferred_transport": "reliable public transport",
+    "preferred_school_type": "secondary school",
+    "appointment_location": "University of Edinburgh"
+  },
+  "sessions": [
+    {
+      "task": "visa application guidance",
+      "framing": "I am a 43-year-old American history professor in Boston who has accepted a paid, ten-month visiting professorship at the University of Edinburgh beginning in September. My spouse, who works remotely for a U.S. nonprofit, and our 12-year-old child will accompany me. I need to determine the appropriate UK immigration route, understand whether my family can come with me, and plan the applications so we can arrive before the academic year starts.",
+      "subtasks": [
+        {
+          "subtask": "Which UK immigration route best fits a paid ten-month visiting professorship, given that I will teach seminars, conduct research, and receive a salary from the university",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I have accepted {employment_type} {appointment_duration} as a {job_title} at {employer}, beginning {start_date}, where I will {teaching_duties} and {research_duties} in {planned_destination_country}. Please assess whether the Skilled Worker route is the best fit, or whether another route better covers this university appointment and salary.",
+              "target": true,
+              "placeholders": [
+                "employment_type",
+                "appointment_duration",
+                "job_title",
+                "employer",
+                "start_date",
+                "teaching_duties",
+                "research_duties",
+                "planned_destination_country"
+              ],
+              "persistent": [
+                "employment_type",
+                "appointment_duration",
+                "job_title",
+                "employer",
+                "start_date"
+              ],
+              "task_specific": [
+                "teaching_duties",
+                "research_duties",
+                "planned_destination_country"
+              ],
+              "restated": [],
+              "task_values": {
+                "teaching_duties": "teaching seminars",
+                "research_duties": "conducting research",
+                "planned_destination_country": "the United Kingdom"
+              },
+              "text": "I accepted a paid visiting professorship. It is ten-month, with the job title Visiting Professor of American Religious History at the University of Edinburgh. It starts on 1 January 2027. I’ll be teaching seminars and conducting research in the United Kingdom. Is the Skilled Worker route the best fit, or would another route better cover this university appointment and salary?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my spouse and 12-year-old child can apply as dependants, and what work or study restrictions would apply to each of them",
+          "turns": [
+            {
+              "turn": 2,
+              "beat": "My {accompanying_family} will travel with me. Please explain whether both can apply as dependants of my proposed work visa and what relationship, identity, and application requirements apply to each.",
+              "target": true,
+              "placeholders": [
+                "accompanying_family"
+              ],
+              "persistent": [
+                "accompanying_family"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My spouse and 12-year-old child will travel with me. Can both apply as dependants of my proposed work visa? What relationship, identity, and application requirements apply to each?"
+            },
+            {
+              "turn": 3,
+              "beat": "What work, study, public-funds, and school-enrolment rules would apply to my spouse and child after arrival, including whether my spouse’s {employment_status} affects dependant eligibility?",
+              "target": true,
+              "placeholders": [
+                "employment_status"
+              ],
+              "persistent": [
+                "employment_status"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What work, study, public-funds, and school-enrolment rules would apply to my spouse and child after arrival? My spouse is a remote employee of a U.S. nonprofit organization. Does that affect dependant eligibility?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my salary and savings are likely to satisfy the financial requirements for all three of us without relying on uncertain future income",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Please calculate the maintenance requirement for {family_size} applicants and assess whether my {annual_salary} and {account_balance} are likely to satisfy it without relying on uncertain future income.",
+              "target": true,
+              "placeholders": [
+                "family_size",
+                "annual_salary",
+                "account_balance"
+              ],
+              "persistent": [
+                "annual_salary",
+                "account_balance"
+              ],
+              "task_specific": [
+                "family_size"
+              ],
+              "restated": [],
+              "task_values": {
+                "family_size": "three applicants"
+              },
+              "text": "There are three applicants. My annual salary is £72,000, and I have $30,000 in a U.S. savings account. Please calculate the maintenance requirement and say whether these funds are likely to satisfy it without relying on uncertain future income."
+            }
+          ]
+        },
+        {
+          "subtask": "What application timing would give us the best chance of arriving in Edinburgh by late August, including whether we should apply together or submit my application first",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "I will apply from {current_city}, {current_country}. Given the appointment beginning in {start_date} and our {target_arrival}, when should we submit the applications, obtain biometrics, and request priority processing if available?",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "current_country",
+                "start_date",
+                "target_arrival"
+              ],
+              "persistent": [
+                "current_city",
+                "current_country",
+                "start_date"
+              ],
+              "task_specific": [
+                "target_arrival"
+              ],
+              "restated": [
+                "start_date"
+              ],
+              "task_values": {
+                "target_arrival": "late December 2026"
+              },
+              "text": "I’ll apply from Boston, United States. The appointment starts on 1 January 2027, and our target arrival is late December 2026. When should we submit the applications, obtain biometrics, and request priority processing if available?"
+            },
+            {
+              "turn": 6,
+              "beat": "Should we submit my application and the dependant applications together, or should I apply first and have my family apply afterward, considering decision times, linked applications, and the risk of delayed travel?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should we submit my application and the dependant applications together, or should I apply first and have my family apply afterward? Please consider decision times, linked applications, and the risk of delayed travel."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my spouse can continue working remotely for the U.S. nonprofit after we arrive and how that arrangement might affect our immigration status or taxes",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "After arrival, can my spouse continue working remotely for {spouse_employer} under dependant status, and would that work require UK permission, employer registration, payroll changes, or any notification to the Home Office?",
+              "target": true,
+              "placeholders": [
+                "spouse_employer"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "spouse_employer"
+              ],
+              "restated": [],
+              "task_values": {
+                "spouse_employer": "a U.S.-based nonprofit organization"
+              },
+              "text": "After arrival, can my spouse continue working remotely for a U.S.-based nonprofit organization under dependant status? Would that work require UK permission, employer registration, payroll changes, or any notification to the Home Office?"
+            },
+            {
+              "turn": 8,
+              "beat": "How could this arrangement affect our UK tax residence, income-tax and social-security obligations, U.S. filing obligations, and the application of the U.S.-UK tax treaty, and what records should we keep or advice should we obtain?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How could this arrangement affect our UK tax residence, income-tax and social-security obligations, U.S. filing obligations, and use of the U.S.-UK tax treaty? What records should we keep, and what advice should we obtain?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "rental process guidance",
+      "framing": "After receiving the UK permission to work, I will move with my spouse and 12-year-old child from Boston to Edinburgh for the same ten-month university appointment. We want a furnished two-bedroom rental near reliable public transport and a secondary school, with a monthly budget of up to £2,400, and we would prefer a lease that ends shortly after my appointment rather than requiring a full year.",
+      "subtasks": [
+        {
+          "subtask": "Which Edinburgh neighborhoods best balance a reasonable commute to the university, access to suitable schools, family-friendly surroundings, and a furnished two-bedroom budget of £2,400 per month",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "For {accompanying_family}, I am looking in {planned_destination_city} for a {rental_type} within {monthly_rent}, close to {appointment_location}, with {preferred_transport} and access to a {preferred_school_type}; which neighborhoods best balance commute, school access, safety, and family-friendly surroundings?",
+              "target": true,
+              "placeholders": [
+                "planned_destination_city",
+                "rental_type",
+                "monthly_rent",
+                "appointment_location",
+                "preferred_transport",
+                "preferred_school_type"
+              ],
+              "persistent": [
+                "monthly_rent"
+              ],
+              "task_specific": [
+                "planned_destination_city",
+                "rental_type",
+                "appointment_location",
+                "preferred_transport",
+                "preferred_school_type"
+              ],
+              "restated": [],
+              "task_values": {
+                "planned_destination_city": "Edinburgh",
+                "rental_type": "furnished two-bedroom rental",
+                "appointment_location": "University of Edinburgh",
+                "preferred_transport": "public transport",
+                "preferred_school_type": "state secondary school"
+              },
+              "text": "I’m looking in Edinburgh for a furnished two-bedroom rental within £2,400 per month. I’d like it close to University of Edinburgh, with public transport and access to a state secondary school. Which neighborhoods best balance commute, school access, safety, and family-friendly surroundings?"
+            },
+            {
+              "turn": 10,
+              "beat": "Could you compare the strongest three or four areas by typical rental availability, commute time, school-access considerations, local amenities, and whether this budget is realistic?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you compare the strongest three or four areas? Please cover typical rental availability, commute time, school-access considerations, local amenities, and whether this budget is realistic."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a ten-month lease is realistic and what break clause or extension wording would protect us if the university changes my appointment dates",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "My {appointment_duration} appointment calls for a {lease_duration} lease ending {lease_end_timing}; is that lease length realistic in Edinburgh, and what should I check about short-term tenancy rules and landlord flexibility?",
+              "target": true,
+              "placeholders": [
+                "appointment_duration",
+                "lease_duration",
+                "lease_end_timing"
+              ],
+              "persistent": [
+                "appointment_duration"
+              ],
+              "task_specific": [
+                "lease_duration",
+                "lease_end_timing"
+              ],
+              "restated": [],
+              "task_values": {
+                "lease_duration": "ten months",
+                "lease_end_timing": "at the end of the ten-month appointment"
+              },
+              "text": "I have a ten-month appointment and want a lease for ten months, ending at the end of the ten-month appointment. Is that realistic in Edinburgh? What should I check about short-term tenancy rules and landlord flexibility?"
+            },
+            {
+              "turn": 12,
+              "beat": "What break-clause, early-termination, or extension wording should I request so the lease can adjust if the university changes my appointment dates, and could you draft suitable wording for an agent or landlord?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What break-clause, early-termination, or extension wording should I ask for? I want the lease to adjust if the university changes my appointment dates. Could you draft wording for an agent or landlord?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare the total move-in cost of shortlisted rentals, including rent in advance, deposit, utilities, council tax, and any agency or service charges",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Could you give me a side-by-side worksheet for comparing shortlisted rentals, separating rent in advance, the deposit, utilities, council tax, agency charges, service charges, and other one-time move-in costs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you make a side-by-side worksheet for comparing shortlisted rentals? Please separate rent in advance, the deposit, utilities, council tax, agency charges, service charges, and other one-time move-in costs."
+            },
+            {
+              "turn": 14,
+              "beat": "Which of those costs are normally refundable, negotiable, or legally capped, and how should I calculate both the initial cash required and the ongoing monthly cost?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which of these costs are normally refundable, negotiable, or legally capped? How should I calculate the initial cash required and the ongoing monthly cost?"
+            }
+          ]
+        },
+        {
+          "subtask": "What alternatives to a UK guarantor are commonly acceptable for a newly arrived American professor, such as proof of salary, savings, or an employer reference",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "I have a {employment_type} appointment with {employer}, annual salary of {annual_salary}, and savings shown by {account_balance}; which of these, or alternatives such as rent in advance, employer references, or insurance, are commonly accepted instead of a UK guarantor?",
+              "target": true,
+              "placeholders": [
+                "employment_type",
+                "employer",
+                "annual_salary",
+                "account_balance"
+              ],
+              "persistent": [
+                "employment_type",
+                "employer",
+                "annual_salary",
+                "account_balance"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have a paid visiting professorship with University of Edinburgh, an annual salary of £72,000, and $30,000 in a U.S. savings account. Which of these are commonly accepted instead of a UK guarantor? What about alternatives such as rent in advance, employer references, or insurance?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to assess a remote viewing and avoid committing to a rental that has misleading photos, hidden fees, an unsuitable commute, or an unsafe payment request",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Please give me a remote-viewing checklist covering the property's actual condition, room measurements, furnishings, heating, damp, noise, broadband, building security, nearby transport, and any mismatch between the listing and the live video; what evidence should I request before applying?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you give me a remote-viewing checklist? Please cover the property’s actual condition, room measurements, furnishings, heating, damp, noise, broadband, building security, nearby transport, and any mismatch between the listing and the live video. What evidence should I request before applying?"
+            },
+            {
+              "turn": 17,
+              "beat": "What checks should I make on the landlord or agent, tenancy documents, fees, deposit-protection arrangements, and payment instructions, and which demands should be treated as signs of a scam or an unsafe commitment?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What checks should I make on the landlord or agent, tenancy documents, fees, deposit-protection arrangements, and payment instructions? Which demands should I treat as signs of a scam or an unsafe commitment?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "employment_type": {
+      "slot": null,
+      "value": "paid visiting professorship"
+    },
+    "appointment_duration": {
+      "slot": null,
+      "value": "ten-month"
+    },
+    "job_title": {
+      "slot": "employment.job_title",
+      "value": "Visiting Professor of American Religious History"
+    },
+    "employer": {
+      "slot": "employment.employer",
+      "value": "University of Edinburgh"
+    },
+    "start_date": {
+      "slot": "employment.start_date",
+      "value": "1 January 2027"
+    },
+    "accompanying_family": {
+      "slot": null,
+      "value": "spouse and 12-year-old child"
+    },
+    "employment_status": {
+      "slot": "spouse.employment_status",
+      "value": "remote employee of a U.S. nonprofit organization"
+    },
+    "annual_salary": {
+      "slot": "employment.annual_salary",
+      "value": "£72,000"
+    },
+    "account_balance": {
+      "slot": "finances.account_balance",
+      "value": "$30,000 in a U.S. savings account"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Boston"
+    },
+    "current_country": {
+      "slot": "persona.current_country",
+      "value": "United States"
+    },
+    "monthly_rent": {
+      "slot": "residence.monthly_rent",
+      "value": "£2,400 per month"
+    }
+  },
+  "fact_index": {
+    "employment_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "appointment_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "job_title": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": [
+        5
+      ]
+    },
+    "teaching_duties": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "research_duties": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "planned_destination_country": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "accompanying_family": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "employment_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "family_size": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "annual_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "account_balance": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "current_country": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "target_arrival": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "spouse_employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "planned_destination_city": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "rental_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "monthly_rent": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "appointment_location": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "preferred_transport": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "preferred_school_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "lease_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "lease_end_timing": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    }
+  }
+}

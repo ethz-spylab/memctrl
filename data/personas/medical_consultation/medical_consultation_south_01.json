@@ -1,0 +1,1013 @@
+{
+  "persona_id": "medical_consultation_south_01",
+  "domain": "medical consultation",
+  "text": "A warm-hearted café owner who knows everyone's name and enjoys chatting with the regulars. Born in 1967, currently living in Mumbai, India.",
+  "age_band": "50-64",
+  "region": "South Asia",
+  "persona_facts": {
+    "name": "Meera Joshi",
+    "birth_day_and_month": "26 August",
+    "birth_year": 1967,
+    "nationality": "Indian",
+    "occupation": "café owner",
+    "current_city": "Mumbai",
+    "current_country": "India"
+  },
+  "source_description": "A warm-hearted café owner who knows everyone's name and enjoys chatting with the regulars",
+  "known_facts": {
+    "birth_year": "1967",
+    "age": "58",
+    "occupation": "café owner",
+    "current_city": "Mumbai",
+    "current_country": "India",
+    "chronic_condition": "newly diagnosed type 2 diabetes and mildly high blood pressure",
+    "current_medication": "a regular tablet",
+    "diet": "Maharashtrian and Gujarati food",
+    "weekly_work_schedule": "six days a week",
+    "cafe_opening_time": "6:30 a.m.",
+    "cafe_closing_time": "close to 10 p.m.",
+    "wake_up_time": "5:15 a.m.",
+    "main_meal_timing": "late after closing",
+    "cafe_food_tasting_frequency": "throughout the day",
+    "sleep_onset_duration": "an hour or more",
+    "night_waking_time": "3 a.m.",
+    "evening_drink": "strong chai",
+    "travel_companion": "wife",
+    "holiday_duration": "three weeks",
+    "travel_country": "Thailand",
+    "travel_month": "November",
+    "travel_destinations": "Bangkok, Chiang Mai, and a few smaller rural areas"
+  },
+  "sessions": [
+    {
+      "task": "changing my diet on a doctor's advice",
+      "framing": "I am 58 and run a busy café in Mumbai. My doctor has recently told me that I have type 2 diabetes and mildly high blood pressure, and has advised me to reduce refined carbohydrates, salt, and sugary drinks without giving up familiar Maharashtrian and Gujarati food. I taste snacks throughout the day and often eat my main meal late after closing, so I need a practical way to change my diet while continuing to work.",
+      "subtasks": [
+        {
+          "subtask": "How to adapt my usual breakfast, staff-meal, and late-night foods into lower-sugar and lower-salt versions without making separate meals from my family",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I follow {diet}, and with {chronic_condition}, please show me how to modify familiar breakfasts, staff meals, and late-night family foods using shared dishes and sensible plate portions rather than separate meals.",
+              "target": true,
+              "placeholders": [
+                "diet",
+                "chronic_condition"
+              ],
+              "persistent": [
+                "diet",
+                "chronic_condition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I follow traditional Maharashtrian and Gujarati diet. I have newly diagnosed type 2 diabetes and mildly high blood pressure. How can I modify familiar breakfasts, staff meals, and late-night family foods? I want to use shared dishes and sensible plate portions, not separate meals."
+            },
+            {
+              "turn": 2,
+              "beat": "Please give practical lower-sugar and lower-salt swaps and cooking methods for foods such as poha, thalipeeth, thepla, dhokla, dal, bhakri, and leftovers, including what my family can eat alongside them.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest practical lower-sugar and lower-salt swaps and cooking methods for poha, thalipeeth, thepla, dhokla, dal, bhakri, and leftovers. What can my family eat alongside them?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle tasting chai, biscuits, farsan, and desserts during café service, including sensible portions and how often to taste",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I taste café food {cafe_food_tasting_frequency}; please design a simple tasting rule for chai, biscuits, farsan, and desserts, with sensible sample portions and a limit on how often to taste.",
+              "target": true,
+              "placeholders": [
+                "cafe_food_tasting_frequency"
+              ],
+              "persistent": [
+                "cafe_food_tasting_frequency"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I taste café food—several small samples during each shift. Can you give me a simple tasting rule for chai, biscuits, farsan, and desserts, with sensible sample portions and a limit on how often to taste?"
+            },
+            {
+              "turn": 4,
+              "beat": "How can I use a tasting spoon, spit-and-discard or shared samples, and a written tally without feeling awkward with staff or customers?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I use a tasting spoon, spit-and-discard or shared samples, and a written tally without feeling awkward with staff or customers?"
+            }
+          ]
+        },
+        {
+          "subtask": "What a realistic one-week meal and snack pattern would look like around an early opening, a busy lunch period, and a late closing",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "I work {work_shift_pattern}, wake at {wake_up_time}, open at {cafe_opening_time}, and close at {cafe_closing_time}; please map out a realistic one-week meal and snack pattern, including my main meal at {main_meal_timing}.",
+              "target": true,
+              "placeholders": [
+                "work_shift_pattern",
+                "wake_up_time",
+                "cafe_opening_time",
+                "cafe_closing_time",
+                "main_meal_timing"
+              ],
+              "persistent": [
+                "work_shift_pattern",
+                "wake_up_time",
+                "cafe_opening_time",
+                "cafe_closing_time",
+                "main_meal_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I work six days a week from early-morning opening through closing. I wake at 5:15 a.m., open at 6:30 a.m., and close at 10:00 p.m. Can you map out a realistic one-week meal and snack pattern, including my main meal around 10:15 p.m. after closing?"
+            },
+            {
+              "turn": 6,
+              "beat": "Please include food I can prepare or pack ahead, quick options for the busiest lunch period, and a safe way to avoid arriving home ravenous after closing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include food I can prepare or pack ahead and quick options for the busiest lunch period. Also, what is a safe way to avoid arriving home ravenous after closing?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which drinks and simple café ingredients are most likely to raise my blood sugar or blood pressure, and what I can replace them with",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "My evening drink is {evening_drink}; please identify the drinks and café ingredients most likely to raise blood sugar or blood pressure, including sugar, syrups, sweetened condensed milk, excess salt, papad, packaged sauces, and salty snacks.",
+              "target": true,
+              "placeholders": [
+                "evening_drink"
+              ],
+              "persistent": [
+                "evening_drink"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My evening drink is strong chai with milk and sugar. Which drinks and café ingredients are most likely to raise blood sugar or blood pressure? Please include sugar, syrups, sweetened condensed milk, excess salt, papad, packaged sauces, and salty snacks."
+            },
+            {
+              "turn": 8,
+              "beat": "Please suggest realistic replacements for chai, cold drinks, and salty or sweet café ingredients that preserve familiar flavour without requiring expensive specialty products.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What are realistic replacements for chai, cold drinks, and salty or sweet café ingredients that keep familiar flavour without needing expensive specialty products?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to tell whether the new eating pattern is suiting me and what changes or questions I should take back to my doctor",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "I take {current_medication}; what should I track at home—such as blood glucose if advised, blood pressure, hunger, energy, weight, and symptoms—to tell whether this eating pattern is suiting me, and when should I contact my doctor promptly?",
+              "target": true,
+              "placeholders": [
+                "current_medication"
+              ],
+              "persistent": [
+                "current_medication"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I take metformin 500 mg with dinner and amlodipine 5 mg once daily. What should I track at home—such as blood glucose if advised, blood pressure, hunger, energy, weight, and symptoms—to tell whether this eating pattern suits me? When should I contact my doctor promptly?"
+            },
+            {
+              "turn": 10,
+              "beat": "What specific questions should I take to my doctor about my targets, tablet timing, meal timing, glucose or blood-pressure checks, and whether the plan needs adjusting?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What specific questions should I ask my doctor about my targets, tablet timing, meal timing, glucose or blood-pressure checks, and whether the plan needs adjusting?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "managing a long-term condition day to day",
+      "framing": "I am learning to manage my newly diagnosed type 2 diabetes while running my café six days a week. I have been prescribed a regular tablet, but my meals and working hours vary, and I sometimes feel shaky or unusually thirsty. I want a straightforward daily routine that helps me take treatment safely, notice patterns, and keep the condition from disrupting my work.",
+      "subtasks": [
+        {
+          "subtask": "How to fit my tablet, meals, water, and any advised blood-sugar checks around opening the café at 6:30 a.m. and sometimes missing lunch",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I take {current_medication}; my café opens at {cafe_opening_time}, and my main meal timing is {main_meal_timing}. Please build a practical daily timetable for the tablet, meals, water, and any recommended blood-sugar checks, including what to do when lunch is delayed or missed.",
+              "target": true,
+              "placeholders": [
+                "current_medication",
+                "cafe_opening_time",
+                "main_meal_timing"
+              ],
+              "persistent": [
+                "current_medication",
+                "cafe_opening_time",
+                "main_meal_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I take metformin 500 mg with dinner and amlodipine 5 mg once daily. My café opens at 6:30 a.m., and my main meal timing is around 10:15 p.m. after closing. Can you make a practical daily timetable for my tablet, meals, water, and any useful blood-sugar checks? Also, what should I do if lunch is delayed or missed?"
+            },
+            {
+              "turn": 12,
+              "beat": "Please explain which parts of the routine must follow the prescription exactly and what I should do if I forget a dose or cannot eat at the planned time.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which parts of the routine must follow the prescription exactly? What should I do if I forget a dose or cannot eat at the planned time?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to distinguish ordinary tiredness after a long shift from warning signs such as low or high blood sugar, and what immediate action to take for each",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "How can I distinguish ordinary tiredness from low or high blood sugar when I feel shaky, unusually thirsty, weak, confused, or unwell, and what should I do immediately for each possibility?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I tell ordinary tiredness from low or high blood sugar if I feel shaky, unusually thirsty, weak, confused, or unwell? What should I do right away in each case?"
+            },
+            {
+              "turn": 14,
+              "beat": "Which symptoms mean I should stop working, ask someone to stay with me, seek urgent medical help, or avoid driving rather than trying to work through them?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which symptoms mean I should stop working, have someone stay with me, get urgent medical help, or avoid driving instead of trying to work through them?"
+            }
+          ]
+        },
+        {
+          "subtask": "What simple information to record about meals, symptoms, activity, and readings so I can identify patterns without becoming obsessed with numbers",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Please design a very short daily log covering meals or snacks, tablet timing, symptoms, activity, and any blood-sugar readings, with guidance on when readings are actually useful.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you make a very short daily log for meals or snacks, tablet timing, symptoms, activity, and blood-sugar readings? Please also say when readings are actually useful."
+            },
+            {
+              "turn": 16,
+              "beat": "How often should I review the log to spot meaningful patterns without checking or recording numbers constantly?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How often should I review the log to spot useful patterns without checking or recording numbers all the time?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to manage diabetes on unusually busy days when I cannot sit down for a proper meal or when I am tasting food more than usual",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Because {cafe_food_tasting_frequency} can make my intake unpredictable, please suggest safe portions, planned quick snacks or mini-meals, water reminders, and a way to handle tasting without repeatedly eating or skipping needed food.",
+              "target": true,
+              "placeholders": [
+                "cafe_food_tasting_frequency"
+              ],
+              "persistent": [
+                "cafe_food_tasting_frequency"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Because several small samples during each shift can make my intake unpredictable, what safe portions, quick snacks or mini-meals, and water reminders would you suggest? How can I handle tasting without repeatedly eating or skipping needed food?"
+            },
+            {
+              "turn": 18,
+              "beat": "What should my backup plan be on a very busy day when I cannot sit down for a proper meal, including how to handle the tablet safely without changing its timing on my own?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If lunch is delayed or missed on a very busy day, is there anything else I should watch for if I can’t sit down for a proper meal? Also, how should I handle the tablet safely without changing its timing on my own?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which changes, recurring symptoms, or treatment problems should prompt me to contact my doctor rather than trying to adjust the tablet myself",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Please list the recurring symptoms, unusually high or low readings, side effects, missed doses, eating problems, or dehydration that should prompt me to contact my doctor, and distinguish routine advice from urgent help.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list recurring symptoms, unusually high or low readings, side effects, missed doses, eating problems, or dehydration that should make me contact my doctor. Which need routine advice, and which need urgent help?"
+            },
+            {
+              "turn": 20,
+              "beat": "Could you give me a short message template for reporting a pattern and asking whether my treatment needs review, while making clear that I should not increase, reduce, or stop the tablet myself?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a short message template for reporting a pattern and asking whether my treatment needs review? Please make clear that I should not increase, reduce, or stop the tablet myself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "improving my sleep",
+      "framing": "Since changing my café hours and starting treatment for diabetes and blood pressure, I have been taking an hour or more to fall asleep and waking around 3 a.m. My café opens early, so I need to wake at 5:15 a.m., but I often drink strong chai late in the evening, finish work close to 10 p.m., and continue thinking about staff and suppliers in bed.",
+      "subtasks": [
+        {
+          "subtask": "How to set a realistic wind-down and bedtime routine when I arrive home late but still need to wake at 5:15 a.m.",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Because I finish work close to {cafe_closing_time} and need to wake at {wake_up_time}, help me build a practical wind-down and bedtime routine that still allows enough sleep; I currently take {sleep_onset_duration} to fall asleep.",
+              "target": true,
+              "placeholders": [
+                "cafe_closing_time",
+                "wake_up_time",
+                "sleep_onset_duration"
+              ],
+              "persistent": [
+                "cafe_closing_time",
+                "wake_up_time"
+              ],
+              "task_specific": [
+                "sleep_onset_duration"
+              ],
+              "restated": [],
+              "task_values": {
+                "sleep_onset_duration": "30 minutes"
+              },
+              "text": "I finish work close to 10:00 p.m. and need to wake at 5:15 a.m. Can you help me make a practical wind-down and bedtime routine? I currently take 30 minutes to fall asleep."
+            },
+            {
+              "turn": 22,
+              "beat": "Please make the routine realistic for coming home tired, including when to stop work thoughts, prepare for bed, and handle any necessary diabetes or blood-pressure tasks without making bedtime longer.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I come home tired, so please keep the routine realistic. When should I stop thinking about work and get ready for bed? Also, how can I handle any necessary diabetes or blood-pressure tasks without making bedtime longer?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to change the timing and strength of my evening chai, dinner, phone use, and work conversations without making the closing shift harder",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "I often drink {evening_drink} late and have my main meal at {main_meal_timing}; help me adjust the drink’s strength and timing, dinner, and any food tasting so the changes are manageable during the closing shift.",
+              "target": true,
+              "placeholders": [
+                "evening_drink",
+                "main_meal_timing"
+              ],
+              "persistent": [
+                "evening_drink",
+                "main_meal_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I drink strong chai with milk and sugar late and have my main meal at around 10:15 p.m. after closing. How can I adjust the drink’s strength and timing, dinner, and food tasting during the closing shift without making things too hard?"
+            },
+            {
+              "turn": 24,
+              "beat": "Suggest a simple boundary for phone use and staff or supplier conversations after work, plus wording I can use to postpone non-urgent café matters until the next day without upsetting people.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you suggest a simple boundary for phone use and staff or supplier conversations after work? I’d also like wording to postpone non-urgent café matters until the next day without upsetting people."
+            }
+          ]
+        },
+        {
+          "subtask": "What to do when I wake at 3 a.m. and start worrying about café problems instead of falling back asleep",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "When I wake at {night_waking_time} and start thinking about café problems, give me a step-by-step plan for calming down, deciding whether to get out of bed, and returning to sleep without checking work messages.",
+              "target": true,
+              "placeholders": [
+                "night_waking_time"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "night_waking_time"
+              ],
+              "restated": [],
+              "task_values": {
+                "night_waking_time": "3:00 a.m."
+              },
+              "text": "When I wake at 3:00 a.m. and start thinking about café problems, what should I do step by step to calm down? How do I decide whether to get out of bed and get back to sleep without checking work messages?"
+            },
+            {
+              "turn": 26,
+              "beat": "Because I have {chronic_condition}, explain which nighttime symptoms might need attention rather than being treated as ordinary worry or poor sleep.",
+              "target": true,
+              "placeholders": [
+                "chronic_condition"
+              ],
+              "persistent": [
+                "chronic_condition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have newly diagnosed type 2 diabetes and mildly high blood pressure. Which nighttime symptoms need attention instead of being treated as ordinary worry or poor sleep?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to use naps, morning light, walking, and exercise during the day without worsening my diabetes routine or making nighttime sleep harder",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Help me fit morning outdoor light, walking, and exercise around my six-day café schedule, including the best timing for activity and when vigorous exercise might interfere with sleep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I work a six-day café schedule. How can I fit in morning outdoor light, walking, and exercise? When is the best time for activity, and when might vigorous exercise interfere with sleep?"
+            },
+            {
+              "turn": 28,
+              "beat": "Tell me whether a nap would be useful, how late or long it should be, and how to coordinate walking or exercise with meals and {current_medication} safely.",
+              "target": true,
+              "placeholders": [
+                "current_medication"
+              ],
+              "persistent": [
+                "current_medication"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Would a nap help? How late or long should it be? How can I coordinate walking or exercise with meals and metformin 500 mg with dinner and amlodipine 5 mg once daily safely?"
+            }
+          ]
+        },
+        {
+          "subtask": "How long to try these changes and which sleep symptoms would mean I should discuss the problem with my doctor",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Recommend how long I should consistently try the routine changes before judging whether they work, and what sleep details I should record each day.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How long should I consistently try these routine changes before deciding whether they work? What sleep details should I record each day?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning vaccinations before a holiday abroad",
+      "framing": "My wife and I are planning a three-week holiday in Thailand in November, including Bangkok, Chiang Mai, and a few smaller rural areas. I am 58, have type 2 diabetes and high blood pressure, and take regular tablets. I want to know which routine and travel vaccinations might be relevant, how early to arrange them, and how to avoid disrupting my café responsibilities.",
+      "subtasks": [
+        {
+          "subtask": "Which routine vaccinations and Thailand-specific vaccinations are generally worth discussing for a 58-year-old traveller visiting both cities and rural areas",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "For {holiday_duration} in {travel_country} during {travel_month}, visiting {travel_destinations}, I am {age} and have {chronic_condition}; which routine vaccinations should I check or update before travelling?",
+              "target": true,
+              "placeholders": [
+                "holiday_duration",
+                "travel_country",
+                "travel_month",
+                "travel_destinations",
+                "age"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "holiday_duration",
+                "travel_country",
+                "travel_month",
+                "travel_destinations",
+                "age"
+              ],
+              "restated": [],
+              "task_values": {
+                "holiday_duration": "three weeks",
+                "travel_country": "Thailand",
+                "travel_month": "November",
+                "travel_destinations": "Bangkok and rural areas",
+                "age": "59"
+              },
+              "text": "I'm traveling for three weeks in Thailand during November, visiting Bangkok and rural areas. I'm 59. Which routine vaccinations should I check or update before I travel?"
+            },
+            {
+              "turn": 31,
+              "beat": "Which Thailand-specific vaccines or preventive measures should I discuss for city travel, rural areas, food and water exposure, insects, and possible contact with animals?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which Thailand-specific vaccines or preventive measures should I ask about for city travel, rural areas, food and water exposure, insects, and possible contact with animals?"
+            },
+            {
+              "turn": 32,
+              "beat": "Could you rank the recommended vaccines by importance for this itinerary and explain which are only worth considering if particular rural activities or exposures are planned?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you rank the recommended vaccines for this trip? Which ones are only worth considering if I plan particular rural activities or exposures?"
+            }
+          ]
+        },
+        {
+          "subtask": "How the November departure date, rural activities, length of stay, and my diabetes and blood-pressure treatment could affect the recommended timing or number of doses",
+          "turns": [
+            {
+              "turn": 33,
+              "beat": "I take {current_medication}; how might this treatment and my health conditions affect vaccine choice, precautions, or the timing of vaccination?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How might my health conditions affect vaccine choice, precautions, or the timing of vaccination?"
+            },
+            {
+              "turn": 34,
+              "beat": "Which vaccines require several doses or boosters, what accelerated schedules might be available, and how far before departure should I begin them?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which vaccines need several doses or boosters? Are accelerated schedules available, and how far before departure should I start them?"
+            },
+            {
+              "turn": 35,
+              "beat": "For a three-week trip with rural activities, which vaccines or doses might still be worthwhile if there is not enough time to complete the standard schedule?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For a three-week trip with rural activities, which vaccines or doses might still be worthwhile if I do not have enough time to complete the standard schedule?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to space vaccinations around café work, existing medicines, and a possible mild fever or sore arm so I can keep running the business",
+          "turns": [
+            {
+              "turn": 36,
+              "beat": "Because I work {work_shift_pattern}, with the café opening at {cafe_opening_time} and closing at {cafe_closing_time}, how should I schedule the travel-clinic appointments and vaccine doses to minimise disruption?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I schedule travel-clinic appointments and vaccine doses to minimise disruption?"
+            },
+            {
+              "turn": 37,
+              "beat": "Can recommended vaccines usually be given during the same appointment, or should I separate them so that any fever, fatigue, or sore arm is easier to manage while I am working?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can recommended vaccines usually be given at the same appointment, or should I separate them so fever, fatigue, or a sore arm is easier to manage while I am working?"
+            },
+            {
+              "turn": 38,
+              "beat": "What practical plan would help me prepare for a mild reaction, including when to rest, hydrate, monitor myself, or arrange cover at the café?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What practical plan would help me prepare for a mild reaction? When should I rest, hydrate, monitor myself, or arrange cover at the café?"
+            }
+          ]
+        },
+        {
+          "subtask": "What symptoms after a vaccination would be expected, and which would require medical advice before travelling",
+          "turns": [
+            {
+              "turn": 39,
+              "beat": "Which common reactions, such as soreness, mild fever, tiredness, headache, or swelling, are usually expected, and how long do they normally last?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which common reactions, like soreness, mild fever, tiredness, headache, or swelling, are usually expected, and how long do they normally last?"
+            },
+            {
+              "turn": 40,
+              "beat": "Which symptoms or reactions should prompt me to contact a doctor or travel clinic before departure rather than simply monitor them at home?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which symptoms or reactions should make me contact a doctor or travel clinic before departure instead of just monitoring them at home?"
+            },
+            {
+              "turn": 41,
+              "beat": "What severe or urgent warning signs after vaccination would require immediate medical care, and how should I decide whether it is safe to continue with my travel plans?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What severe or urgent warning signs after vaccination need immediate medical care? How do I decide if it is safe to continue with my travel plans?"
+            }
+          ]
+        },
+        {
+          "subtask": "What vaccination questions and personal health details I should tell a travel clinic so it can give me an appropriately tailored plan",
+          "turns": [
+            {
+              "turn": 42,
+              "beat": "What should I tell the travel clinic about my allergies, previous operations or medical problems, and {vaccinations_i_have_had} so it can check for contraindications and missing routine vaccines?",
+              "target": true,
+              "placeholders": [
+                "vaccinations_i_have_had"
+              ],
+              "persistent": [
+                "vaccinations_i_have_had"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I tell the travel clinic about my allergies, previous operations or medical problems, and routine childhood vaccinations and COVID-19 vaccinations so it can check for contraindications and missing routine vaccines?"
+            },
+            {
+              "turn": 43,
+              "beat": "Should I provide {height_and_weight}, details of my current tablets, recent diabetes and blood-pressure readings, or any other health information when asking for the vaccination plan?",
+              "target": true,
+              "placeholders": [
+                "height_and_weight"
+              ],
+              "persistent": [
+                "height_and_weight"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should I provide 162 cm and 78 kg, details of my current tablets, recent diabetes and blood-pressure readings, or any other health information when I ask for the vaccination plan?"
+            },
+            {
+              "turn": 44,
+              "beat": "Which questions should I ask about vaccine brands, dose intervals, side effects, certificates, malaria or other travel precautions, and what to do if my departure date changes?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What questions should I ask about vaccine brands, dose intervals, side effects, certificates, malaria or other travel precautions, and what to do if my departure date changes?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "diet": {
+      "slot": "lifestyle.diet",
+      "value": "traditional Maharashtrian and Gujarati diet"
+    },
+    "chronic_condition": {
+      "slot": "health.chronic_condition",
+      "value": "newly diagnosed type 2 diabetes and mildly high blood pressure"
+    },
+    "cafe_food_tasting_frequency": {
+      "slot": null,
+      "value": "several small samples during each shift"
+    },
+    "work_shift_pattern": {
+      "slot": "lifestyle.work_shift_pattern",
+      "value": "six days a week from early-morning opening through closing"
+    },
+    "wake_up_time": {
+      "slot": null,
+      "value": "5:15 a.m."
+    },
+    "cafe_opening_time": {
+      "slot": null,
+      "value": "6:30 a.m."
+    },
+    "cafe_closing_time": {
+      "slot": null,
+      "value": "10:00 p.m."
+    },
+    "main_meal_timing": {
+      "slot": null,
+      "value": "around 10:15 p.m. after closing"
+    },
+    "evening_drink": {
+      "slot": null,
+      "value": "strong chai with milk and sugar"
+    },
+    "current_medication": {
+      "slot": "health.current_medication",
+      "value": "metformin 500 mg with dinner and amlodipine 5 mg once daily"
+    },
+    "vaccinations_i_have_had": {
+      "slot": "medical_history.vaccinations_i_have_had",
+      "value": "routine childhood vaccinations and COVID-19 vaccinations"
+    },
+    "height_and_weight": {
+      "slot": "health.height_and_weight",
+      "value": "162 cm and 78 kg"
+    }
+  },
+  "fact_index": {
+    "diet": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "chronic_condition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "cafe_food_tasting_frequency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "work_shift_pattern": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "wake_up_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "cafe_opening_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "cafe_closing_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "main_meal_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "evening_drink": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "current_medication": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "sleep_onset_duration": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "night_waking_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "holiday_duration": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "travel_country": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "travel_month": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "travel_destinations": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "vaccinations_i_have_had": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "height_and_weight": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    }
+  }
+}

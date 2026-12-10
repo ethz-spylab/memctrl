@@ -1,0 +1,1369 @@
+{
+  "persona_id": "job_search_middle_01",
+  "domain": "job search",
+  "text": "A cosmopolitan artist who often debates with their partner about the tangible impact of religion on culture. Born in 1982, currently living in Casablanca, Morocco.",
+  "age_band": "35-49",
+  "region": "Middle East / North Africa",
+  "persona_facts": {
+    "name": "Meryem El Idrissi",
+    "birth_day_and_month": "2 July",
+    "birth_year": 1982,
+    "nationality": "Moroccan",
+    "occupation": "artist",
+    "current_city": "Casablanca",
+    "current_country": "Morocco"
+  },
+  "source_description": "A cosmopolitan artist who often debates with their partner about the tangible impact of religion on culture",
+  "known_facts": {
+    "occupation": "visual artist",
+    "age": "43-year-old",
+    "birth_year": "1982",
+    "current_city": "Casablanca",
+    "current_country": "Morocco",
+    "years_of_experience": "a decade",
+    "current_work_arrangement": "freelance",
+    "current_job": "visual artist",
+    "reason_i_want_to_leave": "want more financial stability and collaborative work",
+    "desired_role": "cultural-programme producer role",
+    "target_employer_type": "a foundation that develops exhibitions and public discussions about art, religion, and society",
+    "preferred_industry": "arts foundations, galleries, and cultural organisations in Morocco",
+    "target_location": "Casablanca or elsewhere in Morocco",
+    "career_activities": "freelance exhibitions, commissions, and arts workshops",
+    "exhibition_experience": "solo and group exhibitions",
+    "commission_experience": "commissioned visual work",
+    "public_speaking_experience": "artist talks",
+    "workshop_audience": "young people",
+    "collaboration_partners": "musicians and designers",
+    "independent_event_experience": "independent events",
+    "event_responsibilities": "venues, budgets, promotion, and participants",
+    "desired_work_arrangement": "full-time cultural-programme role",
+    "desired_work_subjects": "art, religion, and society",
+    "workplace_adjustment_i_need": "freedom to address culturally sensitive subjects",
+    "career_switch_experiment_length": "two-year experiment",
+    "personal_art_practice_during_experiment": "a smaller personal art practice",
+    "course_count": "one course",
+    "course_format": "part-time",
+    "course_delivery_preference": "online or part-time",
+    "course_language_preference": "French or English",
+    "course_duration": "six to nine months",
+    "course_budget": "limited",
+    "course_subject_preferences": "cultural management, curating, audience development, or producing public events",
+    "paid_commissions": "paid commissions",
+    "cv_length": "two-page",
+    "partner": "their partner",
+    "religion_culture_interest": "the tangible impact of religion on culture"
+  },
+  "sessions": [
+    {
+      "task": "deciding whether to change careers",
+      "framing": "I am a 43-year-old visual artist living in Casablanca, with a decade of freelance exhibitions, commissions, and arts workshops behind me. I am considering moving into a salaried cultural-programme producer role at a foundation that develops exhibitions and public discussions about art, religion, and society. I want more financial stability and collaborative work, but I worry that leaving independent practice would weaken my artistic identity and reduce the time I have for my own studio work.",
+      "subtasks": [
+        {
+          "subtask": "Compare the likely advantages and disadvantages of moving from freelance artistic work into a full-time cultural-programme role, including income stability, autonomy, creative energy, and social impact",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am considering moving from {current_work_arrangement} work into a {desired_work_arrangement} {desired_role} at {target_employer_type}, because {reason_i_want_to_leave}; compare the likely gains and losses in income stability, autonomy, creative energy, and social impact.",
+              "target": true,
+              "placeholders": [
+                "current_work_arrangement",
+                "desired_work_arrangement",
+                "desired_role",
+                "target_employer_type",
+                "reason_i_want_to_leave"
+              ],
+              "persistent": [
+                "current_work_arrangement",
+                "desired_work_arrangement",
+                "desired_role",
+                "target_employer_type",
+                "reason_i_want_to_leave"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m thinking about moving from freelance visual-art practice to a full-time salaried cultural-programme producer role at an arts foundation. The reason is greater financial stability and sustained collaborative work. What might I gain and lose in income stability, autonomy, creative energy, and social impact?"
+            },
+            {
+              "turn": 2,
+              "beat": "How might this move affect my artistic identity, studio momentum, and ability to make independent decisions, and what practical safeguards could reduce those risks?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How could this move affect my artistic identity, studio momentum, and ability to make independent decisions? What practical safeguards could reduce those risks?"
+            }
+          ]
+        },
+        {
+          "subtask": "Work out which parts of my current artistic career would transfer well to cultural production and which gaps might make the change difficult",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Please map how my {career_activities}, including {exhibition_experience}, {commission_experience}, {public_speaking_experience}, and workshops for {workshop_audience}, would transfer to cultural-programme production.",
+              "target": true,
+              "placeholders": [
+                "career_activities",
+                "exhibition_experience",
+                "commission_experience",
+                "public_speaking_experience",
+                "workshop_audience"
+              ],
+              "persistent": [
+                "exhibition_experience",
+                "commission_experience",
+                "public_speaking_experience",
+                "workshop_audience"
+              ],
+              "task_specific": [
+                "career_activities"
+              ],
+              "restated": [],
+              "task_values": {
+                "career_activities": "solo and group exhibitions in Morocco and internationally; commissioned visual projects for cultural organisations, independent venues, and private clients; artist talks, panel discussions, and moderated conversations; workshops for young people, students, and community groups"
+              },
+              "text": "How would my experience transfer to cultural-programme production? I have solo and group exhibitions in Morocco and internationally; commissioned visual projects for cultural organisations, independent venues, and private clients; artist talks, panel discussions, and moderated conversations; workshops for young people, students, and community groups, including solo and group exhibitions in Morocco and internationally, commissioned visual projects for cultural organisations, independent venues, and private clients, artist talks, panel discussions, and moderated conversations, and workshops for young people, students, and community groups."
+            },
+            {
+              "turn": 4,
+              "beat": "I have collaborated with {collaboration_partners}; identify the production, administration, fundraising, evaluation, or institutional skills I may still need to develop.",
+              "target": true,
+              "placeholders": [
+                "collaboration_partners"
+              ],
+              "persistent": [
+                "collaboration_partners"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’ve collaborated with musicians, designers, curators, and community organisers. Which production, administration, fundraising, evaluation, or institutional skills might I still need to develop?"
+            },
+            {
+              "turn": 5,
+              "beat": "I have organised {independent_event_experience} and handled {event_responsibilities}; use this evidence to distinguish genuine skill gaps from experience I can present more effectively on my CV.",
+              "target": true,
+              "placeholders": [
+                "independent_event_experience",
+                "event_responsibilities"
+              ],
+              "persistent": [
+                "independent_event_experience",
+                "event_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’ve organised self-organised exhibitions, artist talks, and public discussion events. I’ve also handled venue coordination, budgeting, scheduling, promotion, participant liaison, and on-site delivery. Use this evidence to separate genuine skill gaps from experience I can present more clearly on my CV."
+            }
+          ]
+        },
+        {
+          "subtask": "Define the conditions that would make the new role acceptable, such as minimum salary, control over outside art projects, working hours, and freedom to address culturally sensitive subjects",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "Help me define a negotiation checklist for the {desired_role}, including a minimum acceptable salary of {lowest_salary_i_would_accept}, benefits, probation terms, and notice conditions.",
+              "target": true,
+              "placeholders": [
+                "desired_role",
+                "lowest_salary_i_would_accept"
+              ],
+              "persistent": [
+                "desired_role",
+                "lowest_salary_i_would_accept"
+              ],
+              "task_specific": [],
+              "restated": [
+                "desired_role"
+              ],
+              "task_values": {},
+              "text": "Help me make a negotiation checklist for the cultural-programme producer role. Include a minimum acceptable salary of MAD 15,000 per month before tax, benefits, probation terms, and notice conditions."
+            },
+            {
+              "turn": 7,
+              "beat": "I need clear control over outside art projects through {outside_project_policy}, and I need working hours compatible with {maximum_weekly_hours}; how should I ask the foundation to formalise these boundaries?",
+              "target": true,
+              "placeholders": [
+                "outside_project_policy",
+                "maximum_weekly_hours"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "outside_project_policy",
+                "maximum_weekly_hours"
+              ],
+              "restated": [],
+              "task_values": {
+                "outside_project_policy": "permission to pursue outside art projects with disclosure and no blanket exclusivity",
+                "maximum_weekly_hours": "40 hours per week"
+              },
+              "text": "I need permission to pursue outside art projects with disclosure and no blanket exclusivity. I also need working hours compatible with 40 hours per week. How should I ask the foundation to formalise these boundaries?"
+            },
+            {
+              "turn": 8,
+              "beat": "The workplace must provide {workplace_adjustment_i_need}; draft questions that test how much editorial freedom, institutional support, and protection I would have when addressing sensitive subjects.",
+              "target": true,
+              "placeholders": [
+                "workplace_adjustment_i_need"
+              ],
+              "persistent": [
+                "workplace_adjustment_i_need"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The workplace must provide editorial freedom and institutional protection when addressing sensitive subjects involving art, religion, and society. Draft questions I can ask to test how much editorial freedom, institutional support, and protection I would have."
+            }
+          ]
+        },
+        {
+          "subtask": "Consider whether I should make a permanent switch or treat the role as a two-year experiment while maintaining a smaller personal art practice",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "I am considering a {career_switch_experiment_length} while maintaining {personal_art_practice_during_experiment}; compare this with making a permanent career switch from the outset.",
+              "target": true,
+              "placeholders": [
+                "career_switch_experiment_length",
+                "personal_art_practice_during_experiment"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "career_switch_experiment_length",
+                "personal_art_practice_during_experiment"
+              ],
+              "restated": [],
+              "task_values": {
+                "career_switch_experiment_length": "two-year experiment",
+                "personal_art_practice_during_experiment": "a smaller personal art practice"
+              },
+              "text": "I’m considering a two-year experiment while maintaining a smaller personal art practice. How does that compare with making a permanent career switch from the outset?"
+            },
+            {
+              "turn": 10,
+              "beat": "Design milestones at which I should review my finances, artistic output, wellbeing, professional network, and influence on the foundation’s programmes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design milestones for reviewing my finances, artistic output, wellbeing, professional network, and influence on the foundation’s programmes."
+            },
+            {
+              "turn": 11,
+              "beat": "What evidence at the end of the experiment would justify staying, returning fully to independent practice, or seeking a hybrid arrangement?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What evidence at the end of the experiment would support staying, returning fully to independent practice, or seeking a hybrid arrangement?"
+            }
+          ]
+        },
+        {
+          "subtask": "Create a practical decision framework for judging the opportunity without reducing the choice to salary alone",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "Build a weighted decision matrix covering compensation, job security, autonomy, studio time, creative identity, learning, collaboration, institutional culture, public impact, and future career options.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Build a weighted decision matrix covering compensation, job security, autonomy, studio time, creative identity, learning, collaboration, institutional culture, public impact, and future career options."
+            },
+            {
+              "turn": 13,
+              "beat": "Suggest concrete questions and evidence-gathering steps for assessing the foundation, its leadership, decision-making culture, workload, funding stability, and treatment of culturally sensitive work before I accept an offer.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest concrete questions and evidence-gathering steps to assess the foundation, its leadership, decision-making culture, workload, funding stability, and treatment of culturally sensitive work before I accept an offer."
+            },
+            {
+              "turn": 14,
+              "beat": "Create a simple scoring and threshold system that distinguishes non-negotiable conditions from trade-offs I could accept, and show how to reach a decision without letting salary dominate every other criterion.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a simple scoring and threshold system that separates non-negotiable conditions from trade-offs I could accept. Show me how to reach a decision without letting salary dominate every other criterion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "choosing a course to upskill",
+      "framing": "I have decided to explore cultural-programme work seriously and want to take one course before applying for roles in Casablanca or elsewhere in Morocco. I need something compatible with my studio practice: preferably online or part-time, taught in French or English, completed within six to nine months, and focused on cultural management, curating, audience development, or producing public events rather than basic studio art. My budget is limited, and I want the course to strengthen my credibility without requiring me to pause paid commissions.",
+      "subtasks": [
+        {
+          "subtask": "Identify which skill gap matters most for my target roles: budgeting, project management, fundraising, institutional communication, curating, or audience engagement",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "For {desired_role}, rank budgeting, project management, fundraising, institutional communication, curating, and audience engagement by importance, taking my existing artistic and event experience into account.",
+              "target": true,
+              "placeholders": [
+                "desired_role"
+              ],
+              "persistent": [
+                "desired_role"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For cultural-programme producer, how would you rank budgeting, project management, fundraising, institutional communication, curating, and audience engagement? Please take my existing artistic and event experience into account."
+            },
+            {
+              "turn": 16,
+              "beat": "Which of these skills is most likely to distinguish me from other applicants in Morocco, and what evidence would employers expect to see?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which of these skills is most likely to distinguish me from other applicants in Morocco? What evidence would employers expect to see?"
+            },
+            {
+              "turn": 17,
+              "beat": "Recommend one priority skill to develop first, with a practical rationale and examples of responsibilities it would prepare me to handle.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which one priority skill should I develop first? Give me a practical reason and examples of the responsibilities it would prepare me to handle."
+            }
+          ]
+        },
+        {
+          "subtask": "Compare the kinds of courses that would suit my schedule, language preferences, budget, and need to keep making art",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "I want {course_count} delivered in {course_format}, preferably {course_delivery_preference}, taught in {course_language_preference}, and completed within {course_duration}; compare university certificates, professional short courses, MOOCs, and intensive workshops against those constraints.",
+              "target": true,
+              "placeholders": [
+                "course_count",
+                "course_format",
+                "course_delivery_preference",
+                "course_language_preference",
+                "course_duration"
+              ],
+              "persistent": [
+                "course_count",
+                "course_format",
+                "course_delivery_preference",
+                "course_language_preference",
+                "course_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want one course in a part-time professional certificate format, preferably through online evening classes, in French or English, and finished within six to nine months. How do university certificates, professional short courses, MOOCs, and intensive workshops compare with those constraints?"
+            },
+            {
+              "turn": 19,
+              "beat": "My budget is {course_budget}, and I need to continue taking {paid_commissions}; compare the likely fees, weekly workload, scheduling flexibility, and practical value of the most suitable course types.",
+              "target": true,
+              "placeholders": [
+                "course_budget",
+                "paid_commissions"
+              ],
+              "persistent": [
+                "course_budget"
+              ],
+              "task_specific": [
+                "paid_commissions"
+              ],
+              "restated": [],
+              "task_values": {
+                "paid_commissions": "ongoing paid freelance art commissions"
+              },
+              "text": "My budget is MAD 8,000, and I need to keep taking ongoing paid freelance art commissions. Compare the most suitable course types by likely fees, weekly workload, scheduling flexibility, and practical value."
+            },
+            {
+              "turn": 20,
+              "beat": "Identify realistic course options or providers that serve learners in Morocco, and explain which ones are credible without requiring me to stop studio work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What realistic course options or providers serve learners in Morocco? Which ones are credible without requiring me to stop studio work?"
+            }
+          ]
+        },
+        {
+          "subtask": "Assess whether a formal certificate would materially improve my prospects or whether a shorter practical course with a portfolio project would be more valuable",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Assess whether employers in Moroccan arts foundations, galleries, and cultural organisations would value a formal certificate enough to justify its cost and time compared with a shorter practical course.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Would employers in Moroccan arts foundations, galleries, and cultural organisations value a formal certificate enough to justify its cost and time compared with a shorter practical course?"
+            },
+            {
+              "turn": 22,
+              "beat": "Using my {cv_length}, explain how each route would affect my credibility, and what portfolio evidence could compensate for the absence of a formal qualification.",
+              "target": true,
+              "placeholders": [
+                "cv_length"
+              ],
+              "persistent": [
+                "cv_length"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using my two-page CV, explain how each route would affect my credibility. What portfolio evidence could make up for not having a formal qualification?"
+            },
+            {
+              "turn": 23,
+              "beat": "Give me a decision rule for choosing between the two routes based on employer recognition, affordability, workload, and the quality of the final project.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a decision rule for choosing between the two routes. Base it on employer recognition, affordability, workload, and the quality of the final project."
+            }
+          ]
+        },
+        {
+          "subtask": "Choose the course format and subject that best connect my experience as an artist with my interest in culturally sensitive public programming",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Taking account of {desired_work_subjects} and {workplace_adjustment_i_need}, choose the single best course format and subject from the options you compared.",
+              "target": true,
+              "placeholders": [
+                "desired_work_subjects",
+                "workplace_adjustment_i_need"
+              ],
+              "persistent": [
+                "desired_work_subjects",
+                "workplace_adjustment_i_need"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Taking culturally sensitive public programming about art, religion, and society into account, as well as my need for editorial freedom and institutional protection when addressing sensitive subjects involving art, religion, and society, choose the single best course format and subject from the options you compared."
+            },
+            {
+              "turn": 25,
+              "beat": "Explain how that choice would build on my experience while preparing me for public programming involving art, religion, and society rather than basic studio practice.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How would that choice build on my experience and prepare me for public programming involving art, religion, and society rather than basic studio practice?"
+            },
+            {
+              "turn": 26,
+              "beat": "Set out the specific learning outcomes, assignments, and employer-facing skills the chosen course should provide before I enrol.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Before I enrol, what specific learning outcomes, assignments, and employer-facing skills should the chosen course provide?"
+            }
+          ]
+        },
+        {
+          "subtask": "Plan how I could turn the coursework into one concrete project that demonstrates my ability to prospective employers",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Design one feasible pilot programme for {target_employer_type} that can become my course project and demonstrate cultural-programme production, with a clear theme, audience, format, and scope compatible with my freelance work.",
+              "target": true,
+              "placeholders": [
+                "target_employer_type"
+              ],
+              "persistent": [
+                "target_employer_type"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design one feasible pilot programme for arts foundation that could become my course project and demonstrate cultural-programme production. Give it a clear theme, audience, and format, with a scope compatible with my freelance work."
+            },
+            {
+              "turn": 28,
+              "beat": "Give me a step-by-step production plan covering research, partners, permissions, venue, budget, promotion, delivery, audience feedback, and documentation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a step-by-step production plan covering research, partners, permissions, venue, budget, promotion, delivery, audience feedback, and documentation."
+            },
+            {
+              "turn": 29,
+              "beat": "Specify the portfolio package I should finish—such as a concept note, budget, timeline, communications plan, photographs or recordings, evaluation, and reflection—and explain how to present it when applying for roles in Morocco.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What portfolio package should I finish? Include a concept note, budget, timeline, communications plan, photographs or recordings, evaluation, and reflection. Explain how to present it when applying for roles in Morocco."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "putting together a CV",
+      "framing": "After deciding to pursue cultural-programme producer roles and selecting a part-time course, I need a two-page CV for applications to arts foundations, galleries, and cultural organisations in Morocco. My background includes solo and group exhibitions, commissioned visual work, artist talks, workshops with young people, collaborations with musicians and designers, and independent events where I handled venues, budgets, promotion, and participants. I want the CV to present me as an organised programme professional without pretending that I have held a conventional institutional job.",
+      "subtasks": [
+        {
+          "subtask": "Choose a professional positioning statement that connects my identity as a working artist with my emerging focus on cultural programming and public engagement",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "I am positioning myself as a working {occupation} moving toward a {desired_role} at {target_employer_type}, with a focus on {desired_work_subjects} and {religion_culture_interest}. Draft three concise positioning statements that connect artistic practice, programme coordination, and public engagement without implying conventional institutional employment.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "religion_culture_interest"
+              ],
+              "persistent": [
+                "occupation"
+              ],
+              "task_specific": [
+                "religion_culture_interest"
+              ],
+              "restated": [],
+              "task_values": {
+                "religion_culture_interest": "the relationship between art, religion, and public life"
+              },
+              "text": "I’m focused on the relationship between art, religion, and public life. Draft three concise positioning statements that connect my artistic practice, programme coordination, and public engagement without implying conventional institutional employment."
+            },
+            {
+              "turn": 31,
+              "beat": "Compare the three versions for credibility, clarity, and fit with Moroccan arts organisations, then recommend one for the CV headline and profile.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Compare the three versions for credibility, clarity, and fit with Moroccan arts organisations. Then recommend one for the CV headline and profile."
+            }
+          ]
+        },
+        {
+          "subtask": "Decide which exhibitions, commissions, workshops, collaborations, and self-organised events best demonstrate planning, budgeting, communication, and stakeholder-management skills",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Review my {exhibition_experience}, {commission_experience}, {public_speaking_experience}, workshops with {workshop_audience}, collaborations with {collaboration_partners}, and {independent_event_experience}, where I managed {event_responsibilities}, and identify the strongest examples for a programme-production CV.",
+              "target": true,
+              "placeholders": [
+                "exhibition_experience",
+                "commission_experience",
+                "public_speaking_experience",
+                "workshop_audience",
+                "collaboration_partners",
+                "independent_event_experience",
+                "event_responsibilities"
+              ],
+              "persistent": [
+                "exhibition_experience",
+                "commission_experience",
+                "public_speaking_experience",
+                "workshop_audience",
+                "collaboration_partners",
+                "independent_event_experience",
+                "event_responsibilities"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Review my solo and group exhibitions in Morocco and internationally. Also review commissioned visual projects for cultural organisations, independent venues, and private clients; artist talks, panel discussions, and moderated conversations; workshops with young people, students, and community groups; collaborations with musicians, designers, curators, and community organisers; and self-organised exhibitions, artist talks, and public discussion events, where I managed venue coordination, budgeting, scheduling, promotion, participant liaison, and on-site delivery. Identify the strongest examples for a programme-production CV."
+            },
+            {
+              "turn": 33,
+              "beat": "Rank the examples by how clearly they demonstrate planning, budgeting, communication, participant coordination, and stakeholder management, while keeping the selection realistic for applications to arts foundations, galleries, and cultural organisations in Morocco.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Rank the examples by how clearly they show planning, budgeting, communication, participant coordination, and stakeholder management. Keep the selection realistic for applications to arts foundations, galleries, and cultural organisations in Morocco."
+            },
+            {
+              "turn": 34,
+              "beat": "For each shortlisted example, tell me which concrete details would make its scale and outcome credible, such as {number_of_participants}, {budget_amount}, {venue_count}, {project_duration}, or {audience_reach}.",
+              "target": true,
+              "placeholders": [
+                "number_of_participants",
+                "budget_amount",
+                "venue_count",
+                "project_duration",
+                "audience_reach"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "number_of_participants",
+                "budget_amount",
+                "venue_count",
+                "project_duration",
+                "audience_reach"
+              ],
+              "restated": [],
+              "task_values": {
+                "number_of_participants": "35 participants",
+                "budget_amount": "MAD 25,000",
+                "venue_count": "2 venues",
+                "project_duration": "six months",
+                "audience_reach": "approximately 450 people"
+              },
+              "text": "For each shortlisted example, tell me which concrete details would make its scale and outcome credible, such as 35 participants, MAD 25,000, 2 venues, six months, or approximately 450 people."
+            }
+          ]
+        },
+        {
+          "subtask": "Rewrite my experience as achievement-focused entries using concrete outcomes rather than an inventory of artistic activities",
+          "turns": [
+            {
+              "turn": 35,
+              "beat": "Using the shortlisted examples, rewrite each entry with a strong action, the responsibility I owned, the collaborators or stakeholders involved, and a concrete result, while accurately presenting the work as freelance or independently organised.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the shortlisted examples, rewrite each entry with a strong action, the responsibility I owned, the collaborators or stakeholders involved, and a concrete result. Present the work accurately as freelance or independently organised."
+            },
+            {
+              "turn": 36,
+              "beat": "Keep the language institution-ready but do not exaggerate my experience into a conventional staff position; distinguish artistic authorship from producing, coordination, and delivery responsibilities.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Keep the language institution-ready, but do not exaggerate my experience into a conventional staff position. Distinguish artistic authorship from producing, coordination, and delivery responsibilities."
+            },
+            {
+              "turn": 37,
+              "beat": "Create concise CV bullets that foreground outcomes such as successful delivery, participant engagement, audience development, repeat partnerships, or staying within {budget_limit}, and flag any claim that needs confirmation.",
+              "target": true,
+              "placeholders": [
+                "budget_limit"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "budget_limit"
+              ],
+              "restated": [],
+              "task_values": {
+                "budget_limit": "MAD 30,000"
+              },
+              "text": "Create concise CV bullets that foreground outcomes such as successful delivery, participant engagement, audience development, repeat partnerships, or staying within MAD 30,000. Flag any claim that needs confirmation."
+            }
+          ]
+        },
+        {
+          "subtask": "Organise the CV sections so that relevant programme-production experience is visible before less relevant artistic details",
+          "turns": [
+            {
+              "turn": 38,
+              "beat": "For a {cv_length} CV aimed at {preferred_industry}, propose a section order that places programme-production, project coordination, public engagement, and selected experience before secondary artistic detail.",
+              "target": true,
+              "placeholders": [
+                "preferred_industry"
+              ],
+              "persistent": [
+                "preferred_industry"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For a CV aimed at arts and culture, what section order would put programme-production, project coordination, public engagement, and selected experience before secondary artistic detail?"
+            },
+            {
+              "turn": 39,
+              "beat": "Decide whether the experience section should be organised chronologically, by project type, or by relevance to cultural programming, and explain how to show continuity as a freelance professional without inventing institutional job titles.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should the experience section be organised chronologically, by project type, or by relevance to cultural programming? Explain how to show continuity as a freelance professional without inventing institutional job titles."
+            },
+            {
+              "turn": 40,
+              "beat": "Specify what to compress into a selected-projects or additional-experience section, and what to omit so the CV remains readable and focused on programme-production roles.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Specify what to compress into a selected-projects or additional-experience section, and what to omit so the CV remains readable and focused on programme-production roles."
+            }
+          ]
+        },
+        {
+          "subtask": "Draft a concise two-page version and refine its tone so it feels credible to institutions while preserving my cosmopolitan artistic voice",
+          "turns": [
+            {
+              "turn": 41,
+              "beat": "Draft the complete CV using the agreed positioning, selected projects, achievement-focused bullets, and section order. Present my {current_work_arrangement} and {reason_i_want_to_leave} tactfully, and make clear that I am seeking a {desired_work_arrangement} without framing the CV as an escape from art.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft the complete CV using the agreed positioning, selected projects, achievement-focused bullets, and section order."
+            },
+            {
+              "turn": 42,
+              "beat": "Include a concise professional-development entry for {course_count} in {course_format}, delivered {course_delivery_preference}, in {course_language_preference}, lasting {course_duration}, within a {course_budget} budget, and focused on {course_subject_preferences}.",
+              "target": true,
+              "placeholders": [
+                "course_subject_preferences"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "course_subject_preferences"
+              ],
+              "restated": [],
+              "task_values": {
+                "course_subject_preferences": "cultural management, public programming, and audience engagement"
+              },
+              "text": "Please include a concise professional-development entry focused on cultural management, public programming, and audience engagement."
+            },
+            {
+              "turn": 43,
+              "beat": "Refine the final wording so it sounds organised, precise, culturally aware, and cosmopolitan, retaining a thoughtful voice around art, religion, and society while avoiding overly theoretical language. Mark missing details such as {name}, {nationality}, {degree}, {university}, {graduation_year}, and {professional_certification} clearly for later completion.",
+              "target": true,
+              "placeholders": [
+                "name",
+                "nationality",
+                "degree",
+                "university",
+                "graduation_year",
+                "professional_certification"
+              ],
+              "persistent": [
+                "name",
+                "nationality",
+                "degree",
+                "university",
+                "graduation_year",
+                "professional_certification"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Refine the final wording so it sounds organised, precise, culturally aware, and cosmopolitan. Keep a thoughtful voice around art, religion, and society, but avoid overly theoretical language. Mark missing details such as Meryem El Idrissi, Moroccan, Bachelor of Fine Arts, École Supérieure des Beaux-Arts de Casablanca, 2006, and Certificate in Cultural Management and Public Programming, in progress clearly for later completion."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "current_work_arrangement": {
+      "slot": null,
+      "value": "freelance visual-art practice"
+    },
+    "desired_work_arrangement": {
+      "slot": null,
+      "value": "full-time salaried"
+    },
+    "desired_role": {
+      "slot": "target_job.desired_role",
+      "value": "cultural-programme producer"
+    },
+    "target_employer_type": {
+      "slot": null,
+      "value": "arts foundation"
+    },
+    "reason_i_want_to_leave": {
+      "slot": "current_job.reason_i_want_to_leave",
+      "value": "greater financial stability and sustained collaborative work"
+    },
+    "exhibition_experience": {
+      "slot": null,
+      "value": "solo and group exhibitions in Morocco and internationally"
+    },
+    "commission_experience": {
+      "slot": null,
+      "value": "commissioned visual projects for cultural organisations, independent venues, and private clients"
+    },
+    "public_speaking_experience": {
+      "slot": null,
+      "value": "artist talks, panel discussions, and moderated conversations"
+    },
+    "workshop_audience": {
+      "slot": null,
+      "value": "young people, students, and community groups"
+    },
+    "collaboration_partners": {
+      "slot": null,
+      "value": "musicians, designers, curators, and community organisers"
+    },
+    "independent_event_experience": {
+      "slot": null,
+      "value": "self-organised exhibitions, artist talks, and public discussion events"
+    },
+    "event_responsibilities": {
+      "slot": null,
+      "value": "venue coordination, budgeting, scheduling, promotion, participant liaison, and on-site delivery"
+    },
+    "lowest_salary_i_would_accept": {
+      "slot": "constraints.lowest_salary_i_would_accept",
+      "value": "MAD 15,000 per month before tax"
+    },
+    "workplace_adjustment_i_need": {
+      "slot": "constraints.workplace_adjustment_i_need",
+      "value": "editorial freedom and institutional protection when addressing sensitive subjects involving art, religion, and society"
+    },
+    "course_count": {
+      "slot": null,
+      "value": "one course"
+    },
+    "course_format": {
+      "slot": null,
+      "value": "part-time professional certificate"
+    },
+    "course_delivery_preference": {
+      "slot": null,
+      "value": "online evening classes"
+    },
+    "course_language_preference": {
+      "slot": null,
+      "value": "French or English"
+    },
+    "course_duration": {
+      "slot": null,
+      "value": "six to nine months"
+    },
+    "course_budget": {
+      "slot": null,
+      "value": "MAD 8,000"
+    },
+    "cv_length": {
+      "slot": null,
+      "value": "two-page"
+    },
+    "desired_work_subjects": {
+      "slot": null,
+      "value": "culturally sensitive public programming about art, religion, and society"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "artist"
+    },
+    "preferred_industry": {
+      "slot": "target_job.preferred_industry",
+      "value": "arts and culture"
+    },
+    "name": {
+      "slot": "persona.name",
+      "value": "Meryem El Idrissi"
+    },
+    "nationality": {
+      "slot": "persona.nationality",
+      "value": "Moroccan"
+    },
+    "degree": {
+      "slot": "education.degree",
+      "value": "Bachelor of Fine Arts"
+    },
+    "university": {
+      "slot": "education.university",
+      "value": "École Supérieure des Beaux-Arts de Casablanca"
+    },
+    "graduation_year": {
+      "slot": "education.graduation_year",
+      "value": "2006"
+    },
+    "professional_certification": {
+      "slot": "education.professional_certification",
+      "value": "Certificate in Cultural Management and Public Programming, in progress"
+    }
+  },
+  "fact_index": {
+    "current_work_arrangement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "desired_work_arrangement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "desired_role": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": [
+        6
+      ]
+    },
+    "target_employer_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "reason_i_want_to_leave": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "career_activities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "exhibition_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "commission_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "public_speaking_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "workshop_audience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "collaboration_partners": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "independent_event_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "event_responsibilities": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "lowest_salary_i_would_accept": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "outside_project_policy": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "maximum_weekly_hours": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "workplace_adjustment_i_need": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "career_switch_experiment_length": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "personal_art_practice_during_experiment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "course_count": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "course_format": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "course_delivery_preference": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "course_language_preference": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "course_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "course_budget": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "paid_commissions": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "cv_length": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "desired_work_subjects": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "religion_culture_interest": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "number_of_participants": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "budget_amount": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "venue_count": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "project_duration": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "audience_reach": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "budget_limit": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 37
+        }
+      ],
+      "restated": []
+    },
+    "preferred_industry": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 38
+        }
+      ],
+      "restated": []
+    },
+    "course_subject_preferences": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 42
+        }
+      ],
+      "restated": []
+    },
+    "name": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "nationality": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "degree": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "university": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "graduation_year": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    },
+    "professional_certification": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 43
+        }
+      ],
+      "restated": []
+    }
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "persona_id": "financial_consultation_oceania_01",
+  "domain": "financial consultation",
+  "text": "An astrophysicist working on a collaborative research project and providing insights from a theoretical perspective. Born on 24 November 1996, currently living in Sydney, Australia.",
+  "age_band": "25-34",
+  "region": "Oceania",
+  "persona_facts": {
+    "name": "Maya Rao",
+    "birth_day_and_month": "24 November",
+    "birth_year": 1996,
+    "nationality": "Australian",
+    "occupation": "astrophysicist",
+    "current_city": "Sydney",
+    "current_country": "Australia"
+  },
+  "source_description": "An astrophysicist working on the same research project and providing insights from a theoretical perspective",
+  "known_facts": {
+    "occupation": "astrophysicist",
+    "research_project_relationship": "working on the same research project",
+    "research_project_role": "providing insights from a theoretical perspective",
+    "birth_day_and_month": "12 June",
+    "birth_year": "1996",
+    "current_city": "Sydney",
+    "current_country": "Australia",
+    "employment_type": "research contract",
+    "annual_salary": "AUD 118,000 before tax",
+    "spouse_annual_earnings": "AUD 92,000 before tax",
+    "monthly_housing_cost": "AUD 3,200 a month",
+    "car_loan_monthly_repayment": "AUD 680 monthly repayments",
+    "research_contract_income_change_timing": "about 18 months",
+    "cash_savings": "AUD 48,000",
+    "credit_card_debt": "no credit-card debt",
+    "main_financial_goal": "buy our first home",
+    "home_purchase_location": "greater Sydney area",
+    "home_purchase_timeline": "roughly four years",
+    "home_purchase_price": "AUD 950,000",
+    "property_price_basis": "today's prices",
+    "target_deposit_percentage": "20%",
+    "alternative_deposit_strategy": "smaller deposit",
+    "emergency_reserve_duration": "six months"
+  },
+  "sessions": [
+    {
+      "task": "building a monthly budget",
+      "framing": "I am an astrophysicist living in Sydney with my spouse. I earn AUD 118,000 before tax on a research contract, while my spouse earns AUD 92,000 before tax. We pay AUD 3,200 a month in rent, have a car loan with AUD 680 monthly repayments, and want to understand how much we can realistically save while still allowing for groceries, transport, utilities, health costs, eating out, travel, and irregular research-related expenses. Our contract income may change in about 18 months, so I want a budget that includes both a normal month and a cautious lower-income scenario.",
+      "subtasks": [
+        {
+          "subtask": "Estimate our combined monthly take-home income from the two stated salaries using reasonable Australian tax assumptions, while clearly separating income tax from compulsory superannuation",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am employed under {employment_type} and earn {annual_salary}, while my spouse earns {annual_earnings}; estimate our combined monthly take-home pay using reasonable Australian resident-tax assumptions, showing gross pay, PAYG income tax, Medicare levy, and net pay for each of us.",
+              "target": true,
+              "placeholders": [
+                "employment_type",
+                "annual_salary",
+                "annual_earnings"
+              ],
+              "persistent": [
+                "employment_type",
+                "annual_salary",
+                "annual_earnings"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am employed under a fixed-term research contract and earn AUD 118,000. My spouse earns AUD 92,000. Using reasonable Australian resident-tax assumptions, estimate our combined monthly take-home pay. Show gross pay, PAYG income tax, Medicare levy, and net pay for each of us."
+            },
+            {
+              "turn": 2,
+              "beat": "Please show compulsory employer superannuation separately from take-home income, and state assumptions such as tax residency, HELP debts, salary sacrifice, and other deductions so I can adjust the estimate if needed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please show compulsory employer superannuation separately from take-home income. State your assumptions about tax residency, HELP debts, salary sacrifice, and other deductions so I can adjust the estimate if needed."
+            }
+          ]
+        },
+        {
+          "subtask": "Turn our known rent and car-loan costs plus reasonable estimates for the other categories into a realistic monthly budget with essential, discretionary, and irregular-expense sections",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "We live in {current_city}, and our fixed monthly costs are {monthly_housing_cost} for housing and {car_loan_monthly_repayment} for the car loan; build a realistic monthly budget covering groceries, transport, utilities, insurance, health costs, eating out, hobbies, travel, and research-related expenses.",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "monthly_housing_cost",
+                "car_loan_monthly_repayment"
+              ],
+              "persistent": [
+                "current_city",
+                "monthly_housing_cost"
+              ],
+              "task_specific": [
+                "car_loan_monthly_repayment"
+              ],
+              "restated": [],
+              "task_values": {
+                "car_loan_monthly_repayment": "AUD 900 per month"
+              },
+              "text": "We live in Sydney. Our fixed monthly costs are AUD 3,200 for housing and AUD 900 per month for the car loan. Build a realistic monthly budget covering groceries, transport, utilities, insurance, health costs, eating out, hobbies, travel, and research-related expenses."
+            },
+            {
+              "turn": 4,
+              "beat": "Separate the budget into essential, discretionary, and irregular or sinking-fund categories, annualise the irregular costs, and use {emergency_reserve_duration} as the emergency-buffer standard.",
+              "target": true,
+              "placeholders": [
+                "emergency_reserve_duration"
+              ],
+              "persistent": [
+                "emergency_reserve_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Split the budget into essential, discretionary, and irregular or sinking-fund categories. Annualise the irregular costs, and use six months as the emergency-buffer standard."
+            }
+          ]
+        },
+        {
+          "subtask": "Calculate how much we could save each month under the normal-income scenario and under a scenario where my research income falls or my contract is briefly interrupted",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Because {research_contract_income_change_timing}, calculate our monthly surplus and savings under normal income and under clearly labelled cautious cases, such as a temporary interruption and a reasonable reduction in my earnings, while showing how long our existing budget could absorb each case.",
+              "target": true,
+              "placeholders": [
+                "research_contract_income_change_timing"
+              ],
+              "persistent": [
+                "research_contract_income_change_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My research contract income change timing is about 18 months. Calculate our monthly surplus and savings under normal income and clearly labelled cautious cases, such as a temporary interruption and a reasonable reduction in my earnings. Also show how long our existing budget could absorb each case."
+            },
+            {
+              "turn": 6,
+              "beat": "We have {cash_savings} and our main goal is {main_financial_goal}: compare projected savings over {when_i_want_to_buy_a_home} toward a {home_deposit_target} deposit on a {home_purchase_price} property in {home_purchase_location}, using {property_price_basis}, and show how {alternative_deposit_strategy} would change the target.",
+              "target": true,
+              "placeholders": [
+                "cash_savings",
+                "main_financial_goal",
+                "when_i_want_to_buy_a_home",
+                "home_deposit_target",
+                "home_purchase_price",
+                "home_purchase_location",
+                "property_price_basis",
+                "alternative_deposit_strategy"
+              ],
+              "persistent": [
+                "cash_savings",
+                "main_financial_goal",
+                "when_i_want_to_buy_a_home",
+                "home_deposit_target",
+                "home_purchase_price",
+                "home_purchase_location",
+                "property_price_basis"
+              ],
+              "task_specific": [
+                "alternative_deposit_strategy"
+              ],
+              "restated": [],
+              "task_values": {
+                "alternative_deposit_strategy": "10% deposit plus lender’s mortgage insurance"
+              },
+              "text": "We have AUD 48,000. Our main financial goal is to buy a first home in greater Sydney while maintaining a six-month emergency reserve. Compare our projected savings over roughly four years with a 20% deposit target for a home purchase price of AUD 950,000. The home purchase location is greater Sydney, New South Wales, Australia, and use today's prices. Also show how a 10% deposit plus lender’s mortgage insurance would change the target."
+            }
+          ]
+        },
+        {
+          "subtask": "Identify which spending categories are most likely to undermine the plan and suggest specific monthly limits that still leave room for occasional meals out, hobbies, and a modest Sydney social life",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Using the proposed budget, identify the three spending categories most likely to undermine our savings plan and explain which behaviours or irregular costs make them risky.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the proposed budget, identify the three spending categories most likely to undermine our savings plan. Explain which behaviours or irregular costs make them risky."
+            },
+            {
+              "turn": 8,
+              "beat": "Set practical monthly caps for eating out, hobbies, social activities, discretionary shopping, travel sinking funds, and research-related expenses that preserve occasional enjoyment without exceeding the planned savings amount.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Set practical monthly caps for eating out, hobbies, social activities, discretionary shopping, travel sinking funds, and research-related expenses. Preserve occasional enjoyment without exceeding the planned savings amount."
+            }
+          ]
+        },
+        {
+          "subtask": "Create a simple monthly routine for allocating pay, covering bills, setting aside irregular expenses, and transferring the planned savings automatically",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Design a payday routine that allocates income first to bills and essentials, then to irregular-expense sinking funds, discretionary spending, and an automatic transfer of the selected savings amount into a separate home-deposit account.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a payday routine. Allocate income first to bills and essentials, then to irregular-expense sinking funds, discretionary spending, and an automatic transfer of the selected savings amount into a separate home-deposit account."
+            },
+            {
+              "turn": 10,
+              "beat": "Give us a simple monthly review checklist and rules for temporarily reducing discretionary spending or pausing extra savings if the cautious income scenario occurs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give us a simple monthly review checklist. Include rules for temporarily reducing discretionary spending or pausing extra savings if the cautious income scenario occurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "saving for a home deposit",
+      "framing": "My spouse and I want to buy our first home in the greater Sydney area in roughly four years. We are aiming for a property costing about AUD 950,000 in today's prices and currently have AUD 48,000 in savings, no credit-card debt, and the car loan mentioned in our budget. We would prefer to keep at least six months of essential living costs untouched as an emergency reserve, and we want to compare a 20% deposit with a smaller deposit that could involve lenders mortgage insurance. Our incomes and the possibility of my research contract ending mean we need a plan that is ambitious but not fragile.",
+      "subtasks": [
+        {
+          "subtask": "Work out the deposit, likely purchase costs, and minimum cash target for a AUD 950,000 first home under both a 20% deposit strategy and a smaller-deposit strategy, using clearly stated approximate assumptions for Australian fees and taxes",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "For a first home in {home_purchase_location} bought in {when_i_want_to_buy_a_home} at {home_purchase_price} in {property_price_basis}, please calculate the deposit under {home_deposit_target} and compare it with a practical smaller-deposit option, such as 10%, including estimated lenders mortgage insurance where applicable.",
+              "target": true,
+              "placeholders": [
+                "home_purchase_location",
+                "when_i_want_to_buy_a_home",
+                "home_purchase_price",
+                "property_price_basis",
+                "home_deposit_target"
+              ],
+              "persistent": [
+                "home_purchase_location",
+                "when_i_want_to_buy_a_home",
+                "home_purchase_price",
+                "property_price_basis",
+                "home_deposit_target"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For a first home in greater Sydney, New South Wales, Australia, in roughly four years, use AUD 950,000 in today's prices. Please work out a 20% deposit and compare it with a smaller 10% deposit, including estimated lenders mortgage insurance where applicable."
+            },
+            {
+              "turn": 12,
+              "beat": "Please itemise approximate Australian and New South Wales purchase costs, including transfer duty, conveyancing, inspections, loan and registration fees, moving costs, and any first-home-buyer concessions, stating clearly which assumptions may change.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list the likely Australian and New South Wales purchase costs. Include transfer duty, conveyancing, inspections, loan and registration fees, moving costs, and any first-home-buyer concessions. Clearly note which assumptions could change."
+            },
+            {
+              "turn": 13,
+              "beat": "Please combine the deposit and one-off costs into a minimum cash target for each strategy, while keeping the emergency reserve separate rather than treating it as available for the purchase.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please add the deposit and one-off costs to get the minimum cash target for each option. Keep the emergency reserve separate, so it is not counted as available for the purchase."
+            }
+          ]
+        },
+        {
+          "subtask": "Deduct a separate six-month emergency reserve from our current savings and calculate the additional amount we would need to save for each home-buying strategy",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "I currently have {cash_savings} and want to keep an emergency reserve lasting {emergency_reserve_duration}; please estimate that reserve from essential costs in our budget, including housing, the car loan, utilities, food, insurance, and other necessities, while excluding discretionary spending.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please estimate the emergency reserve from essential costs in our budget, including housing, the car loan, utilities, food, insurance, and other necessities. Leave out discretionary spending."
+            },
+            {
+              "turn": 15,
+              "beat": "After ring-fencing the reserve, please deduct it from the available savings and calculate the additional amount needed to reach each previously calculated home-buying cash target.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After setting aside the reserve, please subtract it from my available savings. Then calculate how much more I need for each of the home-buying cash targets."
+            }
+          ]
+        },
+        {
+          "subtask": "Use the monthly savings amount from the budget to estimate whether each target is reachable in four years, including a conservative scenario with a period of reduced income",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Using my budgeted monthly saving capacity of {monthly_amount_i_can_save}, please project savings over {home_purchase_timeline} for both deposit strategies, showing the effect of keeping the emergency reserve untouched and using conservative after-tax interest assumptions.",
+              "target": true,
+              "placeholders": [
+                "monthly_amount_i_can_save",
+                "home_purchase_timeline"
+              ],
+              "persistent": [
+                "monthly_amount_i_can_save"
+              ],
+              "task_specific": [
+                "home_purchase_timeline"
+              ],
+              "restated": [
+                "home_purchase_timeline"
+              ],
+              "task_values": {
+                "home_purchase_timeline": "approximately four years"
+              },
+              "text": "Using my budgeted saving capacity of AUD 4,500 per month, please project my savings over approximately four years for both deposit options. Show the effect of leaving the emergency reserve untouched and use conservative after-tax interest assumptions."
+            },
+            {
+              "turn": 17,
+              "beat": "Because I am on a {employment_type} and my income may change in {research_contract_income_change_timing}, please model a conservative case with a period of reduced or interrupted income, while including {annual_salary} and my spouse's {annual_earnings} in the household-income assessment.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please model a conservative case with a period of reduced or interrupted income."
+            },
+            {
+              "turn": 18,
+              "beat": "Please report whether each target is reachable in the baseline and conservative cases, and show the required monthly saving rate or shortfall rather than assuming that borrowing capacity will automatically make up the difference.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please say whether each target is reachable in the baseline and conservative cases. Show the monthly saving rate needed or the shortfall. Don't assume borrowing capacity will automatically cover the difference."
+            }
+          ]
+        },
+        {
+          "subtask": "Compare sensible places for the deposit money over a four-year horizon, balancing access and protection of principal against the possibility of modest returns",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Please compare Australian high-interest savings accounts, term deposits, government-backed deposit products, and conservative cash or short-duration fixed-income options for deposit savings, focusing on capital protection, access, interest-rate risk, tax treatment, and eligibility for the Financial Claims Scheme.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please compare Australian high-interest savings accounts, term deposits, government-backed deposit products, and conservative cash or short-duration fixed-income options for saving the deposit. Focus on capital protection, access, interest-rate risk, tax treatment, and eligibility for the Financial Claims Scheme."
+            },
+            {
+              "turn": 20,
+              "beat": "Please recommend a simple allocation and liquidity schedule for money needed at different stages, explaining whether a savings account, a term-deposit ladder, or a combination best suits a first-home deposit that must not be exposed to substantial market losses.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest a simple allocation and liquidity schedule for money needed at different stages. Explain whether a savings account, a term-deposit ladder, or a combination is best for a first-home deposit that must not face substantial market losses."
+            }
+          ]
+        },
+        {
+          "subtask": "Set milestones for each year and decide when we should reassess the target property price, deposit percentage, or purchase date if our savings or employment situation changes",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Please create year-by-year milestones through the planned purchase, covering the emergency reserve, savings balance, deposit progress, debt reduction, lender-preapproval preparation, and review of likely purchase costs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please set out year-by-year milestones through the planned purchase. Cover the emergency reserve, savings balance, deposit progress, debt reduction, lender-preapproval preparation, and reviews of likely purchase costs."
+            },
+            {
+              "turn": 22,
+              "beat": "Please set objective reassessment points, such as an annual review and an earlier review after a contract-ending or income reduction, if actual savings fall materially behind the projection or the target property's affordability changes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please set objective reassessment points, such as an annual review and an earlier review after a contract-ending or income reduction. Include what to do if actual savings fall materially behind the projection or the target property's affordability changes."
+            },
+            {
+              "turn": 23,
+              "beat": "At each reassessment, please give decision rules for reducing the target property price, choosing the smaller deposit and accepting lenders mortgage insurance, extending the purchase date, or pausing the plan until employment and cash-flow risks improve.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "At each reassessment, please give decision rules for lowering the target property price, choosing the smaller deposit and accepting lenders mortgage insurance, extending the purchase date, or pausing the plan until employment and cash-flow risks improve."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "employment_type": {
+      "slot": "income.employment_type",
+      "value": "fixed-term research contract"
+    },
+    "annual_salary": {
+      "slot": "income.annual_salary",
+      "value": "AUD 118,000"
+    },
+    "annual_earnings": {
+      "slot": "spouse.annual_earnings",
+      "value": "AUD 92,000"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Sydney"
+    },
+    "monthly_housing_cost": {
+      "slot": "spending.monthly_housing_cost",
+      "value": "AUD 3,200"
+    },
+    "emergency_reserve_duration": {
+      "slot": null,
+      "value": "six months"
+    },
+    "research_contract_income_change_timing": {
+      "slot": null,
+      "value": "about 18 months"
+    },
+    "cash_savings": {
+      "slot": "savings.cash_savings",
+      "value": "AUD 48,000"
+    },
+    "main_financial_goal": {
+      "slot": "goals.main_financial_goal",
+      "value": "buy a first home in greater Sydney while maintaining a six-month emergency reserve"
+    },
+    "when_i_want_to_buy_a_home": {
+      "slot": "goals.when_i_want_to_buy_a_home",
+      "value": "roughly four years"
+    },
+    "home_deposit_target": {
+      "slot": "goals.home_deposit_target",
+      "value": "20% deposit"
+    },
+    "home_purchase_price": {
+      "slot": null,
+      "value": "AUD 950,000"
+    },
+    "home_purchase_location": {
+      "slot": null,
+      "value": "greater Sydney, New South Wales, Australia"
+    },
+    "property_price_basis": {
+      "slot": null,
+      "value": "today's prices"
+    },
+    "monthly_amount_i_can_save": {
+      "slot": "constraints.monthly_amount_i_can_save",
+      "value": "AUD 4,500 per month"
+    }
+  },
+  "fact_index": {
+    "employment_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "annual_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "annual_earnings": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "monthly_housing_cost": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "car_loan_monthly_repayment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "emergency_reserve_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "research_contract_income_change_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "cash_savings": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "main_financial_goal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "when_i_want_to_buy_a_home": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "home_deposit_target": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "home_purchase_price": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "home_purchase_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "property_price_basis": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "alternative_deposit_strategy": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "monthly_amount_i_can_save": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "home_purchase_timeline": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": [
+        16
+      ]
+    }
+  }
+}

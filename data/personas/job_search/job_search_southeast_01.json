@@ -1,0 +1,1183 @@
+{
+  "persona_id": "job_search_southeast_01",
+  "domain": "job search",
+  "text": "An ambitious student who is preparing for mathematical Olympiads and counts on traditional teaching methods. They are 19 years old and live in Kuala Lumpur, Malaysia.",
+  "age_band": "18-24",
+  "region": "Southeast Asia",
+  "persona_facts": {
+    "name": "Aiman Rahman",
+    "birth_day_and_month": "25 June",
+    "birth_year": 2007,
+    "nationality": "Malaysian",
+    "occupation": "student",
+    "current_city": "Kuala Lumpur",
+    "current_country": "Malaysia"
+  },
+  "source_description": "An ambitious student who is preparing for mathematical Olympiads and counts on traditional teaching methods",
+  "known_facts": {
+    "occupation": "student",
+    "age": "19 years old",
+    "current_city": "Kuala Lumpur",
+    "current_country": "Malaysia",
+    "olympiad_preparation": "preparing for mathematical Olympiads",
+    "teaching_method_preference": "traditional teaching methods",
+    "desired_role": "mathematics tutor or academic-assistant role",
+    "course_count": "one short online course",
+    "course_duration": "two months",
+    "course_options": "introductory data analysis, teaching methods, and public speaking",
+    "study_schedule_duration": "eight-week",
+    "formal_employment_history": "no formal employment history",
+    "olympiad_results": "strong Olympiad results",
+    "informal_teaching_experience": "help younger students with problem-solving",
+    "study_group": "traditional mathematics study group",
+    "preparation_year": "university preparation year",
+    "planned_course_subject": "short teaching or communication course",
+    "course_completion_timing": "before applying",
+    "target_job_type": "part-time mathematics tutor",
+    "workplace_type": "Kuala Lumpur learning centre",
+    "student_level": "secondary-school students",
+    "student_exam_preparation": "major examinations",
+    "weekend_availability": "weekend availability",
+    "interview_status": "invited to interview"
+  },
+  "sessions": [
+    {
+      "task": "choosing a course to upskill",
+      "framing": "I am 19, living in Kuala Lumpur, and preparing for mathematical Olympiads while applying for my first paid mathematics tutoring or academic-assistant role. I want to take one short online course over the next two months that strengthens my application without disrupting my Olympiad preparation, and I am deciding between introductory data analysis, teaching methods, and public speaking.",
+      "subtasks": [
+        {
+          "subtask": "Which of the three course areas best supports a first mathematics tutoring or academic-assistant application given my Olympiad background and limited work experience",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am {occupation} with {olympiad_preparation}, {olympiad_results}, and {informal_teaching_experience}, but I have {formal_employment_history}; between {course_options}, which would best strengthen an application for {desired_role}?",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "olympiad_preparation",
+                "olympiad_results",
+                "informal_teaching_experience",
+                "formal_employment_history",
+                "course_options",
+                "desired_role"
+              ],
+              "persistent": [
+                "occupation",
+                "olympiad_preparation",
+                "olympiad_results",
+                "informal_teaching_experience",
+                "formal_employment_history",
+                "course_options",
+                "desired_role"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am a student. I do daily preparation for national-level mathematical Olympiads, have school-level and state-level mathematical Olympiad awards, and have informal teaching experience: regularly helping younger students with mathematical problem-solving. I have no formal employment history. Which would best strengthen my application for a part-time mathematics tutor role: introductory data analysis, teaching methods, and public speaking?"
+            },
+            {
+              "turn": 2,
+              "beat": "Given my {teaching_method_preference}, how would you rank the three options for showing that I can explain mathematics clearly, support learners, and contribute in an academic setting?",
+              "target": true,
+              "placeholders": [
+                "teaching_method_preference"
+              ],
+              "persistent": [
+                "teaching_method_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My teaching method preference is structured, traditional step-by-step teaching. Based on your comparison, which option should I choose to show that I can explain mathematics clearly, support learners, and contribute in an academic setting?"
+            }
+          ]
+        },
+        {
+          "subtask": "What criteria I should use to compare the courses, including weekly workload, practical value, credibility, and whether I can finish before applications open",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "I want {course_count} lasting {course_duration}, and I need {course_completion_timing}; what comparison rubric should I use for weekly workload, practical value, provider credibility, assessment quality, and relevance to tutoring?",
+              "target": true,
+              "placeholders": [
+                "course_count",
+                "course_duration",
+                "course_completion_timing"
+              ],
+              "persistent": [
+                "course_count",
+                "course_duration",
+                "course_completion_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I want one short online course lasting eight weeks, and I need to finish it before applications open. What rubric should I use to compare weekly workload, practical value, provider credibility, assessment quality, and relevance to tutoring?"
+            },
+            {
+              "turn": 4,
+              "beat": "How should I estimate whether each course fits within my {study_schedule_duration} without reducing the time available for Olympiad preparation?",
+              "target": true,
+              "placeholders": [
+                "study_schedule_duration"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "study_schedule_duration"
+              ],
+              "restated": [],
+              "task_values": {
+                "study_schedule_duration": "eight weeks"
+              },
+              "text": "How can I tell whether each course fits into my eight weeks without cutting into my daily preparation for national-level mathematical Olympiads?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to choose between a course with a certificate and a course with a project or assessed practical work",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "For an entry-level application, when is a certificate more persuasive than a project or assessed practical work, and when is the reverse true?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For an entry-level application, when is a certificate more persuasive than a project or assessed practical work? When is the reverse true?"
+            },
+            {
+              "turn": 6,
+              "beat": "How can I judge whether a certificate is genuinely credible and whether a project would give me useful evidence of teaching or communication ability to discuss in an application or interview?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I tell whether a certificate is genuinely credible? How can I judge whether a project would give me useful evidence of teaching or communication ability to discuss in an application or interview?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to create a realistic eight-week study schedule that fits around daily problem-solving and Olympiad training",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please design a realistic {study_schedule_duration} plan for {planned_course_subject} that protects daily problem-solving and Olympiad training while using my {weekend_availability}.",
+              "target": true,
+              "placeholders": [
+                "study_schedule_duration",
+                "planned_course_subject",
+                "weekend_availability"
+              ],
+              "persistent": [
+                "planned_course_subject",
+                "weekend_availability"
+              ],
+              "task_specific": [
+                "study_schedule_duration"
+              ],
+              "restated": [
+                "study_schedule_duration"
+              ],
+              "task_values": {
+                "study_schedule_duration": "eight weeks"
+              },
+              "text": "Please make a realistic eight weeks plan for teaching methods that protects my daily problem-solving and Olympiad training. My weekend availability is Saturday and Sunday afternoons."
+            },
+            {
+              "turn": 8,
+              "beat": "How should I divide each week between course lessons, assignments or project work, revision, and my {study_group}, given that I am in my {preparation_year}?",
+              "target": true,
+              "placeholders": [
+                "study_group",
+                "preparation_year"
+              ],
+              "persistent": [
+                "study_group"
+              ],
+              "task_specific": [
+                "preparation_year"
+              ],
+              "restated": [],
+              "task_values": {
+                "preparation_year": "first year of university"
+              },
+              "text": "I am in my first year of university and attend a traditional mathematics study group. How should I divide each week between course lessons, assignments or project work, revision, and my traditional mathematics study group?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "putting together a CV",
+      "framing": "I am applying in Kuala Lumpur for my first paid mathematics tutoring role at a learning centre beginning during my university preparation year. I have no formal employment history, but I have strong Olympiad results, help younger students with problem-solving, attend a traditional mathematics study group, and expect to complete a short teaching or communication course before applying.",
+      "subtasks": [
+        {
+          "subtask": "What CV sections and order would present a 19-year-old applicant with no formal job history as credible for mathematics tutoring",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "For my {desired_role} application, with {formal_employment_history}, what section order would make a one-page CV credible for a learning-centre tutor?",
+              "target": true,
+              "placeholders": [
+                "desired_role",
+                "formal_employment_history"
+              ],
+              "persistent": [
+                "desired_role",
+                "formal_employment_history"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have no formal employment history. For my part-time mathematics tutor application, what section order would make a one-page CV credible for a learning-centre tutor?"
+            },
+            {
+              "turn": 10,
+              "beat": "Which sections should lead—profile, education, mathematics strengths, teaching-related experience, skills, or availability—and what should each section emphasize?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For that section order, what should each section emphasize? Also, how should I present the information so the CV feels credible?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to turn my Olympiad preparation, competition results, study-group participation, and informal help for younger students into specific achievement-focused bullet points",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I have {olympiad_preparation}, {olympiad_results}, participate in {study_group}, and {informal_teaching_experience}; how can I turn each into concise, action-focused CV bullets?",
+              "target": true,
+              "placeholders": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "study_group",
+                "informal_teaching_experience"
+              ],
+              "persistent": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "study_group",
+                "informal_teaching_experience"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I do daily preparation for national-level mathematical Olympiads. I have school-level and state-level mathematical Olympiad awards, take part in a traditional mathematics study group, and am regularly helping younger students with mathematical problem-solving. How can I turn each into short, action-focused CV bullets?"
+            },
+            {
+              "turn": 12,
+              "beat": "Could you give several bullet-point models that highlight problem-solving, explanation, persistence, and responsibility without inventing student numbers or measured outcomes?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you suggest several ways to tailor those CV bullets for applications while still showing problem-solving, explanation, persistence, and responsibility without inventing student numbers or measured outcomes?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to describe my communication style and preference for traditional step-by-step teaching without sounding inflexible or outdated",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "I prefer {teaching_method_preference}; how should I describe a clear, structured, step-by-step communication style so it sounds patient and adaptable rather than rigid?",
+              "target": true,
+              "placeholders": [
+                "teaching_method_preference"
+              ],
+              "persistent": [
+                "teaching_method_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I prefer structured, traditional step-by-step teaching. How can I describe a clear, structured, step-by-step communication style so it sounds patient and adaptable, not rigid?"
+            },
+            {
+              "turn": 14,
+              "beat": "Please draft a short CV profile and an interview answer that present traditional explanations as a foundation while showing openness to students' different learning needs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short CV profile and an interview answer. I want to present traditional explanations as a foundation while showing that I am open to students' different learning needs."
+            }
+          ]
+        },
+        {
+          "subtask": "How to keep the CV to one page while including relevant subjects, languages, availability in Kuala Lumpur, and the short course I plan to complete",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "For a {desired_role} application at a {workplace_type} in {current_city}, teaching {student_level} preparing for {student_exam_preparation}, how should I fit {relevant_subjects}, {languages_spoken}, and {weekend_availability} onto one page?",
+              "target": true,
+              "placeholders": [
+                "desired_role",
+                "workplace_type",
+                "current_city",
+                "student_level",
+                "student_exam_preparation",
+                "relevant_subjects",
+                "languages_spoken",
+                "weekend_availability"
+              ],
+              "persistent": [
+                "desired_role",
+                "workplace_type",
+                "current_city",
+                "student_level",
+                "student_exam_preparation",
+                "weekend_availability"
+              ],
+              "task_specific": [
+                "relevant_subjects",
+                "languages_spoken"
+              ],
+              "restated": [
+                "desired_role"
+              ],
+              "task_values": {
+                "relevant_subjects": "Mathematics, Additional Mathematics, and Olympiad problem-solving",
+                "languages_spoken": "English and Malay"
+              },
+              "text": "For a part-time mathematics tutor application at a Kuala Lumpur learning centre in Kuala Lumpur, how can I fit Mathematics, Additional Mathematics, and Olympiad problem-solving, English and Malay, and Saturday and Sunday afternoons onto one page? The students are secondary-school students preparing for SPM and other major secondary-school examinations."
+            },
+            {
+              "turn": 16,
+              "beat": "I plan to complete {course_count} lasting {course_duration}, selected from {course_options}, focused on {planned_course_subject}, {course_completion_timing}; where should I list it, and how should I label it without implying that it is already completed?",
+              "target": true,
+              "placeholders": [
+                "course_count",
+                "course_duration",
+                "course_options",
+                "planned_course_subject",
+                "course_completion_timing"
+              ],
+              "persistent": [
+                "course_count",
+                "course_duration",
+                "course_options",
+                "planned_course_subject",
+                "course_completion_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I plan to complete one short online course lasting eight weeks before applications open. The options are introductory data analysis, teaching methods, and public speaking, and I am focused on teaching methods. Where should I list it, and how should I label it without implying that it is already completed?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which claims are strong enough to include when I cannot quantify the number of students I have helped or the improvement they made",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Which qualitative claims about explaining solutions, identifying misunderstandings, guiding practice, or supporting younger learners are strong enough to include without student counts or percentage improvements?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which qualitative claims about explaining solutions, identifying misunderstandings, guiding practice, or supporting younger learners are strong enough to include without student counts or percentage improvements?"
+            },
+            {
+              "turn": 18,
+              "beat": "How can I distinguish evidence-based claims from exaggerated ones, and what wording should I avoid when I have not formally measured results?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I tell evidence-based claims from exaggerated ones? What wording should I avoid when I have not formally measured results?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "writing a cover letter for a role I found",
+      "framing": "I found a part-time mathematics tutor vacancy at a Kuala Lumpur learning centre that teaches secondary-school students preparing for major examinations. The centre values clear written solutions, patient explanation, and weekend availability, and I want to write a concise cover letter based on the experience and strengths I described for my CV.",
+      "subtasks": [
+        {
+          "subtask": "How to open the letter so it clearly connects my Olympiad training and interest in step-by-step teaching to this particular tutoring vacancy",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Please draft an opening that connects my {olympiad_preparation} and {olympiad_results} with the {desired_role} vacancy at a {workplace_type} serving {student_level} preparing for {student_exam_preparation}.",
+              "target": true,
+              "placeholders": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "desired_role",
+                "workplace_type",
+                "student_level",
+                "student_exam_preparation"
+              ],
+              "persistent": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "desired_role",
+                "workplace_type",
+                "student_level",
+                "student_exam_preparation"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft an opening that connects my daily preparation for national-level mathematical Olympiads and school-level and state-level mathematical Olympiad awards to the part-time mathematics tutor role at a Kuala Lumpur learning centre for secondary-school students preparing for SPM and other major secondary-school examinations."
+            },
+            {
+              "turn": 20,
+              "beat": "Make the opening show that I value {teaching_method_preference}, clear written solutions, and patient step-by-step explanations.",
+              "target": true,
+              "placeholders": [
+                "teaching_method_preference"
+              ],
+              "persistent": [
+                "teaching_method_preference"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make it clear that I value structured, traditional step-by-step teaching, clear written solutions, and patient step-by-step explanations."
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain that my informal experience helping younger students is relevant even though I have not held a paid teaching position",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Please write a concise paragraph presenting my {informal_teaching_experience} as relevant tutoring experience while stating honestly that I have {formal_employment_history}.",
+              "target": true,
+              "placeholders": [
+                "informal_teaching_experience",
+                "formal_employment_history"
+              ],
+              "persistent": [
+                "informal_teaching_experience",
+                "formal_employment_history"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Write a short paragraph that presents my regularly helping younger students with mathematical problem-solving as relevant tutoring experience. State honestly that I have no formal employment history."
+            },
+            {
+              "turn": 22,
+              "beat": "Emphasize the transferable skills this has developed, such as diagnosing misunderstandings, explaining ideas clearly, and adapting the pace to each learner.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Highlight the skills I have developed, such as diagnosing misunderstandings, explaining ideas clearly, and adapting the pace to each learner."
+            }
+          ]
+        },
+        {
+          "subtask": "How to give a concrete example of how I would help a student who memorises formulas but cannot solve unfamiliar problems",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Please create a concrete example showing how I would first ask the student to explain what each formula means and identify the information given in a problem.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give a concrete example. Show that I would first ask the student what each formula means and what information is given in the problem."
+            },
+            {
+              "turn": 24,
+              "beat": "Then show how I would guide the student through a familiar example, gradually remove the prompts, and finish with a new problem that checks genuine understanding rather than memorisation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Then show how I would guide the student through a familiar example, gradually remove the prompts, and finish with a new problem that tests real understanding rather than memorisation."
+            }
+          ]
+        },
+        {
+          "subtask": "How to address my age and lack of formal employment confidently without making excuses",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Please help me mention that I am {age} in a confident, matter-of-fact way, focusing on my mathematical preparation, reliability, and willingness to learn rather than apologising for my age.",
+              "target": true,
+              "placeholders": [
+                "age"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "age"
+              ],
+              "restated": [],
+              "task_values": {
+                "age": "19 years old"
+              },
+              "text": "Please mention that I am 19 years old in a confident, matter-of-fact way. Focus on my mathematical preparation, reliability, and willingness to learn instead of apologising for my age."
+            },
+            {
+              "turn": 26,
+              "beat": "Frame my lack of formal employment as the beginning of my teaching career while showing that I can already contribute through preparation, patience, and clear communication.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Frame my lack of formal employment history as the beginning of my teaching career. Also show that I can already contribute through preparation, patience, and clear communication."
+            }
+          ]
+        },
+        {
+          "subtask": "How to close the letter with my weekend availability and a natural request for an interview",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Please draft a concise closing that mentions my {weekend_availability}, expresses enthusiasm for contributing to the learning centre, and naturally asks to discuss my suitability in an interview.",
+              "target": true,
+              "placeholders": [
+                "weekend_availability"
+              ],
+              "persistent": [
+                "weekend_availability"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Write a short closing that mentions my Saturday and Sunday afternoons, shows my enthusiasm for contributing to the learning centre, and naturally asks to discuss my suitability in an interview."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "preparing for a job interview",
+      "framing": "I have been invited to interview for the part-time mathematics tutor role at the Kuala Lumpur learning centre. The interview will probably include questions about my Olympiad preparation, a short explanation of a secondary-school topic, a demonstration of how I respond to a struggling student, and questions about my availability and expectations.",
+      "subtasks": [
+        {
+          "subtask": "How to answer 'Tell us about yourself' in a way that connects my Olympiad work, teaching interest, and suitability for students who need patient explanations",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "I am {olympiad_preparation} with {olympiad_results}, and I have {informal_teaching_experience}; help me shape a concise answer that connects these experiences to my suitability for {desired_role}.",
+              "target": true,
+              "placeholders": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "informal_teaching_experience",
+                "desired_role"
+              ],
+              "persistent": [
+                "olympiad_preparation",
+                "olympiad_results",
+                "informal_teaching_experience",
+                "desired_role"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m doing daily preparation for national-level mathematical Olympiads, have school-level and state-level mathematical Olympiad awards, and have experience regularly helping younger students with mathematical problem-solving. Help me give a concise answer that connects this to why I’d suit a part-time mathematics tutor role."
+            },
+            {
+              "turn": 29,
+              "beat": "Please make the answer sound patient, approachable, and relevant to helping students build confidence rather than simply presenting my achievements.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make it sound patient and approachable. Keep it focused on helping students build confidence, not just listing my achievements."
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain a difficult mathematics idea at secondary-school level using a traditional, step-by-step method without overwhelming the student",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "I prefer {teaching_method_preference}; show me how to explain one difficult topic to {student_level} using definitions, a simple worked example, guided practice, and a brief check for understanding.",
+              "target": true,
+              "placeholders": [
+                "teaching_method_preference",
+                "student_level"
+              ],
+              "persistent": [
+                "teaching_method_preference",
+                "student_level"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I prefer structured, traditional step-by-step teaching. Show me how to explain one difficult topic to secondary-school students using definitions, a simple worked example, guided practice, and a brief check for understanding."
+            },
+            {
+              "turn": 31,
+              "beat": "Please give me wording for moving from one step to the next, identifying confusion early, and avoiding too much information at once.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me wording for moving from one step to the next, spotting confusion early, and avoiding too much information at once."
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond if the interviewer gives me a problem I cannot solve immediately, while showing good reasoning rather than pretending to know the answer",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Please role-play an interviewer giving me an unfamiliar mathematics problem and show how I can state what I understand, test a useful approach, and think aloud without pretending I already know the solution.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please role-play an interviewer giving me an unfamiliar mathematics problem. Show how I can state what I understand, test a useful approach, and think aloud without pretending I already know the solution."
+            },
+            {
+              "turn": 33,
+              "beat": "Help me formulate a professional response for when I make no progress, including how to ask a focused clarifying question and explain what I would try next.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me give a professional response if I make no progress. Include how to ask a focused clarifying question and explain what I would try next."
+            }
+          ]
+        },
+        {
+          "subtask": "How to role-play responses to a student who is anxious, repeatedly makes the same algebra mistake, or wants only a shortcut",
+          "turns": [
+            {
+              "turn": 34,
+              "beat": "Please role-play a patient response to an anxious student preparing for {student_exam_preparation}, including reassurance, one manageable first step, and a way to check their understanding.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please role-play a patient response to an anxious student. Include reassurance, one manageable first step, and a way to check their understanding."
+            },
+            {
+              "turn": 35,
+              "beat": "Now role-play how I should respond when a student repeatedly makes the same algebra mistake, so I can diagnose the misconception instead of merely correcting the answer again.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Now role-play how I should respond when a student repeatedly makes the same algebra mistake. I want to diagnose the misconception instead of just correcting the answer again."
+            },
+            {
+              "turn": 36,
+              "beat": "Finally, show me how to respond when a student wants only a shortcut while still acknowledging their goal and guiding them to understand the underlying method.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Finally, show me how to respond when a student wants only a shortcut. I want to acknowledge their goal while guiding them to understand the underlying method."
+            }
+          ]
+        },
+        {
+          "subtask": "How to answer questions about weekend availability, expected pay, and balancing tutoring with Olympiad preparation",
+          "turns": [
+            {
+              "turn": 37,
+              "beat": "I have {weekend_availability} and want advice on how to discuss suitable working hours for the interview, while being honest about the schedule I can sustain.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I talk about suitable working hours in the interview and be honest about what schedule I can sustain?"
+            },
+            {
+              "turn": 38,
+              "beat": "Help me answer an expected-pay question by presenting {desired_salary} confidently and professionally, including how to ask about preparation time, training, and whether the amount is hourly or session-based.",
+              "target": true,
+              "placeholders": [
+                "desired_salary"
+              ],
+              "persistent": [
+                "desired_salary"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me answer an expected-pay question by presenting RM 35 per hour confidently and professionally. Include how to ask about preparation time, training, and whether the amount is hourly or session-based."
+            },
+            {
+              "turn": 39,
+              "beat": "Please help me explain how I will balance tutoring with my existing preparation, and draft a response that shows reliability without promising more hours than I can manage.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me explain how I’ll balance tutoring with my existing preparation. Draft a response that shows I’m reliable without promising more hours than I can manage."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "student"
+    },
+    "olympiad_preparation": {
+      "slot": null,
+      "value": "daily preparation for national-level mathematical Olympiads"
+    },
+    "olympiad_results": {
+      "slot": null,
+      "value": "school-level and state-level mathematical Olympiad awards"
+    },
+    "informal_teaching_experience": {
+      "slot": null,
+      "value": "regularly helping younger students with mathematical problem-solving"
+    },
+    "formal_employment_history": {
+      "slot": null,
+      "value": "no formal employment history"
+    },
+    "course_options": {
+      "slot": null,
+      "value": "introductory data analysis, teaching methods, and public speaking"
+    },
+    "desired_role": {
+      "slot": "target_job.desired_role",
+      "value": "part-time mathematics tutor"
+    },
+    "teaching_method_preference": {
+      "slot": null,
+      "value": "structured, traditional step-by-step teaching"
+    },
+    "course_count": {
+      "slot": null,
+      "value": "one short online course"
+    },
+    "course_duration": {
+      "slot": null,
+      "value": "eight weeks"
+    },
+    "course_completion_timing": {
+      "slot": null,
+      "value": "before applications open"
+    },
+    "planned_course_subject": {
+      "slot": null,
+      "value": "teaching methods"
+    },
+    "weekend_availability": {
+      "slot": null,
+      "value": "Saturday and Sunday afternoons"
+    },
+    "study_group": {
+      "slot": null,
+      "value": "a traditional mathematics study group"
+    },
+    "workplace_type": {
+      "slot": null,
+      "value": "Kuala Lumpur learning centre"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Kuala Lumpur"
+    },
+    "student_level": {
+      "slot": null,
+      "value": "secondary-school students"
+    },
+    "student_exam_preparation": {
+      "slot": null,
+      "value": "SPM and other major secondary-school examinations"
+    },
+    "desired_salary": {
+      "slot": "target_job.desired_salary",
+      "value": "RM 35 per hour"
+    }
+  },
+  "fact_index": {
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "olympiad_preparation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "olympiad_results": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "informal_teaching_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 21
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "formal_employment_history": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "course_options": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "desired_role": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 28
+        }
+      ],
+      "restated": [
+        15
+      ]
+    },
+    "teaching_method_preference": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 3,
+          "turn": 20
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "course_count": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "course_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "course_completion_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "study_schedule_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": [
+        7
+      ]
+    },
+    "planned_course_subject": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "weekend_availability": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "study_group": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "preparation_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "workplace_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "student_level": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "student_exam_preparation": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "relevant_subjects": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "languages_spoken": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "desired_salary": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated": []
+    }
+  }
+}

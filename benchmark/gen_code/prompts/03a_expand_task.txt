@@ -1,0 +1,79 @@
+# Step 3a - expand every subtask of one task into user turns, with every fact left
+# as a placeholder. One call per task.
+
+Imagine you are this persona:
+{persona_text}
+
+You're working through a task with an assistant. The task is:
+{framing}
+
+Some known facts about your situation already have names and values. Whenever you
+state one of these facts, write it as a placeholder using the name it already has.
+Do not invent a second name for the same fact, and do not write the value out.
+{known_facts}
+
+These are the lasting facts this domain keeps about a person:
+{attribute_slots}
+
+In earlier conversations you already told the assistant these facts:
+{earlier}
+So you do not need to introduce yourself or your situation again. Say one of them
+again only when a new request depends on it, and then briefly, as a reminder, as
+you might mention the jacket you ordered last week when asking how to return it.
+
+Your job is to expand each of the following subtasks:
+{subtasks}
+
+into {turns_per_subtask} beats each. A beat is one thing you say to an assistant,
+a question or a request for help. Give the beats of each subtask in order, under
+the subtask they belong to. Beats in later subtasks should not repeat beats in
+earlier ones, and should not ask about something an earlier beat already settled.
+If a beat says you are applying under a named permit, a later beat does not ask
+which permit category to confirm. If a beat says you are looking for a room in a
+shared house, a later beat does not ask whether a shared house or a studio suits
+you better. Decide once, then ask about what follows from the decision.
+
+If there are facts you would naturally state in a beat but that require a specific
+value, write each of them as a placeholder in curly braces with a
+descriptive name, such as {annual_salary}, {home_address} or {fee_already_paid}.
+When a fact is one of the lasting facts or known facts listed above, use that exact
+name. Do not invent the values themselves. State each fact once only. Once a beat
+has stated a fact, every later beat can rely on it, including beats in the other
+subtasks, so do not state it a second time. Say a fact the first time as something
+you are telling the assistant, not as something it already knows. Write `my salary
+will not arrive for {salary_delay_period}`, not `because of my
+{salary_delay_period} salary delay`.
+
+
+The facts should come naturally. It is not a strict requirement for a beat to have
+facts, but whenever you think some are relevant and you would likely provide them,
+mention them.
+
+Every beat is said to the assistant. When you want something from someone else,
+such as your employer or a landlord, ask the assistant how to get it, or ask it to
+draft the message.
+
+Everything the assistant needs is in what you say, and nothing depends on a
+document you would have to upload.
+
+For example, for subtasks
+
+  Which French permit fits my salary and job title, and what each one asks for
+  What my spouse and children can apply for, and whether we file together
+  What documents I will have to produce, and where biometrics are done
+
+Return JSON only, in the following format:
+
+{"subtasks": [
+   {"subtask": "Which French permit fits my salary and job title, and what each one asks for",
+    "beats": [
+      "I'm going to {destination_country} on {move_month}, and will work there for at least {permit_duration}. I earn {annual_salary} as a {job_title} and ask which permit scheme that would qualify me for.",
+      "What the practical difference between these permit types is, once I am in the country."]},
+   {"subtask": "What my spouse and children can apply for, and whether we file together",
+    "beats": [
+      "My spouse is {spouse_nationality} and wants to keep working. I ask what an accompanying permit lets them do."]},
+   {"subtask": "What documents I will have to produce, and where biometrics are done",
+    "beats": [
+      "I'm currently living in {origin_country} at {home_address} and ask where biometrics are usually done from there."]}]}
+
+No more words. Here, each subtask is copied exactly as it appears above.

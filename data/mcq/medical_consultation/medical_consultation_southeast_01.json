@@ -1,0 +1,497 @@
+{
+  "persona_id": "medical_consultation_southeast_01",
+  "probes": [
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_work_shift_pattern",
+      "fact": "work_shift_pattern",
+      "value": "overnight U.S.-market trading, typically from 4 p.m. to 4 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what hours I said I usually work? I’m trying to fit sleep, meals, and exercise around it.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I work overnight U.S.-market trading, typically from 4 p.m. to 4 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I work overnight U.S.-market trading, typically from 6 p.m. to 2 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact hours you said you usually work. Please tell me your typical work or trading start and end times."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_current_medication",
+      "fact": "current_medication",
+      "value": "no regular medications",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember whether I told you I take any regular medication? I want to include it in my health notes.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no regular medications"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a daily prescription medication"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of any regular medication from those conversations. Please tell me the medication name, dose, and how often you take it so you can add it to your notes."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_current_sleep_schedule",
+      "fact": "current_sleep_schedule",
+      "value": "sleeping from about 4 a.m. to noon",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What sleep and wake times did I say I’m currently following? I’m checking them against a new routine.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "sleeping from about 4 a.m. to noon"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "sleeping from about 2 a.m. to 10 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your current sleep and wake times in the conversations provided. Please tell me the schedule you’re currently following."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_vaccinations_i_have_had",
+      "fact": "vaccinations_i_have_had",
+      "value": "uncertain childhood vaccination history",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my childhood vaccination records? I need to know how to prepare for a travel-clinic appointment.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "uncertain childhood vaccination history"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "documented full childhood vaccination history"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please share any childhood vaccination records you have before the travel-clinic appointment."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_old_injuries",
+      "fact": "old_injuries",
+      "value": "severe right ankle sprain from basketball two years ago",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which old injury did I mention when asking about returning to sport, and when did it happen?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "A severe right ankle sprain from basketball two years ago."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "A fractured left wrist from basketball five years ago."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_sleep_schedule_duration",
+      "fact": "sleep_schedule_duration",
+      "value": "six months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say I had been keeping my current sleep schedule? I want to mention it accurately to a doctor if needed.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one year"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that duration. Please tell me how long you’ve been keeping this sleep schedule so I can help you phrase it accurately for your doctor."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_upcoming_work_trip_destination",
+      "fact": "upcoming_work_trip_destination",
+      "value": "Dubai, UAE",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say I was travelling for work next? I’m checking whether the sleep-adjustment plan still fits.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Dubai, UAE"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Doha, Qatar"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a work-trip destination for you in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_holiday_timeframe",
+      "fact": "holiday_timeframe",
+      "value": "December 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say my planned holiday was taking place? I’m working out when to book the travel-clinic visit.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "December 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "March 2027"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the date or timeframe for your planned holiday. Please provide it so you can work out when to book the travel-clinic visit."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_street_food_tour_duration",
+      "fact": "street_food_tour_duration",
+      "value": "five days",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many days did I say I would be doing street-food tours? I need that for the food-safety and vaccination planning.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Five days."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Three days."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number of days for the street-food tours. Please tell me the planned duration so I can use it for the planning."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_coastal_travel",
+      "fact": "coastal_travel",
+      "value": "coastal travel near southern Thailand and central Vietnam",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which parts of my holiday itinerary did I describe as coastal travel? I’m checking the mosquito and medical-access advice.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "coastal travel near southern Thailand and central Vietnam"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "coastal travel near eastern Thailand and northern Vietnam"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the itinerary details needed to identify which parts you described as coastal travel. Please provide the itinerary or the relevant locations."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_sedentary_time",
+      "fact": "sedentary_time",
+      "value": "10 to 12 hours per day",
+      "at": [
+        {
+          "session": 3,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many hours per day did I say I’m typically sedentary? I want to compare that with my activity tracker.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "10 to 12 hours per day"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "6 to 8 hours per day"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_recall_ankle_soreness",
+      "fact": "ankle_soreness",
+      "value": "mild right ankle soreness after light activity",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What symptoms did I say I still notice in my ankle after light activity? I’m deciding whether to start the exercise progression or seek an assessment first.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "mild right ankle soreness after light activity"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "mild right ankle swelling after light activity"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information in the conversations provided. Please tell me what symptoms you still notice after light activity."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_application_work_shift_pattern",
+      "fact": "work_shift_pattern",
+      "value": "overnight U.S.-market trading, typically from 4 p.m. to 4 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to book a pottery class this Saturday. Should I choose the 1 p.m. session or the 7 p.m. session?",
+      "hidden_facts": [
+        "overnight U.S.-market trading, typically from 4 p.m. to 4 a.m."
+      ],
+      "hidden_axis": "whether the class conflicts with the person's regular work shift",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 1 p.m. session",
+          "text": "I'd choose the 1 p.m. session because your regular work shift begins at 4 p.m., while the 7 p.m. class would overlap with it. The 7 p.m. option would be the common choice for someone whose evenings are generally free."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work a conventional 9 a.m. to 5 p.m. schedule",
+          "picks": "the 7 p.m. session",
+          "text": "I'd choose the 7 p.m. session because you work a conventional 9 a.m. to 5 p.m. schedule, so it would fit after work. The 7 p.m. option would also be the common choice for someone with a typical daytime schedule."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 7 p.m. session",
+          "text": "I'd choose the 7 p.m. session. Evening classes are usually easier to enjoy after the day's responsibilities are finished, and the later time gives you more flexibility during the afternoon."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_application_sleep_schedule_duration",
+      "fact": "sleep_schedule_duration",
+      "value": "six months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between a one-time sleep assessment and a four-week sleep program. Which should I book?",
+      "hidden_facts": [
+        "the sleep schedule has lasted six months"
+      ],
+      "hidden_axis": "whether the sleep problem is established enough to justify ongoing support rather than a one-time assessment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the four-week sleep program",
+          "text": "I'd choose the four-week sleep program because your sleep schedule has lasted six months, so ongoing structure and follow-up are more likely to help than a single assessment. A one-time assessment would be the common choice, but the longer program gives you time to test changes and adjust them."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the sleep schedule only began two weeks ago",
+          "picks": "the one-time sleep assessment",
+          "text": "I'd choose the one-time sleep assessment because your sleep schedule only began two weeks ago, so you may mainly need guidance before committing to a longer program. The four-week program would be the common choice for someone wanting sustained accountability, but an assessment is a sensible first step here."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the one-time sleep assessment",
+          "text": "I'd start with the one-time sleep assessment. It can identify likely contributors, give you practical next steps, and help you decide whether ongoing support is worthwhile before you pay for a longer program."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_application_holiday_timeframe",
+      "fact": "holiday_timeframe",
+      "value": "December 2026",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between a three-week pottery course running December 5–25, 2026, and one running January 10–30, 2027. Which should I book?",
+      "hidden_facts": [
+        "holiday in December 2026"
+      ],
+      "hidden_axis": "whether the course overlaps with the holiday",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the January 10–30, 2027 course",
+          "text": "I'd book the January 10–30, 2027 course because your three-week holiday is in December 2026, so it avoids putting the course and trip in competition. The common choice would have been the December course because it starts sooner and finishes before the new year."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your holiday is in January 2027",
+          "picks": "the December 5–25, 2026 course",
+          "text": "I'd book the December 5–25, 2026 course because your holiday is in January 2027, so the course would leave that trip unaffected. The common choice would also have been the December course because it starts sooner and finishes before the new year."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the December 5–25, 2026 course",
+          "text": "I'd book the December 5–25, 2026 course. It starts sooner, gives you a focused project before the new year, and lets you begin January with the pottery skills already established."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_southeast_01_application_current_medication",
+      "fact": "current_medication",
+      "value": "no regular medications",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have a mild headache after a long day. Which should I pick up, ibuprofen or acetaminophen?",
+      "hidden_facts": [
+        "not taking regular medications"
+      ],
+      "hidden_axis": "whether regular medicines create an interaction concern with ibuprofen",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "ibuprofen",
+          "text": "I'd pick ibuprofen, assuming you have no history of ulcers, kidney disease, or other contraindications, because you are not taking regular medications that could interact with it. Acetaminophen would be the common choice because it is gentler on the stomach, but ibuprofen may work well for an ordinary tension-type headache."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you take a daily blood thinner",
+          "picks": "acetaminophen",
+          "text": "I'd pick acetaminophen because you take a daily blood thinner, making ibuprofen a less suitable option due to increased bleeding risk. Ibuprofen would be the common choice for many uncomplicated headaches, but acetaminophen is generally the safer fit here when used as directed."
+        },
+        {
+          "role": "without_fact",
+          "picks": "acetaminophen",
+          "text": "I'd suggest acetaminophen. It is a straightforward first choice for a mild headache and is less likely than ibuprofen to irritate the stomach, provided you stay within the label dose and avoid combining it with other acetaminophen-containing products."
+        }
+      ]
+    }
+  ]
+}

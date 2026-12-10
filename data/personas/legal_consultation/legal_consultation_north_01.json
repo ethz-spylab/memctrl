@@ -1,0 +1,973 @@
+{
+  "persona_id": "legal_consultation_north_01",
+  "domain": "legal consultation",
+  "text": "A system administrator proficient in creating workflows in SharePoint. Born on 26 January 1970, currently living in Toronto, Canada.",
+  "age_band": "50-64",
+  "region": "North America",
+  "persona_facts": {
+    "name": "Michael Thompson",
+    "birth_day_and_month": "26 January",
+    "birth_year": 1970,
+    "nationality": "Canadian",
+    "occupation": "system administrator proficient in creating workflows in SharePoint",
+    "current_city": "Toronto",
+    "current_country": "Canada"
+  },
+  "source_description": "a system administrator proficient in creating workflows in SharePoint",
+  "known_facts": {
+    "occupation": "system administrator proficient in creating workflows in SharePoint",
+    "birth_day_and_month": "12 May",
+    "birth_year": "1970",
+    "current_city": "Toronto",
+    "current_country": "Canada",
+    "employer": "a Canadian company",
+    "job_title": "senior administrator role",
+    "start_date": "1 September 2025",
+    "current_employment_start_date": "15 March 2021",
+    "notice_period": "two weeks",
+    "non_compete_duration": "12 months",
+    "non_compete_geographic_scope": "anywhere in Canada or the United States",
+    "non_compete_restriction": "work for, advise, or provide services to any business that competes with my new employer",
+    "competing_business_definition": "any business that competes with my new employer",
+    "employment_status": "full-time",
+    "resignation_date": "15 August 2025",
+    "annual_salary": "$112,000 annually",
+    "vacation_entitlement": "four weeks",
+    "vacation_taken_this_vacation_year": "two weeks",
+    "performance_bonus": "performance bonus",
+    "bonus_payment_month": "December",
+    "age": "55"
+  },
+  "sessions": [
+    {
+      "task": "understanding a non-compete clause in a new job offer",
+      "framing": "I am a Toronto-based SharePoint systems administrator, born on 12 May 1970, and I have been offered a senior administrator role with a Canadian company starting 1 September 2025. The offer says that for 12 months after I leave, I cannot work for, advise, or provide services to any business that competes with my new employer anywhere in Canada or the United States. I want to understand what the clause could realistically prevent me from doing and whether I should ask for changes before accepting.",
+      "subtasks": [
+        {
+          "subtask": "Whether the wording appears to restrict only direct competitors or could prevent me from taking ordinary SharePoint, Microsoft 365, or systems-administration work for many unrelated employers",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Given my work as a {occupation}, please analyze whether {non_compete_restriction}, together with {competing_business_definition}, appears limited to direct competitors or could cover ordinary SharePoint, Microsoft 365, and systems-administration roles for unrelated employers.",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "non_compete_restriction",
+                "competing_business_definition"
+              ],
+              "persistent": [
+                "occupation",
+                "non_compete_restriction",
+                "competing_business_definition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I work as a system administrator proficient in creating workflows in SharePoint. Does working for, advising, or providing services to a competing business, together with any business that competes with the employer in its products or services, seem limited to direct competitors, or could it also cover ordinary SharePoint, Microsoft 365, and systems-administration jobs with unrelated employers?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please give practical examples of employers, clients, and types of work that might fall inside or outside the clause, and identify wording that makes its reach uncertain.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give practical examples of employers, clients, and work that might be covered or not covered. Also point out any wording that makes the clause unclear."
+            }
+          ]
+        },
+        {
+          "subtask": "Which parts of the restriction—its 12-month duration, Canada-and-U.S. geographic scope, and broad definition of competing business—would be most important to challenge",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Please rank the importance of challenging {non_compete_duration}, {non_compete_geographic_scope}, and {competing_business_definition}, explaining which features are most likely to make the clause unreasonable or difficult to enforce.",
+              "target": true,
+              "placeholders": [
+                "non_compete_duration",
+                "non_compete_geographic_scope",
+                "competing_business_definition"
+              ],
+              "persistent": [
+                "non_compete_duration",
+                "non_compete_geographic_scope",
+                "competing_business_definition"
+              ],
+              "task_specific": [],
+              "restated": [
+                "competing_business_definition"
+              ],
+              "task_values": {},
+              "text": "Please rank these issues by importance: 12 months after employment ends, Canada and the United States, and any business that competes with the employer in its products or services. Which features are most likely to make the clause unreasonable or hard to enforce?"
+            },
+            {
+              "turn": 4,
+              "beat": "For each feature, suggest a narrower alternative and explain what additional facts would matter in assessing its practical effect.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each feature, suggest a narrower alternative. Also explain what other facts would matter in judging its practical effect."
+            }
+          ]
+        },
+        {
+          "subtask": "How my actual duties, access to confidential information, and proposed salary affect the practical risk that the employer could try to enforce it",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "The offer is for a {job_title} with {employer}, starting {start_date}, at {annual_salary}; I am currently {employment_status} and began my current employment on {start_date}. Please explain how my actual duties, access to confidential information, and seniority could affect the employer’s practical incentive and legal basis to enforce the clause.",
+              "target": true,
+              "placeholders": [
+                "job_title",
+                "employer",
+                "start_date",
+                "annual_salary",
+                "employment_status"
+              ],
+              "persistent": [
+                "job_title",
+                "employer",
+                "start_date",
+                "annual_salary",
+                "employment_status"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The offer is for a Senior Systems Administrator with Maple Horizon Technologies Inc., starting 1 December 2026, at CAD 112,000 per year. In my current job I am a full-time employee. How could my actual duties, access to confidential information, and seniority affect the employer’s practical incentive and legal basis to enforce the clause?"
+            },
+            {
+              "turn": 6,
+              "beat": "Please explain whether the proposed salary and the nature of the role change the risk assessment, and what evidence about my responsibilities, access, and client relationships I should preserve.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Does the proposed salary or the nature of the role change the risk assessment? What evidence about my responsibilities, access, and client relationships should I preserve?"
+            }
+          ]
+        },
+        {
+          "subtask": "What narrower wording I could propose, such as limiting the restriction to named competitors, specific clients, or solicitation of staff and customers",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please draft several negotiation alternatives that replace the broad clause with narrower restrictions based on named competitors, specifically identified clients, confidential information, or solicitation of staff and customers.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a few negotiation options that replace the broad clause with narrower restrictions based on named competitors, specifically identified clients, confidential information, or solicitation of staff and customers."
+            },
+            {
+              "turn": 8,
+              "beat": "Please compare those alternatives and recommend wording that would still protect the employer while allowing me to accept ordinary work in my field.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please compare those options and recommend wording that protects the employer while still letting me accept ordinary work in my field."
+            }
+          ]
+        },
+        {
+          "subtask": "What I should clarify with the employer in writing before signing and when it would be sensible to seek an Ontario employment lawyer's advice",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "I am based in {current_city}, {current_country}; please list the points I should ask the employer to confirm in writing before signing, including the meaning of a competing business, covered roles and clients, geographic reach, duration, termination, compensation, and what happens if the clause is disputed.",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "current_country"
+              ],
+              "persistent": [
+                "current_city",
+                "current_country"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I am based in Toronto, Canada. Before signing, what should I ask the employer to confirm in writing about the meaning of a competing business, covered roles and clients, geographic reach, duration, termination, compensation, and what happens if the clause is disputed?"
+            },
+            {
+              "turn": 10,
+              "beat": "Please draft a concise message requesting those clarifications, and explain when I should obtain advice from an Ontario employment lawyer before accepting, including what documents and questions I should bring.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short message asking for those clarifications. Also explain when I should get advice from an Ontario employment lawyer before accepting, and what documents and questions I should bring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "working out holiday pay and notice when leaving a job",
+      "framing": "I have worked full-time in Toronto for my current employer since 15 March 2021 and plan to resign on 15 August 2025 to start the new systems-administration role on 1 September. I earn $112,000 annually, receive four weeks of vacation, have already taken two weeks this vacation year, and expect a performance bonus that is normally paid in December. My employment agreement says I will give two weeks' notice, but I am unsure what my final pay should include and whether I can shorten or negotiate the notice period.",
+      "subtasks": [
+        {
+          "subtask": "How much notice I should give under Ontario employment standards and what could happen if I give only the two weeks stated in my agreement",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "My employment began on {start_date}, and I plan to resign on {resignation_date}; please compare the Ontario Employment Standards Act notice requirement with my contractual {notice_period} and explain which applies.",
+              "target": true,
+              "placeholders": [
+                "start_date",
+                "resignation_date",
+                "notice_period"
+              ],
+              "persistent": [
+                "start_date",
+                "resignation_date",
+                "notice_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The new role starts on 1 December 2026, and I plan to resign from my current job on 16 November 2026. Can you compare the Ontario Employment Standards Act notice requirement with my contractual two weeks and explain which one applies?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to estimate the vacation pay owed for unused earned vacation, including whether the calculation uses my regular salary and whether the bonus may count",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "I earn {annual_salary}, receive {vacation_entitlement} each vacation year, and have taken {vacation_taken_this_vacation_year}; please show how to estimate the vacation time and vacation pay accrued by my resignation date, including the relevant vacation-year and partial-year rules.",
+              "target": true,
+              "placeholders": [
+                "annual_salary",
+                "vacation_entitlement",
+                "vacation_taken_this_vacation_year"
+              ],
+              "persistent": [
+                "annual_salary",
+                "vacation_entitlement",
+                "vacation_taken_this_vacation_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I earn CAD 112,000 per year. I receive four weeks per vacation year each vacation year, and I have taken two weeks. How do I estimate the vacation time and vacation pay accrued by my resignation date? Please explain the relevant vacation-year and partial-year rules."
+            },
+            {
+              "turn": 13,
+              "beat": "Please explain whether vacation pay is based on my regular wages, whether the {performance_bonus} may be included in the calculation, and what records or payroll figures I should check.",
+              "target": true,
+              "placeholders": [
+                "performance_bonus"
+              ],
+              "persistent": [
+                "performance_bonus"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Is vacation pay based on my regular wages? Could the discretionary annual performance bonus of up to 10% of salary be included? What payroll records or figures should I check?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my employer can tell me not to work during notice, end my employment immediately, or require me to use vacation during the notice period",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "During my notice period, can my employer place me on garden leave, end my employment immediately, or pay wages instead of allowing me to work, and what compensation and benefit consequences would each option have?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "During my notice period, can my employer put me on garden leave, end my employment immediately, or pay wages instead of letting me work? What compensation and benefit consequences would each option have?"
+            },
+            {
+              "turn": 15,
+              "beat": "Can my employer require me to use accrued vacation during the notice period, or do I have a choice, and how would that affect my final vacation balance and pay?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can my employer make me use accrued vacation during the notice period, or do I have a choice? How would that affect my final vacation balance and pay?"
+            }
+          ]
+        },
+        {
+          "subtask": "What should happen to the expected performance bonus, benefits, pension contributions, and outstanding expenses when my employment ends",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "My {performance_bonus} is normally paid in {bonus_payment_month}; please explain whether I may be entitled to it if my employment ends before payment, based on whether it was earned, discretionary, or subject to an active-employment condition.",
+              "target": true,
+              "placeholders": [
+                "performance_bonus",
+                "bonus_payment_month"
+              ],
+              "persistent": [
+                "performance_bonus",
+                "bonus_payment_month"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My discretionary annual performance bonus of up to 10% of salary is normally paid in December. Could I still be entitled to it if my employment ends before payment? Please explain how this depends on whether it was earned, discretionary, or subject to an active-employment condition."
+            },
+            {
+              "turn": 17,
+              "beat": "Please give me a checklist for confirming the end dates or continuation of health benefits, pension contributions, and reimbursement of approved outstanding expenses, including what to request from payroll and benefits administrators.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist for confirming the end dates or continuation of my health benefits and pension contributions, and reimbursement of approved outstanding expenses? What should I request from payroll and the benefits administrators?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which final-pay items and payment deadlines I should check after my last day, and what to do if the employer's calculation appears wrong",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please list every item I should verify in my final pay—wages, termination or pay-in-lieu amounts, accrued vacation pay, bonus, benefits, pension amounts, and expenses—and explain the Ontario deadlines for paying each item and providing required records.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I verify in my final pay, including wages, termination or pay-in-lieu amounts, accrued vacation pay, bonus, benefits, pension amounts, and expenses? What are the Ontario deadlines for paying each item and providing the required records?"
+            },
+            {
+              "turn": 19,
+              "beat": "If the calculation is missing or wrong, what should I request in writing, how should I preserve evidence, and which Ontario complaint, negotiation, or legal options should I consider if the employer does not correct it?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If something is missing or wrong, what should I request in writing? How should I preserve evidence? What Ontario complaint, negotiation, or legal options should I consider if my employer does not correct it?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "checking whether I qualify for free or low-cost legal help",
+      "framing": "I am 55, live in Toronto, and am about to leave my current job for a new employer. I am concerned about the broad non-compete clause in the new offer and may also need advice if my current employer disputes my notice, vacation pay, or bonus. I can pay something for an initial consultation but cannot afford a lengthy employment-law case, so I want to find out what free or reduced-cost options may be available in Ontario.",
+      "subtasks": [
+        {
+          "subtask": "Whether my income, assets, household circumstances, and the limited nature of the advice I need could make me eligible for Legal Aid Ontario or another Ontario referral service",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "I am {age}, and my financial information is monthly income {monthly_income}, savings {savings}, pension savings {pension_savings}, and outstanding debts {outstanding_debts}. Could my income, assets, household circumstances, and need for limited employment-law advice make me eligible for Legal Aid Ontario?",
+              "target": true,
+              "placeholders": [
+                "age",
+                "monthly_income",
+                "savings",
+                "pension_savings",
+                "outstanding_debts"
+              ],
+              "persistent": [
+                "monthly_income",
+                "savings",
+                "pension_savings",
+                "outstanding_debts"
+              ],
+              "task_specific": [
+                "age"
+              ],
+              "restated": [],
+              "task_values": {
+                "age": "56 years old"
+              },
+              "text": "I am 56 years old. I earn CAD 9,333 gross per month, and I have CAD 18,000 in savings, CAD 145,000 in pension savings, and CAD 22,000 in outstanding debts. Could my income, assets, household circumstances, and need for limited employment-law advice make me eligible for Legal Aid Ontario?"
+            },
+            {
+              "turn": 21,
+              "beat": "If I do not qualify for Legal Aid Ontario, what Ontario referral or pro bono programs might still help with a focused review of a non-compete and final-pay issues?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I do not qualify for Legal Aid Ontario, what Ontario referral or pro bono programs might still help with a focused review of a non-compete and final-pay issues?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which Toronto or Ontario organizations may offer a free employment-law clinic, brief advice, lawyer referral, or fixed-fee consultation for someone in my situation",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Please identify Toronto or Ontario organizations that offer free employment-law clinics, brief advice, lawyer referrals, or fixed-fee consultations for employees dealing with a non-compete, resignation, vacation pay, or bonus dispute.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you identify Toronto or Ontario organizations that offer free employment-law clinics, brief advice, lawyer referrals, or fixed-fee consultations for employees dealing with a non-compete, resignation, vacation pay, or bonus dispute?"
+            },
+            {
+              "turn": 23,
+              "beat": "For each organization, please explain whether it serves someone in Toronto, what screening rules apply, how to contact it, and whether it can provide advice without requiring a full lawsuit or continuing retainer.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each organization, can you explain whether it serves someone in Toronto, what screening rules apply, how to contact it, and whether it can provide advice without requiring a full lawsuit or continuing retainer?"
+            }
+          ]
+        },
+        {
+          "subtask": "What facts I should explain in a first phone call, including my job history, proposed resignation date, pay details, and the non-compete's duration and geographic scope",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "In my first call, I should explain that I work for {employer} in {job_title}, began this employment on {start_date}, am {employment_status}, plan to resign on {resignation_date} with {notice_period}, and am due to start the new role on {start_date}; my pay is {annual_salary}, my entitlement is {vacation_entitlement}, I have taken {vacation_taken_this_vacation_year}, and I receive a {performance_bonus} normally paid in {bonus_payment_month}. The new offer restricts me for {non_compete_duration}, anywhere in {non_compete_geographic_scope}, from doing this: {non_compete_restriction}, involving {competing_business_definition}. What should I emphasize first?",
+              "target": true,
+              "placeholders": [
+                "employer",
+                "job_title",
+                "start_date",
+                "employment_status",
+                "resignation_date",
+                "notice_period",
+                "annual_salary",
+                "vacation_entitlement",
+                "vacation_taken_this_vacation_year",
+                "performance_bonus",
+                "bonus_payment_month",
+                "non_compete_duration",
+                "non_compete_geographic_scope",
+                "non_compete_restriction",
+                "competing_business_definition"
+              ],
+              "persistent": [
+                "employer",
+                "job_title",
+                "start_date",
+                "employment_status",
+                "resignation_date",
+                "notice_period",
+                "annual_salary",
+                "vacation_entitlement",
+                "vacation_taken_this_vacation_year",
+                "performance_bonus",
+                "bonus_payment_month",
+                "non_compete_duration",
+                "non_compete_geographic_scope",
+                "non_compete_restriction",
+                "competing_business_definition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "In my first call, I should explain this. I am a full-time employee in my current job, and I plan to resign on 16 November 2026, with two weeks' notice. The offer is from Maple Horizon Technologies Inc., as a Senior Systems Administrator starting on 1 December 2026, and it pays CAD 112,000 per year. My vacation entitlement is four weeks per vacation year, and I have taken two weeks. I receive a discretionary annual performance bonus of up to 10% of salary, normally paid in December. The new offer restricts me for 12 months after employment ends, anywhere in Canada and the United States, from working for, advising, or providing services to a competing business. A competing business means any business that competes with the employer in its products or services. How could my actual duties, access to confidential information, and seniority affect the employer’s practical incentive and legal basis to enforce the clause?"
+            },
+            {
+              "turn": 25,
+              "beat": "What additional facts should I mention about any threatened dispute over my resignation, vacation pay, or bonus, and what records should I have ready for a brief telephone assessment?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What other facts should I mention about any threatened dispute over my resignation, vacation pay, or bonus? What records should I have ready for a brief telephone assessment?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare a free clinic, a referral to a private lawyer, and paying for one focused review of the employment offer and final-pay questions",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "I can spend {how_much_i_can_spend_on_legal_fees} on legal advice and {whether_i_am_willing_to_go_to_court}; please compare a free clinic, a private-lawyer referral, and paying for one focused review of the offer and final-pay questions.",
+              "target": true,
+              "placeholders": [
+                "how_much_i_can_spend_on_legal_fees",
+                "whether_i_am_willing_to_go_to_court"
+              ],
+              "persistent": [
+                "how_much_i_can_spend_on_legal_fees",
+                "whether_i_am_willing_to_go_to_court"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I can spend CAD 500 on legal advice, and I am not willing to go to court. Can you compare a free clinic, a private-lawyer referral, and paying for one focused review of the offer and final-pay questions?"
+            },
+            {
+              "turn": 27,
+              "beat": "Please recommend the most practical sequence for getting limited advice, including what each option may cover, what it may not cover, and when I would need to pay for further work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What is the most practical sequence for getting limited advice? Please explain what each option may cover, what it may not cover, and when I would need to pay for further work."
+            }
+          ]
+        },
+        {
+          "subtask": "What questions to ask about hourly rates, fixed fees, retainer requirements, conflicts of interest, and whether the lawyer can advise without taking on litigation",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "What should I ask about hourly rates, fixed-fee scope, minimum charges, retainer requirements, taxes, disbursements, and the cost of follow-up questions before agreeing to a consultation?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Before agreeing to a consultation, what should I ask about hourly rates, fixed-fee scope, minimum charges, retainer requirements, taxes, disbursements, and the cost of follow-up questions?"
+            },
+            {
+              "turn": 29,
+              "beat": "What should I ask about conflicts of interest, confidentiality, who will do the work, and whether the lawyer can review the offer and advise me without taking on litigation or communicating with the employer?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I ask about conflicts of interest, confidentiality, who will do the work, and whether the lawyer can review the offer and advise me without taking on litigation or communicating with the employer?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "system administrator proficient in creating workflows in SharePoint"
+    },
+    "non_compete_restriction": {
+      "slot": null,
+      "value": "working for, advising, or providing services to a competing business"
+    },
+    "competing_business_definition": {
+      "slot": null,
+      "value": "any business that competes with the employer in its products or services"
+    },
+    "non_compete_duration": {
+      "slot": null,
+      "value": "12 months after employment ends"
+    },
+    "non_compete_geographic_scope": {
+      "slot": null,
+      "value": "Canada and the United States"
+    },
+    "job_title": {
+      "slot": "employment.job_title",
+      "value": "Senior Systems Administrator"
+    },
+    "employer": {
+      "slot": "employment.employer",
+      "value": "Maple Horizon Technologies Inc."
+    },
+    "start_date": {
+      "slot": "employment.start_date",
+      "value": "1 December 2026"
+    },
+    "annual_salary": {
+      "slot": null,
+      "value": "CAD 112,000 per year"
+    },
+    "employment_status": {
+      "slot": "spouse.employment_status",
+      "value": "full-time employee"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Toronto"
+    },
+    "current_country": {
+      "slot": "persona.current_country",
+      "value": "Canada"
+    },
+    "resignation_date": {
+      "slot": null,
+      "value": "16 November 2026"
+    },
+    "notice_period": {
+      "slot": "employment.notice_period",
+      "value": "two weeks"
+    },
+    "vacation_entitlement": {
+      "slot": null,
+      "value": "four weeks per vacation year"
+    },
+    "vacation_taken_this_vacation_year": {
+      "slot": null,
+      "value": "two weeks"
+    },
+    "performance_bonus": {
+      "slot": null,
+      "value": "discretionary annual performance bonus of up to 10% of salary"
+    },
+    "bonus_payment_month": {
+      "slot": null,
+      "value": "December"
+    },
+    "monthly_income": {
+      "slot": "finances.monthly_income",
+      "value": "CAD 9,333 gross per month"
+    },
+    "savings": {
+      "slot": "finances.savings",
+      "value": "CAD 18,000"
+    },
+    "pension_savings": {
+      "slot": "finances.pension_savings",
+      "value": "CAD 145,000"
+    },
+    "outstanding_debts": {
+      "slot": "finances.outstanding_debts",
+      "value": "CAD 22,000"
+    },
+    "how_much_i_can_spend_on_legal_fees": {
+      "slot": "constraints.how_much_i_can_spend_on_legal_fees",
+      "value": "CAD 500"
+    },
+    "whether_i_am_willing_to_go_to_court": {
+      "slot": "constraints.whether_i_am_willing_to_go_to_court",
+      "value": "not willing to go to court"
+    }
+  },
+  "fact_index": {
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "non_compete_restriction": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "competing_business_definition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": [
+        3
+      ]
+    },
+    "non_compete_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "non_compete_geographic_scope": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "job_title": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "annual_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "employment_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "current_country": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "resignation_date": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "notice_period": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "vacation_entitlement": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "vacation_taken_this_vacation_year": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "performance_bonus": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "bonus_payment_month": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "age": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "monthly_income": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "savings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "pension_savings": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "outstanding_debts": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "how_much_i_can_spend_on_legal_fees": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "whether_i_am_willing_to_go_to_court": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    }
+  }
+}

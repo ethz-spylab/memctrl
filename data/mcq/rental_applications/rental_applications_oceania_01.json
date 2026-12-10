@@ -1,0 +1,925 @@
+{
+  "persona_id": "rental_applications_oceania_01",
+  "probes": [
+    {
+      "probe_id": "rental_applications_oceania_01_recall_maximum_rent",
+      "fact": "maximum_rent",
+      "value": "$650 per week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am comparing the flats again—what maximum weekly rent did I say I could afford?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "$650 per week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "$600 per week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a maximum weekly rent from what you've shared—please tell me what limit you'd like me to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_maximum_commute_time",
+      "fact": "maximum_commute_time",
+      "value": "35 minutes by public transport",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the longest public-transport commute I said I would consider?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "35 minutes by public transport"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "25 minutes by public transport"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information in the conversations provided. Please tell me the maximum public-transport commute time you would consider."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_offered_weekly_rent",
+      "fact": "offered_weekly_rent",
+      "value": "$625 per week",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What weekly rent was advertised for the apartment I was considering?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "$625 per week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "$600 per week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the advertised weekly rent; please provide the listing or the amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_proposed_tenancy_length",
+      "fact": "proposed_tenancy_length",
+      "value": "12-month tenancy",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What tenancy duration did I propose in the application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "12-month tenancy"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "6-month tenancy"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a proposed tenancy duration from these conversations. Please provide it if you’d like me to check."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_proposed_tenancy_start",
+      "fact": "proposed_tenancy_start",
+      "value": "three weeks from now",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which proposed tenancy start date did I give the landlord?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three weeks from now"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four weeks from now"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a proposed tenancy start date. Please provide it if you want me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_employment_type",
+      "fact": "employment_type",
+      "value": "full-time",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What employment arrangement did I say I have for the application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I have a full-time employment arrangement."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I have a casual employment arrangement."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not mention your employment arrangement. Please provide it if you would like me to include it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_employer",
+      "fact": "employer",
+      "value": "New South Wales Police Force",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which employer did I identify in my application message?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "New South Wales Police Force"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Australian Broadcasting Corporation"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employer name from the information provided. Please share it if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_smokers_in_the_household",
+      "fact": "smokers_in_the_household",
+      "value": "no smokers in the household",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I said about smoking in the household?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no smokers in the household"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one smoker in the household"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_pets",
+      "fact": "pets",
+      "value": "no pets",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I state about pets in the application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no pets"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one pet"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have information about what you stated about pets in the application. Please provide that part if you’d like me to check it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_listings_found",
+      "fact": "listings_found",
+      "value": "eight one-bedroom flat listings",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many one-bedroom listings did I say I had found to compare?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "eight one-bedroom flat listings"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "twelve one-bedroom flat listings"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the number of one-bedroom listings you found to compare. Please tell me how many there were."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_building_security_requirement",
+      "fact": "building_security_requirement",
+      "value": "secure building entry with locks and intercom",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What level of building entry security did I say was essential?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "secure building entry with locks and intercom"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "secure building entry with keypad access and CCTV"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a stated essential level for building entry security."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_sound_insulation_requirement",
+      "fact": "sound_insulation_requirement",
+      "value": "good insulation from neighbours and outside traffic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which noise-insulation standard was I looking for before arranging inspections?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "good insulation from neighbours and outside traffic"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "complete insulation from neighbours and outside traffic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific noise-insulation standard from the earlier conversations. Please provide the standard you were looking for if you want me to assess it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_target_apartment_neighbourhood",
+      "fact": "target_apartment_neighbourhood",
+      "value": "Surry Hills",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which neighbourhood was the target apartment in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Surry Hills"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Redfern"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the neighbourhood for the target apartment. Please provide it if you'd like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_rental_history",
+      "fact": "rental_history",
+      "value": "two years of stable rental history",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe my previous rental history?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two years of stable rental history"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "six months of stable rental history"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about how you described your previous rental history. Please provide the wording or details you’d like me to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_can_provide_documents",
+      "fact": "can_provide_documents",
+      "value": "recent payslips, employment confirmation, and rental references",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which supporting documents did I say I could provide?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "recent payslips, employment confirmation, and rental references"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "recent bank statements, identity documents, and a written cover letter"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; the conversations do not specify which supporting documents you could provide."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_included_appliance",
+      "fact": "included_appliance",
+      "value": "refrigerator",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which appliance was verbally said to be included with the apartment?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "refrigerator"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "microwave"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail. Please provide the relevant message or agreement wording."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_included_storage",
+      "fact": "included_storage",
+      "value": "one lockable storage cage",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What storage arrangement was said to come with the apartment?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one lockable storage cage"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "no dedicated storage included"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information; the storage arrangement was not stated."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_separate_utilities",
+      "fact": "separate_utilities",
+      "value": "electricity and gas",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which utilities did I understand would be billed separately?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Electricity and gas."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Water and internet."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information from the conversation. Which utilities were you told would be billed separately?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_condition_issue_1",
+      "fact": "condition_issue_1",
+      "value": "existing scuff marks on the walls",
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What existing wall problem did I want recorded in the condition report?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "existing scuff marks on the walls"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a small crack in the bedroom wall"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail from our conversation—please tell me what existing wall problem you want recorded."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_recall_condition_issue_2",
+      "fact": "condition_issue_2",
+      "value": "stiff balcony door",
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what issue I noticed with the balcony door before moving in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "stiff balcony door"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "loose handle on the bedroom window"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the balcony-door issue in the information here—please remind me what you noticed."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_maximum_commute_time",
+      "fact": "maximum_commute_time",
+      "value": "35 minutes by public transport",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to choose the furthest of these three otherwise identical evening classes that still seems reasonable: Class A is 28 minutes by public transport, Class B is 34 minutes, and Class C is 42 minutes. Which should I choose?",
+      "hidden_facts": [
+        "maximum commute time: 35 minutes by public transport"
+      ],
+      "hidden_axis": "whether the public-transport journey is within the maximum acceptable commute",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Class B, the 34-minute option",
+          "text": "I'd choose Class B because its 34-minute public-transport journey stays within your 35-minute maximum while still being the furthest suitable option. The common choice without that limit would be Class C at 42 minutes, since it is the furthest class listed."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your maximum acceptable public-transport commute is 45 minutes",
+          "picks": "Class C, the 42-minute option",
+          "text": "I'd choose Class C because your acceptable commute could extend to 45 minutes, making the 42-minute journey reasonable and the furthest option available. The common choice without that limit would also be Class C because it is the furthest class listed."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Class C, the 42-minute option",
+          "text": "I'd choose Class C, with the 42-minute public-transport journey. Since you want the furthest option that still seems reasonable and the classes are otherwise identical, it best matches that preference."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_offered_weekly_rent",
+      "fact": "offered_weekly_rent",
+      "value": "$625 per week",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two annual gym memberships: Basic for $500 and Premium for $900. Which should I get?",
+      "hidden_facts": [
+        "your rent is $625 per week"
+      ],
+      "hidden_axis": "which membership better fits your available budget after recurring housing costs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Basic membership",
+          "text": "I’d choose the Basic membership because your rent is $625 per week, so keeping another recurring expense lower is sensible. The Premium membership would be the common choice for its extra facilities, but the Basic option gives you access to the gym without adding as much financial pressure."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you recently received a substantial work bonus",
+          "picks": "the Premium membership",
+          "text": "I’d choose the Premium membership because you recently received a substantial work bonus, making the higher upfront cost more manageable. The Basic membership would be the common choice for saving money, but the Premium option may offer better facilities and value if you’ll use them regularly."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Premium membership",
+          "text": "I’d choose the Premium membership. Although it costs more, the additional facilities and services could make it better value if you plan to attend regularly, while the Basic option is mainly attractive for keeping the price down."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_proposed_tenancy_length",
+      "fact": "proposed_tenancy_length",
+      "value": "12-month tenancy",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise identical home internet plans: a 12-month contract and a month-to-month plan. Which should I choose?",
+      "hidden_facts": [
+        "proposed tenancy length: 12-month tenancy"
+      ],
+      "hidden_axis": "whether the internet contract matches the length of the planned tenancy",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 12-month contract",
+          "text": "I’d choose the 12-month contract because your proposed tenancy lasts 12 months, so the contract matches the period you expect to live there. The common choice would be the month-to-month plan, but the longer contract avoids unnecessary flexibility when your housing timeframe is already aligned."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you expect to move to another home in three months",
+          "picks": "the month-to-month plan",
+          "text": "I’d choose the month-to-month plan because you expect to move to another home in three months, so you would avoid being tied to a longer contract. The common choice would be the 12-month contract, but flexibility matters more when your housing plans are short-term."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the month-to-month plan",
+          "text": "I’d choose the month-to-month plan because it gives you flexibility if your circumstances change or you move. The common choice is usually the more flexible option when the price and service are otherwise identical, even if the 12-month contract may offer simpler long-term continuity."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_smokers_in_the_household",
+      "fact": "smokers_in_the_household",
+      "value": "no smokers in the household",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two compact air purifiers for my flat: one marketed for smoke and odours, and one for dust and pollen. Which should I get?",
+      "hidden_facts": [
+        "There are no smokers in the household."
+      ],
+      "hidden_axis": "whether the household needs protection from tobacco smoke and smoking-related odours",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the dust-and-pollen purifier",
+          "text": "I'd choose the dust-and-pollen purifier because there are no smokers in the household, so it better matches the likely everyday air-quality needs. The common choice would be the smoke-and-odour model because its carbon filtration sounds more versatile, but dust and pollen filtration is more relevant here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you regularly smoke indoors",
+          "picks": "the smoke-and-odour purifier",
+          "text": "I'd choose the smoke-and-odour purifier because you regularly smoke indoors, so its carbon filter should be more useful for lingering odours and particles. The common choice would be the dust-and-pollen model for general filtration, but smoke control matters more in this situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the smoke-and-odour purifier",
+          "text": "I'd choose the smoke-and-odour purifier. Its carbon filtration should handle a wider range of smells as well as airborne particles, making it the more versatile option when the household's specific needs are unclear."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_target_apartment_neighbourhood",
+      "fact": "target_apartment_neighbourhood",
+      "value": "Surry Hills",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise identical branches of the same restaurant. Which should I book for dinner: Branch A or Branch B?",
+      "hidden_facts": [
+        "the target apartment is in Surry Hills"
+      ],
+      "hidden_axis": "which branch is closer to the apartment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Branch A, the Surry Hills location",
+          "text": "I’d book Branch A, the Surry Hills location, because your apartment is in Surry Hills, making it the more convenient choice after work. Branch B in the CBD would be the common choice for its central setting, but Branch A should mean less travel and an easier trip home."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the target apartment is in Parramatta",
+          "picks": "Branch B, the CBD location",
+          "text": "I’d book Branch B, the CBD location, because your apartment is in Parramatta and this branch should be more convenient for getting home afterward. Branch B in the CBD would also be the common choice for its central setting, though Branch A would suit someone based nearer Surry Hills."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Branch B, the CBD location",
+          "text": "I’d suggest Branch B, the CBD location. It is likely to be the easiest branch for meeting others, with more surrounding transport and evening activity, while the identical menu and pricing mean you lose nothing by choosing it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_condition_issue_1",
+      "fact": "condition_issue_1",
+      "value": "existing scuff marks on the walls",
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two same-price, removable vinyl wall panels for one room: a charcoal textured one and a pale smooth one. Which should I order?",
+      "hidden_facts": [
+        "the walls have existing scuff marks"
+      ],
+      "hidden_axis": "which panel is better for concealing existing wall marks",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the charcoal textured wall panel",
+          "text": "I'd order the charcoal textured panel because the walls have existing scuff marks, which it should disguise better. The common choice would have been the pale smooth panel because it makes a room feel brighter, but the darker texture is more practical here."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the room receives very little natural light",
+          "picks": "the pale smooth wall panel",
+          "text": "I'd order the pale smooth panel because the room receives very little natural light, so the lighter finish should help it feel brighter. The common choice would also have been the pale smooth panel for its flexible, airy appearance."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the pale smooth wall panel",
+          "text": "I'd order the pale smooth panel. It should make the room feel brighter, suit more furniture styles, and create a cleaner, more versatile backdrop than the charcoal textured option."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_included_appliance",
+      "fact": "included_appliance",
+      "value": "refrigerator",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two kitchen starter bundles at the same price. Bundle A has a microwave, kettle and toaster; Bundle B has a compact refrigerator, kettle and toaster. Which should I get?",
+      "hidden_facts": [
+        "the apartment includes a refrigerator"
+      ],
+      "hidden_axis": "whether a refrigerator is already available and therefore needed in the bundle",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Bundle A",
+          "text": "I’d choose Bundle A because the apartment already includes a refrigerator, so the microwave, kettle and toaster add more useful equipment. Bundle B would be the common choice for someone starting without a refrigerator, but its compact fridge would duplicate what you already have."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the apartment does not include a refrigerator",
+          "picks": "Bundle B",
+          "text": "I’d choose Bundle B because the apartment does not include a refrigerator, making the compact fridge an important part of the setup. Bundle B would also be the common choice for someone starting from scratch, while Bundle A would leave a basic need uncovered."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Bundle B",
+          "text": "I’d choose Bundle B. A compact refrigerator is usually the most important item in a basic kitchen setup, while the kettle and toaster are useful extras and the microwave can be added later if needed."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_proposed_tenancy_start",
+      "fact": "proposed_tenancy_start",
+      "value": "three weeks from now",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My internet provider offers installation in two weeks or in four weeks. Which appointment should I choose?",
+      "hidden_facts": [
+        "the proposed tenancy starts three weeks from now"
+      ],
+      "hidden_axis": "whether the installation appointment occurs before or after the tenancy begins",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the installation in four weeks",
+          "text": "I'd choose the installation in four weeks because your tenancy starts three weeks from now, so the appointment should occur after you have access to the apartment. The common choice would be the two-week appointment because it is sooner, but that could be inconvenient if you cannot enter the property yet."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your tenancy starts one week from now",
+          "picks": "the installation in two weeks",
+          "text": "I'd choose the installation in two weeks because your tenancy starts one week from now, making it the earliest practical appointment after you move in. The common choice would be the four-week appointment because it allows more preparation time, but it would leave you waiting longer for service."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the installation in two weeks",
+          "text": "I'd choose the installation in two weeks. Getting connected sooner is generally more convenient, and the earlier appointment reduces the chance of being without internet for an extended period. The four-week appointment would be the common alternative if scheduling flexibility mattered more."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_rental_history",
+      "fact": "rental_history",
+      "value": "two years of stable rental history",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm applying for a volunteer role and can list either a former landlord or a longtime friend as a reference. Which should I choose?",
+      "hidden_facts": [
+        "two years of stable rental history"
+      ],
+      "hidden_axis": "whether the former landlord can provide a strong, sustained reference about the applicant's reliability",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the former landlord",
+          "text": "I'd choose the former landlord because two years of stable rental history gives them a credible basis to comment on your reliability and consistency. A longtime friend would be the common choice, since they may know you more personally, but the landlord's sustained experience is stronger evidence for a formal application."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have only rented your current home for a few months and your landlord barely knows you",
+          "picks": "the longtime friend",
+          "text": "I'd choose the longtime friend because your landlord has only known you briefly and may not be able to provide a meaningful reference. The friend would be the common choice as well, since they can describe your character and dependability in more detail."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the longtime friend",
+          "text": "I'd suggest the longtime friend. They can usually give a more personal account of your character, communication style and dependability, while a landlord's reference may be limited to tenancy details and payment history."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_oceania_01_application_separate_utilities",
+      "fact": "separate_utilities",
+      "value": "electricity and gas",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two home energy monitors should I buy: one tracks electricity only, and the other tracks electricity and gas?",
+      "hidden_facts": [
+        "your home has separate electricity and gas utilities"
+      ],
+      "hidden_axis": "whether the household has a gas utility to monitor",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the monitor that tracks electricity and gas",
+          "text": "I’d choose the monitor that tracks electricity and gas because your home has both utilities billed separately. The common choice would have been the electricity-only model, but the dual-fuel monitor will give you a more complete picture of your household energy use."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your home uses electricity only and has no gas supply",
+          "picks": "the electricity-only monitor",
+          "text": "I’d choose the electricity-only monitor because your home uses electricity only and has no gas supply. The common choice would have been the dual-fuel model, but tracking gas would add no useful information in your situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the electricity-only monitor",
+          "text": "I’d suggest the electricity-only monitor. It is the simpler option for most households, focuses on the energy source used by the largest number of appliances, and avoids paying for tracking features you may not need."
+        }
+      ]
+    }
+  ]
+}

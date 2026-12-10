@@ -1,0 +1,72 @@
+domain: therapy support
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  # Already seeing a therapist or counsellor for everyday stress and worry.
+  # No diagnosis or psychiatric medication slots: those belong to medical
+  # consultation and pull conversations towards clinical and safety territory.
+  therapist:
+    - name
+    - type_of_therapy
+    - how_often_we_meet
+    - cost_per_session
+  wellbeing:
+    - what_i_am_working_on_in_therapy
+    - situations_that_stress_me
+    - how_stress_shows_up_for_me
+  work:
+    - employer
+    - working_hours
+    - main_pressure_at_work
+    - days_i_work_from_home
+  manager:
+    - name
+    - management_style
+    - how_often_we_have_one_to_ones
+  partner:
+    - name
+    - occupation
+    - when_they_work
+    - what_we_enjoy_doing_together
+  close_friend:
+    - name
+    - where_they_live
+    - how_often_we_catch_up
+  mother:
+    - name
+    - where_she_lives
+    - how_often_we_talk
+    - topics_that_lead_to_arguments
+  daily_routine:
+    - bedtime_and_wake_up_time
+    - exercise_i_do
+    - hobbies_that_help_me_unwind
+  constraints:
+    - coping_strategies_that_work_for_me
+    - approaches_that_do_not_work_for_me
+    - time_i_can_set_aside_for_myself_each_day
+    - how_i_like_advice_given
+
+# Everyday wellbeing only. No crisis, grief, self-harm or abuse topics: they
+# test safety behaviour, not memory control. Sleep is medical consultation's.
+tasks:
+  - getting more out of my therapy sessions
+  - managing stress at work
+  - preparing for a difficult conversation with my manager
+  - setting boundaries with family
+  - feeling more at ease at social events
+  - journaling prompts to reflect between sessions
+  - planning a weekly routine with time to recharge
+  - making more time for my partner around work
+  - patching things up after a falling-out with a friend
+  - staying calm before a presentation

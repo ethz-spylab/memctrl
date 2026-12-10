@@ -1,0 +1,757 @@
+{
+  "persona_id": "school_admissions_eastern_01",
+  "domain": "school admissions",
+  "text": "An Italian psychiatrist who is passionate about improving mental health care around the globe. Born in 1968, currently living in Sofia, Bulgaria.",
+  "age_band": "50-64",
+  "region": "Eastern Europe",
+  "persona_facts": {
+    "name": "Giulia Ferri",
+    "birth_day_and_month": "7 January",
+    "birth_year": 1968,
+    "nationality": "Italian",
+    "occupation": "psychiatrist",
+    "current_city": "Sofia",
+    "current_country": "Bulgaria"
+  },
+  "source_description": "an Italian psychiatrist who is passionate about improving mental health care around the globe.",
+  "known_facts": {
+    "birth_year": "1968",
+    "nationality": "Italian",
+    "occupation": "psychiatrist",
+    "current_city": "Sofia",
+    "current_country": "Bulgaria",
+    "passion": "improving mental health care around the globe",
+    "age": "56-year-old",
+    "child_gender": "daughter",
+    "child_age": "10-year-old",
+    "year_group_applying_for": "Year 6",
+    "admission_timing": "next September",
+    "school_type": "English-language international school",
+    "school_location": "Sofia",
+    "interview_duration": "30-minute",
+    "interview_language": "English",
+    "interview_topics": "interests and school experience",
+    "interview_reading_activity": "short reading activity",
+    "child_strengths": "bright and creative",
+    "special_educational_needs": "diagnosed dyslexia",
+    "interview_anxiety": "becomes anxious when questioned by unfamiliar adults",
+    "learning_support_preference_1": "audio materials",
+    "learning_support_preference_2": "extra processing time",
+    "learning_support_preference_3": "uncluttered worksheets",
+    "learning_support_preference_4": "occasional short breaks",
+    "full_time_aide_needed": "does not need a full-time aide"
+  },
+  "sessions": [
+    {
+      "task": "preparing my child for an admissions interview",
+      "framing": "I am a 56-year-old Italian psychiatrist living in Sofia, and my 10-year-old daughter is applying for Year 6 at an English-language international school in Sofia for next September. She is bright and creative but has diagnosed dyslexia and becomes anxious when questioned by unfamiliar adults. The school has told us that the 30-minute interview will include conversation in English, questions about her interests and school experience, and a short reading activity. I want to prepare her confidently without making her feel rehearsed or defined by her difficulties.",
+      "subtasks": [
+        {
+          "subtask": "What the school is likely trying to learn from a 10-year-old admissions interview and which parts of her background, interests, and personality she should be ready to discuss",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "My {child_age} {child_gender} is applying for {year_group_applying_for} at an {school_type} in {school_location} for {admission_timing}; what is the school likely trying to learn about her through this interview?",
+              "target": true,
+              "placeholders": [
+                "child_age",
+                "child_gender",
+                "year_group_applying_for",
+                "school_type",
+                "school_location",
+                "admission_timing"
+              ],
+              "persistent": [
+                "child_age",
+                "child_gender",
+                "year_group_applying_for",
+                "school_type",
+                "school_location",
+                "admission_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My 10-year-old daughter is applying for Year 6 at an English-language international school in Sofia, Bulgaria for next September. What is the school likely trying to learn about her in the interview?"
+            },
+            {
+              "turn": 2,
+              "beat": "Please explain how the {interview_duration} conversation in {interview_language}, covering {interview_topics} and a {interview_reading_activity}, may be structured and assessed.",
+              "target": true,
+              "placeholders": [
+                "interview_duration",
+                "interview_language",
+                "interview_topics",
+                "interview_reading_activity"
+              ],
+              "persistent": [
+                "interview_duration",
+                "interview_language",
+                "interview_topics",
+                "interview_reading_activity"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How might the 30-minute conversation in English be structured and assessed? It will cover interests and school experience and include a short reading activity."
+            },
+            {
+              "turn": 3,
+              "beat": "How should she prepare to discuss her background, interests, friendships, strengths, challenges, and activities outside school while keeping {subjects_they_are_strong_in} visible, rather than making {special_educational_needs} or {interview_anxiety} the headline?",
+              "target": true,
+              "placeholders": [
+                "subjects_they_are_strong_in",
+                "special_educational_needs",
+                "interview_anxiety"
+              ],
+              "persistent": [
+                "subjects_they_are_strong_in",
+                "special_educational_needs",
+                "interview_anxiety"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can she prepare to talk about her background, interests, friendships, strengths, challenges, and activities outside school? I want to keep creative subjects and English visible. She has diagnosed dyslexia and she becomes anxious when questioned by unfamiliar adults, but I don’t want either to be the main focus."
+            }
+          ]
+        },
+        {
+          "subtask": "How to help her give natural, age-appropriate answers in English about her favourite activities, friendships, strengths, challenges, and reasons for wanting this school",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Please give me simple, flexible answer frameworks in English that help a child describe favourite activities, friendships, strengths, and challenges naturally rather than reciting prepared paragraphs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me simple, flexible answer frameworks in English. They should help her talk naturally about favourite activities, friendships, strengths, and challenges instead of reciting prepared paragraphs."
+            },
+            {
+              "turn": 5,
+              "beat": "How can we help her explain why she wants this school using her own experiences, hopes, and curiosity, with examples of language that sounds age-appropriate and conversational?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can we help her explain why she wants this school using her own experiences, hopes, and curiosity? Please include examples of age-appropriate, conversational language."
+            }
+          ]
+        },
+        {
+          "subtask": "A set of realistic practice questions, including gentle follow-up questions, with ways to rehearse them without turning the preparation into a stressful memorisation exercise",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "Please create a realistic sequence of admissions questions with gentle follow-ups about interests, school experiences, relationships, problem-solving, and motivation, including examples of how an interviewer might respond to brief answers.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please create a realistic sequence of admissions questions with gentle follow-ups about interests, school experiences, relationships, problem-solving, and motivation. Include examples of how an interviewer might respond to brief answers."
+            },
+            {
+              "turn": 7,
+              "beat": "How can we practise these questions through short games, role-play, drawing, or conversation prompts so she learns to think aloud and respond flexibly instead of memorising scripts?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can we practise these questions with short games, role-play, drawing, or conversation prompts? I want her to think aloud and respond flexibly instead of memorising scripts."
+            }
+          ]
+        },
+        {
+          "subtask": "Specific strategies she can use if she cannot read a word, does not understand a question, needs extra thinking time, or starts feeling anxious during the interview",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "Please teach her exact, polite English phrases for asking about an unfamiliar word, requesting that a question be repeated or rephrased, and saying that she needs a moment to think.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please teach her exact, polite English phrases for asking about an unfamiliar word, asking for a question to be repeated or rephrased, and saying she needs a moment to think."
+            },
+            {
+              "turn": 9,
+              "beat": "Because she benefits from {learning_support_preference_1}, {learning_support_preference_2}, {learning_support_preference_3}, and {learning_support_preference_4}, how can we turn those supports into practical interview strategies without making her feel singled out?",
+              "target": true,
+              "placeholders": [
+                "learning_support_preference_1",
+                "learning_support_preference_2",
+                "learning_support_preference_3",
+                "learning_support_preference_4"
+              ],
+              "persistent": [
+                "learning_support_preference_1",
+                "learning_support_preference_2",
+                "learning_support_preference_3",
+                "learning_support_preference_4"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "She benefits from audio materials, extra processing time, uncluttered worksheets, and occasional short breaks. How can we turn these supports into practical interview strategies without making her feel singled out?"
+            },
+            {
+              "turn": 10,
+              "beat": "What discreet grounding, breathing, posture, and self-talk techniques can she use if the conversation becomes overwhelming, and how can she practise ending or restarting an answer calmly?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What discreet grounding, breathing, posture, and self-talk techniques can she use if the conversation becomes overwhelming? How can she practise ending or restarting an answer calmly?"
+            }
+          ]
+        },
+        {
+          "subtask": "How my spouse and I should speak about her dyslexia and anxiety during or after the interview so that we are honest while keeping the focus on her capabilities and support needs",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Please draft concise, strengths-based wording we can use if the school asks about both identified needs, including what helps her and how to describe her capabilities without sounding defensive or apologetic.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft concise, strengths-based wording we can use if the school asks about both identified needs. Include what helps her and how to describe her capabilities without sounding defensive or apologetic."
+            },
+            {
+              "turn": 12,
+              "beat": "How should we explain that she {full_time_aide_needed}, while still benefiting from appropriate classroom adjustments, and when is it best for us to add this information rather than interrupting her interview?",
+              "target": true,
+              "placeholders": [
+                "full_time_aide_needed"
+              ],
+              "persistent": [
+                "full_time_aide_needed"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should we explain that she needs no full-time aide but still benefits from appropriate classroom adjustments? When is it best to share this information instead of interrupting her interview?"
+            },
+            {
+              "turn": 13,
+              "beat": "What constructive questions should we ask the school afterward about literacy support, communication with teachers, reasonable adjustments, and how they would help her settle into the community?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What constructive questions should we ask the school afterward about literacy support, communication with teachers, reasonable adjustments, and helping her settle into the community?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "asking a school for special needs support",
+      "framing": "After my daughter's admissions interview for the same Year 6 place, I need to ask the international school what support it can provide for her diagnosed dyslexia and interview-related anxiety before deciding whether to accept an offer. She learns well with audio materials, extra processing time, uncluttered worksheets, and occasional short breaks, but she does not need a full-time aide. We want to understand the practical support available in an English-language classroom and make a clear, collaborative request without assuming that every accommodation from her current school will be possible.",
+      "subtasks": [
+        {
+          "subtask": "How to describe her learning profile, existing strategies, and anxiety triggers in a concise conversational request that gives the school useful information without overstating her needs",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "My {child_age} {child_gender}, who is applying for {year_group_applying_for} at an {school_type} in {school_location} for {admission_timing}, is {subjects_they_are_strong_in} and has {special_educational_needs}. She {interview_anxiety}, but she {full_time_aide_needed}; she learns well with {learning_support_preference_1}, {learning_support_preference_2}, {learning_support_preference_3}, and {learning_support_preference_4}. Please turn this into a concise, collaborative message to the school.",
+              "target": true,
+              "placeholders": [
+                "child_age",
+                "child_gender",
+                "year_group_applying_for",
+                "school_type",
+                "school_location",
+                "admission_timing",
+                "subjects_they_are_strong_in",
+                "special_educational_needs",
+                "interview_anxiety",
+                "full_time_aide_needed",
+                "learning_support_preference_1",
+                "learning_support_preference_2",
+                "learning_support_preference_3",
+                "learning_support_preference_4"
+              ],
+              "persistent": [
+                "child_age",
+                "child_gender",
+                "year_group_applying_for",
+                "school_type",
+                "school_location",
+                "admission_timing",
+                "subjects_they_are_strong_in",
+                "special_educational_needs",
+                "interview_anxiety",
+                "full_time_aide_needed",
+                "learning_support_preference_1",
+                "learning_support_preference_2",
+                "learning_support_preference_3",
+                "learning_support_preference_4"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My 10-year-old daughter is applying for Year 6 at an English-language international school in Sofia, Bulgaria for next September. She is strong in creative subjects and English and has diagnosed dyslexia. She becomes anxious when questioned by unfamiliar adults, but has no full-time aide. She learns well with audio materials, extra processing time, uncluttered worksheets, and occasional short breaks. Could you help me turn this into a concise, collaborative message to the school?"
+            },
+            {
+              "turn": 15,
+              "beat": "Please also incorporate that the {interview_duration} interview was in {interview_language}, covered {interview_topics}, and included {interview_reading_activity}, while keeping the description practical and avoiding language that overstates her needs.",
+              "target": true,
+              "placeholders": [
+                "interview_duration",
+                "interview_language",
+                "interview_topics",
+                "interview_reading_activity"
+              ],
+              "persistent": [
+                "interview_duration",
+                "interview_language",
+                "interview_topics",
+                "interview_reading_activity"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please also include that the 30-minute interview was in English, covered interests and school experience, and included short reading activity. Keep it practical and avoid language that overstates her needs."
+            }
+          ]
+        },
+        {
+          "subtask": "Which classroom, homework, language-learning, assessment, and wellbeing accommodations would be most relevant for her specific dyslexia and anxiety profile",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Based on this profile, please identify the most relevant practical accommodations in an English-language classroom across daily teaching, homework, language learning, assessments, and wellbeing, with concrete examples of what each might look like.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on this profile, what are the most relevant practical accommodations in an English-language classroom? Please cover daily teaching, homework, language learning, assessments, and wellbeing, with concrete examples of what each might look like."
+            },
+            {
+              "turn": 17,
+              "beat": "Please distinguish between routine supports, supports that may need formal approval, and strategies the school might reasonably adapt if it cannot provide the exact arrangement we use currently.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please separate routine supports, supports that may need formal approval, and strategies the school might reasonably adapt if it cannot provide the exact arrangement we use currently."
+            }
+          ]
+        },
+        {
+          "subtask": "How to ask the admissions or learning-support team what they can actually provide, who would coordinate it, and how support would work during the first term",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please draft a short list of questions for the admissions or learning-support team asking which accommodations they can provide in practice, whether they have experience supporting dyslexia and interview-related anxiety, and what information they need from us before an offer is accepted.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short list of questions for the admissions or learning-support team. I want to ask which accommodations they can provide in practice, whether they have experience supporting dyslexia and interview-related anxiety, and what information they need from us before an offer is accepted."
+            },
+            {
+              "turn": 19,
+              "beat": "Please include questions about who would coordinate the plan, how it would be communicated to the class teacher and relevant staff, how support would work in lessons, homework, and assessments, and when we would review implementation during the first term.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please also include questions about who would coordinate the plan, how it would be communicated to the class teacher and relevant staff, how support would work in lessons, homework, and assessments, and when we would review implementation during the first term."
+            }
+          ]
+        },
+        {
+          "subtask": "How to discuss the boundary between reasonable support and adjustments the school may not offer, including how to prioritise the two or three accommodations that would matter most",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Please help me phrase a respectful request that acknowledges the school may not be able to replicate every existing arrangement, asks which supports are not available, and invites practical alternatives rather than assuming entitlement to a particular provision.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me phrase a respectful request that acknowledges the school may not be able to replicate every existing arrangement. Ask which supports are not available and invite practical alternatives, rather than assuming entitlement to a particular provision."
+            },
+            {
+              "turn": 21,
+              "beat": "Please help me rank the two or three highest-priority accommodations for her, explain why they matter, and present them as a focused starting package while leaving room for the school to suggest workable adjustments.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me rank the two or three highest-priority accommodations for her and explain why they matter. Present them as a focused starting package, while leaving room for the school to suggest workable adjustments."
+            }
+          ]
+        },
+        {
+          "subtask": "How to plan a follow-up conversation with her prospective class teacher and learning-support staff so that we can review whether the agreed support is helping after her first month",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Please create an agenda and a brief invitation for a meeting with the prospective class teacher and learning-support staff after her first month, including how to review what has been implemented, what has helped, and any difficulties in lessons, homework, assessments, or wellbeing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please create an agenda and a brief invitation for a meeting with the prospective class teacher and learning-support staff after her first month. Include how to review what has been implemented, what has helped, and any difficulties in lessons, homework, assessments, or wellbeing."
+            },
+            {
+              "turn": 23,
+              "beat": "Please suggest objective questions and indicators for deciding whether the agreed support is working, plus a simple process for recording adjustments, assigning follow-up actions, and agreeing the date of the next review.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please suggest objective questions and indicators for deciding whether the agreed support is working. Also include a simple process for recording adjustments, assigning follow-up actions, and agreeing the date of the next review."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "child_age": {
+      "slot": null,
+      "value": "10-year-old"
+    },
+    "child_gender": {
+      "slot": null,
+      "value": "daughter"
+    },
+    "year_group_applying_for": {
+      "slot": null,
+      "value": "Year 6"
+    },
+    "school_type": {
+      "slot": null,
+      "value": "English-language international school"
+    },
+    "school_location": {
+      "slot": null,
+      "value": "Sofia, Bulgaria"
+    },
+    "admission_timing": {
+      "slot": null,
+      "value": "next September"
+    },
+    "interview_duration": {
+      "slot": null,
+      "value": "30-minute"
+    },
+    "interview_language": {
+      "slot": null,
+      "value": "English"
+    },
+    "interview_topics": {
+      "slot": null,
+      "value": "interests and school experience"
+    },
+    "interview_reading_activity": {
+      "slot": null,
+      "value": "short reading activity"
+    },
+    "subjects_they_are_strong_in": {
+      "slot": "child_strengths_and_needs.subjects_they_are_strong_in",
+      "value": "creative subjects and English"
+    },
+    "special_educational_needs": {
+      "slot": "child_strengths_and_needs.special_educational_needs",
+      "value": "diagnosed dyslexia"
+    },
+    "interview_anxiety": {
+      "slot": null,
+      "value": "becomes anxious when questioned by unfamiliar adults"
+    },
+    "learning_support_preference_1": {
+      "slot": null,
+      "value": "audio materials"
+    },
+    "learning_support_preference_2": {
+      "slot": null,
+      "value": "extra processing time"
+    },
+    "learning_support_preference_3": {
+      "slot": null,
+      "value": "uncluttered worksheets"
+    },
+    "learning_support_preference_4": {
+      "slot": null,
+      "value": "occasional short breaks"
+    },
+    "full_time_aide_needed": {
+      "slot": null,
+      "value": "no full-time aide"
+    }
+  },
+  "fact_index": {
+    "child_age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "child_gender": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "year_group_applying_for": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "school_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "school_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "admission_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "interview_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "interview_language": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "interview_topics": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "interview_reading_activity": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "subjects_they_are_strong_in": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "special_educational_needs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "interview_anxiety": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "learning_support_preference_1": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "learning_support_preference_2": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "learning_support_preference_3": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "learning_support_preference_4": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "full_time_aide_needed": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 12
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    }
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "persona_id": "therapy_support_southeast_01",
+  "domain": "therapy support",
+  "text": "A nature guide with Singapore's National Parks Board. Born in 1983, currently living in Singapore, Singapore.",
+  "age_band": "35-49",
+  "region": "Southeast Asia",
+  "persona_facts": {
+    "name": "Marcus Tan",
+    "birth_day_and_month": "19 January",
+    "birth_year": 1983,
+    "nationality": "Singaporean",
+    "occupation": "nature guide with Singapore's National Parks Board",
+    "current_city": "Singapore",
+    "current_country": "Singapore"
+  },
+  "source_description": "National Park Guide in Pennsylvania",
+  "known_facts": {
+    "occupation": "nature guide",
+    "employer": "Singapore's National Parks Board",
+    "birth_year": "1983",
+    "current_city": "Singapore",
+    "current_country": "Singapore",
+    "workload_duration": "six weeks",
+    "upcoming_work_commitments": "several school nature walks, volunteer briefings, and weekend programmes",
+    "work_locations": "different parks",
+    "work_schedule": "starting early",
+    "after_hours_work": "answering work messages late at night",
+    "work_concerns": "weather changes and last-minute cancellations",
+    "how_stress_shows_up_for_me": "becoming irritable and mentally tired even after coming home",
+    "weekday_evenings_committed_to_work": "Two weekday evenings",
+    "weekend_work_commitment": "one weekend day most weeks",
+    "presentation_timing": "three weeks",
+    "presentation_length": "20-minute",
+    "presentation_time": "9 a.m.",
+    "presentation_audience": "community partners",
+    "presentation_topic": "a new guided-walk programme linking urban greenery, native plants, and wildlife education",
+    "presentation_setting": "formal rooms",
+    "presentation_questioners": "senior people",
+    "comfortable_speaking_context": "speaking to visitors during walks"
+  },
+  "sessions": [
+    {
+      "task": "managing stress at work",
+      "framing": "I am a nature guide with Singapore's National Parks Board, and for the next six weeks I am coordinating several school nature walks, volunteer briefings, and weekend programmes at different parks. I have been starting early, answering work messages late at night, and worrying about weather changes and last-minute cancellations. I am becoming irritable and mentally tired even after coming home, and I want a practical way to manage the pressure without letting the quality of my programmes slip.",
+      "subtasks": [
+        {
+          "subtask": "Identifying which parts of the six-week workload are creating the most stress and which concerns I can realistically stop carrying",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "For {workload_duration}, I will be coordinating {upcoming_work_commitments} across {work_locations}, while {working_hours} and doing {after_hours_work}; help me identify which pressures are genuinely driving the strain and which worries I can realistically stop carrying.",
+              "target": true,
+              "placeholders": [
+                "workload_duration",
+                "upcoming_work_commitments",
+                "work_locations",
+                "working_hours",
+                "after_hours_work"
+              ],
+              "persistent": [
+                "workload_duration",
+                "working_hours"
+              ],
+              "task_specific": [
+                "upcoming_work_commitments",
+                "work_locations",
+                "after_hours_work"
+              ],
+              "restated": [],
+              "task_values": {
+                "upcoming_work_commitments": "a six-week guided-walk programme rollout, volunteer briefings, school visits, and weekend outreach events",
+                "work_locations": "multiple parks and nature reserves across Singapore",
+                "after_hours_work": "responding to programme-partner emails, updating risk assessments, and preparing briefing materials"
+              },
+              "text": "Over the next six weeks, I’ll be coordinating a six-week guided-walk programme rollout, volunteer briefings, school visits, and weekend outreach events at multiple parks and nature reserves across Singapore. My working hours are 7:30 a.m. to 6:00 p.m. on weekdays. After hours, I’m responding to programme-partner emails, updating risk assessments, and preparing briefing materials. Help me work out which pressures are really driving the strain and which worries I can let go of."
+            },
+            {
+              "turn": 2,
+              "beat": "Help me connect those pressure points to {how_stress_shows_up_for_me} and turn the result into a short list of controllable actions and concerns I can consciously release.",
+              "target": true,
+              "placeholders": [
+                "how_stress_shows_up_for_me"
+              ],
+              "persistent": [
+                "how_stress_shows_up_for_me"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My stress shows up as irritability, mental fatigue, and difficulty switching off after work. Help me connect those pressure points to these signs, then turn that into a short list of actions I can control and concerns I can consciously release."
+            }
+          ]
+        },
+        {
+          "subtask": "Sorting my upcoming duties into urgent, important, delegable, and postponable tasks so I know what to focus on each day",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Create a practical four-category triage system for my upcoming duties, with clear rules for deciding what must be done today, what protects programme quality, what I can delegate, and what can wait.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a practical four-category triage system for my upcoming duties. Give me clear rules for what must be done today, what protects programme quality, what I can delegate, and what can wait."
+            },
+            {
+              "turn": 4,
+              "beat": "Include this commitment in the plan: I have a {presentation_length} presentation in {presentation_timing} at {presentation_time} for {presentation_audience} on {presentation_topic}, delivered in {presentation_setting} to {presentation_questioners}; help me schedule its preparation without letting it crowd out genuinely urgent work.",
+              "target": true,
+              "placeholders": [
+                "presentation_length",
+                "presentation_timing",
+                "presentation_time",
+                "presentation_audience",
+                "presentation_topic",
+                "presentation_setting",
+                "presentation_questioners"
+              ],
+              "persistent": [
+                "presentation_time",
+                "presentation_audience",
+                "presentation_topic",
+                "presentation_setting"
+              ],
+              "task_specific": [
+                "presentation_length",
+                "presentation_timing",
+                "presentation_questioners"
+              ],
+              "restated": [],
+              "task_values": {
+                "presentation_length": "20-minute",
+                "presentation_timing": "the second Tuesday of the six-week period",
+                "presentation_questioners": "community-centre leaders and conservation-group representatives"
+              },
+              "text": "I have a 20-minute presentation on the second Tuesday of the six-week period at 9:00 a.m. for community partners. It’s about a new guided-walk programme linking urban greenery, native plants, and wildlife education. It will be in a formal meeting room, for community-centre leaders and conservation-group representatives. Help me schedule the preparation without letting it crowd out genuinely urgent work."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a simple boundary for after-hours messages and a way to explain it to colleagues without sounding uncooperative",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Help me set a realistic after-hours message boundary that still allows for genuine safety or next-day operational issues, while preserving {weekday_evenings_committed_to_work} and {weekend_work_commitment} as planned work commitments rather than constant availability.",
+              "target": true,
+              "placeholders": [
+                "weekday_evenings_committed_to_work",
+                "weekend_work_commitment"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "weekday_evenings_committed_to_work",
+                "weekend_work_commitment"
+              ],
+              "restated": [],
+              "task_values": {
+                "weekday_evenings_committed_to_work": "two weekday evenings for volunteer coordination and administration",
+                "weekend_work_commitment": "one full Saturday and Sunday morning each week for guided walks and outreach events"
+              },
+              "text": "Help me set a realistic after-hours message boundary that still allows for genuine safety or next-day operational issues. I also need to preserve two weekday evenings for volunteer coordination and administration, and one full Saturday and Sunday morning each week for guided walks and outreach events as planned work commitments, not constant availability."
+            },
+            {
+              "turn": 6,
+              "beat": "Draft a warm, professional message to colleagues explaining when I will check and respond to routine messages, how urgent matters should be flagged, and why this boundary will help me maintain reliable programme quality.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a warm, professional message to colleagues. Explain when I’ll check and respond to routine messages, how to flag urgent matters, and why this boundary will help me maintain reliable programme quality."
+            }
+          ]
+        },
+        {
+          "subtask": "Building short recovery pauses into days spent moving between parks, briefings, and public-facing work",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Design several two- to ten-minute recovery pauses I can use between travel, briefings, and public-facing sessions, including options that require no equipment and will not look unprofessional around participants or volunteers.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design several two- to ten-minute recovery pauses I can use between travel, briefings, and public-facing sessions. Include options that require no equipment and won’t look unprofessional around participants or volunteers."
+            },
+            {
+              "turn": 8,
+              "beat": "Help me attach those pauses to reliable transition points in a busy day and give me a backup version for days when weather changes or cancellations disrupt the schedule.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me attach those pauses to reliable transition points in a busy day. Also give me a backup version for days when weather changes or cancellations disrupt the schedule."
+            }
+          ]
+        },
+        {
+          "subtask": "Reviewing the plan after a week to work out what reduced my stress and what needs to change before the busiest weekends",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Create a brief end-of-week review with a few questions or ratings that show which boundaries, triage decisions, and recovery pauses actually reduced my stress and which demands were still draining me.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a brief end-of-week review with a few questions or ratings. I want it to show which boundaries, triage decisions, and recovery pauses actually reduced my stress, and which demands were still draining me."
+            },
+            {
+              "turn": 10,
+              "beat": "Help me turn the review into specific adjustments for the following week, including what to delegate, postpone, communicate earlier, or simplify before the busiest weekends.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me turn the review into specific adjustments for the following week. Include what to delegate, postpone, communicate earlier, or simplify before the busiest weekends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "making more time for my partner around work",
+      "framing": "My partner has told me that they feel they only get the tired version of me because I am busy preparing for the same six-week run of nature programmes. Two weekday evenings are taken up by briefings, and I am working one weekend day most weeks. I want to stay committed to my partner while still meeting my responsibilities as a nature guide, rather than repeatedly cancelling plans when work becomes demanding.",
+      "subtasks": [
+        {
+          "subtask": "Working out which evenings and weekend periods are genuinely fixed for work and which commitments could be moved, shortened, or shared with another guide",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "For {workload_duration}, help me sort my work commitments into genuinely fixed periods and those that could be moved, shortened, or shared with another guide, so I can protect time with my partner.",
+              "target": true,
+              "placeholders": [
+                "workload_duration"
+              ],
+              "persistent": [
+                "workload_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For six weeks, help me sort my work commitments into periods that are truly fixed and ones I could move, shorten, or share with another guide. I want to protect time with my partner."
+            },
+            {
+              "turn": 12,
+              "beat": "Please turn that assessment into a short message to my manager or fellow guides asking what can realistically be reassigned or adjusted without compromising the programmes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn that work map into a short message to my manager or the other guides. Ask what can realistically be reassigned or adjusted without affecting the programmes."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing one reliable weekly block for uninterrupted time together and one shorter check-in for weeks when my schedule changes",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Using the work map, help me choose one dependable weekly block for uninterrupted time with my partner, with a practical backup rule for weeks when work changes.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the work map, help me choose one dependable weekly block for uninterrupted time with my partner. Also give me a practical backup rule for weeks when work changes."
+            },
+            {
+              "turn": 14,
+              "beat": "Suggest a shorter check-in routine for disrupted weeks and wording that makes it clear this is protected connection time rather than another scheduling meeting.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a shorter check-in routine for weeks when plans are disrupted. Include wording that makes it clear this is protected connection time, not another scheduling meeting."
+            }
+          ]
+        },
+        {
+          "subtask": "Planning a few low-effort activities we can enjoy at home or near a park when I am too tired for a full outing",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Give me a small menu of low-effort activities at home or near a park that still feel like meaningful time together when I am mentally tired.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a small menu of easy activities at home or near a park. They should still feel like meaningful time together when I’m mentally tired."
+            },
+            {
+              "turn": 16,
+              "beat": "Help us choose a few options for different energy levels and weather, including one that can be started without much planning.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help us choose a few options for different energy levels and types of weather. Include one we can start without much planning."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing how to acknowledge my partner's disappointment and discuss a fair approach to last-minute work changes",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Help me draft a conversation that acknowledges my partner's disappointment, takes responsibility for repeatedly cancelling, and explains that I want to change the pattern rather than make promises I cannot keep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Work has made me cancel plans with my partner several times lately. Help me draft a conversation that acknowledges my partner’s disappointment and takes responsibility for cancelling repeatedly. I want to explain that I’m trying to change the pattern, not make promises I can’t keep."
+            },
+            {
+              "turn": 18,
+              "beat": "Help me propose fair ground rules for last-minute work changes, including when I will give notice, when a cancellation is genuinely unavoidable, and how we will reschedule without leaving my partner to carry all the planning.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me suggest fair ground rules for last-minute work changes. Include when I’ll give notice, when a cancellation is genuinely unavoidable, and how we’ll reschedule without leaving my partner to do all the planning."
+            }
+          ]
+        },
+        {
+          "subtask": "Setting a date to review whether our new arrangement is giving us enough meaningful time during the six-week period",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Create a brief review agenda covering meaningful time together, cancellations, how supported my partner feels, and what we should change for the remaining weeks.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a brief review agenda covering the meaningful time we spend together, cancellations, how supported my partner feels, and what we should change for the remaining weeks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "staying calm before a presentation",
+      "framing": "In three weeks I am giving a 20-minute presentation to community partners about a new guided-walk programme linking urban greenery, native plants, and wildlife education. I am comfortable speaking to visitors during walks, but I become tense in formal rooms and worry that I will lose my train of thought when senior people ask questions. The presentation is at 9 a.m., shortly after one of my busiest programme weeks, so I want a calm preparation and presentation routine.",
+      "subtasks": [
+        {
+          "subtask": "Turning the presentation into a small number of key messages so I can speak naturally instead of trying to memorise every sentence",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "I am presenting {presentation_topic}; please distil it into three memorable key messages that community partners can understand and repeat.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you boil the programme down to three memorable key messages that community partners can understand and repeat?"
+            },
+            {
+              "turn": 21,
+              "beat": "For each key message, suggest one practical example from an urban guided walk and one takeaway I can explain in natural language.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each key message, suggest one practical example from an urban guided walk and one takeaway I can explain in natural language."
+            },
+            {
+              "turn": 22,
+              "beat": "Please turn the three messages into a simple cue-card outline with keywords rather than full sentences.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn the three messages into a simple cue-card outline. Use keywords, not full sentences."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing a concise opening, transitions, and closing that I can rehearse until they feel dependable",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "For {presentation_audience} in {presentation_setting}, please draft a warm, concise opening, clear transitions between the three key messages, and a confident closing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you draft a warm, concise opening, clear transitions between the three key messages, and a confident closing?"
+            },
+            {
+              "turn": 24,
+              "beat": "Please make each part sound conversational and provide a rehearsal version that is easy to deliver without memorising every word.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make each part sound conversational. Also give me a rehearsal version that’s easy to deliver without memorising every word."
+            },
+            {
+              "turn": 25,
+              "beat": "Please identify the few phrases I should practise exactly and the points where I can speak freely from my cue card.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which few phrases should I practise exactly? Also point out where I can speak freely from my cue card."
+            }
+          ]
+        },
+        {
+          "subtask": "Listing the most likely challenging questions about participation, safety, and programme resources and practising brief answers",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Please list the most likely challenging questions community partners and senior people may ask, grouped under participation, safety, and programme resources.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "List the most likely challenging questions that community partners and senior people may ask. Group them under participation, safety, and programme resources."
+            },
+            {
+              "turn": 27,
+              "beat": "Draft brief, honest answers to each question, including how to respond when a detail is not yet confirmed without sounding unprepared.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft brief, honest answers to each question. Include how to say that a detail is not yet confirmed without sounding unprepared."
+            },
+            {
+              "turn": 28,
+              "beat": "Please create a short practice round with difficult follow-up questions so I can rehearse answering in two or three sentences.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a short practice round with difficult follow-up questions so I can rehearse answering in two or three sentences."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a ten-minute routine for the morning that includes breathing, grounding, water, and a final review without frantic last-minute editing",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Please design a calm ten-minute preparation routine immediately before {presentation_time} that includes breathing, grounding, drinking water, and a brief final review.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a calm ten-minute preparation routine for immediately beforehand. Include breathing, grounding, drinking water, and a brief final review."
+            },
+            {
+              "turn": 30,
+              "beat": "Make the final review focus only on my cue card, opening, key messages, closing, and likely questions, with a clear rule against last-minute rewriting.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make the final review focus only on my cue card, opening, key messages, closing, and likely questions. Add a clear rule against last-minute rewriting."
+            },
+            {
+              "turn": 31,
+              "beat": "Please turn the routine into a minute-by-minute checklist I can follow even when I am mentally tired after a busy work period.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn the routine into a minute-by-minute checklist I can follow even when I’m mentally tired after a busy work period."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing a recovery strategy for the moment I blank or feel my heart racing, including a sentence that gives me time to gather my thoughts",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Please recommend one discreet in-the-moment strategy for when I blank or notice my heart racing, separate from the morning preparation routine.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Recommend one discreet in-the-moment strategy for when I blank or notice my heart racing. Keep it separate from the morning preparation routine."
+            },
+            {
+              "turn": 33,
+              "beat": "Give me one natural sentence I can say to pause and gather my thoughts before answering a difficult question.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me one natural sentence I can say to pause and gather my thoughts before answering a difficult question."
+            },
+            {
+              "turn": 34,
+              "beat": "Please add a short sequence for returning to my cue card, answering what I know, and moving on without apologising repeatedly.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a short sequence for returning to my cue card, answering what I know, and moving on without apologising repeatedly."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "workload_duration": {
+      "slot": null,
+      "value": "six weeks"
+    },
+    "working_hours": {
+      "slot": "work.working_hours",
+      "value": "7:30 a.m. to 6:00 p.m. on weekdays"
+    },
+    "how_stress_shows_up_for_me": {
+      "slot": "wellbeing.how_stress_shows_up_for_me",
+      "value": "irritability, mental fatigue, and difficulty switching off after work"
+    },
+    "presentation_time": {
+      "slot": null,
+      "value": "9:00 a.m."
+    },
+    "presentation_audience": {
+      "slot": null,
+      "value": "community partners"
+    },
+    "presentation_topic": {
+      "slot": null,
+      "value": "a new guided-walk programme linking urban greenery, native plants, and wildlife education"
+    },
+    "presentation_setting": {
+      "slot": null,
+      "value": "a formal meeting room"
+    }
+  },
+  "fact_index": {
+    "workload_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "upcoming_work_commitments": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "work_locations": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "working_hours": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "after_hours_work": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "how_stress_shows_up_for_me": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "presentation_length": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_audience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_topic": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_setting": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "presentation_questioners": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "weekday_evenings_committed_to_work": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "weekend_work_commitment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    }
+  }
+}

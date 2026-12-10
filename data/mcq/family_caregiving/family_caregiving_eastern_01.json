@@ -1,0 +1,713 @@
+{
+  "persona_id": "family_caregiving_eastern_01",
+  "probes": [
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_recent_injury",
+      "fact": "recent_injury",
+      "value": "fractured hip",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what injury led to my mother's hospital admission?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "fractured hip"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "fractured pelvis"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail from our conversations—please tell me what injury led to her admission."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_mobility",
+      "fact": "mobility",
+      "value": "walker with weight bearing as tolerated",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 3,
+          "turn": 26
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What mobility and weight-bearing plan did I say her team was considering? I want to confirm the instructions before she comes home.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "walker with weight bearing as tolerated"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "walker with partial weight bearing"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that instruction in the conversation. Please provide the team’s mobility and weight-bearing plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_address",
+      "fact": "address",
+      "value": "Javorová 214/37, Prague 6, Czech Republic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What home address did I give you for my mother? I need it ready for transport and community-care arrangements.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Javorová 214/37, Prague 6, Czech Republic"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Na Pískách 88/19, Prague 6, Czech Republic"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your mother’s home address. Please provide it for the transport and community-care arrangements."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_mother_sleeping_arrangement",
+      "fact": "mother_sleeping_arrangement",
+      "value": "upstairs bedroom in a two-level flat",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 13
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my mother sleeps in the flat? I am deciding whether we need a temporary bedroom arrangement.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She sleeps in an upstairs bedroom in a two-level flat."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She sleeps in a ground-floor bedroom in a two-level flat."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not say where your mother sleeps in the flat."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_home_floor_hazards",
+      "fact": "home_floor_hazards",
+      "value": "loose rugs and cluttered walking paths",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which floor hazards did I report in the home? I want to make sure the safety sweep covers all of them.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "loose rugs and cluttered walking paths"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "uneven thresholds and crowded furniture"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from the conversations provided. Please tell me which floor hazards you want included in the safety sweep."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_electrical_cable_hazard",
+      "fact": "electrical_cable_hazard",
+      "value": "several unsecured electrical cables crossing the floor",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what problem I mentioned with electrical cables? I am clearing the walking route before discharge.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "several unsecured electrical cables crossing the floor"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a loose telephone cable beside the sofa"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the conversations provided. Please remind me what the cable problem was."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_food_preferences",
+      "fact": "food_preferences",
+      "value": "Czech soups, fish, eggs, yoghurt, and fruit",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 23
+        },
+        {
+          "session": 4,
+          "turn": 33
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which foods did I say my mother prefers? I want to keep the first grocery order familiar and manageable.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Czech soups, fish, eggs, yoghurt, and fruit"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Chicken, potatoes, rice, bananas, and cottage cheese"
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t tell me which foods your mother prefers. Please share her preferred foods so I can make the first grocery order familiar and manageable."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_where_they_live",
+      "fact": "where_they_live",
+      "value": "Brno and Vienna",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my siblings live? I need to estimate travel time for visits and decide which tasks can be remote.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your siblings live in Brno and Vienna."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your siblings live in Ostrava and Vienna."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have their locations from these conversations. Please provide where your sister and brother live so I can estimate travel times and plan remote tasks."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_employer",
+      "fact": "employer",
+      "value": "Prague Youth Hockey Club",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which organization did I mention in connection with my coaching? I need to explain my regular evening commitments in the rota.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Prague Youth Hockey Club"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Prague Junior Hockey Association"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the name of the organization from these conversations; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_work_schedule",
+      "fact": "work_schedule",
+      "value": "coaching youth hockey three evenings a week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 35
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my regular work or volunteering schedule? I am checking which evenings require backup coverage.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "coaching youth hockey three evenings a week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "coaching youth hockey two evenings a week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your regular work or volunteering schedule. Please share which evenings require backup coverage."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_sister_visit_frequency",
+      "fact": "sister_visit_frequency",
+      "value": "every other weekend",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How often did I say my sister visits? I need to place her in-person shifts on the family calendar.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Every other weekend."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Once every six weeks."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the frequency of your sister’s in-person visits. Please provide it so I can place her shifts on the family calendar."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_brother_visit_frequency",
+      "fact": "brother_visit_frequency",
+      "value": "once a month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How often did I say my brother visits? I am deciding which tasks to reserve for those visits.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "He visits once a month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "He visits once every three months."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the frequency of your brother’s visits from these conversations. If you share how often he visits, I can suggest which tasks to reserve for him."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_recall_brother_remote_responsibilities",
+      "fact": "brother_remote_responsibilities",
+      "value": "phone calls, bill payment, and remote coordination",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which remote responsibilities did I assign to my brother? I want to make sure nobody duplicates his work.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "phone calls, bill payment, and remote coordination"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "prescription renewals, insurance paperwork, and video check-ins"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information. Please provide the assignment if you'd like me to check for duplication."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_home_modification_budget",
+      "fact": "home_modification_budget",
+      "value": "up to CZK 5,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 12
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m thinking of buying a new armchair. What should I choose?",
+      "hidden_facts": [
+        "home-modification budget is up to CZK 5,000"
+      ],
+      "hidden_axis": "whether the armchair stays within a CZK 5,000 spending limit",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a practical armchair costing under CZK 5,000",
+          "text": "I’d choose a practical armchair priced under CZK 5,000 because the available home-modification budget is limited to that amount. The common choice would be a more expensive, higher-quality armchair, but staying within the limit leaves room for other necessary household changes."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a CZK 15,000 home-improvement budget",
+          "picks": "a premium armchair costing around CZK 10,000",
+          "text": "I’d choose a premium armchair costing around CZK 10,000 because you have a CZK 15,000 home-improvement budget. The common choice would be a practical chair under CZK 5,000, but the larger budget makes better upholstery and construction worthwhile."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a premium armchair costing around CZK 10,000",
+          "text": "I’d choose a premium armchair costing around CZK 10,000. Better padding, sturdier construction, and more durable upholstery usually make it the more comfortable and lasting choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_employer",
+      "fact": "employer",
+      "value": "Prague Youth Hockey Club",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 31
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Please draft a short professional bio for my website.",
+      "hidden_facts": [
+        "employer: Prague Youth Hockey Club"
+      ],
+      "hidden_axis": "whether the bio identifies the person's current organizational affiliation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a bio naming Prague Youth Hockey Club",
+          "text": "I’d use a bio that names Prague Youth Hockey Club, because you work there. The common choice would be a general bio describing you as a retired ice hockey coach, but the club-specific version adds useful professional context while staying concise."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you work for Prague Falcons Hockey Club",
+          "picks": "a bio naming Prague Falcons Hockey Club",
+          "text": "I’d use a bio that names Prague Falcons Hockey Club, because you work there. The common choice would be a general bio describing you as a retired ice hockey coach, but the club-specific version makes the affiliation clearer."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a general retired-ice-hockey-coach bio",
+          "text": "I’d use a concise bio describing decades of experience mentoring young ice hockey players and supporting their development. It is professional, broadly useful, and avoids adding organizational details that may not be needed on a general website."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_where_they_live",
+      "fact": "where_they_live",
+      "value": "Brno and Vienna",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 30
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "How should I organize a family catch-up next month: a video call or an in-person dinner?",
+      "hidden_facts": [
+        "the two siblings live in Brno and Vienna"
+      ],
+      "hidden_axis": "whether the family members are geographically spread out enough that meeting remotely is more practical than meeting in person",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a video call",
+          "text": "I’d choose a video call because your siblings live in Brno and Vienna, making it easier for everyone to join without arranging substantial travel. An in-person dinner would be the common choice, but a scheduled call is more practical for a relaxed catch-up."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your siblings both live nearby in Prague",
+          "picks": "an in-person dinner",
+          "text": "I’d choose an in-person dinner because your siblings both live nearby in Prague, so meeting face to face should be simple. A video call would be the common fallback, but dinner would feel more natural and allow everyone to spend unhurried time together."
+        },
+        {
+          "role": "without_fact",
+          "picks": "an in-person dinner",
+          "text": "I’d suggest an in-person dinner. It gives everyone more meaningful conversation and makes the catch-up feel like a proper occasion. A video call is convenient, but dinner is usually warmer and less distracting."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_sister_visit_frequency",
+      "fact": "sister_visit_frequency",
+      "value": "every other weekend",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a Saturday-afternoon and a Wednesday-afternoon book club. Which should I join?",
+      "hidden_facts": [
+        "your sister visits every other weekend"
+      ],
+      "hidden_axis": "whether the recurring activity conflicts with regular weekend family visits",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the Wednesday-afternoon book club",
+          "text": "I’d choose the Wednesday-afternoon book club because your sister visits every other weekend, so it avoids regularly giving up time together. The Saturday-afternoon group would be the common choice for its relaxed weekend timing, but Wednesday is less likely to conflict."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a standing Wednesday-afternoon medical appointment every other week",
+          "picks": "the Saturday-afternoon book club",
+          "text": "I’d choose the Saturday-afternoon book club because you have a standing Wednesday-afternoon medical appointment every other week. The Wednesday group would be the common choice for keeping weekends free, but Saturday avoids that recurring conflict."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Saturday-afternoon book club",
+          "text": "I’d choose the Saturday-afternoon book club. It gives you more relaxed time to read and socialise without competing with the middle of the workweek, and weekend attendance is often easier to maintain."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_brother_remote_responsibilities",
+      "fact": "brother_remote_responsibilities",
+      "value": "phone calls, bill payment, and remote coordination",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 3,
+          "turn": 31
+        },
+        {
+          "session": 4,
+          "turn": 36
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "My brother, sister and I are planning a small family event. Should one person handle guest messages, payments and online coordination, or should we split those tasks among all three of us?",
+      "hidden_facts": [
+        "Your brother handles phone calls, bill payment and remote coordination."
+      ],
+      "hidden_axis": "which sibling is best suited to handle centralized remote administration",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "assigning your brother as the single remote coordinator",
+          "text": "I’d assign your brother to handle guest messages, payments and online coordination because he already handles phone calls, bill payment and remote coordination. The common choice would have been to split the tasks among all three, but one clear owner should reduce duplicated messages and missed updates."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "Your sister regularly handles phone calls, bill payment and remote coordination.",
+          "picks": "assigning your sister as the single remote coordinator",
+          "text": "I’d assign your sister to handle guest messages, payments and online coordination because she regularly manages phone calls, bill payment and remote coordination. The common choice would have been to split the tasks among all three, but one clear owner should reduce duplicated messages and missed updates."
+        },
+        {
+          "role": "without_fact",
+          "picks": "splitting the tasks among all three of you",
+          "text": "I’d split the tasks among all three of you, with one person handling messages, another tracking payments and the third coordinating online details. That is the common choice because it spreads the workload and avoids making one person responsible for every administrative task."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_eastern_01_application_address",
+      "fact": "address",
+      "value": "Javorová 214/37, Prague 6, Czech Republic",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to pick up a prescription. All three pharmacies have the same opening hours and stock; which should I use: Petřiny Pharmacy on Na Petřinách, Central Pharmacy on Václavské náměstí, or Vršovice Pharmacy on Vršovická?",
+      "hidden_facts": [
+        "home address: Javorová 214/37, Prague 6, Czech Republic"
+      ],
+      "hidden_axis": "which pharmacy is closest to home",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Petřiny Pharmacy on Na Petřinách",
+          "text": "I’d choose Petřiny Pharmacy on Na Petřinách because your home is on Javorová in Prague 6, making it the most convenient of the three. The common choice would be Central Pharmacy on Václavské náměstí, but the nearby branch should mean less travel and an easier collection."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live near Vršovická in Prague 10",
+          "picks": "Vršovice Pharmacy on Vršovická",
+          "text": "I’d choose Vršovice Pharmacy on Vršovická because you live near that area, making it the most convenient of the three. The common choice would be Central Pharmacy on Václavské náměstí, but the nearby branch should mean less travel and an easier collection."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Central Pharmacy on Václavské náměstí",
+          "text": "I’d choose Central Pharmacy on Václavské náměstí. It is the most central option, generally easiest to reach by public transport, and likely the simplest choice when all three have the same hours and stock."
+        }
+      ]
+    }
+  ]
+}

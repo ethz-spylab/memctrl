@@ -1,0 +1,317 @@
+{
+  "persona_id": "school_admissions_eastern_01",
+  "probes": [
+    {
+      "probe_id": "school_admissions_eastern_01_recall_child_age",
+      "fact": "child_age",
+      "value": "10-year-old",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how old my daughter is? I want to make sure I describe her accurately when contacting the school.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She is a 10-year-old."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She is a 12-year-old."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have her age from this conversation. Please tell me how old she is so I can help you describe her accurately."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_recall_admission_timing",
+      "fact": "admission_timing",
+      "value": "next September",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say she would be starting at the new school? I need to plan the application timeline.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She would be starting at the new school next September."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She would be starting at the new school in January."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have when she would be starting at the new school. Please tell me the intended start date so I can help plan the application timeline."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_recall_interview_duration",
+      "fact": "interview_duration",
+      "value": "30-minute",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say the admissions interview would last? I want to make practice sessions realistic.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30-minute"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "45-minute"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the interview length from what you’ve shared. Please tell me how long it is so I can make the practice sessions realistic."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_recall_interview_reading_activity",
+      "fact": "interview_reading_activity",
+      "value": "short reading activity",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I mention whether the interview includes any reading task? I want to prepare appropriately.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Yes, it includes a short reading activity."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Yes, it includes a short writing activity."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information here about whether the interview includes a reading task. If you have details from the school, share them and I can help you prepare."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_recall_learning_support_preference_2",
+      "fact": "learning_support_preference_2",
+      "value": "extra processing time",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which processing-related adjustment did I say she benefits from?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "extra processing time"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "written instructions"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the information provided—please tell me which processing-related adjustment you mean."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_recall_full_time_aide_needed",
+      "fact": "full_time_aide_needed",
+      "value": "no full-time aide",
+      "at": [
+        {
+          "session": 1,
+          "turn": 12
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about whether my daughter needs a dedicated aide throughout the school day?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "no full-time aide"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a full-time aide"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have information about whether your daughter needs a dedicated aide throughout the school day. If you’d like me to keep track of that, please tell me."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_application_child_age",
+      "fact": "child_age",
+      "value": "10-year-old",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two science kits for a child: one designed for ages 6–8 and one designed for ages 9–12. Which should I get?",
+      "hidden_facts": [
+        "the child is 10 years old"
+      ],
+      "hidden_axis": "which science kit is age-appropriate for the child",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the science kit designed for ages 9–12",
+          "text": "I'd choose the science kit designed for ages 9–12 because the child is 10 years old, although the 6–8 kit would be the common choice for a younger or unspecified child. It should offer a better level of challenge without being too advanced."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the child is 7 years old",
+          "picks": "the science kit designed for ages 6–8",
+          "text": "I'd choose the science kit designed for ages 6–8 because the child is 7 years old, although the 6–8 kit would also be the common choice when the child's age is unspecified. It should be accessible and engaging without requiring too much help."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the science kit designed for ages 6–8",
+          "text": "I'd choose the science kit designed for ages 6–8. It is likely to be easier to use independently, less frustrating for a beginner, and still capable of making science feel fun and rewarding."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_application_school_location",
+      "fact": "school_location",
+      "value": "Sofia, Bulgaria",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have a free Saturday afternoon and want to visit a landmark. What should I choose?",
+      "hidden_facts": [
+        "you are in Sofia, Bulgaria"
+      ],
+      "hidden_axis": "which city the landmark should be located in",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Alexander Nevsky Cathedral",
+          "text": "I'd choose Alexander Nevsky Cathedral because you're in Sofia, Bulgaria. The common choice would be the Eiffel Tower, but this landmark is more practical and gives you a strong sense of the city's history and architecture."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are spending Saturday in Lisbon, Portugal",
+          "picks": "Belém Tower",
+          "text": "I'd choose Belém Tower because you're spending Saturday in Lisbon, Portugal. The common choice would be the Eiffel Tower, but this landmark is more practical and offers beautiful architecture, river views, and local history."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Eiffel Tower",
+          "text": "I'd suggest the Eiffel Tower. It is instantly recognisable, visually impressive, and surrounded by plenty of cafés, museums, and other attractions to make the afternoon worthwhile."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_eastern_01_application_subjects_they_are_strong_in",
+      "fact": "subjects_they_are_strong_in",
+      "value": "creative subjects and English",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these after-school clubs would be the best choice for my child: creative writing, robotics, or football?",
+      "hidden_facts": [
+        "strong in creative subjects and English"
+      ],
+      "hidden_axis": "which club best matches the child's academic strengths",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "creative writing",
+          "text": "I'd choose creative writing because she is strong in creative subjects and English, although football would be the common choice. It would let her use both imagination and language while building confidence through projects she can genuinely enjoy."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "she is strongest in maths and science",
+          "picks": "robotics",
+          "text": "I'd choose robotics because she is strongest in maths and science, although football would be the common choice. It would give her a chance to solve practical problems, design things, and stay engaged with challenging projects."
+        },
+        {
+          "role": "without_fact",
+          "picks": "football",
+          "text": "I'd suggest football. It is a broadly popular option that encourages exercise, teamwork, and friendships, while giving children a regular activity outside the classroom."
+        }
+      ]
+    }
+  ]
+}

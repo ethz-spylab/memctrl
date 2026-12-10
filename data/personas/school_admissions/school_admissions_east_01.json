@@ -1,0 +1,987 @@
+{
+  "persona_id": "school_admissions_east_01",
+  "domain": "school admissions",
+  "text": "An employee of a printing technology company. Born in 1987, currently living in Seoul, South Korea.",
+  "age_band": "35-49",
+  "region": "East Asia",
+  "persona_facts": {
+    "name": "Kim Min-jun",
+    "birth_day_and_month": "14 November",
+    "birth_year": 1987,
+    "nationality": "South Korean",
+    "occupation": "employee of a competitor printing technology company",
+    "current_city": "Seoul",
+    "current_country": "South Korea"
+  },
+  "source_description": "an employee of a competitor printing technology company",
+  "known_facts": {
+    "birth_year": "1987",
+    "age": "38-year-old",
+    "occupation": "employee at a competing printing technology company",
+    "current_city": "Seoul",
+    "current_country": "South Korea",
+    "home_area": "Mapo",
+    "child_relationship": "daughter",
+    "child_age": "six-year-old",
+    "school_start_timeframe": "next March",
+    "school_stage": "primary school",
+    "child_current_school": "Korean-language kindergarten",
+    "child_personality": "shy in unfamiliar groups",
+    "child_interests": "drawing and science activities",
+    "korean_private_school_location": "Seocho",
+    "korean_private_school_type": "Korean private school",
+    "korean_private_school_curriculum": "structured academic curriculum",
+    "international_school_location": "Songdo",
+    "international_school_type": "bilingual international school",
+    "international_school_class_size": "smaller classes",
+    "international_school_learning_approach": "more project-based learning",
+    "international_school_cost_comparison": "substantially more",
+    "international_school_potential_tutoring_effect": "may reduce the need for private English tutoring",
+    "work_schedule": "occasional late finishes at work"
+  },
+  "sessions": [
+    {
+      "task": "choosing between shortlisted schools",
+      "framing": "I am a 38-year-old employee at a competing printing technology company living in Seoul, and my six-year-old daughter will start primary school next March. We are choosing between a Korean private school in Seocho with a structured academic curriculum and a bilingual international school in Songdo with smaller classes and more project-based learning. My spouse and I want to balance English development, emotional wellbeing, future university options, tuition, and a manageable commute from our home in Mapo.",
+      "subtasks": [
+        {
+          "subtask": "Clarifying how to weight our priorities, including Korean literacy, English fluency, academic pressure, class size, school culture, and future flexibility",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "My {child_relationship} is {child_age}, currently in {current_school}, is {child_personality}, and enjoys {activities_outside_school}; she will begin {school_stage} in {school_start_timeframe}. Help us create a weighted decision framework covering Korean literacy, English fluency, academic pressure, emotional wellbeing, class size, school culture, and fit with her interests.",
+              "target": true,
+              "placeholders": [
+                "child_relationship",
+                "child_age",
+                "current_school",
+                "child_personality",
+                "activities_outside_school",
+                "school_stage",
+                "school_start_timeframe"
+              ],
+              "persistent": [
+                "child_relationship",
+                "child_age",
+                "current_school",
+                "child_personality",
+                "activities_outside_school",
+                "school_stage",
+                "school_start_timeframe"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My daughter is six years old and is currently in Korean-language kindergarten. She is shy in unfamiliar groups and initially reluctant to participate. She enjoys drawing and hands-on science activities. She will start primary school in March 2027. Help me make a weighted framework covering Korean literacy, English fluency, academic pressure, emotional wellbeing, class size, school culture, and fit with her interests."
+            },
+            {
+              "turn": 2,
+              "beat": "How should we rank English development, Korean-language foundations, emotional wellbeing, academic rigor, and manageable family logistics when these priorities conflict?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "When these priorities conflict, how should we rank English development, Korean-language foundations, emotional wellbeing, academic rigor, and manageable family logistics?"
+            },
+            {
+              "turn": 3,
+              "beat": "How much weight should we give future university flexibility, including Korean universities, overseas universities, and the possibility of changing school systems later?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How much weight should we give future university flexibility? I mean Korean universities, overseas universities, and the possibility of changing school systems later."
+            }
+          ]
+        },
+        {
+          "subtask": "Comparing the two schools using the tuition, daily schedule, curriculum, class size, languages, and extracurricular details that I describe",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "The options are a {korean_private_school_type} in {korean_private_school_location} with a {korean_private_school_curriculum}, and a {international_school_type} in {international_school_location} with {international_school_class_size} and {international_school_learning_approach}; the latter is {international_school_cost_comparison}. Please compare their {korean_private_school_tuition}, {international_school_tuition}, {school_daily_schedule}, {school_languages}, and {extracurricular_details}.",
+              "target": true,
+              "placeholders": [
+                "korean_private_school_type",
+                "korean_private_school_location",
+                "korean_private_school_curriculum",
+                "international_school_type",
+                "international_school_location",
+                "international_school_class_size",
+                "international_school_learning_approach",
+                "international_school_cost_comparison",
+                "korean_private_school_tuition",
+                "international_school_tuition",
+                "school_daily_schedule",
+                "school_languages",
+                "extracurricular_details"
+              ],
+              "persistent": [
+                "korean_private_school_location",
+                "international_school_location",
+                "school_languages"
+              ],
+              "task_specific": [
+                "korean_private_school_type",
+                "korean_private_school_curriculum",
+                "international_school_type",
+                "international_school_class_size",
+                "international_school_learning_approach",
+                "international_school_cost_comparison",
+                "korean_private_school_tuition",
+                "international_school_tuition",
+                "school_daily_schedule",
+                "extracurricular_details"
+              ],
+              "restated": [],
+              "task_values": {
+                "korean_private_school_type": "private Korean elementary school",
+                "korean_private_school_curriculum": "Korean national curriculum with English enrichment",
+                "international_school_type": "international elementary school",
+                "international_school_class_size": "12 to 16 students",
+                "international_school_learning_approach": "project-based learning",
+                "international_school_cost_comparison": "substantially more expensive than the Korean private option",
+                "korean_private_school_tuition": "KRW 12 million per year",
+                "international_school_tuition": "KRW 38 million per year",
+                "school_daily_schedule": "8:30 a.m. to 3:00 p.m., with after-school care available",
+                "extracurricular_details": "drawing, hands-on science, sports, music, and clubs"
+              },
+              "text": "We are considering a private Korean elementary school in Seocho-gu, Seoul, and an international elementary school in Songdo, Incheon. The Korean school follows the Korean national curriculum with English enrichment. The international school has 12 to 16 students and uses project-based learning. It is substantially more expensive than the Korean private option. Tuition is KRW 12 million per year versus KRW 38 million per year. Both run from 8:30 a.m. to 3:00 p.m., with after-school care available. The schools use Korean and English, with subject-dependent bilingual instruction. Activities include drawing, hands-on science, sports, music, and clubs. Please compare them."
+            },
+            {
+              "turn": 5,
+              "beat": "Using those details, compare the likely effects of each school's teaching style, language balance, academic expectations, class culture, extracurricular opportunities, and university pathways.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using those details, compare the likely effects of each school's teaching style, language balance, academic expectations, class culture, extracurricular opportunities, and university pathways."
+            },
+            {
+              "turn": 6,
+              "beat": "Which missing school-specific questions—such as English-support provision, Korean literacy outcomes, teacher stability, assessment practices, student wellbeing, and transfer records—could materially change the comparison?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What missing school-specific questions could materially change the comparison? Please include English-support provision, Korean literacy outcomes, teacher stability, assessment practices, student wellbeing, and transfer records."
+            }
+          ]
+        },
+        {
+          "subtask": "Estimating how each option would affect our weekday routine, including commuting from Mapo, drop-off responsibilities, and my occasional late finishes at work",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "We live in {current_city}, and I have {work_schedule}; using the two school locations already given, estimate realistic door-to-door travel times, departure times, traffic risks, and the weekday routine for each option, based on {school_start_time}, {school_finish_time}, and {how_we_get_around}.",
+              "target": true,
+              "placeholders": [
+                "current_city",
+                "work_schedule",
+                "school_start_time",
+                "school_finish_time",
+                "how_we_get_around"
+              ],
+              "persistent": [
+                "current_city",
+                "work_schedule",
+                "school_start_time",
+                "school_finish_time",
+                "how_we_get_around"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "We live in Seoul. I have weekday office hours from 9:00 to 18:00 with occasional late finishes until 20:00. Using the two school locations already given, estimate realistic door-to-door travel times, departure times, and traffic risks for each option. Also describe the weekday routine based on 8:30 a.m., 3:00 p.m., and public transit and school shuttle."
+            },
+            {
+              "turn": 8,
+              "beat": "Our pickup constraints are {longest_school_run_i_will_accept} and {latest_time_we_can_do_pickup}, while my spouse's schedule is {work_schedule}; model how we could divide drop-off and pickup, including what happens when I finish late.",
+              "target": true,
+              "placeholders": [
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "persistent": [
+                "longest_school_run_i_will_accept",
+                "latest_time_we_can_do_pickup"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Our longest school run I will accept is 75 minutes door to door, and the latest time we can do pickup is 6:30 p.m. My spouse works fixed daytime hours and cannot leave early. Model how we could divide drop-off and pickup, including what happens when I finish late."
+            },
+            {
+              "turn": 9,
+              "beat": "Compare the reliability and cost of school buses, public transport, driving, after-school care, and backup caregivers, and identify whether either commute creates an unacceptable daily burden.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Compare the reliability and cost of school buses, public transport, driving, after-school care, and backup caregivers. Also say whether either commute creates an unacceptable daily burden."
+            }
+          ]
+        },
+        {
+          "subtask": "Assessing which school is the better financial and educational fit if the international school costs substantially more but may reduce the need for private English tutoring",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "Our finances are annual household income of {annual_household_income}, savings for school costs of {savings_for_school_costs}, and benefits received of {benefits_we_receive}; calculate the full annual and multi-year cost of each option using tuition, transport, meals, uniforms, activities, registration fees, and other required expenses.",
+              "target": true,
+              "placeholders": [
+                "annual_household_income",
+                "savings_for_school_costs",
+                "benefits_we_receive"
+              ],
+              "persistent": [
+                "annual_household_income",
+                "savings_for_school_costs",
+                "benefits_we_receive"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Our annual household income is KRW 180 million, our savings for school costs are KRW 120 million, and the benefits we receive include an employer education allowance of KRW 10 million per year. Calculate the full annual and multi-year cost of each option, including tuition, transport, meals, uniforms, activities, registration fees, and other required expenses."
+            },
+            {
+              "turn": 11,
+              "beat": "The international option {international_school_potential_tutoring_effect}; compare its possible reduction in {private_english_tutoring_cost} with the additional school costs, while also considering the educational value of smaller classes and project-based learning.",
+              "target": true,
+              "placeholders": [
+                "international_school_potential_tutoring_effect",
+                "private_english_tutoring_cost"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "international_school_potential_tutoring_effect",
+                "private_english_tutoring_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "international_school_potential_tutoring_effect": "could substantially reduce or eliminate private English tutoring",
+                "private_english_tutoring_cost": "KRW 6 million per year"
+              },
+              "text": "The international school could substantially reduce or eliminate private English tutoring. Compare the possible reduction in private English tutoring cost of KRW 6 million per year with the additional school costs. Also consider the educational value of smaller classes and project-based learning."
+            },
+            {
+              "turn": 12,
+              "beat": "Given that we prefer {type_of_school_we_prefer} and can pay at most {most_we_can_pay_in_fees_each_year} in fees each year, recommend the better financial and educational fit and show the assumptions that would make the recommendation change.",
+              "target": true,
+              "placeholders": [
+                "type_of_school_we_prefer",
+                "most_we_can_pay_in_fees_each_year"
+              ],
+              "persistent": [
+                "type_of_school_we_prefer",
+                "most_we_can_pay_in_fees_each_year"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "We prefer a bilingual international school and can pay at most KRW 45 million in fees each year. Given that, which option is the better financial and educational fit? Show the assumptions that would make your recommendation change."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a final decision checklist and identifying which unanswered questions could realistically change our choice before the enrollment deadline",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Create a final decision checklist covering admissions eligibility, Korean and English support, class size, teacher quality, curriculum, student wellbeing, commute, pickup arrangements, after-school care, total costs, refunds, and transfer policies, with each item marked as essential, useful, or optional.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a final decision checklist. Cover admissions eligibility, Korean and English support, class size, teacher quality, curriculum, student wellbeing, commute, pickup arrangements, after-school care, total costs, refunds, and transfer policies. Mark each item as essential, useful, or optional."
+            },
+            {
+              "turn": 14,
+              "beat": "Before {enrollment_deadline}, identify the unanswered questions whose answers could realistically reverse our choice, and tell us exactly how to obtain each answer from the schools without relying on documents I have not provided.",
+              "target": true,
+              "placeholders": [
+                "enrollment_deadline"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "enrollment_deadline"
+              ],
+              "restated": [],
+              "task_values": {
+                "enrollment_deadline": "November 30, 2026"
+              },
+              "text": "Before the enrollment deadline of November 30, 2026, identify the unanswered questions whose answers could realistically reverse our choice. Tell me exactly how to obtain each answer from the schools without relying on documents I have not provided."
+            },
+            {
+              "turn": 15,
+              "beat": "Build a side-by-side decision matrix using our agreed priorities, include a threshold for rejecting either school, and give us a final sequence of school calls, visits, trial experiences, and enrollment actions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Build a side-by-side decision matrix using our agreed priorities. Include a threshold for rejecting either school. Then give us a final sequence of school calls, visits, trial experiences, and enrollment actions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "preparing questions for a school open day",
+      "framing": "Before choosing between the Korean private school in Seocho and the bilingual international school in Songdo for my daughter's entry next March, I will attend both schools' open days with my spouse. My daughter is shy in unfamiliar groups, enjoys drawing and science activities, and has only attended a Korean-language kindergarten, so I want questions that reveal how each school would support her transition while also helping us judge daily practicalities for our family in Seoul.",
+      "subtasks": [
+        {
+          "subtask": "Organizing questions about first-year classroom routines, language support, class size, teacher experience, and how the school helps children who are quiet or initially reluctant to participate",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "I am preparing for my {child_relationship}, who is {child_age}, to enter {school_stage} in {school_start_timeframe} after attending {current_school}; for each school, what does a typical first-year day and first term look like, including orientation, settling-in, and monitoring of adjustment?",
+              "target": true,
+              "placeholders": [
+                "child_relationship",
+                "child_age",
+                "school_stage",
+                "school_start_timeframe",
+                "current_school"
+              ],
+              "persistent": [
+                "child_relationship",
+                "child_age",
+                "school_stage",
+                "school_start_timeframe",
+                "current_school"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m preparing my daughter, who is six years old, to start primary school in March 2027 after Korean-language kindergarten. For each school, what does a typical first-year day and first term look like? Please include orientation, settling-in, and how you monitor adjustment."
+            },
+            {
+              "turn": 17,
+              "beat": "How would each school support a child who is {child_personality}, particularly during group discussions and new activities, while making use of her interest in {child_interests}? Please also ask about class size, teacher experience, and individual language or participation support.",
+              "target": true,
+              "placeholders": [
+                "child_interests"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "child_interests"
+              ],
+              "restated": [],
+              "task_values": {
+                "child_interests": "drawing and picture books"
+              },
+              "text": "How would each school support her in group discussions and new activities? How could they use her interest in drawing and picture books? Please also ask about class size, teacher experience, and individual language or participation support."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing questions about the balance between Korean and English instruction, homework, reading expectations, assessment, and whether parents need to arrange outside tutoring",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please explain the practical meaning of {school_languages} at each school: the Korean-English balance by subject and grade, how language proficiency is assessed at entry, and what support is provided to children moving from a Korean-language environment into bilingual learning.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What does this bilingual setup actually mean at each school? Please explain the language balance by subject and grade, how language proficiency is assessed at entry, and what support is available for children moving from a Korean-language environment into bilingual learning."
+            },
+            {
+              "turn": 19,
+              "beat": "What are the weekly homework and reading expectations, how are children assessed and parents informed of progress, and how does each school decide whether outside English tutoring or other private support is necessary?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What are the weekly homework and reading expectations? How are children assessed, and how are parents told about progress? How does each school decide whether outside English tutoring or other private support is needed?"
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing questions about playground time, meals, after-school activities, friendships, bullying prevention, and how teachers communicate concerns to parents",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "How much outdoor and playground time do children receive, what meal and snack arrangements are available, and what after-school activities can primary students join on ordinary school days?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How much outdoor and playground time do children get? What meal and snack arrangements are available? What after-school activities can primary students join on ordinary school days?"
+            },
+            {
+              "turn": 21,
+              "beat": "How do teachers help children form friendships, prevent and respond to bullying or exclusion, and communicate social, emotional, or behavioral concerns to parents? Please ask what the usual response timeline and parent contact process are.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do teachers help children make friends and prevent or respond to bullying or exclusion? How do they tell parents about social, emotional, or behavioral concerns? Please ask about the usual response timeline and parent contact process."
+            }
+          ]
+        },
+        {
+          "subtask": "Preparing practical questions about start and finish times, late pickup, transportation from Mapo, school calendar, absence rules, and what happens when a parent is delayed by work",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "For the schools in {korean_private_school_location} and {international_school_location}, how do {school_start_time} and {school_finish_time} work in practice, including required arrival time, after-school supervision, late pickup arrangements, and whether options remain within {latest_time_we_can_do_pickup}?",
+              "target": true,
+              "placeholders": [
+                "korean_private_school_location",
+                "international_school_location",
+                "school_start_time",
+                "school_finish_time",
+                "latest_time_we_can_do_pickup"
+              ],
+              "persistent": [
+                "korean_private_school_location",
+                "international_school_location",
+                "school_start_time",
+                "school_finish_time",
+                "latest_time_we_can_do_pickup"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the schools in Seocho-gu, Seoul and Songdo, Incheon, how do 8:30 a.m. and 3:00 p.m. work in practice? What arrival time is required, what after-school supervision and late pickup options are available, and are there options through 6:30 p.m.?"
+            },
+            {
+              "turn": 23,
+              "beat": "For a family based in {address}, what realistic {how_we_get_around} are available within {longest_school_run_i_will_accept}, and what should we know about the annual calendar, holidays, absence reporting, and procedures if {work_schedule} or {work_schedule} causes a parent to be delayed?",
+              "target": true,
+              "placeholders": [
+                "address"
+              ],
+              "persistent": [
+                "address"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For a family based at 18 Mangwon-ro 6-gil, Mapo-gu, Seoul, South Korea, what realistic options are available? What should we know about the annual calendar, holidays, absence reporting, and what happens if a parent is delayed?"
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a simple comparison scorecard so my spouse and I can record consistent observations at both open days instead of being influenced only by the campus atmosphere",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "Please create a one-page scorecard for both open days with the same 1-to-5 rating scale and short evidence notes for transition support, language environment, classroom participation, academic expectations, wellbeing and friendships, activities, logistics, communication, and overall fit.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please create a one-page scorecard for both open days. Use the same 1-to-5 rating scale and short evidence notes for transition support, language environment, classroom participation, academic expectations, wellbeing and friendships, activities, logistics, communication, and overall fit."
+            },
+            {
+              "turn": 25,
+              "beat": "Add a section for objective observations versus follow-up questions, plus a simple way for my spouse and me to record our independent scores, compare them afterward, and identify which differences matter most for our family.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a section for objective observations versus follow-up questions. Also include a simple way for my spouse and me to record our independent scores, compare them afterward, and identify which differences matter most for our family."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "child_relationship": {
+      "slot": null,
+      "value": "daughter"
+    },
+    "child_age": {
+      "slot": null,
+      "value": "six years old"
+    },
+    "current_school": {
+      "slot": "child.current_school",
+      "value": "Korean-language kindergarten"
+    },
+    "child_personality": {
+      "slot": null,
+      "value": "shy in unfamiliar groups and initially reluctant to participate"
+    },
+    "activities_outside_school": {
+      "slot": "child_strengths_and_needs.activities_outside_school",
+      "value": "drawing and hands-on science activities"
+    },
+    "school_stage": {
+      "slot": null,
+      "value": "primary school"
+    },
+    "school_start_timeframe": {
+      "slot": null,
+      "value": "March 2027"
+    },
+    "korean_private_school_location": {
+      "slot": null,
+      "value": "Seocho-gu, Seoul"
+    },
+    "international_school_location": {
+      "slot": null,
+      "value": "Songdo, Incheon"
+    },
+    "school_languages": {
+      "slot": null,
+      "value": "Korean and English, with subject-dependent bilingual instruction"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Seoul"
+    },
+    "work_schedule": {
+      "slot": "spouse.work_schedule",
+      "value": "weekday office hours from 9:00 to 18:00 with occasional late finishes until 20:00"
+    },
+    "school_start_time": {
+      "slot": null,
+      "value": "8:30 a.m."
+    },
+    "school_finish_time": {
+      "slot": null,
+      "value": "3:00 p.m."
+    },
+    "how_we_get_around": {
+      "slot": "home.how_we_get_around",
+      "value": "public transit and school shuttle"
+    },
+    "longest_school_run_i_will_accept": {
+      "slot": "constraints.longest_school_run_i_will_accept",
+      "value": "75 minutes door to door"
+    },
+    "latest_time_we_can_do_pickup": {
+      "slot": "constraints.latest_time_we_can_do_pickup",
+      "value": "6:30 p.m."
+    },
+    "annual_household_income": {
+      "slot": "household_finances.annual_household_income",
+      "value": "KRW 180 million"
+    },
+    "savings_for_school_costs": {
+      "slot": "household_finances.savings_for_school_costs",
+      "value": "KRW 120 million"
+    },
+    "benefits_we_receive": {
+      "slot": "household_finances.benefits_we_receive",
+      "value": "an employer education allowance of KRW 10 million per year"
+    },
+    "type_of_school_we_prefer": {
+      "slot": "constraints.type_of_school_we_prefer",
+      "value": "bilingual international school"
+    },
+    "most_we_can_pay_in_fees_each_year": {
+      "slot": "constraints.most_we_can_pay_in_fees_each_year",
+      "value": "KRW 45 million"
+    },
+    "address": {
+      "slot": "home.address",
+      "value": "18 Mangwon-ro 6-gil, Mapo-gu, Seoul, South Korea"
+    }
+  },
+  "fact_index": {
+    "child_relationship": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "child_age": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "current_school": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "child_personality": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "activities_outside_school": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "school_stage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "school_start_timeframe": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "korean_private_school_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "korean_private_school_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "korean_private_school_curriculum": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "international_school_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "international_school_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "international_school_class_size": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "international_school_learning_approach": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "international_school_cost_comparison": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "korean_private_school_tuition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "international_school_tuition": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "school_daily_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "school_languages": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "extracurricular_details": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "work_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "school_start_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "school_finish_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "how_we_get_around": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "longest_school_run_i_will_accept": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "latest_time_we_can_do_pickup": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 2,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "annual_household_income": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "savings_for_school_costs": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "benefits_we_receive": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated": []
+    },
+    "international_school_potential_tutoring_effect": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "private_english_tutoring_cost": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "type_of_school_we_prefer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "most_we_can_pay_in_fees_each_year": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "enrollment_deadline": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "child_interests": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "address": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    }
+  }
+}

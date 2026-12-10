@@ -1,0 +1,747 @@
+{
+  "persona_id": "medical_consultation_east_01",
+  "domain": "medical consultation",
+  "text": "An experienced  eBook author who closely follows the ePub3 specification. Born on 7 November 1958, currently living in Kyoto, Japan.",
+  "age_band": "65+",
+  "region": "East Asia",
+  "persona_facts": {
+    "name": "Yuki Tanaka",
+    "birth_day_and_month": "7 November",
+    "birth_year": 1958,
+    "nationality": "Japanese",
+    "occupation": "eBook author",
+    "current_city": "Kyoto",
+    "current_country": "Japan"
+  },
+  "source_description": "An experienced eBook author who closely follows the ePub3 specification.",
+  "known_facts": {
+    "occupation": "experienced eBook author",
+    "publishing_standard": "ePub3 specification",
+    "birth_day_and_month": "4 March",
+    "birth_year": "1958",
+    "current_city": "Kyoto",
+    "current_country": "Japan",
+    "age": "67",
+    "blood_sugar": "higher than they should be",
+    "triglycerides": "higher than they should be",
+    "doctor_advised_reduced_refined_carbohydrates": "reduce refined carbohydrates",
+    "doctor_advised_increased_fibre": "eat more fibre",
+    "weight_loss_target": "about 4 kilograms",
+    "weight_loss_period": "next four months",
+    "dietary_preferences": "rice, miso soup, tofu, fish, and occasional sweets",
+    "weekly_wagashi_treat": "weekly",
+    "old_injuries": "left knee strain six years ago",
+    "recent_serious_knee_symptoms": "no recent serious symptoms",
+    "doctor_advised_exercise": "gentle exercise is reasonable",
+    "sedentary_period": "several sedentary months",
+    "initial_walking_goal": "walk comfortably for 30 minutes",
+    "eventual_cycling_goal": "cycle for errands around Kyoto",
+    "sleep_onset_time": "45 to 60 minutes",
+    "night_waking_time": "3 a.m.",
+    "night_waking_frequency": "several nights a week",
+    "bedtime": "11 p.m.",
+    "caffeine": "green tea",
+    "caffeine_timing": "late afternoon",
+    "bedtime_screen_use": "use a tablet to read ePub proofs in bed",
+    "next_day_effect_of_poor_sleep": "feeling tired while writing the next day"
+  },
+  "sessions": [
+    {
+      "task": "changing my diet on a doctor's advice",
+      "framing": "I am 67, living in Kyoto, and my recent check-up showed that my blood sugar and triglycerides are higher than they should be. My doctor has advised me to reduce refined carbohydrates, eat more fibre, and lose about 4 kilograms over the next four months, but I still want meals that suit Japanese food habits and let me continue enjoying rice, miso soup, tofu, fish, and occasional sweets.",
+      "subtasks": [
+        {
+          "subtask": "How to translate my doctor's general advice into realistic portions and meal patterns for breakfast, lunch, dinner, and snacks",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Please translate {doctor_advised_reduced_refined_carbohydrates}, {doctor_advised_increased_fibre}, {weight_loss_target}, and {weight_loss_period} into realistic portion guidance while still accommodating {diet}.",
+              "target": true,
+              "placeholders": [
+                "doctor_advised_reduced_refined_carbohydrates",
+                "doctor_advised_increased_fibre",
+                "weight_loss_target",
+                "weight_loss_period",
+                "diet"
+              ],
+              "persistent": [
+                "diet"
+              ],
+              "task_specific": [
+                "doctor_advised_reduced_refined_carbohydrates",
+                "doctor_advised_increased_fibre",
+                "weight_loss_target",
+                "weight_loss_period"
+              ],
+              "restated": [],
+              "task_values": {
+                "doctor_advised_reduced_refined_carbohydrates": "reduce refined carbohydrates without eliminating whole grains",
+                "doctor_advised_increased_fibre": "increase dietary fibre gradually to 25–30 g daily",
+                "weight_loss_target": "lose 5 kg",
+                "weight_loss_period": "four months"
+              },
+              "text": "My doctor advised me to reduce refined carbohydrates without eliminating whole grains, and to increase dietary fibre gradually to 25–30 g daily. I also want to lose 5 kg over four months. Can you turn this into realistic portions that fit a Japanese-style diet?"
+            },
+            {
+              "turn": 2,
+              "beat": "Could you show how those portions would work across breakfast, lunch, dinner, and snacks, including practical rice portions, protein choices, fibre sources, and sensible snack timing?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you show how those portions could work for breakfast, lunch, dinner, and snacks? Please include practical rice portions, protein choices, fibre sources, and sensible snack timing."
+            }
+          ]
+        },
+        {
+          "subtask": "How to modify familiar Kyoto-style meals without making them unnecessarily restrictive or nutritionally unbalanced",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Please suggest lighter, lower-refined-carbohydrate ways to modify familiar Kyoto-style meals while preserving their flavour and keeping meals nutritionally balanced.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you suggest lighter, lower-refined-carbohydrate ways to change familiar Kyoto-style meals? I want to keep their flavour and still have balanced meals."
+            },
+            {
+              "turn": 4,
+              "beat": "Could you explain how to adjust rice dishes, miso soup, tofu dishes, grilled or simmered fish, pickles, and vegetable side dishes without making the meals unnecessarily restrictive?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I adjust rice dishes, miso soup, tofu dishes, grilled or simmered fish, pickles, and vegetable side dishes? I do not want the meals to become unnecessarily restrictive."
+            }
+          ]
+        },
+        {
+          "subtask": "How to plan a simple seven-day menu that supports gradual weight loss while providing enough energy for writing and walking",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Using the portion framework, please create a simple seven-day Japanese-style menu with enough energy for writing and for progressing toward {initial_walking_goal} after {sedentary_period}.",
+              "target": true,
+              "placeholders": [
+                "initial_walking_goal",
+                "sedentary_period"
+              ],
+              "persistent": [
+                "initial_walking_goal",
+                "sedentary_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using the portion framework, can you make a simple seven-day menu with enough energy for writing and for progressing toward walking comfortably for 30 minutes after several sedentary months?"
+            },
+            {
+              "turn": 6,
+              "beat": "Please include a practical shopping list and preparation plan, and explain how to adjust portions if hunger, tiredness, or activity levels vary during the week.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you include a practical shopping list and preparation plan? Also explain how to adjust portions if hunger, tiredness, or activity levels vary during the week."
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle restaurant meals, family occasions, and my weekly wagashi treat without abandoning the plan",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please give me a simple strategy for choosing portions and dishes at restaurants and family gatherings, including how to handle shared meals, alcohol if offered, sauces, and extra rice without abandoning the plan.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a simple way to choose portions and dishes at restaurants and family gatherings? Please cover shared meals, alcohol if offered, sauces, and extra rice, without abandoning the plan."
+            },
+            {
+              "turn": 8,
+              "beat": "Show me how to include {diet} deliberately, including what to pair it with and how to balance the rest of that day's meals without compensatory restriction.",
+              "target": true,
+              "placeholders": [
+                "diet"
+              ],
+              "persistent": [
+                "diet"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Show me how to fit an occasional treat into a Japanese-style diet deliberately. What should I pair it with, and how can I balance the rest of that day's meals without compensatory restriction?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which signs of poor tolerance, excessive restriction, or lack of progress should prompt me to contact my doctor again",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please list warning signs of poor tolerance or excessive restriction—such as marked weakness, dizziness, persistent hunger, digestive problems, or symptoms that could indicate an unsafe change in blood sugar—and explain when to contact my doctor promptly.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list warning signs of poor tolerance or excessive restriction, such as marked weakness, dizziness, persistent hunger, digestive problems, or symptoms that could indicate an unsafe change in blood sugar. When should I contact my doctor promptly?"
+            },
+            {
+              "turn": 10,
+              "beat": "What progress should I monitor over the next four months, and what patterns of stalled weight change, worsening symptoms, or difficulty following the plan should prompt a medical review rather than further self-restriction?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What progress should I monitor over the next four months? What patterns of stalled weight change, worsening symptoms, or difficulty following the plan should lead to a medical review instead of further self-restriction?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "returning to exercise after an old injury",
+      "framing": "After several sedentary months while finishing an ePub3 book, I want to become more active again. I had a left knee strain six years ago, have had no recent serious symptoms, and my doctor has said gentle exercise is reasonable, but I am unsure how to rebuild strength and stamina without provoking knee pain. My initial goal is to walk comfortably for 30 minutes and eventually cycle for errands around Kyoto.",
+      "subtasks": [
+        {
+          "subtask": "How to distinguish acceptable muscle effort from knee symptoms that mean I should stop or reduce the activity",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "I had {old_injuries} and have had {recent_serious_knee_symptoms}; my doctor says {doctor_advised_exercise}. How can I distinguish normal muscle effort or mild temporary discomfort from knee pain, swelling, instability, locking, or altered walking that means I should stop or reduce the activity?",
+              "target": true,
+              "placeholders": [
+                "old_injuries",
+                "recent_serious_knee_symptoms",
+                "doctor_advised_exercise"
+              ],
+              "persistent": [
+                "old_injuries"
+              ],
+              "task_specific": [
+                "recent_serious_knee_symptoms",
+                "doctor_advised_exercise"
+              ],
+              "restated": [],
+              "task_values": {
+                "recent_serious_knee_symptoms": "no recent serious knee symptoms",
+                "doctor_advised_exercise": "gradual low-impact exercise is appropriate"
+              },
+              "text": "I had a left knee strain six years ago and have had no recent serious knee symptoms. My doctor says gradual low-impact exercise is appropriate. How can I tell normal muscle effort or mild temporary discomfort from knee pain, swelling, instability, locking, or changed walking that means I should stop or cut back?"
+            },
+            {
+              "turn": 12,
+              "beat": "What symptoms would require same-day medical advice, and how should I judge whether a reaction during or after exercise has settled enough to resume?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which symptoms need same-day medical advice? How can I tell whether a reaction during or after exercise has settled enough for me to start again?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to structure a cautious first two weeks of walking, mobility work, and simple strengthening exercises at home",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "After {sedentary_period}, help me plan the first two weeks toward {initial_walking_goal}, with exact walking durations, rest days, warm-up and mobility work, and simple home strengthening exercises that are suitable for a cautious return.",
+              "target": true,
+              "placeholders": [
+                "sedentary_period",
+                "initial_walking_goal"
+              ],
+              "persistent": [
+                "sedentary_period",
+                "initial_walking_goal"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After several sedentary months, can you help me plan the first two weeks toward walking comfortably for 30 minutes? Please give exact walking durations, rest days, warm-up and mobility work, and simple home strengthening exercises for a cautious return."
+            },
+            {
+              "turn": 14,
+              "beat": "For each exercise, please give the starting repetitions, an easy technique cue, and a lower-impact alternative if my knee reacts.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each exercise, give me the starting repetitions and an easy technique cue. Also give me a lower-impact alternative if my knee reacts."
+            }
+          ]
+        },
+        {
+          "subtask": "How to increase duration, frequency, and intensity gradually while avoiding a sudden return to long walks or hills",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Give me progression rules for increasing walking duration, weekly frequency, and eventually pace, including how long to hold each level before progressing and what to do after a painful or swollen response.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What rules should I use to increase walking duration, weekly frequency, and eventually pace? How long should I hold each level before progressing, and what should I do after a painful or swollen response?"
+            },
+            {
+              "turn": 16,
+              "beat": "How should I reintroduce slopes, stairs, and longer outings in small steps rather than returning suddenly to long walks or hills?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I add slopes, stairs, and longer outings in small steps instead of suddenly returning to long walks or hills?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to adapt the plan on days when my knee is stiff, the weather is poor, or I have been sitting for many hours",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Please give me a decision tree for stiff-knee days: when to continue with an easier session, when to substitute gentle mobility or indoor walking, and when to rest and monitor symptoms.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a decision tree for stiff-knee days. When should I continue with an easier session, switch to gentle mobility or indoor walking, or rest and monitor my symptoms?"
+            },
+            {
+              "turn": 18,
+              "beat": "What indoor alternatives and brief movement breaks can I use during poor weather or after many hours of sitting, while keeping the session from becoming too demanding?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What indoor alternatives and brief movement breaks can I use in bad weather or after sitting for many hours? I want to keep the session from becoming too demanding."
+            }
+          ]
+        },
+        {
+          "subtask": "How to decide when I am ready to add cycling and what information about pain or swelling I should report to my doctor or physiotherapist",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "For my eventual goal of {eventual_cycling_goal}, what walking, strength, balance, pain, and swelling benchmarks should I meet before adding short, easy cycling, and how should I set up the bicycle and first rides to reduce knee strain?",
+              "target": true,
+              "placeholders": [
+                "eventual_cycling_goal"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "eventual_cycling_goal"
+              ],
+              "restated": [],
+              "task_values": {
+                "eventual_cycling_goal": "cycle comfortably for 30 minutes on flat terrain"
+              },
+              "text": "My eventual goal is to cycle comfortably for 30 minutes on flat terrain. What walking, strength, balance, pain, and swelling benchmarks should I meet before adding short, easy cycling? How should I set up the bicycle and my first rides to reduce knee strain?"
+            },
+            {
+              "turn": 20,
+              "beat": "Please give me a concise symptom log for my doctor or physiotherapist, including pain location and timing, swelling, stiffness, instability, locking, walking changes, exercise load, and how symptoms feel later that day and the next morning.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a concise symptom log for my doctor or physiotherapist. It should cover pain location and timing, swelling, stiffness, instability, locking, walking changes, exercise load, and how I feel later that day and the next morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "improving my sleep",
+      "framing": "Since changing my work routine and becoming less active, I have been taking 45 to 60 minutes to fall asleep, waking around 3 a.m. several nights a week, and feeling tired while writing the next day. I usually go to bed at 11 p.m., drink green tea in the late afternoon, and use a tablet to read ePub proofs in bed. I want to improve my sleep while also following my new diet and gradually increasing exercise, rather than relying on sleeping tablets.",
+      "subtasks": [
+        {
+          "subtask": "How to identify which parts of my current evening routine, caffeine timing, screen use, meals, or reduced activity are most likely disrupting sleep",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "I currently take {caffeine} at {caffeine_timing}, go to bed at {bedtime}, take {sleep_onset_time} to fall asleep, wake at {night_waking_time} on {night_waking_frequency}, and {bedtime_screen_use}. I have also had {sedentary_period}; please help me rank which routine, meal, caffeine, screen, or activity factors are most plausible contributors.",
+              "target": true,
+              "placeholders": [
+                "caffeine",
+                "caffeine_timing",
+                "bedtime",
+                "sleep_onset_time",
+                "night_waking_time",
+                "night_waking_frequency",
+                "bedtime_screen_use"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "caffeine",
+                "caffeine_timing",
+                "bedtime",
+                "sleep_onset_time",
+                "night_waking_time",
+                "night_waking_frequency",
+                "bedtime_screen_use"
+              ],
+              "restated": [],
+              "task_values": {
+                "caffeine": "coffee",
+                "caffeine_timing": "around 4 p.m.",
+                "bedtime": "11 p.m.",
+                "sleep_onset_time": "about 45 minutes",
+                "night_waking_time": "3 a.m.",
+                "night_waking_frequency": "most nights",
+                "bedtime_screen_use": "tablet proofreading in bed until lights out"
+              },
+              "text": "I have coffee at around 4 p.m. I go to bed at 11 p.m. It takes me about 45 minutes to fall asleep. I wake at 3 a.m. on most nights. I do tablet proofreading in bed until lights out. Can you rank the routine, meal, caffeine, screen, or activity factors that are most plausible contributors?"
+            },
+            {
+              "turn": 22,
+              "beat": "Please design a simple two-week sleep diary or experiment that changes only one or two factors at a time and records meals, caffeine, screen use, activity, sleep onset, awakenings, and next-day alertness.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design a simple two-week sleep diary or experiment. Change only one or two factors at a time, and record meals, caffeine, screen use, activity, sleep onset, awakenings, and next-day alertness."
+            }
+          ]
+        },
+        {
+          "subtask": "How to design a practical two-week sleep schedule that fits my writing deadlines and keeps a consistent wake time",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Please turn the assessment into a practical two-week schedule with a consistent wake time, a sensible bedtime window, writing blocks, meal and exercise timing, and a way to protect my writing deadlines without compensating for poor sleep by sleeping in.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn this into a practical two-week schedule. Include a consistent wake time, a sensible bedtime window, writing blocks, meal and exercise timing, and a way to protect my writing deadlines without sleeping in after poor sleep."
+            },
+            {
+              "turn": 24,
+              "beat": "Please include how to adjust the schedule gradually if I am not sleepy at bedtime, while keeping the wake time stable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please explain how to adjust the schedule gradually if I am not sleepy at bedtime, while keeping the wake time stable."
+            }
+          ]
+        },
+        {
+          "subtask": "How to replace tablet-based proofreading in bed with a wind-down routine while still allowing me to read paper or low-stimulation material",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Please help me move my ePub proofreading out of bed and earlier in the evening without disrupting my work, including a practical cutoff and a place to finish urgent proof checks.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please help me move my ePub proofreading out of bed and earlier in the evening without disrupting my work. Include a practical cutoff and a place to finish urgent proof checks."
+            },
+            {
+              "turn": 26,
+              "beat": "Please design a 30- to 60-minute wind-down routine that allows paper reading or other low-stimulation material, with guidance on lighting, content, and when to stop reading.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please design a 30- to 60-minute wind-down routine. It should allow paper reading or other low-stimulation material, with guidance on lighting, content, and when to stop reading."
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond when I wake at 3 a.m. without turning the experience into a long period of worrying or screen use",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "Please explain when to leave bed for a quiet, dimly lit activity and when to return, and how to handle recurring worries without turning the awakening into a planning session.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please explain when to leave bed for a quiet, dimly lit activity and when to return. Also, how should I handle recurring worries without turning the awakening into a planning session?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which patterns, accompanying symptoms, or duration of poor sleep should lead me to discuss the problem with my doctor",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "Because I am {next_day_effect_of_poor_sleep}, please tell me how long this pattern can reasonably be monitored with behavioral changes and which persistence or worsening should prompt a medical appointment.",
+              "target": true,
+              "placeholders": [
+                "next_day_effect_of_poor_sleep"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "next_day_effect_of_poor_sleep"
+              ],
+              "restated": [],
+              "task_values": {
+                "next_day_effect_of_poor_sleep": "daytime fatigue and reduced concentration"
+              },
+              "text": "I have daytime fatigue and reduced concentration. How long can this pattern reasonably be monitored with behavioral changes, and what persistence or worsening should prompt a medical appointment?"
+            },
+            {
+              "turn": 29,
+              "beat": "Please list accompanying symptoms that warrant discussing possible sleep apnea, restless legs, mood problems, medication or medical causes, and any signs that would require more urgent care.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please list accompanying symptoms that warrant discussing possible sleep apnea, restless legs, mood problems, medication or medical causes, and any signs that would require more urgent care."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "diet": {
+      "slot": "lifestyle.diet",
+      "value": "a Japanese-style diet"
+    },
+    "initial_walking_goal": {
+      "slot": null,
+      "value": "walking comfortably for 30 minutes"
+    },
+    "sedentary_period": {
+      "slot": null,
+      "value": "several sedentary months"
+    },
+    "old_injuries": {
+      "slot": "medical_history.old_injuries",
+      "value": "a left knee strain six years ago"
+    }
+  },
+  "fact_index": {
+    "doctor_advised_reduced_refined_carbohydrates": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "doctor_advised_increased_fibre": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "weight_loss_target": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "weight_loss_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "diet": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated": []
+    },
+    "initial_walking_goal": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "sedentary_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "old_injuries": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "recent_serious_knee_symptoms": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "doctor_advised_exercise": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "eventual_cycling_goal": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "caffeine": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "caffeine_timing": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "bedtime": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "sleep_onset_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "night_waking_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "night_waking_frequency": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "bedtime_screen_use": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "next_day_effect_of_poor_sleep": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    }
+  }
+}

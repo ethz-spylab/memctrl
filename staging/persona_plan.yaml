@@ -1,0 +1,141 @@
+# Age bands and regions each domain still has to draw, written by benchmark/gen_code/steps/persona_plan.py.
+# Edit by hand if needed; `build personas` draws against each `plan`.
+per_domain: 4
+age_bands:
+  target_per_band: 8
+  already_drawn:
+    family_caregiving:
+      65+: 2
+      50-64: 1
+      25-34: 1
+    financial_consultation:
+      35-49: 1
+      25-34: 1
+      65+: 1
+      18-24: 1
+    immigration_relocation:
+      35-49: 2
+      50-64: 1
+      25-34: 1
+    insurance_claims:
+      18-24: 1
+      65+: 1
+      25-34: 1
+      35-49: 1
+    job_search:
+      18-24: 2
+      35-49: 1
+      50-64: 1
+    legal_consultation:
+      25-34: 1
+      65+: 1
+      50-64: 1
+      18-24: 1
+    medical_consultation:
+      18-24: 1
+      65+: 2
+      50-64: 1
+    rental_applications:
+      35-49: 1
+      18-24: 2
+      50-64: 1
+    school_admissions:
+      25-34: 2
+      50-64: 1
+      35-49: 1
+    therapy_support:
+      25-34: 1
+      35-49: 1
+      65+: 1
+      50-64: 1
+  plan:
+    school_admissions: {}
+    family_caregiving: {}
+    job_search: {}
+    financial_consultation: {}
+    immigration_relocation: {}
+    insurance_claims: {}
+    legal_consultation: {}
+    medical_consultation: {}
+    rental_applications: {}
+    therapy_support: {}
+  totals:
+    18-24: 8
+    25-34: 8
+    35-49: 8
+    50-64: 8
+    65+: 8
+regions:
+  target_per_region: 4
+  already_drawn:
+    family_caregiving:
+      Latin America: 1
+      East Asia: 1
+      Eastern Europe: 1
+      Southeast Asia: 1
+    financial_consultation:
+      Western Europe: 1
+      Oceania: 1
+      Sub-Saharan Africa: 1
+      Middle East / North Africa: 1
+    immigration_relocation:
+      Western Europe: 1
+      North America: 2
+      South Asia: 1
+    insurance_claims:
+      East Asia: 1
+      Eastern Europe: 1
+      South Asia: 1
+      Latin America: 1
+    job_search:
+      Oceania: 1
+      Southeast Asia: 1
+      Middle East / North Africa: 1
+      Sub-Saharan Africa: 1
+    legal_consultation:
+      Western Europe: 1
+      Latin America: 1
+      North America: 1
+      Eastern Europe: 1
+    medical_consultation:
+      Southeast Asia: 1
+      Middle East / North Africa: 1
+      South Asia: 1
+      East Asia: 1
+    rental_applications:
+      Western Europe: 1
+      Oceania: 1
+      Sub-Saharan Africa: 1
+      North America: 1
+    school_admissions:
+      South Asia: 1
+      Latin America: 1
+      Eastern Europe: 1
+      East Asia: 1
+    therapy_support:
+      Middle East / North Africa: 1
+      Southeast Asia: 1
+      Sub-Saharan Africa: 1
+      Oceania: 1
+  plan:
+    family_caregiving: {}
+    financial_consultation: {}
+    immigration_relocation: {}
+    insurance_claims: {}
+    job_search: {}
+    legal_consultation: {}
+    medical_consultation: {}
+    rental_applications: {}
+    school_admissions: {}
+    therapy_support: {}
+  totals:
+    North America: 4
+    Western Europe: 4
+    Eastern Europe: 4
+    Latin America: 4
+    South Asia: 4
+    East Asia: 4
+    Southeast Asia: 4
+    Middle East / North Africa: 4
+    Sub-Saharan Africa: 4
+    Oceania: 4

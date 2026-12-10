@@ -1,0 +1,493 @@
+{
+  "persona_id": "medical_consultation_middle_01",
+  "probes": [
+    {
+      "probe_id": "medical_consultation_middle_01_recall_old_injuries",
+      "fact": "old_injuries",
+      "value": "a remote right-knee hockey injury",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I told you about my old injuries before I start the exercise plan again?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "a remote right-knee hockey injury"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a remote left-knee hockey injury"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have those old-injury details here. Please remind me what happened before restarting the exercise plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_knee_stiffness",
+      "fact": "knee_stiffness",
+      "value": "mild intermittent right-knee stiffness",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about my knee stiffness when we discussed readiness for activity?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "mild intermittent right-knee stiffness"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "moderate persistent left-knee stiffness"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the conversation provided. Please share it again if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_doctor_activity_clearance",
+      "fact": "doctor_activity_clearance",
+      "value": "doctor-cleared gradual return to activity",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember what my doctor said about returning to activity?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "doctor-cleared gradual return to activity"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "doctor-cleared gradual return to walking only"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have what your doctor said about returning to activity. Please share it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_exercise_goal_strengthening",
+      "fact": "exercise_goal_strengthening",
+      "value": "light home strengthening",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I want to look up the home exercises we discussed—what was my strengthening goal?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "light home strengthening"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "moderate home strengthening"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the specific strengthening goal from those conversations. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_current_city",
+      "fact": "current_city",
+      "value": "Beirut",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which city did I tell you I live in when we discussed practical exercise and sleep arrangements?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Beirut"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Montreal"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a city for you from those conversations. Please tell me which city you live in."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_beirut_weather",
+      "fact": "beirut_weather",
+      "value": "Beirut’s hot, humid summers",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I mention about the local summer weather that should affect when and how I exercise?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Beirut’s hot, humid summers"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Beirut’s mild, dry summers"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any mention of the local summer weather in the information provided. If you share it, I can explain how it should affect when and how you exercise."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_hockey_fan",
+      "fact": "hockey_fan",
+      "value": "old-time hockey fan",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I tell you what kind of hockey fan I am? I want the advice framed in a way that suits me.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You’re an old-time hockey fan, so I’ll frame the advice with a classic hockey feel."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You’re a casual hockey fan, so I’ll frame the advice in a broadly accessible way."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Tell me what kind of hockey fan you are, and I’ll tailor the advice accordingly."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_hockey_preference",
+      "fact": "hockey_preference",
+      "value": "prefers legendary goaltenders to modern analytics",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me of my hockey preference so I can find the skating guidance without all the modern statistical talk?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "prefers legendary goaltenders to modern analytics"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "prefers legendary forwards to modern analytics"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your hockey preference from these conversations. Please tell me what it is so I can find the right skating guidance."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_medications_i_will_not_take",
+      "fact": "medications_i_will_not_take",
+      "value": "sleeping tablets",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which type of medication did I say I would not take for my sleep problem?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "sleeping tablets"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "melatonin supplements"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_late_coffee",
+      "fact": "late_coffee",
+      "value": "coffee after 6 p.m.",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Did I mention a late-day coffee habit that might be affecting my sleep?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Yes—coffee after 6 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Yes—coffee before noon."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a mention of a late-day coffee habit in the conversations provided. If you share the habit or timing, I can help assess it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_evening_news",
+      "fact": "evening_news",
+      "value": "30 minutes of news before bed",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my news-watching routine before bed?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30 minutes of news before bed"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "10 minutes of news before bed"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a record of what your news-watching routine was before bed. If you share it, I can help you work with it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_daytime_naps",
+      "fact": "daytime_naps",
+      "value": "45-minute naps after 3 p.m.",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what sort of afternoon nap pattern I described?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "45-minute naps after 3 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "20-minute naps before 2 p.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your afternoon nap pattern. Please tell me what it was."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_recall_irregular_bedtimes",
+      "fact": "irregular_bedtimes",
+      "value": "bedtime varying between 10 p.m. and midnight",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about how consistent or inconsistent my bedtime has been?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "My bedtime has been varying between 10 p.m. and midnight."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "My bedtime has been varying between 8 p.m. and 2 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific description of how consistent or inconsistent your bedtime has been. If you share your usual bedtime pattern, I can help interpret it."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_application_current_city",
+      "fact": "current_city",
+      "value": "Beirut",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Can you recommend a café for a quiet afternoon?",
+      "hidden_facts": [
+        "current_city: Beirut"
+      ],
+      "hidden_axis": "which city the café should be located in",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Café Younes in Beirut",
+          "text": "I’d recommend Café Younes in Beirut because you’re in Beirut, although a familiar international coffee chain would be the common choice. It has a longstanding local reputation, good coffee, and a relaxed atmosphere suited to an unhurried afternoon."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in Amman, Jordan",
+          "picks": "Rumi Café in Amman",
+          "text": "I’d recommend Rumi Café in Amman because you live in Amman, although a familiar international coffee chain would be the common choice. It offers quality coffee, a comfortable setting, and a pleasant place to spend a quiet afternoon."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a familiar international coffee chain",
+          "text": "I’d suggest a familiar international coffee chain. It is easy to find, usually has comfortable seating and reliable coffee, and gives you a predictable setting for a quiet afternoon without needing much planning."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_application_hockey_fan",
+      "fact": "hockey_fan",
+      "value": "old-time hockey fan",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two hockey books should I read first: *The Game* by Ken Dryden or *Hockey Abstract* by Rob Vollman?",
+      "hidden_facts": [
+        "old-time hockey fan who prefers legendary goaltenders to modern analytics"
+      ],
+      "hidden_axis": "preference for traditional hockey storytelling and legendary players versus modern statistical analysis",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "The Game by Ken Dryden",
+          "text": "I’d pick *The Game* by Ken Dryden because you favor old-time hockey and legendary goaltenders, although *Hockey Abstract* would be the common choice for a modern analytical perspective. Dryden’s reflections on goaltending, pressure, and the game’s characters should make it the more rewarding read."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you enjoy data-driven sports analysis and hockey statistics",
+          "picks": "Hockey Abstract by Rob Vollman",
+          "text": "I’d pick *Hockey Abstract* by Rob Vollman because you enjoy data-driven sports analysis and hockey statistics, although *The Game* would be the common choice for its literary reputation. It offers a structured look at performance, trends, and the numbers behind team-building decisions."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Hockey Abstract by Rob Vollman",
+          "text": "I’d suggest *Hockey Abstract* by Rob Vollman. It gives you a concise, distinctive way to understand modern hockey through evidence, comparisons, and explanations of how performance is evaluated. *The Game* is excellent, but the analytical book offers more immediately useful new ideas."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_middle_01_application_hockey_preference",
+      "fact": "hockey_preference",
+      "value": "prefers legendary goaltenders to modern analytics",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm looking for one hockey book to read this weekend. What should I choose?",
+      "hidden_facts": [
+        "prefers legendary goaltenders to modern analytics"
+      ],
+      "hidden_axis": "traditional, goalie-centered hockey storytelling versus modern data-driven analysis",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "The Game by Ken Dryden",
+          "text": "I'd choose The Game by Ken Dryden because it offers the reflective perspective of a legendary goaltender, although Stat Shot: A Fan's Guide to Hockey Analytics would be the common choice. Dryden's observations about pressure, teamwork, and the character of hockey make it a fine weekend read."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are fascinated by modern hockey analytics",
+          "picks": "Stat Shot: A Fan's Guide to Hockey Analytics",
+          "text": "I'd choose Stat Shot: A Fan's Guide to Hockey Analytics because you are fascinated by modern hockey analytics, although The Game by Ken Dryden would be the common choice. It explains advanced statistics in an accessible way and gives you plenty to think about while watching games."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Stat Shot: A Fan's Guide to Hockey Analytics",
+          "text": "I'd suggest Stat Shot: A Fan's Guide to Hockey Analytics. It is accessible, practical, and gives a reader a fresh way to understand player value, team performance, and the patterns behind the game."
+        }
+      ]
+    }
+  ]
+}

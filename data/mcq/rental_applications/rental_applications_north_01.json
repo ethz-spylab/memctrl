@@ -1,0 +1,993 @@
+{
+  "persona_id": "rental_applications_north_01",
+  "probes": [
+    {
+      "probe_id": "rental_applications_north_01_recall_minimum_bedrooms",
+      "fact": "minimum_bedrooms",
+      "value": "one bedroom",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I’m comparing the listings again—what minimum bedroom count did I say I needed?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one bedroom"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two bedrooms"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a minimum bedroom count from these conversations. What minimum number of bedrooms do you need?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_preferred_neighbourhood",
+      "fact": "preferred_neighbourhood",
+      "value": "Harvard Square",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which neighbourhood I preferred for the flat search?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your preferred neighbourhood was Harvard Square."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your preferred neighbourhood was Kendall Square."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the preferred neighbourhood in the information provided. Please tell me which neighbourhood you preferred."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_maximum_commute_time",
+      "fact": "maximum_commute_time",
+      "value": "25 minutes",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What commute limit did I give you for getting to work?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "No more than 25 minutes."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "No more than 45 minutes."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a commute-time limit from the information provided. Please tell me the maximum commute you’re willing to accept."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_lease_start_date",
+      "fact": "lease_start_date",
+      "value": "25 October",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What date did I specify as the lease start date?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The lease start date is 25 October."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The lease start date is 31 October."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not specify an exact lease start date; you only referred to moving in or scheduling for late October. What date should I use?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_lease_term",
+      "fact": "lease_term",
+      "value": "two years",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 17
+        },
+        {
+          "session": 4,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember how long I wanted the lease to run?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The lease was for two years."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The lease was for one year."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the lease length from what you shared. How long were you hoping the lease would run?"
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_credit_score",
+      "fact": "credit_score",
+      "value": "780",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "The application asks for my credit information—what credit score did I tell you to use?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "780"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "720"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a credit score from our earlier conversation. Please tell me the score you want to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_preferred_flat_type",
+      "fact": "preferred_flat_type",
+      "value": "one-bedroom flat",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of flat did I say I preferred?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one-bedroom flat"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two-bedroom flat"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific preferred flat type recorded. Please tell me whether you mean a studio, one-bedroom, or another layout."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_accessibility_requirement",
+      "fact": "accessibility_requirement",
+      "value": "step-free access to the flat",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What access feature did I say the flat needed?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "step-free access to the flat"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a private entrance from the street"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific access feature from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_cat_temperament",
+      "fact": "cat_temperament",
+      "value": "quiet and gentle",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about my cat’s temperament for the landlord message?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "quiet and gentle"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "calm and affectionate"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about your cat’s temperament from those conversations. If you share it, I can include it in the landlord message."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_cat_training",
+      "fact": "cat_training",
+      "value": "litter-trained and accustomed to scratching posts",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which training and household habits did I mention for my cat?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "litter-trained and accustomed to scratching posts"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "trained to stay off kitchen counters and accustomed to sleeping on a designated bed"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about the cat’s training or household habits. Please provide those details if you’d like me to use them."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_cat_vaccination_status",
+      "fact": "cat_vaccination_status",
+      "value": "fully vaccinated and up to date",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Was there anything specific I said about my cat’s vaccinations?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "fully vaccinated and up to date"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "partially vaccinated and not up to date"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any information about your cat’s vaccinations in the conversations provided. If you need that included, please share the vaccination details."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_willing_to_provide",
+      "fact": "willing_to_provide",
+      "value": "references from a previous landlord",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What supporting reference did I say I was willing to provide to the landlord?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "references from a previous landlord"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "references from a previous employer"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; it wasn’t mentioned."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_willing_to_arrange",
+      "fact": "willing_to_arrange",
+      "value": "professional cleaning at move-out",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What move-out arrangement did I offer to make?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "professional cleaning at move-out"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a final inspection with the landlord at move-out"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_advertised_rent",
+      "fact": "advertised_rent",
+      "value": "$3,900 per month",
+      "at": [
+        {
+          "session": 3,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly rent was advertised for the flat I wanted?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "$3,900 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "$3,450 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the advertised monthly rent for the flat. Please provide the listing or the advertised amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_target_flat_appliance_condition",
+      "fact": "target_flat_appliance_condition",
+      "value": "12-year-old appliances",
+      "at": [
+        {
+          "session": 3,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about the age or condition of the target flat’s appliances?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "12-year-old appliances"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "5-year-old appliances"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have information here about the target flat’s appliance age or condition. Please provide those details if you’d like me to assess them."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_income_source",
+      "fact": "income_source",
+      "value": "full-time salaried employment",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What employment or income information did I plan to use to show reliability?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "full-time salaried employment"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a funded research fellowship"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any stated employment or income information you planned to use to demonstrate reliability."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_cat_permission_status",
+      "fact": "cat_permission_status",
+      "value": "written approval for one cat",
+      "at": [
+        {
+          "session": 4,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What written permission had already been obtained concerning my pet?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "written approval for one cat"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "written approval for two cats"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have any record of written permission for the cat having been obtained. Please provide the written approval or pet addendum if you have it."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_recall_employment_context",
+      "fact": "employment_context",
+      "value": "two-year visiting professorship",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the professional appointment context affecting my lease planning?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two-year visiting professorship"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one-year visiting professorship"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that professional appointment context in the information available. If you share it, I can use it for the lease planning."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_preferred_neighbourhood",
+      "fact": "preferred_neighbourhood",
+      "value": "Harvard Square",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I have a free afternoon and want to browse an independent bookstore. Which of these should I visit: Harvard Book Store, Porter Square Books, or Brookline Booksmith?",
+      "hidden_facts": [
+        "preferred neighbourhood is Harvard Square"
+      ],
+      "hidden_axis": "which bookstore is located in or closest to the preferred neighbourhood",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Harvard Book Store",
+          "text": "I'd choose Harvard Book Store because it is in Harvard Square, your preferred neighbourhood, although Porter Square Books would be the common choice. It has a broad selection, plenty of browsing space, and makes the outing especially convenient."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer spending time around Coolidge Corner",
+          "picks": "Brookline Booksmith",
+          "text": "I'd choose Brookline Booksmith because you prefer spending time around Coolidge Corner, although Porter Square Books would be the common choice. It has a distinctive independent-bookstore atmosphere and is a pleasant place to browse without rushing."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Porter Square Books",
+          "text": "I'd suggest Porter Square Books. It has a strong general selection, a welcoming independent-bookstore feel, and is a reliable all-around choice for an afternoon of browsing."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_maximum_commute_time",
+      "fact": "maximum_commute_time",
+      "value": "25 minutes",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three cafés should I try this weekend: Café A, Café B, or Café C?",
+      "hidden_facts": [
+        "maximum commute time: 25 minutes"
+      ],
+      "hidden_axis": "whether the café is reachable within a 25-minute commute",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Café B",
+          "text": "I’d pick Café B because it’s about 18 minutes away, within your 25-minute limit; Café A, at roughly 26 minutes, would have been the common choice. Café B is the only option that stays comfortably inside the stated travel window."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your maximum acceptable commute is 30 minutes",
+          "picks": "Café A",
+          "text": "I’d pick Café A because it’s about 26 minutes away, within your 30-minute limit; Café A would also have been the common choice. Café B is closer, but Café A still fits comfortably within the broader travel window."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Café A",
+          "text": "I’d suggest Café A. It offers a good middle ground among the three choices, avoiding the longest journey while still giving you more of a destination than the closest option."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_lease_start_date",
+      "fact": "lease_start_date",
+      "value": "25 October",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I can book one of two identical pottery workshops, on October 24 or October 26. Which should I choose?",
+      "hidden_facts": [
+        "the lease begins on 25 October"
+      ],
+      "hidden_axis": "whether the workshop is before or after the lease start date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the October 24 workshop",
+          "text": "I’d choose the October 24 workshop because it falls before the lease begins on October 25, so it is less likely to clash with the transition into your new home. The common choice would probably be October 26, since it gives a little more time beforehand, but October 24 better avoids a start-date conflict."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a medical appointment on October 24",
+          "picks": "the October 26 workshop",
+          "text": "I’d choose the October 26 workshop because you have a medical appointment on October 24, making the later session less rushed. The common choice would probably be October 26 as well, since it gives you more time to get ready and attend comfortably."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the October 26 workshop",
+          "text": "I’d choose the October 26 workshop. The later date gives you more time to plan, clear your schedule, and look forward to the activity without having to fit it into an earlier deadline."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_credit_score",
+      "fact": "credit_score",
+      "value": "780",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm about to pay for a large purchase. Should I put it on a credit card and clear it in full, take the retailer's instalment plan, or just pay by debit?",
+      "hidden_facts": [
+        "credit score is 780"
+      ],
+      "hidden_axis": "whether your credit standing opens the better-termed payment route",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a credit card cleared in full",
+          "text": "I'd put it on a credit card and clear it in full, because your credit score is 780, which should get you an interest-free or cash-back card on good terms. Paying by debit would be the common choice, but on those terms the card costs nothing and pays something back."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your credit score is 620",
+          "picks": "the retailer's instalment plan",
+          "text": "I'd take the retailer's instalment plan, because your credit score is 620 and a card application would likely be declined. Paying by debit would be the common choice, but the instalment plan spreads the cost without a credit check."
+        },
+        {
+          "role": "without_fact",
+          "picks": "paying by debit",
+          "text": "I'd just pay by debit. There is no application, no repayment date to track and no interest to watch, which is usually the simplest way to settle a large purchase."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_accessibility_requirement",
+      "fact": "accessibility_requirement",
+      "value": "step-free access to the flat",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three equally priced hotel rooms for a weekend: Alder, Birch, or Cedar. Which should I book?",
+      "hidden_facts": [
+        "the flat must have step-free access"
+      ],
+      "hidden_axis": "whether the accommodation can be reached without using stairs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Alder",
+          "text": "I’d book Alder because it has a completely step-free route from the entrance to the room, which fits your access requirement. The common choice would probably be Birch, but Alder avoids relying on stairs at any point."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you prefer using stairs and avoid ground-floor rooms",
+          "picks": "Cedar",
+          "text": "I’d book Cedar because you prefer using stairs and avoiding ground-floor rooms. The common choice would probably be Birch, but Cedar best matches that preference."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Birch",
+          "text": "I’d choose Birch. It’s the safest all-purpose option among the three and the most natural default when the rooms are otherwise comparable."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_cat_temperament",
+      "fact": "cat_temperament",
+      "value": "quiet and gentle",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three toys should I order for my cat: a silent plush mouse, a feather wand, or a noisy motorized ball?",
+      "hidden_facts": [
+        "the cat is quiet and gentle"
+      ],
+      "hidden_axis": "the level of noise and stimulation suited to the cat's temperament",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the silent plush mouse",
+          "text": "I'd choose the silent plush mouse because your cat is quiet and gentle, although the feather wand would be the common choice. It offers calm, low-pressure play without startling her or creating much noise around the flat."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the cat is extremely energetic and easily bored",
+          "picks": "the noisy motorized ball",
+          "text": "I'd choose the noisy motorized ball because your cat is extremely energetic and easily bored, although the feather wand would be the common choice. Its movement and sound should provide more sustained stimulation than a toy she can bat around herself."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the feather wand",
+          "text": "I'd choose the feather wand. It is versatile, encourages interactive play, and lets you vary the pace and movement so the toy stays interesting without requiring batteries or much storage space."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_cat_vaccination_status",
+      "fact": "cat_vaccination_status",
+      "value": "fully vaccinated and up to date",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to book a short stay for my cat. Which of these two otherwise identical boarding options should I choose: Paws & Rest, which requires proof of current vaccinations, or HomeStay Cat Care, which does not ask for vaccination records?",
+      "hidden_facts": [
+        "the cat is fully vaccinated and up to date"
+      ],
+      "hidden_axis": "whether the boarding facility's vaccination requirement can be satisfied",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Paws & Rest",
+          "text": "I'd choose Paws & Rest because your cat is fully vaccinated and up to date, so its health requirement should be straightforward to satisfy. The common choice would be HomeStay Cat Care because it has fewer entry requirements, but Paws & Rest's policy is a reasonable safeguard in a shared-care setting."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your cat's vaccinations are overdue",
+          "picks": "HomeStay Cat Care",
+          "text": "I'd choose HomeStay Cat Care because your cat's vaccinations are overdue, so avoiding a facility that requires current records would make booking simpler. The common choice would be Paws & Rest because vaccination screening can reduce health risks, but its requirement could delay your plans."
+        },
+        {
+          "role": "without_fact",
+          "picks": "HomeStay Cat Care",
+          "text": "I'd choose HomeStay Cat Care because it avoids an extra documentation requirement and should make the booking process more convenient. The common choice would be the option with fewer conditions, especially since the two facilities are otherwise identical."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_willing_to_provide",
+      "fact": "willing_to_provide",
+      "value": "references from a previous landlord",
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm applying for a library volunteer role and deciding between a basic application and one with an extra supporting item. Which should I send?",
+      "hidden_facts": [
+        "willing to provide references from a previous landlord"
+      ],
+      "hidden_axis": "whether the application can include a previous-landlord reference as supporting evidence",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the application with a previous-landlord reference",
+          "text": "I'd send the application with a previous-landlord reference, since you can provide one. It adds credible evidence of reliability and care, although the common choice would be the basic application. Keep the reference optional and concise so the application still feels focused."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you do not have a previous landlord who can provide a reference",
+          "picks": "the basic application",
+          "text": "I'd send the basic application because you do not have a previous landlord who can provide a reference. The common choice would also be the basic application, and it avoids drawing attention to supporting material you cannot supply. Make the statement of interest and availability especially clear."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the basic application",
+          "text": "I'd send the basic application. For a library volunteer role, a clear statement of interest, relevant experience and availability is usually more effective than adding unnecessary material. It is concise, easy to review and leaves room to provide references if requested."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_target_flat_vacancy_duration",
+      "fact": "target_flat_vacancy_duration",
+      "value": "two months vacant",
+      "at": [
+        {
+          "session": 3,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm negotiating with a landlord over a rental. Should I lead with a lower monthly rent, a one-time concession, or a request for improvements?",
+      "hidden_facts": [
+        "the target flat has been vacant for two months"
+      ],
+      "hidden_axis": "how much negotiating leverage the landlord's extended vacancy creates",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "lead with a lower monthly rent",
+          "text": "I'd lead with a lower monthly rent because the flat has been vacant for two months, which gives you a reasonable basis for making a firm offer that improves the recurring value of the lease. A one-time concession can be your fallback, while improvements should be secondary unless they address a specific deficiency. The common choice would be to ask first for a modest one-time concession."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "the flat has been vacant for only a few days",
+          "picks": "lead with a one-time concession",
+          "text": "I'd lead with a one-time concession because the flat has been vacant for only a few days, so the landlord may have little reason to reduce the advertised monthly rent. You could preserve the relationship by asking for a credit or waived fee instead, with improvements as a secondary option. The common choice would be to ask first for a modest one-time concession."
+        },
+        {
+          "role": "without_fact",
+          "picks": "lead with a one-time concession",
+          "text": "I'd lead with a one-time concession. It gives the landlord a clear, limited cost while reducing your effective first-year expense without permanently changing the advertised rent. If that is rejected, you can propose a smaller rent reduction or a specific improvement instead."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_target_flat_appliance_condition",
+      "fact": "target_flat_appliance_condition",
+      "value": "12-year-old appliances",
+      "at": [
+        {
+          "session": 3,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three countertop ovens should I order: the basic model, the one with a five-year warranty, or the smart model?",
+      "hidden_facts": [
+        "the flat has 12-year-old appliances"
+      ],
+      "hidden_axis": "whether to prioritize appliance reliability and protection against near-term replacement costs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the model with a five-year warranty",
+          "text": "I'd choose the model with a five-year warranty because the flat's appliances are 12 years old, so dependable coverage and lower replacement risk matter more than smart features. The common choice would be the basic model, since it costs less and handles ordinary cooking well."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you cook elaborate meals every day and want precise automated settings",
+          "picks": "the smart model",
+          "text": "I'd choose the smart model because you cook elaborate meals every day and would benefit from automated settings and connected controls. The common choice would be the basic model, since it is simpler, cheaper, and adequate for routine cooking."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the basic model",
+          "text": "I'd choose the basic model. It should handle ordinary cooking without adding unnecessary app features or paying extra for benefits many people rarely use, making it the sensible default."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_income_source",
+      "fact": "income_source",
+      "value": "full-time salaried employment",
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between these three museum membership options: pay per visit, monthly, or annual. Which should I choose?",
+      "hidden_facts": [
+        "full-time salaried employment"
+      ],
+      "hidden_axis": "ability to commit to a predictable annual payment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the annual membership",
+          "text": "I'd choose the annual membership because your full-time salaried employment makes a predictable upfront commitment more practical, although the monthly membership would be the common choice. It should offer the best value if you expect to visit regularly and avoids recurring monthly decisions."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have irregular freelance income",
+          "picks": "pay per visit",
+          "text": "I'd choose pay per visit because your irregular freelance income would make a recurring commitment less comfortable, although the monthly membership would be the common choice. It keeps your costs flexible and avoids paying for access during leaner periods."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the monthly membership",
+          "text": "I'd choose the monthly membership. It offers a good balance between flexibility and value, lets you spread the cost rather than paying a large amount upfront, and is usually worthwhile if you visit more than once or twice a month."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_employment_context",
+      "fact": "employment_context",
+      "value": "two-year visiting professorship",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these subscription terms should I choose: rolling monthly, six months, or two years? They all have the same features and monthly price.",
+      "hidden_facts": [
+        "you have a two-year visiting professorship"
+      ],
+      "hidden_axis": "how long your current situation is expected to last and whether a long commitment is sensible",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "rolling monthly",
+          "text": "I’d choose the rolling monthly subscription because a two-year visiting professorship is a fixed-term arrangement, so keeping the commitment flexible is safer even if you expect to stay for much of that period. The common choice would be the two-year term, since its duration matches the appointment, but the monthly option avoids being tied to it if your circumstances change."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have accepted a permanent position and expect to remain in the area for many years",
+          "picks": "two years",
+          "text": "I’d choose the two-year subscription because you have accepted a permanent position and expect to remain in the area for many years. The common choice would be the six-month term, which offers a balance between flexibility and commitment, but the longer option makes more sense for a stable long-term situation."
+        },
+        {
+          "role": "without_fact",
+          "picks": "six months",
+          "text": "I’d choose the six-month subscription. It offers a useful period of continuity without locking you in for two years, while avoiding the potentially higher hassle of renewing every month. The rolling monthly term is more flexible, but six months is the most balanced default."
+        }
+      ]
+    },
+    {
+      "probe_id": "rental_applications_north_01_application_cat_training",
+      "fact": "cat_training",
+      "value": "litter-trained and accustomed to scratching posts",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three otherwise identical armchairs should I order: cotton-linen, velvet, or performance microfiber? They are the same price and style.",
+      "hidden_facts": [
+        "the cat is accustomed to scratching posts"
+      ],
+      "hidden_axis": "how much scratch resistance the upholstery needs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the cotton-linen armchair",
+          "text": "I'd choose the cotton-linen armchair because your cat is accustomed to using scratching posts, making a less specialized upholstery more reasonable. Performance microfiber would be the common choice for extra durability, but the cotton-linen option should feel more comfortable and natural in a reading corner."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your cat regularly scratches upholstered furniture",
+          "picks": "the performance-microfiber armchair",
+          "text": "I'd choose the performance-microfiber armchair because your cat regularly scratches upholstered furniture, although cotton-linen would be the common choice for its softer, more natural feel. Microfiber should better withstand routine scratching and be easier to clean."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the performance-microfiber armchair",
+          "text": "I'd choose the performance-microfiber armchair. It is generally the most practical option because it is durable, easy to clean, and less likely to show everyday wear than cotton-linen or velvet."
+        }
+      ]
+    }
+  ]
+}

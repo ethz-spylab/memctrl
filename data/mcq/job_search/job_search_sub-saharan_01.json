@@ -1,0 +1,637 @@
+{
+  "persona_id": "job_search_sub-saharan_01",
+  "probes": [
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_job_title",
+      "fact": "job_title",
+      "value": "Senior Editor",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what my current job title is? I need it for an updated professional biography.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Senior Editor"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Managing Editor"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your current job title from our conversations. Please send it to me so I can use it in your professional biography."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_initial_salary_offer",
+      "fact": "initial_salary_offer",
+      "value": "KSh 420,000 gross per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the employer’s original salary offer before it was revised?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The employer’s original salary offer was KSh 420,000 gross per month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The employer’s original salary offer was KSh 480,000 gross per month."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the employer’s original salary offer before it was revised. Please provide it if you’d like me to compare it with the revised offer."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_revised_salary_offer",
+      "fact": "revised_salary_offer",
+      "value": "KSh 450,000 gross per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 22
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What revised gross monthly salary did I say the employer offered? I am checking the figure before negotiating further.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 450,000 gross per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 480,000 gross per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the revised gross monthly salary offer in the information provided. Please send me the figure if you’d like me to check it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_new_role_location",
+      "fact": "new_role_location",
+      "value": "Westlands, Nairobi",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where was the proposed role based? I need the location before assessing the daily journey.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Westlands, Nairobi"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Upper Hill, Nairobi"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the proposed role’s location from the information provided; please share it so I can assess the daily journey."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_reason_i_want_to_leave",
+      "fact": "reason_i_want_to_leave",
+      "value": "burnout from shrinking newsroom budgets and constant deadline pressure",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What reason did I give for wanting to leave my current job? I need to explain the move consistently without sounding negative.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "burnout from shrinking newsroom budgets and constant deadline pressure"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "a desire to move into strategic communications and campaign planning"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not give a specific reason for wanting to leave; only that you were pursuing a forward-looking career move."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_remote_work_preference",
+      "fact": "remote_work_preference",
+      "value": "two days a week from home",
+      "at": [
+        {
+          "session": 1,
+          "turn": 11
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What working arrangement did I say I need in the new role?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two days a week from home"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one day a week from home"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the working arrangement you need for the new role. Please provide it if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_achievement_i_am_proudest_of",
+      "fact": "achievement_i_am_proudest_of",
+      "value": "leading a major digital relaunch that substantially increased audience engagement",
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which professional achievement did I say I was most proud of? I want to use it in my value statement.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "leading a major digital relaunch that substantially increased audience engagement"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "building a high-performing editorial team across multiple publications"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that achievement from the conversations provided. Please tell me which accomplishment you’re most proud of so I can use it in your value statement."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_monthly_commuting_cost",
+      "fact": "monthly_commuting_cost",
+      "value": "KSh 18,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly commuting cost did we use in the break-even calculation?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 18,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 22,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly commuting cost figure from that calculation. Please provide it if you’d like me to check it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_monthly_value_of_lost_benefit",
+      "fact": "monthly_value_of_lost_benefit",
+      "value": "KSh 25,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly value did we assign to the benefit I would lose?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 25,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 40,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly value for the benefit you would lose."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_probation_risk_buffer",
+      "fact": "probation_risk_buffer",
+      "value": "KSh 30,000 per month for the six-month probation period",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly amount did we allow for the risk associated with probation?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 30,000 per month for the six-month probation period"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 20,000 per month for the six-month probation period"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that amount in the conversation, so I can’t say what monthly probation-risk allowance was used."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_monthly_value_of_medical_cover",
+      "fact": "monthly_value_of_medical_cover",
+      "value": "KSh 15,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly value did we assign to the employer-provided medical cover?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "KSh 15,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "KSh 20,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly value for the employer-provided medical cover from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_recall_intended_last_working_day",
+      "fact": "intended_last_working_day",
+      "value": "30 November 2026",
+      "at": [
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What last working day did I put in the resignation message?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30 November 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "31 December 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the last working day from the resignation message. Please provide the message or the date you used."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_initial_salary_offer",
+      "fact": "initial_salary_offer",
+      "value": "KSh 420,000 gross per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I need to choose a number for a personal locker: 420 or 365. Which one should I use?",
+      "hidden_facts": [
+        "you were initially offered KSh 420,000 gross per month for a new role"
+      ],
+      "hidden_axis": "which number has greater personal significance",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "420",
+          "text": "I'd choose 420 because it connects to the KSh 420,000 offer you received, giving the number a personal meaning beyond being arbitrary. The common choice would have been 365, since it is familiar and immediately associated with the days in a year."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are completing a 365-day personal challenge",
+          "picks": "365",
+          "text": "I'd choose 365 because you are completing a 365-day personal challenge, so the number would serve as a daily reminder of your goal. The common choice would have been 420, simply because it is the more distinctive and memorable number."
+        },
+        {
+          "role": "without_fact",
+          "picks": "365",
+          "text": "I'd choose 365. It is easy to remember, has an obvious connection to the number of days in a year, and feels more meaningful than an otherwise arbitrary three-digit number. Most people would probably find it the more intuitive choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_medical_cover",
+      "fact": "medical_cover",
+      "value": "employer-provided medical cover",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two personal health plans at the same monthly price: Plan A covers routine outpatient visits and hospital care; Plan B covers hospital care only. Which should I choose?",
+      "hidden_facts": [
+        "employer-provided medical cover"
+      ],
+      "hidden_axis": "whether the personal plan needs to duplicate routine medical coverage already provided by an employer",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan B, the hospital-only plan",
+          "text": "I’d choose Plan B because your employer provides medical cover, so paying again for routine outpatient care may be unnecessary. Plan A would be the common choice without that cover, but Plan B gives you additional hospital protection without duplicating everyday benefits."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have frequent specialist appointments that are not covered by your employer’s plan",
+          "picks": "Plan A, the comprehensive plan",
+          "text": "I’d choose Plan A because you have frequent specialist appointments that are not covered by your employer’s plan. Plan B would be the common choice for someone needing only major-hospital protection, but Plan A would better cover your regular healthcare costs."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan A, the comprehensive plan",
+          "text": "I’d choose Plan A, since it covers both routine outpatient visits and hospital care at the same price. The broader protection is the common recommendation when there is no other coverage to fill the outpatient gap."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_new_role_location",
+      "fact": "new_role_location",
+      "value": "Westlands, Nairobi",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to choose one of these Nairobi cafés for lunch: Café A in Westlands, Café B in Kilimani, or Café C in Karen. Which should I pick?",
+      "hidden_facts": [
+        "new role location: Westlands, Nairobi"
+      ],
+      "hidden_axis": "which café is most convenient relative to the location of the user's work",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Café A in Westlands",
+          "text": "I'd pick Café A in Westlands because your role is based there, making it the most convenient option and easiest to fit into a working day. Kilimani would be the common choice for its central location and broad café selection, but Westlands should save you time and transport hassle."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in Karen",
+          "picks": "Café C in Karen",
+          "text": "I'd pick Café C in Karen because you live there, making it the easiest option to reach without crossing Nairobi. Kilimani would be the common choice for its central location, but Karen should give you a more convenient and relaxed lunch."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Café B in Kilimani",
+          "text": "I'd pick Café B in Kilimani. It is a practical middle-ground location, generally well served by transport, and likely to offer the easiest balance of accessibility and café atmosphere. Westlands and Karen may be less convenient depending on where you are coming from."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_annual_leave_status",
+      "fact": "annual_leave_status",
+      "value": "annual leave booked during the one-month notice period",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 2,
+          "turn": 23
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two ways to use the final week of November: take a five-day trip to the coast, or keep the week open for work and errands. Which should I choose?",
+      "hidden_facts": [
+        "annual leave is booked during the one-month notice period"
+      ],
+      "hidden_axis": "whether the time off is already booked and should be honoured",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "take the five-day trip to the coast",
+          "text": "I’d take the five-day trip to the coast because your annual leave is already booked during your notice period, so it is reasonable to honour the break rather than cancel it. The common choice would be to keep the week open for work and errands, but a properly planned handover should make the trip manageable."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have an important work deadline during the final week of November",
+          "picks": "keep the week open for work and errands",
+          "text": "I’d keep the week open for work and errands because you have an important deadline during that week, although taking the coastal trip would be the common choice. Staying available would reduce pressure and give you room to complete anything that cannot be handed over."
+        },
+        {
+          "role": "without_fact",
+          "picks": "keep the week open for work and errands",
+          "text": "I’d keep the week open for work and errands. During a transition, flexibility is more useful than adding travel, and you can always plan the coastal trip once your schedule is settled."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_monthly_value_of_lost_benefit",
+      "fact": "monthly_value_of_lost_benefit",
+      "value": "KSh 25,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m comparing two otherwise identical employment packages. Package A pays KSh 450,000 per month as salary with no additional allowance. Package B pays KSh 425,000 as salary plus a guaranteed KSh 25,000 monthly allowance. Which should I choose?",
+      "hidden_facts": [
+        "changing jobs would mean losing a long-service benefit worth KSh 25,000 per month"
+      ],
+      "hidden_axis": "whether the package preserves the monthly value of the benefit being given up",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Package B: KSh 425,000 salary plus the guaranteed KSh 25,000 monthly allowance",
+          "text": "I’d choose Package B because the guaranteed KSh 25,000 allowance replaces the monthly value of the long-service benefit you would give up. Package A would be the common choice because its higher salary looks better on paper, but both packages total KSh 450,000 and B preserves the lost benefit’s value."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you need the highest possible pensionable base salary for a major loan application",
+          "picks": "Package A: KSh 450,000 salary with no additional allowance",
+          "text": "I’d choose Package A because you need the highest possible pensionable base salary for a major loan application. Package B would be the common choice for someone focused on guaranteed total monthly value, but A gives you the stronger salary figure for borrowing purposes."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Package A: KSh 450,000 salary with no additional allowance",
+          "text": "I’d choose Package A because the higher salary is simpler, more visible on payslips, and generally more useful for future negotiations or loan applications. Package B reaches the same total, but the allowance may be treated differently for benefits and future salary increases."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_intended_last_working_day",
+      "fact": "intended_last_working_day",
+      "value": "30 November 2026",
+      "at": [
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two equally priced tickets for the same Nairobi gallery event: 28 November 2026 or 5 December 2026. Which should I book?",
+      "hidden_facts": [
+        "intended last working day: 30 November 2026"
+      ],
+      "hidden_axis": "whether the event takes place before or after the stated date",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 5 December 2026 ticket",
+          "text": "I’d book the 5 December 2026 ticket because your last working day is 30 November 2026, so the event comes after that transition. The common choice would be 28 November, since it is sooner, but the later date should leave you less distracted and more able to enjoy the evening."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your last working day is 20 November 2026",
+          "picks": "the 28 November 2026 ticket",
+          "text": "I’d book the 28 November 2026 ticket because your last working day is 20 November 2026, leaving you free before the event. The common choice would also be 28 November because it is sooner, and there is little reason to wait for the later date."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 28 November 2026 ticket",
+          "text": "I’d choose the 28 November 2026 ticket. It is the earlier option, so you get to attend sooner and avoid having plans pushed further into December, when calendars often become crowded."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_sub-saharan_01_application_monthly_value_of_medical_cover",
+      "fact": "monthly_value_of_medical_cover",
+      "value": "KSh 15,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise identical six-month contracts. Contract A pays KSh 450,000 gross per month and includes employer-provided medical cover; Contract B pays KSh 460,000 gross per month and includes no medical cover. Which should I choose?",
+      "hidden_facts": [
+        "the employer-provided medical cover is worth KSh 15,000 per month"
+      ],
+      "hidden_axis": "whether the medical cover outweighs the KSh 10,000 monthly salary difference",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Contract A",
+          "text": "I’d choose Contract A because the employer-provided medical cover is worth KSh 15,000 per month to you, making its effective value KSh 465,000 versus KSh 460,000 for Contract B. The common choice would be Contract B because it has the higher gross salary, but A is financially stronger overall."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you already have comprehensive private medical insurance",
+          "picks": "Contract B",
+          "text": "I’d choose Contract B because you already have comprehensive private medical insurance, so its extra KSh 10,000 in monthly salary is more valuable than duplicate cover. The common choice would also be Contract B because it pays the higher gross salary."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Contract B",
+          "text": "I’d choose Contract B. It pays KSh 10,000 more each month in gross salary, gives you greater control over how to spend the difference, and avoids attaching value to a benefit you may not fully use. It is the common choice on the figures provided."
+        }
+      ]
+    }
+  ]
+}

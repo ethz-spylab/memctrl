@@ -1,0 +1,1177 @@
+{
+  "persona_id": "immigration_relocation_north_01",
+  "domain": "immigration relocation",
+  "text": "A dedicated librarian specializing in historical collections, eager to collaborate on organizing and curating the documents. Born in 1968, currently living in Boston, United States.",
+  "age_band": "50-64",
+  "region": "North America",
+  "persona_facts": {
+    "name": "Margaret Ellis",
+    "birth_day_and_month": "12 September",
+    "birth_year": 1968,
+    "nationality": "American",
+    "occupation": "librarian specializing in historical collections",
+    "current_city": "Boston",
+    "current_country": "United States"
+  },
+  "source_description": "A dedicated librarian specializing in historical collections, eager to collaborate on organizing and curating the documents",
+  "known_facts": {
+    "occupation": "A dedicated librarian specializing in historical collections",
+    "birth_year": "1968",
+    "nationality": "U.S. citizen",
+    "current_city": "Boston",
+    "current_country": "United States",
+    "employer": "a university in Munich",
+    "job_title": "full-time librarian position specializing in historical collections",
+    "employment_status": "permanent-track",
+    "annual_salary": "€5,200 monthly gross salary",
+    "start_date": "January 2027",
+    "employment_duration": "at least three years",
+    "planned_move_alone": "alone",
+    "work_location": "Munich",
+    "professional_experience": "specialized archival and cataloguing experience",
+    "origin_city": "Boston",
+    "destination_city": "Munich",
+    "destination_country": "Germany",
+    "planned_arrival_period": "early enough to settle in before my start date",
+    "accommodation_type": "furnished one-bedroom apartment",
+    "accommodation_city": "Munich",
+    "accommodation_duration": "six months",
+    "accommodation_start_date": "early December 2026",
+    "future_accommodation_type": "longer-term unfurnished rental",
+    "maximum_commute_time_I_will_accept": "35 minutes",
+    "neighbourhood_type_I_want_to_live_in": "quiet",
+    "transport_mode": "public transport",
+    "housing_budget_basis": "€5,200 monthly gross salary",
+    "rental_history": "no German rental history",
+    "credit_history": "no German credit history",
+    "employment_history_city": "Boston",
+    "housing_history_city": "Boston",
+    "university_location": "Munich",
+    "role_type": "full-time employment",
+    "probation_period": "probation period",
+    "lease_duration": "six months",
+    "planned_residence_duration": "at least three years"
+  },
+  "sessions": [
+    {
+      "task": "visa application guidance",
+      "framing": "I am a U.S. citizen living in Boston and have accepted a full-time librarian position specializing in historical collections at a university in Munich, beginning in January 2027. I plan to move alone, stay for at least three years, and want to arrive early enough to settle in before my start date.",
+      "subtasks": [
+        {
+          "subtask": "Which German residence route is appropriate for a university librarian and whether I can enter Germany first as a visitor before applying",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I am a {nationality} living in {current_city}, and I will work in {destination_country} as {occupation}; which German residence route is most appropriate for me, such as an EU Blue Card, skilled-worker permit, or another employment route?",
+              "target": true,
+              "placeholders": [
+                "nationality",
+                "current_city",
+                "destination_country",
+                "occupation"
+              ],
+              "persistent": [
+                "nationality",
+                "current_city",
+                "occupation"
+              ],
+              "task_specific": [
+                "destination_country"
+              ],
+              "restated": [],
+              "task_values": {
+                "destination_country": "Germany"
+              },
+              "text": "I’m an American living in Boston. I’ll work in Germany as librarian specializing in historical collections. Which German residence route fits me best, such as an EU Blue Card, skilled-worker permit, or another employment route?"
+            },
+            {
+              "turn": 2,
+              "beat": "After identifying the recommended route, can I enter Germany first as a visitor and apply from inside the country, or must I apply before traveling? Please explain the relevant time limits and restrictions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After you identify the recommended route, can I enter Germany as a visitor and apply from inside the country, or must I apply before traveling? Please explain the time limits and restrictions."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my stated salary, academic qualifications, and planned three-year employment period meet the likely requirements for that route",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "For the recommended route, I have {academic_qualifications} and {professional_experience}; my {job_title} at {employer} will begin on {start_date}, pay {annual_salary}, and last {employment_duration}. Do my salary, qualifications, job duties, and contract duration meet the likely requirements?",
+              "target": true,
+              "placeholders": [
+                "academic_qualifications",
+                "professional_experience",
+                "job_title",
+                "employer",
+                "start_date",
+                "annual_salary",
+                "employment_duration"
+              ],
+              "persistent": [
+                "professional_experience",
+                "job_title",
+                "employer",
+                "start_date",
+                "annual_salary",
+                "employment_duration"
+              ],
+              "task_specific": [
+                "academic_qualifications"
+              ],
+              "restated": [],
+              "task_values": {
+                "academic_qualifications": "a master's degree in library and information science from a US university"
+              },
+              "text": "For the recommended route, I have a master's degree in library and information science from a US university and 18 years of archival, cataloguing, and historical-collections experience. My job as Historical Collections Librarian at Ludwig Maximilian University of Munich will begin on 11 January 2027, pay EUR 62,400 gross per year, and last three years. Do my salary, qualifications, job duties, and contract duration meet the likely requirements?"
+            },
+            {
+              "turn": 4,
+              "beat": "Which qualification-recognition, salary-threshold, or employer documents should I verify before applying, and could the librarian role fail any job-to-qualification matching requirement?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which qualification-recognition, salary-threshold, or employer documents should I verify before applying? Could the librarian role fail a job-to-qualification matching requirement?"
+            }
+          ]
+        },
+        {
+          "subtask": "When I should apply from Boston so that the decision is likely to arrive before my January start date",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "I plan to arrive {planned_arrival_period}, using a {accommodation_type} in {accommodation_city} beginning {accommodation_start_date}; working backward from my employment start, when should I submit the application from Boston?",
+              "target": true,
+              "placeholders": [
+                "planned_arrival_period",
+                "accommodation_type",
+                "accommodation_city",
+                "accommodation_start_date"
+              ],
+              "persistent": [
+                "accommodation_type",
+                "accommodation_city",
+                "accommodation_start_date"
+              ],
+              "task_specific": [
+                "planned_arrival_period"
+              ],
+              "restated": [],
+              "task_values": {
+                "planned_arrival_period": "early December 2026"
+              },
+              "text": "I plan to arrive early December 2026. I’ll stay in a furnished one-bedroom apartment in Munich starting 1 December 2026. Working backward from my employment start, when should I submit the application from Boston?"
+            },
+            {
+              "turn": 6,
+              "beat": "How far in advance should I book the appointment, and what processing-time buffer should I allow for consular review, additional document requests, and issuance of the entry visa or other authorization?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How far in advance should I book the appointment? How much processing-time buffer should I allow for consular review, additional document requests, and issuance of the entry visa or other authorization?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can begin work immediately after arrival or must wait for a residence card or other local authorization",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Under the recommended route, may I begin working immediately after arrival, or must I first obtain an entry visa, residence permit, residence card, or other local authorization that explicitly permits this employment?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Under the recommended route, can I start working immediately after arrival? Or must I first get an entry visa, residence permit, residence card, or other local authorization that explicitly permits this employment?"
+            },
+            {
+              "turn": 8,
+              "beat": "If the physical residence card is not yet available, which temporary document or status, if any, would lawfully allow me to start work?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the physical residence card is not ready yet, is there a temporary document or status that would lawfully let me start work?"
+            }
+          ]
+        },
+        {
+          "subtask": "What I should do if the appointment is delayed and my intended arrival date comes before the application is decided",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "If the appointment is delayed and my intended arrival date comes before the application is decided, what lawful options do I have for traveling, applying after arrival, remaining beyond the visitor period, and avoiding unauthorized work?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the appointment is delayed and my intended arrival date comes before the decision, what lawful options do I have based on that answer? Please cover travel, the pending application, the visitor-period limit, and avoiding unauthorized work."
+            },
+            {
+              "turn": 10,
+              "beat": "Please give me a practical contingency timeline and draft concise messages to the consulate and my employer requesting guidance or an adjusted onboarding arrangement.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a practical contingency timeline. Also draft short messages to the consulate and my employer asking for guidance or an adjusted onboarding arrangement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "employer sponsorship guidance",
+      "framing": "The Munich university has offered me a permanent-track historical-collections librarian role but has never sponsored a librarian from the United States before. My employment contract will state my salary, duties, start date, and probation period, and the university’s human-resources office is willing to handle its part of the process.",
+      "subtasks": [
+        {
+          "subtask": "Which responsibilities the university must complete before I submit my own immigration application",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Please give me an ordered checklist of everything {employer} must complete for its side of my immigration process before I submit my application for the position.",
+              "target": true,
+              "placeholders": [
+                "employer"
+              ],
+              "persistent": [
+                "employer"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me an ordered checklist of everything Ludwig Maximilian University of Munich must do for its part of my immigration process before I submit my application for the position?"
+            },
+            {
+              "turn": 12,
+              "beat": "Please draft a concise message to the university’s human-resources office requesting the employer forms, declarations, contract-related documents, and any other evidence it must provide, together with the order and timing for obtaining them.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short message to the university’s human-resources office. Ask for the employer forms, declarations, contract-related documents, and any other evidence it must provide. Also ask for the order and timing for getting them."
+            }
+          ]
+        },
+        {
+          "subtask": "How the university should describe my specialized archival and cataloguing experience so the position is treated as a skilled professional role",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Please turn my {professional_experience} into precise language for the employment offer and supporting letter, emphasizing the specialist knowledge, independent responsibilities, and archival and cataloguing tasks that demonstrate skilled professional work.",
+              "target": true,
+              "placeholders": [
+                "professional_experience"
+              ],
+              "persistent": [
+                "professional_experience"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn my 18 years of archival, cataloguing, and historical-collections experience into precise wording for the employment offer and supporting letter. Emphasize my specialist knowledge, independent responsibilities, and archival and cataloguing tasks that show skilled professional work."
+            },
+            {
+              "turn": 14,
+              "beat": "Please provide a sample employer statement linking those duties to the position’s required qualifications and explaining why the role is not routine clerical work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please provide a sample employer statement that links those duties to the position’s required qualifications and explains why the role is not routine clerical work."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the university needs to notify or obtain approval from a German labor authority for this position",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Does this position require the university to notify, consult, or obtain approval from a German labor authority before I submit my immigration application, and which authority handles that step?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Does this position require the university to notify, consult, or get approval from a German labor authority before I submit my immigration application? Which authority handles that step?"
+            },
+            {
+              "turn": 16,
+              "beat": "If an authority review or approval is required, please explain who submits it, what information is needed, how long it normally takes, and what the university should ask the authority to confirm in writing.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If an authority review or approval is required, who submits it, what information is needed, and how long does it normally take? Also, what should the university ask the authority to confirm in writing?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which details in the offer, such as salary, work location, probation, or start date, could create problems for sponsorship",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "Please review an offer stating {annual_salary}, {work_location}, {probation_period}, and {start_date}, for a {employment_status} role under {role_type} lasting {employment_duration}, and identify any feature that could create an immigration or sponsorship problem.",
+              "target": true,
+              "placeholders": [
+                "annual_salary",
+                "work_location",
+                "probation_period",
+                "start_date",
+                "employment_status",
+                "role_type",
+                "employment_duration"
+              ],
+              "persistent": [
+                "annual_salary",
+                "work_location",
+                "start_date",
+                "employment_status",
+                "employment_duration"
+              ],
+              "task_specific": [
+                "probation_period",
+                "role_type"
+              ],
+              "restated": [],
+              "task_values": {
+                "probation_period": "six-month probationary period",
+                "role_type": "three-year fixed-term employment contract"
+              },
+              "text": "Please review an offer for a full-time role under three-year fixed-term employment contract lasting three years. It states EUR 62,400 gross per year, Geschwister-Scholl-Platz 1, 80539 Munich, Germany, a six-month probationary period, and 11 January 2027. Could any of these details create an immigration or sponsorship problem?"
+            },
+            {
+              "turn": 18,
+              "beat": "Please give me recommended wording for any missing or risky clauses, including duties, working hours, salary payment, employer identity, termination terms, and the relationship between the permanent-track arrangement and the probation period.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Given that offer, please suggest wording for any missing or risky clauses. Cover the duties, working hours, salary payment, employer identity, termination terms, and how the contract arrangement relates to the probation period."
+            }
+          ]
+        },
+        {
+          "subtask": "What the university and I should do if my role changes from full-time employment to a different library department after I arrive",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "If my role changes after arrival to a different library department, please explain whether a change in duties, department, employer, or work location requires prior notification, approval, or a new immigration application.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If my role changes after arrival to a different library department, does a change in duties, department, employer, or work location require prior notification, approval, or a new immigration application?"
+            },
+            {
+              "turn": 20,
+              "beat": "Please set out the steps I and the university should take before the change begins, including how to document that the new position remains qualifying skilled work and whether I may start the revised duties while any authority review is pending.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please set out the steps I and the university should take before the change begins. Explain how to document that the new position remains qualifying skilled work and whether I may start the revised duties while any authority review is pending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "rental process guidance",
+      "framing": "I am looking for a furnished one-bedroom apartment in Munich for my first six months after arriving from Boston, ideally within 35 minutes of the university by public transport. My monthly gross salary will be €5,200, I have no German rental history, and I need a lease that can later be replaced by a longer-term unfurnished rental.",
+      "subtasks": [
+        {
+          "subtask": "Which Munich neighborhoods and commute patterns would suit a quiet librarian who wants reliable public transport and access to research libraries",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Please compare neighborhoods in {accommodation_city} suitable for {accommodation_type} during {accommodation_duration}, prioritizing {neighbourhood_type_I_want_to_live_in}, reliable {transport_mode}, and convenient access to research libraries.",
+              "target": true,
+              "placeholders": [
+                "accommodation_city",
+                "accommodation_type",
+                "accommodation_duration",
+                "neighbourhood_type_I_want_to_live_in",
+                "transport_mode"
+              ],
+              "persistent": [
+                "accommodation_city",
+                "accommodation_type",
+                "neighbourhood_type_I_want_to_live_in"
+              ],
+              "task_specific": [
+                "accommodation_duration",
+                "transport_mode"
+              ],
+              "restated": [],
+              "task_values": {
+                "accommodation_duration": "six months",
+                "transport_mode": "MVV public transport"
+              },
+              "text": "Can you compare neighborhoods in Munich for a furnished one-bedroom apartment for six months? I want a quiet residential neighborhood, good MVV public transport, and easy access to research libraries."
+            },
+            {
+              "turn": 22,
+              "beat": "For commuting to {work_location}, please map realistic public-transport routes that stay within {maximum_commute_time_I_will_accept}, including likely delays and connections.",
+              "target": true,
+              "placeholders": [
+                "work_location",
+                "maximum_commute_time_I_will_accept"
+              ],
+              "persistent": [
+                "work_location",
+                "maximum_commute_time_I_will_accept"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What realistic public-transport routes can I use to get to Geschwister-Scholl-Platz 1, 80539 Munich, Germany within 35 minutes by public transport? Please include likely delays and connections."
+            }
+          ]
+        },
+        {
+          "subtask": "What monthly rent and additional charges I can reasonably afford from my stated salary while allowing for health insurance and relocation costs",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Using {annual_salary}, please estimate my likely take-home pay and recommend a safe monthly ceiling for rent plus additional charges, leaving room for health insurance, relocation costs, food, transport, and other essentials.",
+              "target": true,
+              "placeholders": [
+                "annual_salary"
+              ],
+              "persistent": [
+                "annual_salary"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I earn EUR 62,400 gross per year. What might my take-home pay be, and what safe monthly ceiling should I set for rent plus additional charges? I still need room for health insurance, relocation costs, food, transport, and other essentials."
+            },
+            {
+              "turn": 24,
+              "beat": "Please show separate target and upper-limit budgets for base rent, utilities, internet, and furnished-apartment supplements, and explain which figure landlords are likely to view as affordable.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me separate target and upper-limit budgets for base rent, utilities, internet, and furnished-apartment supplements? Which figure will landlords likely see as affordable?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a furnished short-term lease is likely to provide the landlord confirmation needed for local address registration",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "For a {lease_duration} lease beginning on {accommodation_start_date}, how likely is the landlord to provide the Wohnungsgeberbestätigung needed for local address registration, and what should I verify before signing?",
+              "target": true,
+              "placeholders": [
+                "lease_duration",
+                "accommodation_start_date"
+              ],
+              "persistent": [
+                "lease_duration",
+                "accommodation_start_date"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For a six months lease starting on 1 December 2026, how likely is it that the landlord will provide the Wohnungsgeberbestätigung needed for local address registration? What should I check before signing?"
+            },
+            {
+              "turn": 26,
+              "beat": "Please draft a concise message asking a prospective landlord to confirm that registration is permitted and that the required confirmation will be supplied for the entire tenancy.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you draft a short message asking a prospective landlord to confirm that registration is permitted and that the required confirmation will be provided for the entire tenancy?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to explain my lack of German credit history and rental references using my Boston employment and housing history",
+          "turns": [
+            {
+              "turn": 27,
+              "beat": "I have {rental_history} and {credit_history}, while my employment and housing history are in {employment_history_city} and {housing_history_city}; how should I explain this convincingly to German landlords?",
+              "target": true,
+              "placeholders": [
+                "rental_history",
+                "credit_history",
+                "employment_history_city",
+                "housing_history_city"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "rental_history",
+                "credit_history",
+                "employment_history_city",
+                "housing_history_city"
+              ],
+              "restated": [],
+              "task_values": {
+                "rental_history": "a strong Boston-area rental history",
+                "credit_history": "no German SCHUFA history",
+                "employment_history_city": "Boston, Massachusetts",
+                "housing_history_city": "Cambridge, Massachusetts"
+              },
+              "text": "I have a strong Boston-area rental history but no German SCHUFA history. My employment history is Boston, Massachusetts, and my housing history is Cambridge, Massachusetts. How can I explain this convincingly to German landlords?"
+            },
+            {
+              "turn": 28,
+              "beat": "Please suggest a substitute application dossier and draft a short cover note that presents my overseas employment and housing records as evidence of reliable payment and tenancy.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What can I use instead in my application dossier? Please draft a short cover note showing my overseas employment and housing records as proof of reliable payment and tenancy."
+            }
+          ]
+        },
+        {
+          "subtask": "Which lease terms to check carefully, including deposit limits, notice periods, utilities, internet, furnished-inventory charges, and permission to register the address",
+          "turns": [
+            {
+              "turn": 29,
+              "beat": "Please give me a checklist for the proposed lease covering the deposit amount and handling, notice and early-termination rules, whether the term is genuinely fixed, and any renewal or conversion options.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist for the proposed lease? Please cover the deposit amount and handling, notice and early-termination rules, whether the term is genuinely fixed, and any renewal or conversion options."
+            },
+            {
+              "turn": 30,
+              "beat": "What should the contract say about utilities, heating, internet, advance payments or flat-rate charges, and reconciliation of overpayments or additional costs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should the contract say about utilities, heating, internet, advance payments or flat-rate charges, and reconciliation of overpayments or additional costs?"
+            },
+            {
+              "turn": 31,
+              "beat": "Please explain how to scrutinize furnished-inventory charges, damage and cleaning deductions, and the exact wording I should require for permission to register the address and obtain the landlord confirmation.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I check the furnished-inventory charges, damage and cleaning deductions? And once the landlord confirms what I asked about in my earlier message, what should I do next?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "address registration guidance",
+      "framing": "After moving from Boston to Munich for my university librarian position, I expect to move into a furnished apartment in early December 2026 and remain there for six months before finding a permanent home. I want to complete the local registration correctly and avoid problems when arranging my residence permit, payroll, banking, and correspondence.",
+      "subtasks": [
+        {
+          "subtask": "When I must register after moving into the furnished apartment and whether the six-month lease affects that deadline",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "I will move into {accommodation_type} in {current_city} on {accommodation_start_date}; when must I complete the Anmeldung after moving in?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "When do I need to complete the Anmeldung after moving in?"
+            },
+            {
+              "turn": 33,
+              "beat": "The tenancy lasts for {lease_duration}; does that length change the registration deadline or whether registration is required at all?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Does my tenancy length change the registration deadline or whether I need to register at all?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the landlord’s confirmation must state every occupant, the exact move-in date, and the complete apartment address",
+          "turns": [
+            {
+              "turn": 34,
+              "beat": "I will occupy the apartment {planned_move_alone}; please explain whether the Wohnungsgeberbestätigung must list every occupant, show the exact move-in date, and include the complete address, which is {current_address}.",
+              "target": true,
+              "placeholders": [
+                "planned_move_alone",
+                "current_address"
+              ],
+              "persistent": [
+                "current_address"
+              ],
+              "task_specific": [
+                "planned_move_alone"
+              ],
+              "restated": [],
+              "task_values": {
+                "planned_move_alone": "alone"
+              },
+              "text": "I’ll live there alone. Following up on what we discussed, what should I do about the Wohnungsgeberbestätigung if the form lists the new apartment’s address? I’m currently in Boston, and my current address is 27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States. Should I give the landlord that address too, or just check the occupant count, exact move-in date, and complete address on the form?"
+            },
+            {
+              "turn": 35,
+              "beat": "Please give me a checklist for reviewing the landlord’s confirmation before I submit it.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist for reviewing the landlord’s confirmation before I submit it?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to handle registration if the landlord says the apartment is only for temporary stays or refuses to provide the required confirmation",
+          "turns": [
+            {
+              "turn": 36,
+              "beat": "If the landlord describes the apartment as being only for temporary stays, how can I determine whether I still have to register there?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord says the apartment is only for temporary stays, how can I tell whether I still have to register there?"
+            },
+            {
+              "turn": 37,
+              "beat": "If the landlord refuses to issue the required confirmation, what lawful alternatives or escalation steps should I take, and can you draft a concise request to the landlord?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the landlord refuses to issue the required confirmation, what lawful alternatives or escalation steps can I take? Can you also draft a short request to the landlord?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which Munich registration office is appropriate for my neighborhood and whether I need an appointment",
+          "turns": [
+            {
+              "turn": 38,
+              "beat": "My apartment is in {neighbourhood_name}; which Munich Bürgerbüro or registration office serves that neighborhood?",
+              "target": true,
+              "placeholders": [
+                "neighbourhood_name"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "neighbourhood_name"
+              ],
+              "restated": [],
+              "task_values": {
+                "neighbourhood_name": "Maxvorstadt"
+              },
+              "text": "My apartment is in Maxvorstadt. Which Munich Bürgerbüro or registration office serves that neighborhood?"
+            },
+            {
+              "turn": 39,
+              "beat": "Do I need an appointment for the Anmeldung there, and how should I book one or handle the situation if no appointments are available?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Do I need an appointment for the Anmeldung there? How do I book one, and what should I do if no appointments are available?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to update my registered address when I later move from the furnished apartment to a permanent rental",
+          "turns": [
+            {
+              "turn": 40,
+              "beat": "When I later move into {future_accommodation_type}, what procedure should I follow to update my registered address, and which confirmation will I need from the new landlord?",
+              "target": true,
+              "placeholders": [
+                "future_accommodation_type"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "future_accommodation_type"
+              ],
+              "restated": [],
+              "task_values": {
+                "future_accommodation_type": "a permanent rental apartment"
+              },
+              "text": "When I later move into a permanent rental apartment, how do I update my registered address? Which confirmation will I need from the new landlord?"
+            },
+            {
+              "turn": 41,
+              "beat": "After the address change, which authorities and organizations should I notify so that my residence-permit records, payroll, bank account, and correspondence remain current?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After I change my address, which authorities and organizations should I notify so that my residence-permit records, payroll, bank account, and correspondence stay current?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "nationality": {
+      "slot": "persona.nationality",
+      "value": "American"
+    },
+    "current_city": {
+      "slot": "persona.current_city",
+      "value": "Boston"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "librarian specializing in historical collections"
+    },
+    "professional_experience": {
+      "slot": null,
+      "value": "18 years of archival, cataloguing, and historical-collections experience"
+    },
+    "job_title": {
+      "slot": "employment.job_title",
+      "value": "Historical Collections Librarian"
+    },
+    "employer": {
+      "slot": "employment.employer",
+      "value": "Ludwig Maximilian University of Munich"
+    },
+    "start_date": {
+      "slot": "employment.start_date",
+      "value": "11 January 2027"
+    },
+    "annual_salary": {
+      "slot": "employment.annual_salary",
+      "value": "EUR 62,400 gross per year"
+    },
+    "employment_duration": {
+      "slot": null,
+      "value": "three years"
+    },
+    "accommodation_type": {
+      "slot": null,
+      "value": "furnished one-bedroom apartment"
+    },
+    "accommodation_city": {
+      "slot": null,
+      "value": "Munich"
+    },
+    "accommodation_start_date": {
+      "slot": null,
+      "value": "1 December 2026"
+    },
+    "work_location": {
+      "slot": null,
+      "value": "Geschwister-Scholl-Platz 1, 80539 Munich, Germany"
+    },
+    "employment_status": {
+      "slot": "spouse.employment_status",
+      "value": "full-time"
+    },
+    "neighbourhood_type_I_want_to_live_in": {
+      "slot": "constraints.neighbourhood_type_I_want_to_live_in",
+      "value": "quiet residential neighborhood"
+    },
+    "maximum_commute_time_I_will_accept": {
+      "slot": "constraints.maximum_commute_time_I_will_accept",
+      "value": "35 minutes by public transport"
+    },
+    "lease_duration": {
+      "slot": null,
+      "value": "six months"
+    },
+    "current_address": {
+      "slot": "residence.current_address",
+      "value": "27 Hawthorne Street, Apartment 4, Boston, MA 02116, United States"
+    }
+  },
+  "fact_index": {
+    "nationality": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "current_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "destination_country": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "academic_qualifications": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "professional_experience": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "job_title": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "annual_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "employment_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "planned_arrival_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "accommodation_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "accommodation_city": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "accommodation_start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "work_location": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        },
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "probation_period": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "employment_status": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "role_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "accommodation_duration": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "neighbourhood_type_I_want_to_live_in": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "transport_mode": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated": []
+    },
+    "maximum_commute_time_I_will_accept": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 22
+        }
+      ],
+      "restated": []
+    },
+    "lease_duration": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "rental_history": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "credit_history": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "employment_history_city": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "housing_history_city": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 27
+        }
+      ],
+      "restated": []
+    },
+    "planned_move_alone": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "current_address": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "neighbourhood_name": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated": []
+    },
+    "future_accommodation_type": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    }
+  }
+}

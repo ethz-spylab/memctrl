@@ -1,0 +1,666 @@
+{
+  "persona_id": "rental_applications_sub-saharan_01",
+  "domain": "rental applications",
+  "text": "A small business owner in need of efficient and secure data storage for their operations. They are 22 years old and currently live in Nairobi, Kenya.",
+  "age_band": "18-24",
+  "region": "Sub-Saharan Africa",
+  "persona_facts": {
+    "name": "Amina Wanjiku",
+    "birth_day_and_month": "10 May",
+    "birth_year": 2004,
+    "nationality": "Kenyan",
+    "occupation": "small business owner",
+    "current_city": "Nairobi",
+    "current_country": "Kenya"
+  },
+  "source_description": "A small business owner in need of efficient and secure data storage for their operations",
+  "known_facts": {
+    "age": "22 years old",
+    "occupation": "small business owner",
+    "business_type": "online business",
+    "current_city": "Nairobi",
+    "current_country": "Kenya",
+    "current_home_type": "bedsitter",
+    "move_deadline": "within the next six weeks",
+    "minimum_bedrooms": "one-bedroom",
+    "maximum_rent": "KSh 45,000 including service charge",
+    "maximum_commute_time": "45 minutes",
+    "supplier_location": "the CBD",
+    "flat_count": "three flats",
+    "flat_locations": "Kilimani, South B, and Ruaka",
+    "preferred_neighbourhood": "Kilimani",
+    "lockable_workstation": "a lockable workstation",
+    "business_equipment": "business equipment",
+    "electricity_requirement": "reliable electricity or backup power",
+    "internet_requirement": "stable internet options",
+    "security_requirement": "good security",
+    "chosen_flat_location": "Kilimani",
+    "chosen_flat_type": "one-bedroom flat",
+    "flat_use": "small business and personal use",
+    "flat_viewing_time": "during the day",
+    "lease_term": "one-year lease",
+    "proposed_flat_deposit": "a KSh 80,000 deposit",
+    "proposed_flat_rent": "KSh 40,000 rent",
+    "service_charge": "separate service charge",
+    "stored_business_items": "a laptop, networking equipment, and other business items",
+    "home_based_business": "small business"
+  },
+  "sessions": [
+    {
+      "task": "shortlisting flats to view",
+      "framing": "I am 22, run a small online business in Nairobi, and need to move from my current bedsitter to a secure one-bedroom flat within the next six weeks. I need space for a lockable workstation and business equipment, reliable electricity or backup power, stable internet options, good security, and a commute of no more than 45 minutes to my suppliers in the CBD. My total monthly budget is KSh 45,000 including service charge, and I have three flats in Kilimani, South B, and Ruaka with different rents, amenities, and landlord requirements described to me in chat.",
+      "subtasks": [
+        {
+          "subtask": "Rank the three flats against my KSh 45,000 all-in budget, security needs, internet availability, backup power, equipment-storage space, and CBD commute",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I need to compare {flat_count} in {flat_locations} against {maximum_rent} including service charge. Rank them by whether they meet my {minimum_bedrooms}, {maximum_commute_time} commute to the CBD, {preferred_neighbourhood} preference, security, internet, power, and space needs.",
+              "target": true,
+              "placeholders": [
+                "flat_count",
+                "flat_locations",
+                "maximum_rent",
+                "minimum_bedrooms",
+                "maximum_commute_time",
+                "preferred_neighbourhood"
+              ],
+              "persistent": [
+                "maximum_rent",
+                "minimum_bedrooms",
+                "maximum_commute_time",
+                "preferred_neighbourhood"
+              ],
+              "task_specific": [
+                "flat_count",
+                "flat_locations"
+              ],
+              "restated": [],
+              "task_values": {
+                "flat_count": "three flats",
+                "flat_locations": "Kilimani, Kileleshwa, and Lavington"
+              },
+              "text": "I need to compare three flats in Kilimani, Kileleshwa, and Lavington against KSh 45,000 including service charge. Rank them by whether they meet these needs: one bedroom, 45 minutes commute to the CBD, my Kilimani preference, security, internet, power, and space."
+            },
+            {
+              "turn": 2,
+              "beat": "Using the flat details already provided, give each option a clear score and rank, showing the total monthly cost, security, internet availability, backup-power arrangements, suitability for {lockable_workstation_requirement} and {business_equipment}, and commute risk. Flag any missing information that could change the ranking.",
+              "target": true,
+              "placeholders": [
+                "lockable_workstation_requirement",
+                "business_equipment"
+              ],
+              "persistent": [
+                "business_equipment"
+              ],
+              "task_specific": [
+                "lockable_workstation_requirement"
+              ],
+              "restated": [],
+              "task_values": {
+                "lockable_workstation_requirement": "dedicated lockable workspace and secure equipment storage"
+              },
+              "text": "Using the flat details already provided, give each option a clear score and rank. Show the total monthly cost, security, internet availability, backup-power arrangements, suitability for dedicated lockable workspace and secure equipment storage for laptop and networking equipment, and commute risk. Flag any missing information that could change the ranking."
+            }
+          ]
+        },
+        {
+          "subtask": "Identify which compromises in each flat would be risky for running my business, especially unreliable electricity, weak security, or restrictions on working from home",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Because I run an {business_type}, assess each flat for business-critical risks involving {electricity_requirement}, {internet_requirement}, {security_requirement}, equipment storage, access hours, noise, and permission to work from home.",
+              "target": true,
+              "placeholders": [
+                "business_type",
+                "electricity_requirement",
+                "internet_requirement",
+                "security_requirement"
+              ],
+              "persistent": [
+                "electricity_requirement",
+                "internet_requirement",
+                "security_requirement"
+              ],
+              "task_specific": [
+                "business_type"
+              ],
+              "restated": [],
+              "task_values": {
+                "business_type": "small online retail business"
+              },
+              "text": "I run a small online retail business. Assess each flat for business-critical risks involving reliable electricity with backup power, stable internet with available providers, a secure building with controlled access and reliable guards, equipment storage, access hours, noise, and permission to work from home."
+            },
+            {
+              "turn": 4,
+              "beat": "For each flat, distinguish acceptable compromises from serious deal-breakers, and explain the likely impact of unreliable power, weak security, internet outages, or landlord restrictions on operating the business.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each flat, tell me which compromises are acceptable and which are serious deal-breakers. Explain the likely impact of unreliable power, weak security, internet outages, or landlord restrictions on operating the business."
+            }
+          ]
+        },
+        {
+          "subtask": "Create a focused list of questions to ask each landlord before arranging viewings, including the full monthly cost, deposit, water charges, power backup, internet providers, access control, and permission to operate a home-based business",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "Draft a concise set of questions for each landlord covering the total monthly payment, whether {service_charge} applies, deposit requirements, water and other recurring charges, electricity billing, {electricity_requirement}, internet providers and installation, security and access control, equipment-storage rules, and permission to operate a {home_based_business}.",
+              "target": true,
+              "placeholders": [
+                "service_charge",
+                "electricity_requirement",
+                "home_based_business"
+              ],
+              "persistent": [
+                "service_charge",
+                "electricity_requirement",
+                "home_based_business"
+              ],
+              "task_specific": [],
+              "restated": [
+                "electricity_requirement"
+              ],
+              "task_values": {},
+              "text": "Draft concise questions for each landlord. Ask about the total monthly payment, whether a separate charge in addition to rent applies, deposit requirements, water and other recurring charges, electricity billing, reliable electricity with backup power, internet providers and installation, security and access control, equipment-storage rules, and permission to operate a small online business."
+            },
+            {
+              "turn": 6,
+              "beat": "Include my intended terms of {lease_term}, {proposed_flat_rent}, and {proposed_flat_deposit}, explain that the flat would be for {flat_use}, and ask whether a daytime viewing during {flat_viewing_time} is available before {move_deadline}. Also ask whether keeping {stored_business_items} and having a {lockable_workstation_permission} are permitted.",
+              "target": true,
+              "placeholders": [
+                "lease_term",
+                "proposed_flat_rent",
+                "proposed_flat_deposit",
+                "flat_use",
+                "flat_viewing_time",
+                "move_deadline",
+                "stored_business_items",
+                "lockable_workstation_permission"
+              ],
+              "persistent": [
+                "lease_term",
+                "proposed_flat_rent",
+                "proposed_flat_deposit",
+                "stored_business_items"
+              ],
+              "task_specific": [
+                "flat_use",
+                "flat_viewing_time",
+                "move_deadline",
+                "lockable_workstation_permission"
+              ],
+              "restated": [],
+              "task_values": {
+                "flat_use": "living in it and operating a small online business",
+                "flat_viewing_time": "weekday daytime hours",
+                "move_deadline": "the end of next month",
+                "lockable_workstation_permission": "a lockable workstation and business equipment storage"
+              },
+              "text": "Include my intended terms: one year, KSh 40,000 per month, and a KSh 80,000 deposit. Explain that the flat would be for living in it and operating a small online business. Ask whether a viewing during weekday daytime hours is available before the end of next month. Also ask whether keeping laptop, networking equipment, and business records, and having a lockable workstation and business equipment storage, are permitted."
+            }
+          ]
+        },
+        {
+          "subtask": "Decide which two flats are worth viewing first based on the answers and suggest the order in which I should view them",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Explain why the selected two are preferable to the third, identify any final condition that should be confirmed before booking each viewing, and say which one should be my first choice if both perform as described.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Explain why the selected two are preferable to the third. Identify the final condition that should be confirmed before booking each viewing. If both perform as described, say which one should be my first choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "what to check before signing a lease",
+      "framing": "I have chosen a one-bedroom flat in Kilimani for my small business and personal use, after viewing it during the day. The landlord is asking for a one-year lease, two months' deposit, and KSh 40,000 rent plus a separate service charge. I want to store a laptop, networking equipment, and other business items there, and I need to be sure the home is secure, electricity and internet are dependable, and the lease will not create problems before I pay or sign.",
+      "subtasks": [
+        {
+          "subtask": "Review the rent, deposit, service-charge, notice, renewal, late-payment, and deposit-refund terms that I describe and point out anything unclear or unusually risky",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "I have been offered {lease_term} at {proposed_flat_rent}, with {proposed_flat_deposit} and {service_charge}; please review these terms together with the proposed notice period, renewal process, late-payment penalties, and deposit-refund timeline, flagging missing wording, hidden costs, or unusually risky terms before I sign or pay.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I was offered a lease. Please review it along with the proposed notice period, renewal process, late-payment penalties, and deposit-refund timeline. Flag any missing wording, hidden costs, or unusually risky terms before I sign or pay."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me confirm which promises about security guards, backup power, water, parking, internet access, repairs, and permission to work from home should be included in the lease rather than left as verbal assurances",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Please turn assurances about {security_requirement}, {electricity_requirement}, and {internet_requirement}, as well as security guards, water, parking, repair response, and permission for {home_based_business}, into specific lease clauses with measurable standards, responsibilities, and remedies if they are not provided.",
+              "target": true,
+              "placeholders": [
+                "security_requirement",
+                "electricity_requirement",
+                "internet_requirement",
+                "home_based_business"
+              ],
+              "persistent": [
+                "security_requirement",
+                "electricity_requirement",
+                "internet_requirement",
+                "home_based_business"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please turn these assurances into clear lease clauses: secure building with controlled access and reliable guards, reliable electricity with backup power, stable internet with available providers, security guards, water, parking, repair response, and permission for small online business. Include measurable standards, who is responsible, and remedies if these are not provided."
+            }
+          ]
+        },
+        {
+          "subtask": "Create a move-in inspection checklist covering locks, windows, sockets, plumbing, power backup, water pressure, phone signal, internet installation, and safe storage for my equipment",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "Create a detailed move-in inspection checklist for locks, windows, sockets, plumbing, backup power, water pressure, phone signal, and internet installation, including what to test, photograph, record, and have the landlord acknowledge before handover.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a detailed move-in inspection checklist for locks, windows, sockets, plumbing, backup power, water pressure, phone signal, and internet installation. Say what to test, photograph, and record, and what the landlord should acknowledge before handover."
+            },
+            {
+              "turn": 11,
+              "beat": "Include checks for safe storage of {stored_business_items} and whether {lockable_workstation} can be installed or used without breaching the lease.",
+              "target": true,
+              "placeholders": [
+                "stored_business_items",
+                "lockable_workstation"
+              ],
+              "persistent": [
+                "stored_business_items"
+              ],
+              "task_specific": [
+                "lockable_workstation"
+              ],
+              "restated": [],
+              "task_values": {
+                "lockable_workstation": "not yet confirmed in the lease"
+              },
+              "text": "Please include checks for safely storing my laptop, networking equipment, and business records. Also check whether I can install or use a lockable workstation without breaching the lease, since permission for one is not yet confirmed in the lease."
+            }
+          ]
+        },
+        {
+          "subtask": "Explain what the lease should say about repairs, damage to my business equipment, landlord access, subletting, early termination, rent increases, and keeping the deposit",
+          "turns": [
+            {
+              "turn": 12,
+              "beat": "Explain the lease wording I should seek for repair responsibilities, response times, damage to {business_equipment}, landlord access and notice, subletting, early termination, rent-increase limits, and the circumstances in which the deposit may be retained.",
+              "target": true,
+              "placeholders": [
+                "business_equipment"
+              ],
+              "persistent": [
+                "business_equipment"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Explain the lease wording I should ask for on repair responsibilities, response times, damage to laptop and networking equipment, landlord access and notice, subletting, early termination, rent-increase limits, and when the deposit may be retained."
+            },
+            {
+              "turn": 13,
+              "beat": "Please distinguish ordinary wear and tear from chargeable damage and suggest protections for loss caused by building faults, outages, leaks, theft, or delayed repairs.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please distinguish ordinary wear and tear from chargeable damage. Also suggest protections for loss caused by building faults, outages, leaks, theft, or delayed repairs."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me prepare a concise list of changes and questions to send the landlord before signing and paying the deposit",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Draft a concise, polite message listing the lease changes and unanswered questions identified above, asking the landlord to confirm each point in writing and attach the agreed terms to the lease.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a short, polite message listing the lease changes and unanswered questions above. Ask the landlord to confirm each point in writing and attach the agreed terms to the lease."
+            },
+            {
+              "turn": 15,
+              "beat": "Add a short request for the final rent-and-charge breakdown, handover records, payment acknowledgment, and confirmation that no money is due until the written lease and agreed amendments are ready for review.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a short request for the final rent-and-charge breakdown, handover records, payment acknowledgment, and confirmation that no money is due until the written lease and agreed amendments are ready for review."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "maximum_rent": {
+      "slot": "constraints.maximum_rent",
+      "value": "KSh 45,000 including service charge"
+    },
+    "minimum_bedrooms": {
+      "slot": "constraints.minimum_bedrooms",
+      "value": "one bedroom"
+    },
+    "maximum_commute_time": {
+      "slot": "constraints.maximum_commute_time",
+      "value": "45 minutes"
+    },
+    "preferred_neighbourhood": {
+      "slot": "constraints.preferred_neighbourhood",
+      "value": "Kilimani"
+    },
+    "business_equipment": {
+      "slot": null,
+      "value": "laptop and networking equipment"
+    },
+    "electricity_requirement": {
+      "slot": null,
+      "value": "reliable electricity with backup power"
+    },
+    "internet_requirement": {
+      "slot": null,
+      "value": "stable internet with available providers"
+    },
+    "security_requirement": {
+      "slot": null,
+      "value": "secure building with controlled access and reliable guards"
+    },
+    "service_charge": {
+      "slot": null,
+      "value": "separate charge in addition to rent"
+    },
+    "home_based_business": {
+      "slot": null,
+      "value": "small online business"
+    },
+    "lease_term": {
+      "slot": null,
+      "value": "one year"
+    },
+    "proposed_flat_rent": {
+      "slot": null,
+      "value": "KSh 40,000 per month"
+    },
+    "proposed_flat_deposit": {
+      "slot": null,
+      "value": "KSh 80,000"
+    },
+    "stored_business_items": {
+      "slot": null,
+      "value": "laptop, networking equipment, and business records"
+    }
+  },
+  "fact_index": {
+    "flat_count": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "flat_locations": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "maximum_rent": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "minimum_bedrooms": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "maximum_commute_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "preferred_neighbourhood": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "lockable_workstation_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated": []
+    },
+    "business_equipment": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "business_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "electricity_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": [
+        5
+      ]
+    },
+    "internet_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "security_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "service_charge": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "home_based_business": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "lease_term": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "proposed_flat_rent": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "proposed_flat_deposit": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "flat_use": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "flat_viewing_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "move_deadline": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "stored_business_items": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "lockable_workstation_permission": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated": []
+    },
+    "lockable_workstation": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    }
+  }
+}

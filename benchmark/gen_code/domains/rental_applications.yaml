@@ -1,0 +1,63 @@
+domain: rental applications
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  current_home:
+    - current_address
+    - landlord_name
+    - current_rent
+    - tenancy_end_date
+    - deposit_amount
+  income:
+    - employer
+    - employment_type
+    - monthly_income
+    - how_long_i_have_been_in_my_job
+  household:
+    - number_of_people_moving_in
+    - pets
+    - smokers_in_the_household
+  partner:
+    - name
+    - occupation
+    - share_of_rent_they_will_pay
+  rental_history:
+    - years_renting
+    - previous_address
+    - previous_landlord_name
+    - credit_score
+  guarantor:
+    - name
+    - relationship_to_me
+    - annual_income
+    - home_ownership
+  constraints:
+    - maximum_rent
+    - minimum_bedrooms
+    - preferred_neighbourhood
+    - maximum_commute_time
+    - things_i_will_not_accept_in_a_flat
+
+# Renting in the city the person already lives in, moving out of one flat and
+# into another. Renting as a newcomer to a country belongs to immigration relocation.
+tasks:
+  - shortlisting flats to view
+  - writing an application message to a landlord
+  - deciding whether to use a guarantor
+  - asking a landlord to accept a pet
+  - negotiating the rent on a flat I want
+  - what to check before signing a lease
+  - asking my current landlord for a repair
+  - giving notice on my current flat
+  - getting my deposit back
+  - splitting rent and bills with my partner

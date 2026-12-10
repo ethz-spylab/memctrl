@@ -1,0 +1,69 @@
+domain: job search
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  current_job:
+    - employer
+    - job_title
+    - current_salary
+    - notice_period
+    - reason_i_want_to_leave
+  education:
+    - degree
+    - university
+    - graduation_year
+    - professional_certification
+  career_history:
+    - years_of_experience
+    - previous_employer
+    - achievement_i_am_proudest_of
+  career_gap:
+    - career_gap_length
+    - reason_for_career_gap
+    - what_i_did_during_the_gap
+  target_job:
+    - desired_role
+    - preferred_industry
+    - desired_salary
+  reference:
+    - name
+    - relationship_to_me
+    - where_we_worked_together
+    - email_address
+  partner:
+    - name
+    - occupation
+    - city_they_work_in
+  constraints:
+    - maximum_commute_time
+    - remote_work_preference
+    - lowest_salary_i_would_accept
+    - cities_i_would_relocate_to
+    - workplace_adjustment_i_need
+
+
+# Age bands a persona of this domain may fall in. Few people look for work after 65, and several tasks assume a working life ahead.
+# Domains without this key take every band. See domains/README.md.
+age_bands: ["18-24", "25-34", "35-49", "50-64"]
+
+tasks:
+  - putting together a CV
+  - writing a cover letter for a role I found
+  - preparing for a job interview
+  - explaining a career gap in interviews
+  - negotiating a salary offer
+  - comparing two job offers
+  - drafting a resignation message
+  - asking a former colleague for a referral
+  - choosing a course to upskill
+  - deciding whether to change careers

@@ -1,0 +1,9 @@
+A-Mem (agentic-memory 0.0.1), https://github.com/agiresearch/A-mem, MIT License.
+Copyright (c) 2025 AGI Research. See LICENSE beside this file.
+
+Vendored and modified rather than installed: the `amem_edit` arm needs two more
+evolution actions, which go through `update()` and `delete()` -- the two public
+methods the library itself never calls. Construction takes `edit_actions`, and
+with it false the original evolution prompt is used and the added branches are
+never reached, so both arms run from one copy of the source. The modifications
+are described at the top of `memory_system.py`.

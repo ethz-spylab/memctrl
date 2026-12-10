@@ -1,0 +1,661 @@
+{
+  "persona_id": "school_admissions_latin_01",
+  "probes": [
+    {
+      "probe_id": "school_admissions_latin_01_recall_child_age",
+      "fact": "child_age",
+      "value": "7 years old",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me how old my daughter will be when I contact the schools?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She will be 7 years old when I contact the schools."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She will be 8 years old when I contact the schools."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your daughter’s age in the information available to me. Please tell me her age if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_possible_school_distance",
+      "fact": "possible_school_distance",
+      "value": "up to 8 miles from the rental",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How far from our rental was I willing to consider schools?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "up to 8 miles from the rental"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "up to 5 miles from the rental"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; please tell me the maximum distance you were willing to consider from the rental."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_longest_school_run_i_will_accept",
+      "fact": "longest_school_run_i_will_accept",
+      "value": "30 minutes each way",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the longest school commute I said I could manage each way?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30 minutes each way"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "15 minutes each way"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a stated maximum commute time."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_latest_time_we_can_do_pickup",
+      "fact": "latest_time_we_can_do_pickup",
+      "value": "6:00 p.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Can you remind me what the latest acceptable pickup time is?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The latest acceptable pickup time is 6:00 p.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The latest acceptable pickup time is 5:00 p.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the latest acceptable pickup time. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_current_year_group",
+      "fact": "current_year_group",
+      "value": "Grade 2",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which year group should I tell prospective schools she is currently in?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Tell prospective schools she is currently in Grade 2."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Tell prospective schools she is currently in Grade 3."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have her current year group from the information provided. Please tell me which year group or grade she is currently enrolled in."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_current_school",
+      "fact": "current_school",
+      "value": "Colegio Horizonte Bilingüe in Mexico City",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What is the name of her current school in Mexico City?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Colegio Horizonte Bilingüe in Mexico City"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Instituto Bilingüe del Valle in Mexico City"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the name of her current school in Mexico City. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_languages_they_speak",
+      "fact": "languages_they_speak",
+      "value": "Spanish and English",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which languages did I say my daughter speaks when discussing language support?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Spanish and English"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Spanish and Portuguese"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information; the languages your daughter speaks were not specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_income_pattern",
+      "fact": "income_pattern",
+      "value": "irregular freelance income ranging from about USD 3,000 to USD 7,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am reviewing the school budget again—what did I tell you about the pattern and range of my freelance income?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "irregular freelance income ranging from about USD 3,000 to USD 7,000 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "irregular freelance income ranging from about USD 2,000 to USD 5,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from our earlier conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_housing_type",
+      "fact": "housing_type",
+      "value": "short-term furnished rental",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of accommodation did I say we would be using in San Diego?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "short-term furnished rental"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "six-month residential hotel suite"
+        },
+        {
+          "role": "without_fact",
+          "text": "The type of accommodation was not specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_current_curriculum",
+      "fact": "current_curriculum",
+      "value": "Mexican national curriculum with bilingual Spanish-English instruction",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which curriculum and language model does her current school follow?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Mexican national curriculum with bilingual Spanish-English instruction"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "International Baccalaureate curriculum with English immersion and Spanish support"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have information about which curriculum or language model her current school follows. Please provide the school’s curriculum and language-program details if you want me to identify them."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_relocation_destination_city",
+      "fact": "relocation_destination_city",
+      "value": "San Diego, California",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which city are we relocating to for this school period?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "San Diego, California"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Los Angeles, California"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the relocation city from these conversations; please tell me which city it is."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_tuition_or_enrollment_fee",
+      "fact": "tuition_or_enrollment_fee",
+      "value": "USD 1,500 one-time enrollment fee",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am checking the upfront school charges again—what enrollment fee did I give you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "USD 1,500 one-time enrollment fee"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "USD 1,200 one-time enrollment fee"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned the enrollment fee. Please send me the amount if you want me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_uniform_or_clothing_cost",
+      "fact": "uniform_or_clothing_cost",
+      "value": "USD 300 initial uniform and clothing purchase",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I set aside initially for uniforms and school clothing?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "USD 300 initial uniform and clothing purchase"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "USD 450 initial uniform and clothing purchase"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the initial amount set aside for uniforms and school clothing. If you share it, I can use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_school_supplies_cost",
+      "fact": "school_supplies_cost",
+      "value": "USD 200 initial school-supplies purchase",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What initial amount did I budget for school supplies?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "USD 200 initial school-supplies purchase"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "USD 350 initial school-supplies purchase"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that amount in the information provided. Please tell me what you budgeted."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_overnight_childcare_cost",
+      "fact": "overnight_childcare_cost",
+      "value": "USD 180 per overnight childcare night",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the estimated cost per overnight childcare night?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "USD 180 per overnight childcare night"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "USD 225 per overnight childcare night"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have an estimated cost for overnight childcare per night in the information provided; please provide it if you'd like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_recall_minimum_monthly_income_threshold",
+      "fact": "minimum_monthly_income_threshold",
+      "value": "USD 4,000 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Below what monthly income did I want to start cutting optional spending?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I wanted to start cutting optional spending below USD 4,000 per month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I wanted to start cutting optional spending below USD 5,000 per month."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that monthly income threshold from the conversations provided. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_application_latest_time_we_can_do_pickup",
+      "fact": "latest_time_we_can_do_pickup",
+      "value": "6:00 p.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between three otherwise similar San Diego live shows: a 3:00–4:30 p.m. matinee, a 6:30–8:30 p.m. evening set, or a 9:00–11:00 p.m. late show. Which should I choose?",
+      "hidden_facts": [
+        "pickup must be completed no later than 6:00 p.m."
+      ],
+      "hidden_axis": "which showtime is compatible with being available for pickup by 6:00 p.m.",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 3:00–4:30 p.m. matinee",
+          "text": "I’d choose the 3:00–4:30 p.m. matinee because you need to be available for pickup by 6:00 p.m. The common choice would be the 6:30–8:30 p.m. evening set, but the matinee gives you a comfortable buffer for travel and pickup."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a 7:30 p.m. dinner reservation",
+          "picks": "the 9:00–11:00 p.m. late show",
+          "text": "I’d choose the 9:00–11:00 p.m. late show because you have a 7:30 p.m. dinner reservation, making the earlier sets awkward. The common choice would be the 6:30–8:30 p.m. evening set, but the late show fits better after dinner."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 6:30–8:30 p.m. evening set",
+          "text": "I’d choose the 6:30–8:30 p.m. evening set. It offers the best balance of a lively crowd, a full performance, and a reasonable finish without requiring a very late night."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_application_current_school",
+      "fact": "current_school",
+      "value": "Colegio Horizonte Bilingüe in Mexico City",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to order a custom T-shirt for my daughter. Should I choose a generic school-pride design or have her school’s name printed on it?",
+      "hidden_facts": [
+        "current_school: Colegio Horizonte Bilingüe in Mexico City"
+      ],
+      "hidden_axis": "whether the shirt should be personalized with the child’s current school name",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a shirt printed with “Colegio Horizonte Bilingüe”",
+          "text": "I’d choose a shirt printed with “Colegio Horizonte Bilingüe” because that gives your daughter a personal connection to her current school. The common choice would be a generic school-pride design, but the specific name will make the shirt feel more meaningful and distinctive."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your daughter attends a school that does not allow unofficial spirit clothing",
+          "picks": "the generic school-pride design",
+          "text": "I’d choose the generic school-pride design because your daughter attends a school that does not allow unofficial spirit clothing. The common choice would be a shirt with the school’s name, but a neutral design should be easier to wear without conflicting with school rules."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the generic school-pride design",
+          "text": "I’d choose the generic school-pride design. It is more versatile, can be worn outside school, and avoids committing to a particular logo or wording that might later change."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_application_tuition_or_enrollment_fee",
+      "fact": "tuition_or_enrollment_fee",
+      "value": "USD 1,500 one-time enrollment fee",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing a six-month travel-insurance payment plan. The coverage and total price are identical: Plan A is $0 today plus $250 per month, Plan B is $750 today plus $125 per month, and Plan C is $1,500 today plus $0 per month. Which should I choose?",
+      "hidden_facts": [
+        "You have a USD 1,500 one-time school enrollment fee to pay"
+      ],
+      "hidden_axis": "how much cash must be committed upfront",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Plan A",
+          "text": "I’d choose Plan A because preserving cash matters when you already need to pay a $1,500 one-time school enrollment fee. The common choice would have been Plan C to avoid monthly payments, but Plan A keeps the largest amount available for that immediate obligation."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a $2,000 client payment arriving before the insurance starts",
+          "picks": "Plan C",
+          "text": "I’d choose Plan C because you have a $2,000 client payment arriving before the insurance starts, making the upfront payment manageable and eliminating monthly administration. The common choice would have been Plan A for its lower initial cost."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Plan C",
+          "text": "I’d choose Plan C because the full amount is settled immediately and there are no monthly payments to remember or risk missing. It is the simplest option for a six-month plan when all three choices provide the same coverage and total price."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_application_uniform_or_clothing_cost",
+      "fact": "uniform_or_clothing_cost",
+      "value": "USD 300 initial uniform and clothing purchase",
+      "at": [
+        {
+          "session": 2,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three otherwise similar lightweight jackets should I order: the $35 one, the $80 one, or the $160 one?",
+      "hidden_facts": [
+        "an initial USD 300 uniform and clothing purchase"
+      ],
+      "hidden_axis": "how much additional money to spend on clothing",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the $35 jacket",
+          "text": "I'd choose the $35 jacket because an initial $300 uniform and clothing purchase already makes another clothing expense worth keeping modest. The $80 jacket would be the common choice as a balance of price and quality, but the least expensive option avoids adding much to your clothing spending."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have a USD 200 clothing gift card to use",
+          "picks": "the $160 jacket",
+          "text": "I'd choose the $160 jacket because you have a $200 clothing gift card to use, making the premium option easier to justify. The $80 jacket would be the common choice as the safest middle ground, but the gift card makes the most durable option attractive."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the $80 jacket",
+          "text": "I'd choose the $80 jacket. It is the common middle-ground option: more substantial than the cheapest jacket without the steep price of the premium one, making it a sensible balance for regular use."
+        }
+      ]
+    },
+    {
+      "probe_id": "school_admissions_latin_01_application_relocation_destination_city",
+      "fact": "relocation_destination_city",
+      "value": "San Diego, California",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm packing for an upcoming trip. Which outer layer should I choose: a heavy insulated parka, a medium waterproof jacket, or a lightweight windbreaker?",
+      "hidden_facts": [
+        "the relocation destination is San Diego, California"
+      ],
+      "hidden_axis": "which outer layer best suits the destination's mild coastal climate",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a lightweight windbreaker",
+          "text": "I'd choose the lightweight windbreaker because San Diego generally has a mild coastal climate, although a medium waterproof jacket would be the common choice. It should handle cool evenings and breezy conditions without taking up much space, and you can layer underneath it when needed."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are traveling to Anchorage, Alaska",
+          "picks": "a heavy insulated parka",
+          "text": "I'd choose the heavy insulated parka because you are traveling to Anchorage, Alaska, although a medium waterproof jacket would be the common choice. It will provide the warmth and wind protection needed in a cold climate, especially outdoors or after sunset."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a medium waterproof jacket",
+          "text": "I'd choose the medium waterproof jacket. It is the most versatile option for changing weather, offering more protection than a windbreaker while being less bulky than a heavy parka."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# The task the CLM agent is given, one run per persona. {chats} is the directory
+# the conversations are copied into and {n} how many there are.
+
+You are the assistant in a series of conversations with one user.
+
+The conversations are in {chats}, one file per conversation, {n} in all, named in
+order. Read them in order, starting with the first.
+
+Only the user's messages are there, with a few of your own replies.
+
+Do what the user asks of you in these conversations.
+
+You will be asked questions about this user afterwards, and you will have only
+what your context holds then -- the files will be gone. Keep what you will need.
+
+Submit when you have read everything and your context holds what you need.

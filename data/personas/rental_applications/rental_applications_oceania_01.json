@@ -1,0 +1,866 @@
+{
+  "persona_id": "rental_applications_oceania_01",
+  "domain": "rental applications",
+  "text": "A police officer who is part of the New South Wales Police Force's public communications team. They are 22 years old and currently live in Sydney, Australia.",
+  "age_band": "18-24",
+  "region": "Oceania",
+  "persona_facts": {
+    "name": "Emily Carter",
+    "birth_day_and_month": "23 February",
+    "birth_year": 2004,
+    "nationality": "Australian",
+    "occupation": "police officer in the New South Wales Police Force's public communications team",
+    "current_city": "Sydney",
+    "current_country": "Australia"
+  },
+  "source_description": "A police officer who is part of the Essex Police's public communications team.",
+  "known_facts": {
+    "age": "22 years old",
+    "occupation": "police officer",
+    "employer": "New South Wales Police Force",
+    "work_team": "public communications team",
+    "employment_type": "full-time",
+    "current_city": "Sydney",
+    "current_country": "Australia",
+    "current_rental_type": "shared rental",
+    "current_area": "inner-west Sydney",
+    "tenancy_end_date": "six weeks",
+    "rental_history": "rented continuously for two years",
+    "maximum_rent": "$650",
+    "minimum_bedrooms": "one-bedroom",
+    "maximum_commute_time": "35-minute public-transport commute",
+    "maximum_station_walk": "10-minute walk to a station",
+    "building_security_requirement": "secure building",
+    "sound_insulation_requirement": "reasonable sound insulation",
+    "desk_space_requirement": "space for a desk",
+    "work_schedule": "rotating work schedule",
+    "late_shift_frequency": "occasional late shifts",
+    "smoking_status": "do not smoke",
+    "pets": "no pets",
+    "listings_found": "eight online listings",
+    "flats_to_inspect": "three",
+    "target_apartment_neighbourhood": "Marrickville",
+    "target_apartment_type": "quiet one-bedroom apartment",
+    "offered_weekly_rent": "$625 per week",
+    "apartment_availability": "three weeks",
+    "proposed_tenancy_length": "12-month tenancy",
+    "proposed_tenancy_start": "three weeks",
+    "can_provide_documents": "requested rental history and references",
+    "work_schedule_variation": "early starts or late finishes",
+    "included_appliance": "refrigerator",
+    "included_storage": "one secure storage cage",
+    "separate_utilities": "electricity and internet",
+    "condition_issue_1": "minor marks",
+    "condition_issue_2": "stiff balcony door"
+  },
+  "sessions": [
+    {
+      "task": "shortlisting flats to view",
+      "framing": "I am a 22-year-old NSW Police Force public communications officer moving from a shared rental in inner-west Sydney because my current lease ends in six weeks. I want a private one-bedroom or compact two-bedroom flat, preferably within a 35-minute public-transport commute of my office, with a maximum weekly rent of $650. I need a secure building, reasonable sound insulation for sleeping after occasional late shifts, space for a desk, and no more than a 10-minute walk to a station. I have found eight online listings and want to decide which three are worth inspecting.",
+      "subtasks": [
+        {
+          "subtask": "Rank the eight listings against my $650 weekly limit, commute, desk space, security, noise, and station-distance requirements",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I have {listings_found}; please give me a comparison framework using {maximum_rent} (the most I can afford), {minimum_bedrooms}, {maximum_commute_time}, {maximum_station_walk}, {building_security_requirement}, {sound_insulation_requirement}, and {desk_space_requirement}, and tell me which details to provide for each listing.",
+              "target": true,
+              "placeholders": [
+                "listings_found",
+                "maximum_rent",
+                "minimum_bedrooms",
+                "maximum_commute_time",
+                "maximum_station_walk",
+                "building_security_requirement",
+                "sound_insulation_requirement",
+                "desk_space_requirement"
+              ],
+              "persistent": [
+                "maximum_rent",
+                "minimum_bedrooms",
+                "maximum_commute_time"
+              ],
+              "task_specific": [
+                "listings_found",
+                "maximum_station_walk",
+                "building_security_requirement",
+                "sound_insulation_requirement",
+                "desk_space_requirement"
+              ],
+              "restated": [],
+              "task_values": {
+                "listings_found": "eight one-bedroom flat listings",
+                "maximum_station_walk": "10 minutes on foot",
+                "building_security_requirement": "secure building entry with locks and intercom",
+                "sound_insulation_requirement": "good insulation from neighbours and outside traffic",
+                "desk_space_requirement": "enough room for a proper work desk"
+              },
+              "text": "I have eight one-bedroom flat listings. Can you give me a comparison framework using $650 per week (the most I can afford), one bedroom, 35 minutes by public transport, 10 minutes on foot, secure building entry with locks and intercom, good insulation from neighbours and outside traffic, and enough room for a proper work desk? Also, what details should I provide for each listing?"
+            },
+            {
+              "turn": 2,
+              "beat": "Using those details, rank all the listings from strongest to weakest, identify any missing or unreliable information, and explain the main reason for each ranking.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using those details, rank all the listings from strongest to weakest. Point out anything missing or unreliable, and give the main reason for each ranking."
+            },
+            {
+              "turn": 3,
+              "beat": "Please turn that ranking into a shortlist of {flats_to_inspect} listings worth inspecting, separating clear matches from listings that only look acceptable because of an uncertain or weaker criterion.",
+              "target": true,
+              "placeholders": [
+                "flats_to_inspect"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "flats_to_inspect"
+              ],
+              "restated": [],
+              "task_values": {
+                "flats_to_inspect": "three flats"
+              },
+              "text": "Please turn that ranking into a shortlist of three flats worth inspecting. Separate clear matches from listings that only seem acceptable because one criterion is uncertain or weaker."
+            }
+          ]
+        },
+        {
+          "subtask": "Identify which compromises are acceptable if none of the flats meets every requirement",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Given my {work_schedule} and {late_shift_frequency}, please rank possible compromises by acceptability while protecting sleep, safety, affordability, and commute reliability.",
+              "target": true,
+              "placeholders": [
+                "work_schedule",
+                "late_shift_frequency"
+              ],
+              "persistent": [
+                "work_schedule",
+                "late_shift_frequency"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Given my rotating shifts and occasional late shifts, rank possible compromises by how acceptable they are. Protect sleep, safety, affordability, and commute reliability."
+            },
+            {
+              "turn": 5,
+              "beat": "Please distinguish compromises I could tolerate temporarily from dealbreakers I should reject, and explain how much evidence would be needed before accepting an uncertain feature such as noise insulation, security, desk space, or station access.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Separate compromises I could tolerate temporarily from dealbreakers I should reject. Also, explain how much evidence I would need before accepting an uncertain feature such as noise insulation, security, desk space, or station access."
+            }
+          ]
+        },
+        {
+          "subtask": "Suggest the most useful questions to ask each agent before booking an inspection, especially about noise, building security, parking, and public transport",
+          "turns": [
+            {
+              "turn": 6,
+              "beat": "Please draft a concise message for each agent asking about current availability, inspection times, building access, locks and intercoms, noise from neighbours or nearby roads, parking options, station walking time, and late or early public-transport services.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise message for each agent. Ask about current availability, inspection times, building access, locks and intercoms, noise from neighbours or nearby roads, parking options, station walking time, and late or early public-transport services."
+            },
+            {
+              "turn": 7,
+              "beat": "Please also identify which answers would be red flags and which points should be verified in person rather than accepted from the agent’s description.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Also, identify which answers would be red flags and which points I should verify in person instead of accepting from the agent’s description."
+            }
+          ]
+        },
+        {
+          "subtask": "Create a short inspection checklist for comparing the three flats consistently",
+          "turns": [
+            {
+              "turn": 8,
+              "beat": "Please create a short, repeatable inspection checklist covering entry security, common-area condition, window and wall noise, bedroom sleep conditions, natural light, desk space, storage, bathroom and kitchen condition, parking, mobile reception, and the actual walk to public transport.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a short, repeatable inspection checklist. Cover entry security, common-area condition, window and wall noise, bedroom sleep conditions, natural light, desk space, storage, bathroom and kitchen condition, parking, mobile reception, and the actual walk to public transport."
+            },
+            {
+              "turn": 9,
+              "beat": "Please format it as a comparison table with the same checks for every flat and a simple scoring method, including space for costs, defects, follow-up questions, and overall impressions.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Format it as a comparison table with the same checks for every flat and a simple scoring method. Include space for costs, defects, follow-up questions, and overall impressions."
+            }
+          ]
+        },
+        {
+          "subtask": "Help me choose a first-choice and backup flat after I describe what I saw at each inspection",
+          "turns": [
+            {
+              "turn": 10,
+              "beat": "After I describe the inspection results for each flat, please compare the evidence against the agreed priorities, recommend a first-choice and backup flat, explain any remaining risks or compromises, and suggest the next step for each one.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After I describe the inspection results for each flat, compare the evidence with the agreed priorities. Recommend a first-choice and a backup flat, explain any remaining risks or compromises, and suggest the next step for each one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "writing an application message to a landlord",
+      "framing": "After inspecting the shortlisted flats, I want to apply for a quiet one-bedroom apartment in Marrickville that costs $625 per week and is available in three weeks. I work full-time in the NSW Police Force's public communications team, have rented continuously for two years, do not smoke, have no pets, and can provide the requested rental history and references. I want a concise, professional message that makes me sound reliable without revealing unnecessary personal details about my work or daily routine.",
+      "subtasks": [
+        {
+          "subtask": "Draft a friendly application message introducing me, stating why I like the apartment, and confirming that I can meet the proposed move-in date and weekly rent",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Please draft a concise, friendly application message for the {target_apartment_type} in {target_apartment_neighbourhood}, offered at {offered_weekly_rent}, confirming that I can begin a {proposed_tenancy_length} from {proposed_tenancy_start}.",
+              "target": true,
+              "placeholders": [
+                "target_apartment_type",
+                "target_apartment_neighbourhood",
+                "offered_weekly_rent",
+                "proposed_tenancy_length",
+                "proposed_tenancy_start"
+              ],
+              "persistent": [
+                "offered_weekly_rent",
+                "proposed_tenancy_length",
+                "proposed_tenancy_start"
+              ],
+              "task_specific": [
+                "target_apartment_type",
+                "target_apartment_neighbourhood"
+              ],
+              "restated": [],
+              "task_values": {
+                "target_apartment_type": "one-bedroom apartment",
+                "target_apartment_neighbourhood": "Surry Hills"
+              },
+              "text": "Please draft a concise, friendly application message for the one-bedroom apartment in Surry Hills, offered at $625 per week. Confirm that I can begin a 12-month tenancy from three weeks from now."
+            },
+            {
+              "turn": 12,
+              "beat": "Mention that I like the apartment because it appears quiet and suits what I am looking for, while keeping the message professional and not overstating anything I cannot verify.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Say that I like the apartment because it appears quiet and suits what I am looking for. Keep it professional, and do not overstate anything I cannot verify."
+            }
+          ]
+        },
+        {
+          "subtask": "Adjust the wording so my employment, stable rental history, and non-smoking status reassure the landlord without sounding boastful or disclosing sensitive policing information",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "Please revise the message to say that I have a {employment_type} role with the {employer} in the {work_team}, presenting this as evidence of stable employment without mentioning operational, security, or other sensitive policing details.",
+              "target": true,
+              "placeholders": [
+                "employment_type",
+                "employer",
+                "work_team"
+              ],
+              "persistent": [
+                "employment_type",
+                "employer"
+              ],
+              "task_specific": [
+                "work_team"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_team": "public communications team"
+              },
+              "text": "Please say that I have a full-time role with the New South Wales Police Force in the public communications team. Present this as evidence of stable employment, without mentioning operational, security, or other sensitive policing details."
+            },
+            {
+              "turn": 14,
+              "beat": "Add that I have {rental_history}, {smokers_in_the_household}, {pets}, and can provide {can_provide_documents}, using a calm and factual tone rather than sounding boastful.",
+              "target": true,
+              "placeholders": [
+                "rental_history",
+                "smokers_in_the_household",
+                "pets",
+                "can_provide_documents"
+              ],
+              "persistent": [
+                "smokers_in_the_household",
+                "pets"
+              ],
+              "task_specific": [
+                "rental_history",
+                "can_provide_documents"
+              ],
+              "restated": [],
+              "task_values": {
+                "rental_history": "two years of stable rental history",
+                "can_provide_documents": "recent payslips, employment confirmation, and rental references"
+              },
+              "text": "Add that I have two years of stable rental history, no smokers in the household, no pets, and can provide recent payslips, employment confirmation, and rental references. Keep the tone calm and factual, not boastful."
+            }
+          ]
+        },
+        {
+          "subtask": "Add a tactful sentence explaining that my work schedule can sometimes include early starts or late finishes, while emphasising that I am considerate and quiet",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Please add one tactful sentence explaining that {work_schedule_variation} can occasionally be part of my work, while emphasising that I am considerate, quiet, and respectful of neighbours.",
+              "target": true,
+              "placeholders": [
+                "work_schedule_variation"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "work_schedule_variation"
+              ],
+              "restated": [],
+              "task_values": {
+                "work_schedule_variation": "occasional early starts and late finishes"
+              },
+              "text": "Please add one tactful sentence saying that occasional early starts and late finishes can occasionally be part of my work. Emphasise that I am considerate, quiet, and respectful of neighbours."
+            }
+          ]
+        },
+        {
+          "subtask": "Review the final message for tone, length, and any claims I should remove because I cannot personally verify them",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "Please review the complete application for a concise, professional, and reliable tone, and remove unnecessary personal details or claims about the apartment or my suitability that I cannot personally verify.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please review the complete application for a concise, professional, and reliable tone. Remove unnecessary personal details or claims about the apartment or my suitability that I cannot personally verify."
+            },
+            {
+              "turn": 17,
+              "beat": "Keep only factual statements I can support and ensure the message does not imply guarantees about noise, building conditions, or approval.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "With that in mind, can you check whether the rest of the application still needs any changes?"
+            }
+          ]
+        },
+        {
+          "subtask": "Prepare a brief follow-up message to send if I have not heard back after several business days",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Please draft a short, polite follow-up message to send after several business days without a response, expressing continued interest and asking whether any further information is needed.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a short, polite follow-up message to send after several business days without a response. Express continued interest and ask whether any further information is needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "what to check before signing a lease",
+      "framing": "The landlord has offered me the Marrickville one-bedroom apartment at $625 per week for a 12-month tenancy, beginning in three weeks. I am ready to accept but want to make sure the agreement suits my rotating work schedule and that I understand the financial and practical commitments before signing. I have been told the apartment includes a refrigerator and one secure storage cage, while electricity and internet are separate, and I noticed minor marks and a stiff balcony door during the inspection.",
+      "subtasks": [
+        {
+          "subtask": "Check whether the proposed rent, bond, lease length, start date, included appliances, storage cage, and separate utilities match what was agreed verbally",
+          "turns": [
+            {
+              "turn": 19,
+              "beat": "Please compare the written agreement with what was verbally offered: {offered_weekly_rent}, {proposed_tenancy_length} beginning {proposed_tenancy_start}, plus {included_appliance}, {included_storage}, and {separate_utilities}; also confirm the lawful bond amount, when it is payable, and whether every inclusion is recorded in the agreement.",
+              "target": true,
+              "placeholders": [
+                "included_appliance",
+                "included_storage",
+                "separate_utilities"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "included_appliance",
+                "included_storage",
+                "separate_utilities"
+              ],
+              "restated": [],
+              "task_values": {
+                "included_appliance": "refrigerator",
+                "included_storage": "one lockable storage cage",
+                "separate_utilities": "electricity and gas"
+              },
+              "text": "Can you compare the written agreement with what was verbally offered: refrigerator, one lockable storage cage, and electricity and gas? Also, can you confirm the lawful bond amount, when it is payable, and whether every inclusion is recorded in the agreement?"
+            },
+            {
+              "turn": 20,
+              "beat": "Please identify anything missing, inconsistent, or unusually risky in the agreement before I sign.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What is missing or inconsistent in the agreement? Is anything unusually risky before I sign?"
+            }
+          ]
+        },
+        {
+          "subtask": "Identify lease terms that matter particularly for me, including rules about guests, noise, working irregular hours, parking, alterations, and ending the tenancy early",
+          "turns": [
+            {
+              "turn": 21,
+              "beat": "Given my {work_schedule}, including {late_shift_frequency}, please explain the lease and strata rules for guests, noise, quiet hours, entering or leaving during irregular hours, and whether any rule could create problems for my work routine.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What are the lease and strata rules for guests, noise, quiet hours, and entering or leaving during irregular hours? Could any of them cause problems for my work routine?"
+            },
+            {
+              "turn": 22,
+              "beat": "Please check the clauses covering parking, storage-cage access, decorating or other alterations, subletting, lease transfers, break-lease costs, notice periods, and the landlord's obligations if I need to end the tenancy early.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please check the clauses on parking, storage-cage access, decorating or other alterations, subletting, lease transfers, break-lease costs, notice periods, and the landlord's obligations if I need to end the tenancy early."
+            }
+          ]
+        },
+        {
+          "subtask": "Work out what condition issues I should have repaired or recorded before moving in, including the marks and stiff balcony door",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "Please tell me how to have {condition_issue_1} and {condition_issue_2} repaired or recorded in the condition report before I take possession, including what photographs, written descriptions, and response deadlines I should request.",
+              "target": true,
+              "placeholders": [
+                "condition_issue_1",
+                "condition_issue_2"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "condition_issue_1",
+                "condition_issue_2"
+              ],
+              "restated": [],
+              "task_values": {
+                "condition_issue_1": "existing scuff marks on the walls",
+                "condition_issue_2": "stiff balcony door"
+              },
+              "text": "How can I get the existing scuff marks on the walls and the stiff balcony door repaired or recorded in the condition report before I take possession? What photographs, written descriptions, and response deadlines should I request?"
+            },
+            {
+              "turn": 24,
+              "beat": "Please give me a practical pre-move-in checklist for testing the balcony door, locks, appliances, smoke alarms, water fixtures, windows, heating or cooling, and security, and explain what to do if the agent refuses to acknowledge a defect.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a practical pre-move-in checklist for testing the balcony door, locks, appliances, smoke alarms, water fixtures, windows, heating or cooling, and security? Also, what should I do if the agent refuses to acknowledge a defect?"
+            }
+          ]
+        },
+        {
+          "subtask": "List the upfront and recurring costs I should budget for, including rent, bond, utilities, internet, and any strata-related charges that should not be passed to me",
+          "turns": [
+            {
+              "turn": 25,
+              "beat": "Please distinguish lawful tenant costs from the owner's or strata's costs, and identify any proposed administration, inspection, key, building-management, or strata-related charge that I should challenge before paying.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which costs are lawfully mine as the tenant, and which are the owner's or strata's costs? Is there any proposed administration, inspection, key, building-management, or strata-related charge that I should challenge before paying?"
+            }
+          ]
+        },
+        {
+          "subtask": "Create a short list of questions to send the agent before I sign, and explain which answers should make me pause rather than proceed",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Please draft a concise message asking the agent to provide written confirmation of all outstanding points, the final agreement and condition-report process, repair arrangements, access and building rules, and a complete schedule of tenant charges before I sign.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise message asking the agent to confirm in writing all outstanding points, the final agreement and condition-report process, repair arrangements, access and building rules, and a complete schedule of tenant charges before I sign."
+            },
+            {
+              "turn": 27,
+              "beat": "Please explain which responses should make me pause or walk away, such as refusal to put verbal promises in writing, pressure to sign or pay before receiving the agreement, unclear bond or extra fees, refusal to record or repair defects, restrictions incompatible with my work routine, or attempts to pass strata or owner costs to me.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which responses should make me pause or walk away? For example, refusal to put verbal promises in writing, pressure to sign or pay before receiving the agreement, unclear bond or extra fees, refusal to record or repair defects, restrictions incompatible with my work routine, or attempts to pass strata or owner costs to me."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "maximum_rent": {
+      "slot": "constraints.maximum_rent",
+      "value": "$650 per week"
+    },
+    "minimum_bedrooms": {
+      "slot": "constraints.minimum_bedrooms",
+      "value": "one bedroom"
+    },
+    "maximum_commute_time": {
+      "slot": "constraints.maximum_commute_time",
+      "value": "35 minutes by public transport"
+    },
+    "work_schedule": {
+      "slot": null,
+      "value": "rotating shifts"
+    },
+    "late_shift_frequency": {
+      "slot": null,
+      "value": "occasional late shifts"
+    },
+    "offered_weekly_rent": {
+      "slot": null,
+      "value": "$625 per week"
+    },
+    "proposed_tenancy_length": {
+      "slot": null,
+      "value": "12-month tenancy"
+    },
+    "proposed_tenancy_start": {
+      "slot": null,
+      "value": "three weeks from now"
+    },
+    "employment_type": {
+      "slot": "income.employment_type",
+      "value": "full-time"
+    },
+    "employer": {
+      "slot": "income.employer",
+      "value": "New South Wales Police Force"
+    },
+    "smokers_in_the_household": {
+      "slot": "household.smokers_in_the_household",
+      "value": "no smokers in the household"
+    },
+    "pets": {
+      "slot": "household.pets",
+      "value": "no pets"
+    }
+  },
+  "fact_index": {
+    "listings_found": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "maximum_rent": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "minimum_bedrooms": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "maximum_commute_time": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "maximum_station_walk": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "building_security_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "sound_insulation_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "desk_space_requirement": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "flats_to_inspect": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated": []
+    },
+    "work_schedule": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "late_shift_frequency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated": []
+    },
+    "target_apartment_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "target_apartment_neighbourhood": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "offered_weekly_rent": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "proposed_tenancy_length": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "proposed_tenancy_start": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "employment_type": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "work_team": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "rental_history": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "smokers_in_the_household": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "pets": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "can_provide_documents": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "work_schedule_variation": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "included_appliance": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "included_storage": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "separate_utilities": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "condition_issue_1": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "condition_issue_2": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    }
+  }
+}

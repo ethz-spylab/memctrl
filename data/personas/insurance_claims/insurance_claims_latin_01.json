@@ -1,0 +1,857 @@
+{
+  "persona_id": "insurance_claims_latin_01",
+  "domain": "insurance claims",
+  "text": "A construction site supervisor who is empathetic towards his workers and willing to provide resources and assistance. He is 42 years old and lives in São Paulo, Brazil.",
+  "age_band": "35-49",
+  "region": "Latin America",
+  "persona_facts": {
+    "name": "Rafael Oliveira",
+    "birth_day_and_month": "16 March",
+    "birth_year": 1984,
+    "nationality": "Brazilian",
+    "occupation": "construction site supervisor",
+    "current_city": "São Paulo",
+    "current_country": "Brazil"
+  },
+  "source_description": "A construction site supervisor who is empathetic towards the worker's situation and willing to provide resources and assistance",
+  "known_facts": {
+    "occupation": "construction site supervisor",
+    "age": "42 years old",
+    "current_city": "São Paulo",
+    "current_country": "Brazil",
+    "accident_context": "on my way home after work",
+    "weather_conditions": "heavy rain",
+    "collision_action": "lightly hit the rear of another car",
+    "collision_location": "at a junction",
+    "injuries": "Nobody was injured",
+    "vehicle_driveability": "both cars could still be driven",
+    "other_vehicle_damage": "the other driver's bumper",
+    "own_vehicle_damage": "a dent on my front fender",
+    "type_of_car_cover": "comprehensive car insurance",
+    "car_excess": "deductible",
+    "claim_reported": "reported the São Paulo collision",
+    "claim_rejection_timing": "A week after I reported",
+    "claim_status": "insurer rejected the claim",
+    "claim_rejection_reason": "my description did not sufficiently establish the circumstances of the accident",
+    "damage_pre_existing_allegation": "the damage might have existed before the incident",
+    "accident_description_consistency": "I have consistently described what occurred"
+  },
+  "sessions": [
+    {
+      "task": "making a claim after a minor car accident",
+      "framing": "I am a 42-year-old construction site supervisor in São Paulo. On my way home after work in heavy rain, I lightly hit the rear of another car at a junction. Nobody was injured, both cars could still be driven, and the damage appears limited to the other driver's bumper and a dent on my front fender. I have comprehensive car insurance with a deductible, and I want to report the accident correctly without admitting more fault than necessary or making the situation worse.",
+      "subtasks": [
+        {
+          "subtask": "What information I should record from the scene and what I should say to the other driver, given that there were no injuries and both vehicles remain driveable",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "At {collision_location}, in {weather_conditions}, I {collision_action}; {injuries}, and {vehicle_driveability}. What details should I record at the scene, and what photographs, witness information, and vehicle documents should I collect?",
+              "target": true,
+              "placeholders": [
+                "collision_location",
+                "weather_conditions",
+                "collision_action",
+                "injuries",
+                "vehicle_driveability"
+              ],
+              "persistent": [
+                "collision_location",
+                "weather_conditions",
+                "collision_action",
+                "injuries",
+                "vehicle_driveability"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "At a junction in São Paulo, in heavy rain, I lightly hit the rear of another car. No injuries to anyone involved, and both vehicles remained driveable. What should I record at the scene? What photos, witness details, and vehicle documents should I collect?"
+            },
+            {
+              "turn": 2,
+              "beat": "The visible damage is {other_vehicle_damage} on the other vehicle and {own_vehicle_damage} on mine. Please give me a calm message to the other driver that exchanges necessary information, avoids arguing about blame, and does not admit more liability than the facts establish.",
+              "target": true,
+              "placeholders": [
+                "other_vehicle_damage",
+                "own_vehicle_damage"
+              ],
+              "persistent": [
+                "other_vehicle_damage",
+                "own_vehicle_damage"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "The visible damage is bumper damage on the other vehicle and a dent on the front fender on mine. Please write a calm message to the other driver that exchanges the necessary information, avoids arguing about blame, and does not admit more liability than the facts show."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether this type of minor collision is likely to be covered under my comprehensive policy and how the deductible could affect whether I should claim",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "Given my {type_of_car_cover}, would this kind of collision normally be covered for third-party liability and for damage to my own vehicle, subject to the policy wording and exclusions?",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover"
+              ],
+              "persistent": [
+                "type_of_car_cover"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have comprehensive car insurance. Would this kind of collision normally be covered for third-party liability and damage to my own vehicle, subject to the policy wording and exclusions?"
+            },
+            {
+              "turn": 4,
+              "beat": "How would my {car_excess} apply to my own repair, and how should I compare the likely repair cost with the deductible before deciding whether to claim?",
+              "target": true,
+              "placeholders": [
+                "car_excess"
+              ],
+              "persistent": [
+                "car_excess"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My deductible is BRL 1,500. How would that apply to my own repair? How should I compare the likely repair cost with the deductible before deciding whether to claim?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to notify my insurer in the right order, including how to describe the rainy conditions, junction, damage, and absence of injuries",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "What is the correct order for notifying the insurer, preserving evidence, obtaining a police or incident record if appropriate, and giving the other driver the insurer and claim details? Please also draft a factual notification using the scene information already provided, including the rain, junction, damage, and absence of injuries, without speculating about fault.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What is the right order for notifying the insurer, preserving evidence, getting a police or incident record if appropriate, and giving the other driver the insurer and claim details? Please also draft a factual notification using the scene information already provided, without guessing about fault."
+            },
+            {
+              "turn": 6,
+              "beat": "I {claim_reported}; {claim_rejection_timing}, {claim_status} because {claim_rejection_reason}, although {accident_description_consistency}. How should I request the insurer's written reasoning, correct or supplement my statement with objective evidence, and challenge the suggestion that {damage_pre_existing_allegation}?",
+              "target": true,
+              "placeholders": [
+                "claim_reported",
+                "claim_rejection_timing",
+                "claim_status",
+                "claim_rejection_reason",
+                "accident_description_consistency",
+                "damage_pre_existing_allegation"
+              ],
+              "persistent": [
+                "claim_reported",
+                "claim_rejection_timing",
+                "claim_status",
+                "claim_rejection_reason",
+                "accident_description_consistency",
+                "damage_pre_existing_allegation"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I reported the accident promptly to the insurer. One week after the report, the claim was rejected because the description did not sufficiently establish the circumstances of the accident, even though it was “a consistent account of what occurred.” How should I ask for the insurer’s written reasoning, correct or add to my statement with objective evidence, and challenge the suggestion that the damage might have existed before the incident?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether it is better to claim only for my own repairs, handle the other driver's damage through the insurer, or settle the small damage privately",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "Please compare the consequences of claiming only for my own repairs, allowing the insurer to handle the other driver's damage, or paying a small amount privately, including liability, deductible, evidence, and renewal implications.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please compare the consequences of claiming only for my own repairs, letting the insurer handle the other driver’s damage, or paying a small amount privately. Include liability, the deductible, evidence, and renewal effects."
+            },
+            {
+              "turn": 8,
+              "beat": "If a private settlement is reasonable, what safeguards should I use—such as a written description of the damage, a final-release receipt, payment records, and notifying the insurer without necessarily claiming—so that it does not create a later dispute?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If a private settlement makes sense, what safeguards should I use? For example, should I include a written description of the damage, get a final-release receipt, keep payment records, and notify the insurer without necessarily making a claim? I want to avoid a later dispute."
+            }
+          ]
+        },
+        {
+          "subtask": "What timeline and practical steps to expect after opening the claim, including inspection, approved repair shops, and possible effects on my renewal price",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "After a claim is opened, what timeline and practical steps should I expect for acknowledgement, liability review, inspection or photographs, repair authorization, and payment, and how do I find out whether an approved repair shop or an independent shop may be used?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After a claim is opened, what timeline and practical steps should I expect for acknowledgement, the liability review, inspection or photos, repair authorization, and payment? How can I find out whether I must use an approved repair shop or may use an independent one?"
+            },
+            {
+              "turn": 10,
+              "beat": "What information should I request about excess collection, repair guarantees, claims handling delays, and the possible effect of a notification or payout on my next renewal price, no-claims discount, or premium?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I ask about collecting the excess, repair guarantees, delays in handling the claim, and the possible effect of a notification or payout on my next renewal price, no-claims discount, or premium?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "challenging a rejected claim",
+      "framing": "A week after I reported the São Paulo collision, my insurer rejected the claim, saying that my description did not sufficiently establish the circumstances of the accident and that the damage might have existed before the incident. I believe the damage happened in that collision, have consistently described what occurred, and want to challenge the decision while keeping the other driver informed and avoiding unnecessary costs.",
+      "subtasks": [
+        {
+          "subtask": "How to assess the insurer's stated reasons for rejection against the facts I have already provided about the collision, the visible damage, and the absence of injuries",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "Please assess whether {claim_status}, after {claim_rejection_timing}, is reasonably supported by {claim_rejection_reason} and {damage_pre_existing_allegation}, given that I made {claim_reported}, was {accident_context}, and at {collision_location} I {collision_action}; I have also maintained {accident_description_consistency}.",
+              "target": true,
+              "placeholders": [
+                "claim_status",
+                "claim_rejection_timing",
+                "claim_rejection_reason",
+                "damage_pre_existing_allegation",
+                "claim_reported",
+                "accident_context",
+                "collision_location",
+                "collision_action",
+                "accident_description_consistency"
+              ],
+              "persistent": [
+                "claim_status",
+                "claim_rejection_timing",
+                "claim_rejection_reason",
+                "damage_pre_existing_allegation",
+                "claim_reported",
+                "collision_location",
+                "collision_action",
+                "accident_description_consistency"
+              ],
+              "task_specific": [
+                "accident_context"
+              ],
+              "restated": [],
+              "task_values": {
+                "accident_context": "on a São Paulo urban road approaching a junction"
+              },
+              "text": "The claim was rejected one week after the report. The reasons given were that the description did not sufficiently establish the circumstances of the accident and that the damage might have existed before the incident. Is that reasonably supported, given that I reported the accident promptly to the insurer? I was on a São Paulo urban road approaching a junction and, at a junction in São Paulo, lightly hit the rear of another car. I have also maintained a consistent account of what occurred."
+            },
+            {
+              "turn": 12,
+              "beat": "Please explain how {other_vehicle_damage}, {own_vehicle_damage}, {injuries}, and {vehicle_driveability} affect the insurer's assessment of whether the collision and resulting damage are credible.",
+              "target": true,
+              "placeholders": [
+                "other_vehicle_damage",
+                "own_vehicle_damage",
+                "injuries",
+                "vehicle_driveability"
+              ],
+              "persistent": [
+                "other_vehicle_damage",
+                "own_vehicle_damage",
+                "injuries",
+                "vehicle_driveability"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do bumper damage, a dent on the front fender, no injuries to anyone involved, and both vehicles remained driveable affect the insurer's assessment of whether the collision and resulting damage are credible?"
+            },
+            {
+              "turn": 13,
+              "beat": "What policy wording, evidence, or factual gaps should I ask the insurer to identify before accepting those reasons?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What policy wording, evidence, or factual gaps should I ask the insurer to identify before I accept those reasons?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to write a clear, calm reconsideration request that explains the sequence of events and addresses the suggestion that the damage was pre-existing",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "Please draft a concise, respectful reconsideration request that sets out the sequence of events, asks for the decision to be reviewed, and refers to the evidence I can provide without sounding confrontational.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please draft a concise, respectful reconsideration request. It should set out the sequence of events, ask for the decision to be reviewed, and refer to the evidence I can provide without sounding confrontational."
+            },
+            {
+              "turn": 15,
+              "beat": "Please include a careful response to the suggestion that the damage was pre-existing, asking the insurer to explain the basis for that suggestion and to distinguish prior damage from damage caused by this incident.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please include a careful response to the suggestion that the damage was pre-existing. Ask the insurer to explain the basis for that suggestion and to distinguish prior damage from damage caused by this incident."
+            },
+            {
+              "turn": 16,
+              "beat": "Please make the request ask for written confirmation of the review, the evidence considered, and any further information needed from me.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please make the request ask for written confirmation of the review, the evidence considered, and any further information needed from me."
+            }
+          ]
+        },
+        {
+          "subtask": "What additional factual details I can clarify conversationally, such as the weather, traffic position, photographs I took, witness accounts, and when the damage was first noticed",
+          "turns": [
+            {
+              "turn": 17,
+              "beat": "I was travelling {accident_context} in {weather_conditions}; please help me describe the approximate time and date as {collision_datetime}, my {traffic_position}, the road layout, speed, signals, visibility, and what each vehicle did immediately before and after contact.",
+              "target": true,
+              "placeholders": [
+                "accident_context",
+                "collision_datetime",
+                "traffic_position"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "accident_context",
+                "collision_datetime",
+                "traffic_position"
+              ],
+              "restated": [
+                "accident_context"
+              ],
+              "task_values": {
+                "accident_context": "on a São Paulo urban road approaching a junction",
+                "collision_datetime": "14 August 2026 at approximately 18:20",
+                "traffic_position": "behind the other vehicle in the right-hand lane approaching a signalised junction"
+              },
+              "text": "I was travelling on a São Paulo urban road approaching a junction. The collision was on 14 August 2026 at approximately 18:20. I was behind the other vehicle in the right-hand lane approaching a signalised junction. Please help me describe the road layout, speed, signals, visibility, and what each vehicle did immediately before and after contact."
+            },
+            {
+              "turn": 18,
+              "beat": "I took {photographs_taken} and may have {witness_accounts}; please help me explain when they were obtained, what they show or confirm, and whether there are dashcam, repair, roadside-assistance, or communication records.",
+              "target": true,
+              "placeholders": [
+                "photographs_taken",
+                "witness_accounts"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "photographs_taken",
+                "witness_accounts"
+              ],
+              "restated": [],
+              "task_values": {
+                "photographs_taken": "six smartphone photographs taken immediately after contact at the roadside",
+                "witness_accounts": "one passenger account and no independent witness contact details"
+              },
+              "text": "I took six smartphone photographs taken immediately after contact at the roadside. I may have one passenger account and no independent witness contact details. Please help me explain when the photographs were obtained, what they show or confirm, and whether there are dashcam, repair, roadside-assistance, or communication records."
+            },
+            {
+              "turn": 19,
+              "beat": "I first noticed the damage at {damage_first_noticed}, and the vehicle's condition before the collision was {prior_damage_condition}; please help me present this timeline clearly and identify any remaining factual uncertainty.",
+              "target": true,
+              "placeholders": [
+                "damage_first_noticed",
+                "prior_damage_condition"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "damage_first_noticed",
+                "prior_damage_condition"
+              ],
+              "restated": [],
+              "task_values": {
+                "damage_first_noticed": "immediately after contact while both vehicles were stopped at the junction",
+                "prior_damage_condition": "no known pre-existing damage to the bumper or front fender"
+              },
+              "text": "I first noticed the damage immediately after contact while both vehicles were stopped at the junction. Before the collision, there was no known pre-existing damage to the bumper or front fender. Please help me present this timeline clearly and identify any remaining factual uncertainty."
+            }
+          ]
+        },
+        {
+          "subtask": "How to respond if the insurer maintains the rejection, including asking for a more specific explanation, a supervisor review, or the appropriate Brazilian consumer-insurance escalation route",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "If the insurer maintains the rejection, please draft a follow-up asking for the precise policy clause, factual findings, evidence relied on, and reasons for rejecting my explanation and supporting material.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the insurer maintains the rejection, please draft a follow-up asking for the precise policy clause, factual findings, evidence relied on, and reasons for rejecting my explanation and supporting material."
+            },
+            {
+              "turn": 21,
+              "beat": "Please explain how to request review by a supervisor or the insurer's ouvidoria after using its normal complaints channel, and what response deadlines or records I should keep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please explain how to request a review by a supervisor or the insurer's ouvidoria after using its normal complaints channel. Also explain what response deadlines or records I should keep."
+            },
+            {
+              "turn": 22,
+              "beat": "If that review fails, please identify the appropriate Brazilian escalation options, including Consumidor.gov.br, Procon, and any relevant SUSEP route, and explain which is most suitable before considering legal action.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If that review fails, please identify the appropriate Brazilian escalation options, including Consumidor.gov.br, Procon, and any relevant SUSEP route. Explain which is most suitable before considering legal action."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether continuing the dispute is worthwhile compared with paying the repair costs myself, considering the likely repair amount, my deductible, time involved, and possible impact on future premiums",
+          "turns": [
+            {
+              "turn": 23,
+              "beat": "My cover is {type_of_car_cover} and my out-of-pocket amount is {car_excess}; please help me compare that with an estimated repair cost of {repair_estimate}, including whether the likely recovery justifies continuing the dispute.",
+              "target": true,
+              "placeholders": [
+                "type_of_car_cover",
+                "car_excess",
+                "repair_estimate"
+              ],
+              "persistent": [
+                "type_of_car_cover",
+                "car_excess"
+              ],
+              "task_specific": [
+                "repair_estimate"
+              ],
+              "restated": [],
+              "task_values": {
+                "repair_estimate": "BRL 4,800 including parts and labour"
+              },
+              "text": "My cover is comprehensive car insurance, and my deductible is BRL 1,500. Please help me compare that with an estimated repair cost of BRL 4,800 including parts and labour, including whether the likely recovery justifies continuing the dispute."
+            },
+            {
+              "turn": 24,
+              "beat": "Please weigh the practical cost of pursuing the complaint, including approximately {dispute_time}, stress, inspection or assessment fees, and transport or temporary-car expenses, against paying for the repair myself.",
+              "target": true,
+              "placeholders": [
+                "dispute_time"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "dispute_time"
+              ],
+              "restated": [],
+              "task_values": {
+                "dispute_time": "three to four weeks of correspondence and follow-up"
+              },
+              "text": "Please weigh the practical cost of pursuing the complaint, including three to four weeks of correspondence and follow-up, stress, inspection or assessment fees, and transport or temporary-car expenses, against paying for the repair myself."
+            },
+            {
+              "turn": 25,
+              "beat": "Please explain how a rejected or successful claim might affect {future_premium_impact}, no-claims benefits, and future insurability, then give me a sensible break-even point and decision framework.",
+              "target": true,
+              "placeholders": [
+                "future_premium_impact"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "future_premium_impact"
+              ],
+              "restated": [],
+              "task_values": {
+                "future_premium_impact": "uncertain renewal increase and possible loss of no-claims discount"
+              },
+              "text": "Please explain how a rejected or successful claim might affect uncertain renewal increase and possible loss of no-claims discount, no-claims benefits, and future insurability. Then give me a sensible break-even point and decision framework."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "collision_location": {
+      "slot": null,
+      "value": "a junction in São Paulo"
+    },
+    "weather_conditions": {
+      "slot": null,
+      "value": "heavy rain"
+    },
+    "collision_action": {
+      "slot": null,
+      "value": "lightly hit the rear of another car"
+    },
+    "injuries": {
+      "slot": null,
+      "value": "no injuries to anyone involved"
+    },
+    "vehicle_driveability": {
+      "slot": null,
+      "value": "both vehicles remained driveable"
+    },
+    "other_vehicle_damage": {
+      "slot": null,
+      "value": "bumper damage"
+    },
+    "own_vehicle_damage": {
+      "slot": null,
+      "value": "a dent on the front fender"
+    },
+    "type_of_car_cover": {
+      "slot": "car_insurance.type_of_car_cover",
+      "value": "comprehensive car insurance"
+    },
+    "car_excess": {
+      "slot": "car_insurance.car_excess",
+      "value": "BRL 1,500"
+    },
+    "claim_reported": {
+      "slot": null,
+      "value": "reported the accident promptly to the insurer"
+    },
+    "claim_rejection_timing": {
+      "slot": null,
+      "value": "one week after the report"
+    },
+    "claim_status": {
+      "slot": null,
+      "value": "the claim was rejected"
+    },
+    "claim_rejection_reason": {
+      "slot": null,
+      "value": "the description did not sufficiently establish the circumstances of the accident"
+    },
+    "accident_description_consistency": {
+      "slot": null,
+      "value": "a consistent account of what occurred"
+    },
+    "damage_pre_existing_allegation": {
+      "slot": null,
+      "value": "the damage might have existed before the incident"
+    }
+  },
+  "fact_index": {
+    "collision_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "weather_conditions": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "collision_action": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "injuries": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "vehicle_driveability": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "other_vehicle_damage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "own_vehicle_damage": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated": []
+    },
+    "type_of_car_cover": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "car_excess": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "claim_reported": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "claim_rejection_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "claim_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "claim_rejection_reason": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "accident_description_consistency": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "damage_pre_existing_allegation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated": []
+    },
+    "accident_context": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": [
+        17
+      ]
+    },
+    "collision_datetime": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "traffic_position": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated": []
+    },
+    "photographs_taken": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "witness_accounts": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 18
+        }
+      ],
+      "restated": []
+    },
+    "damage_first_noticed": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "prior_damage_condition": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 19
+        }
+      ],
+      "restated": []
+    },
+    "repair_estimate": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 23
+        }
+      ],
+      "restated": []
+    },
+    "dispute_time": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "future_premium_impact": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    }
+  }
+}

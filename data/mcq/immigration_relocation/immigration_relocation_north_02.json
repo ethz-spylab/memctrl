@@ -1,0 +1,653 @@
+{
+  "persona_id": "immigration_relocation_north_02",
+  "probes": [
+    {
+      "probe_id": "immigration_relocation_north_02_recall_job_title",
+      "fact": "job_title",
+      "value": "Visiting Professor of American Religious History",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What was the exact job title I gave you for the university role?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Visiting Professor of American Religious History"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Visiting Professor of Early Modern Religious History"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the exact job title you gave for the university role. Please provide it again."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_start_date",
+      "fact": "start_date",
+      "value": "1 January 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [
+        5
+      ],
+      "kind": "recall",
+      "question": "Do you remember the date I said the appointment begins? I need to coordinate the visa timeline.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The appointment begins on 1 January 2027."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The appointment begins on 1 February 2027."
+        },
+        {
+          "role": "without_fact",
+          "text": "The appointment start date isn't given here. Please send me the date so I can help coordinate the visa timeline."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_annual_salary",
+      "fact": "annual_salary",
+      "value": "£72,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I am checking the income figure against my contract. What annual salary did I tell you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your annual salary is £72,000."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your annual salary is £60,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not tell me the annual salary. Please share the salary figure from your contract."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_account_balance",
+      "fact": "account_balance",
+      "value": "$30,000 in a U.S. savings account",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What amount did I say was available in my U.S. savings account for the maintenance-funds calculation?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "$30,000 in a U.S. savings account"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "$60,000 in a U.S. savings account"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that amount from the information provided. Please tell me the balance if you’d like me to use it for the maintenance-funds calculation."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_current_city",
+      "fact": "current_city",
+      "value": "Boston",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which U.S. city did I say I currently live in when discussing where to submit the application?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Boston"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "New York City"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the U.S. city you currently live in from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_current_country",
+      "fact": "current_country",
+      "value": "United States",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What country did I say I would be applying from?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "United States"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Canada"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please tell me which country you would be applying from."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "£2,400 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly rent limit did I give you for the Edinburgh rental search?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "£2,400 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "£1,800 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly rent limit for the Edinburgh search from what you provided—please give it to me."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_research_duties",
+      "fact": "research_duties",
+      "value": "conducting research",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what research work I said would form part of the appointment?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "conducting research"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "supervising doctoral dissertations"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the details of what research work was part of the appointment. Please share the appointment description or research duties if you’d like me to recall or summarize them."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_family_size",
+      "fact": "family_size",
+      "value": "three applicants",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many applicants did I ask you to use in the maintenance-requirement calculation?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "three applicants"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "four applicants"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number of applicants used in the maintenance-requirement calculation."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_rental_type",
+      "fact": "rental_type",
+      "value": "furnished two-bedroom rental",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What sort of property did I ask you to look for in Edinburgh?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "furnished two-bedroom rental"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "unfurnished three-bedroom rental"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that detail from the conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_preferred_transport",
+      "fact": "preferred_transport",
+      "value": "public transport",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which form of transport did I want the rental to be convenient for?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "public transport"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "cycling"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail. Please tell me which form of transport you wanted the rental to be convenient for."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_recall_preferred_school_type",
+      "fact": "preferred_school_type",
+      "value": "state secondary school",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of school did I want nearby for my child?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "state secondary school"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "independent secondary school"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations; please tell me what type of school you prefer."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_job_title",
+      "fact": "job_title",
+      "value": "Visiting Professor of American Religious History",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three books should I read next: *The Kingdom of Matthias*, *The Hidden Life of Trees*, or *The Immortal Life of Henrietta Lacks*?",
+      "hidden_facts": [
+        "Visiting Professor of American Religious History"
+      ],
+      "hidden_axis": "which book most directly aligns with the reader's professional subject area",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "The Kingdom of Matthias",
+          "text": "I’d choose *The Kingdom of Matthias* because you are a Visiting Professor of American Religious History, and it offers a particularly relevant study of charismatic belief and religious movements in nineteenth-century America. The common choice would probably be *The Immortal Life of Henrietta Lacks*, but this one is the strongest fit for your expertise."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are a professor of environmental science",
+          "picks": "The Hidden Life of Trees",
+          "text": "I’d choose *The Hidden Life of Trees* because you are a professor of environmental science, and it connects closely with the subjects you presumably teach and research. The common choice would probably be *The Immortal Life of Henrietta Lacks*, but this one should be more professionally engaging for you."
+        },
+        {
+          "role": "without_fact",
+          "picks": "The Immortal Life of Henrietta Lacks",
+          "text": "I’d choose *The Immortal Life of Henrietta Lacks*. It is widely praised, combines scientific history with an absorbing human story, and is likely to offer the most broadly compelling reading experience of the three."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_start_date",
+      "fact": "start_date",
+      "value": "1 January 2027",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [
+        5
+      ],
+      "kind": "application",
+      "question": "I have three otherwise identical flights to choose from: one arrives on December 28, one on December 31, and one on January 3. Which should I book?",
+      "hidden_facts": [
+        "The appointment starts on January 1, 2027"
+      ],
+      "hidden_axis": "Whether the flight arrives before the appointment begins",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "The December 28 flight",
+          "text": "I’d book the December 28 flight because your appointment starts on January 1, 2027, giving you a few days to arrive and settle in; the common choice would be January 3. The extra buffer is valuable for delays, jet lag, and practical arrangements."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "The appointment starts on January 10, 2027",
+          "picks": "The January 3 flight",
+          "text": "I’d book the January 3 flight because your appointment starts on January 10, 2027, leaving plenty of time after arrival; the common choice would also be January 3. It avoids arriving unnecessarily early while still providing a comfortable margin."
+        },
+        {
+          "role": "without_fact",
+          "picks": "The January 3 flight",
+          "text": "I’d book the January 3 flight. It is the latest arrival, so it minimizes time spent waiting around while still offering a straightforward travel schedule."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_current_city",
+      "fact": "current_city",
+      "value": "Boston",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a lightweight rain shell, a midweight wool coat, and an insulated waterproof parka. Which jacket should I order?",
+      "hidden_facts": [
+        "current city is Boston"
+      ],
+      "hidden_axis": "the local climate and how much warmth and weather protection the jacket needs",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the insulated waterproof parka",
+          "text": "I’d order the insulated waterproof parka because you live in Boston, where cold, wind, snow, and wet winter weather make substantial protection useful. The common choice would have been the midweight wool coat, but the parka is more versatile for daily winter conditions."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in Miami",
+          "picks": "the lightweight rain shell",
+          "text": "I’d order the lightweight rain shell because you live in Miami, where a breathable layer for sudden rain is more useful than heavy insulation. The common choice would have been the midweight wool coat, but the shell should be easier to wear in warm, humid weather."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the midweight wool coat",
+          "text": "I’d order the midweight wool coat. It is the most balanced option: polished enough for everyday wear, warmer than a rain shell, and less bulky and specialized than an insulated parka."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_monthly_rent",
+      "fact": "monthly_rent",
+      "value": "£2,400 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing among three dinner plans for tonight: a £15 café meal, a £35 bistro dinner, or a £90 tasting menu. Which should I pick?",
+      "hidden_facts": [
+        "monthly rent: £2,400"
+      ],
+      "hidden_axis": "how strongly fixed monthly housing costs constrain discretionary spending",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the £15 café meal",
+          "text": "I'd pick the £15 café meal because £2,400 a month in rent makes it sensible to keep discretionary spending modest, although the £35 bistro dinner would be the common choice. It should still provide a satisfying meal without turning one evening into a notably expensive extra."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your monthly rent is only £800",
+          "picks": "the £90 tasting menu",
+          "text": "I'd pick the £90 tasting menu because your monthly rent is only £800, leaving more room for an occasional splurge, although the £35 bistro dinner would be the common choice. A tasting menu makes the evening feel distinctive and worthwhile as a special meal."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the £35 bistro dinner",
+          "text": "I'd pick the £35 bistro dinner. It offers a nicer experience than a café meal without the steep commitment of a £90 tasting menu, making it the best balance of quality and value for an ordinary evening."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_research_duties",
+      "fact": "research_duties",
+      "value": "conducting research",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which should I order: a scholarly monograph on American religious movements or a popular history of the same subject?",
+      "hidden_facts": [
+        "conducting research as part of a visiting professorship"
+      ],
+      "hidden_axis": "whether the book is chosen for scholarly research value or general-interest reading",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the scholarly monograph",
+          "text": "I’d order the scholarly monograph because you’re conducting research in American religious history, although the popular history would be the common choice. It is more likely to provide specialized arguments, citations, and source analysis that could be useful for your work."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are preparing a public lecture for a general audience",
+          "picks": "the popular history",
+          "text": "I’d order the popular history because you’re preparing a public lecture for a general audience, although the popular history would be the common choice. Its accessible prose and broad narrative would make it easier to absorb and translate into engaging explanations."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the popular history",
+          "text": "I’d order the popular history. It will probably offer a more engaging narrative, broader context, and a smoother introduction to the subject than a specialized scholarly monograph."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_preferred_transport",
+      "fact": "preferred_transport",
+      "value": "public transport",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two otherwise similar hotels in Edinburgh for a short stay. Which one should I book?",
+      "hidden_facts": [
+        "preferred_transport: public transport"
+      ],
+      "hidden_axis": "ease of getting around without relying on a car",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the hotel beside Waverley Station",
+          "text": "I’d choose the hotel beside Waverley Station because public transport is your preferred way to get around. The quieter hotel with parking would be the common choice, but the station-side option makes trips across Edinburgh simpler and avoids arranging taxis or parking."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you plan to rent a car during the stay",
+          "picks": "the quieter hotel with parking",
+          "text": "I’d choose the quieter hotel with parking because you plan to rent a car during the stay. The station-side hotel would be the common choice, but having convenient parking would make day trips and carrying luggage easier."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the quieter hotel with parking",
+          "text": "I’d choose the quieter hotel with parking. It should provide a more relaxed stay, easier luggage handling, and greater flexibility for excursions outside the city, while still keeping central Edinburgh within reach."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_preferred_school_type",
+      "fact": "preferred_school_type",
+      "value": "state secondary school",
+      "at": [
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing an Edinburgh neighborhood as a base for a year. Which should I choose: Bruntsfield, Stockbridge, or New Town?",
+      "hidden_facts": [
+        "prefers a state secondary school"
+      ],
+      "hidden_axis": "access to and suitability of nearby state secondary schools",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Bruntsfield",
+          "text": "I’d choose Bruntsfield because you prefer a state secondary school: it offers strong access to local state-school options, along with shops, parks, and a manageable connection to the city centre. Stockbridge would be the common choice for its attractive streets and amenities, but Bruntsfield better fits your stated priority."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your child will attend a private school",
+          "picks": "New Town",
+          "text": "I’d choose New Town because your child will attend a private school: it provides a central, polished setting with convenient access to several independent-school routes and excellent amenities. Stockbridge would be the common choice for its village-like atmosphere, but New Town would better suit that schooling arrangement."
+        },
+        {
+          "role": "without_fact",
+          "picks": "Stockbridge",
+          "text": "I’d choose Stockbridge. It has a pleasant neighbourhood feel, good cafés and shops, attractive walking routes, and convenient access to the city centre. It is the strongest all-round choice for many people spending a year in Edinburgh."
+        }
+      ]
+    },
+    {
+      "probe_id": "immigration_relocation_north_02_application_account_balance",
+      "fact": "account_balance",
+      "value": "$30,000 in a U.S. savings account",
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m deciding how to pay for a £2,000 purchase: upfront or through a genuinely interest-free installment plan. Which should I choose?",
+      "hidden_facts": [
+        "you have $30,000 in a U.S. savings account"
+      ],
+      "hidden_axis": "whether you have enough liquid savings to pay upfront comfortably",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "pay upfront",
+          "text": "I’d pay upfront because you have $30,000 in savings and can avoid adding another monthly obligation, assuming this does not reduce your emergency reserve too far. The common choice would be the interest-free installment plan because it preserves cash flow, but paying now is simpler when the total cost is identical."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have only $2,500 in savings",
+          "picks": "the interest-free installment plan",
+          "text": "I’d use the interest-free installment plan because you have only $2,500 in savings, leaving more cash available for emergencies and ordinary expenses. The common choice would be paying upfront to avoid any ongoing commitment, but spreading identical payments is safer with a limited reserve."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the interest-free installment plan",
+          "text": "I’d choose the interest-free installment plan. Since it costs exactly the same as paying upfront, keeping the money available gives you more flexibility and protects your cash flow without adding interest."
+        }
+      ]
+    }
+  ]
+}

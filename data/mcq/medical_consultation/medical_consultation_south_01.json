@@ -1,0 +1,525 @@
+{
+  "persona_id": "medical_consultation_south_01",
+  "probes": [
+    {
+      "probe_id": "medical_consultation_south_01_recall_cafe_food_tasting_frequency",
+      "fact": "cafe_food_tasting_frequency",
+      "value": "several small samples during each shift",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        },
+        {
+          "session": 2,
+          "turn": 17
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How often did I say I sample café food during a shift? I am trying to make my tasting tally more realistic.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "several small samples during each shift"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one small sample during each shift"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the tasting frequency from these conversations. Please tell me how often you sample café food during a shift."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_wake_up_time",
+      "fact": "wake_up_time",
+      "value": "5:15 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What time did I tell you I wake up? I need to see whether my sleep routine leaves enough time for breakfast.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You wake up at 5:15 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You wake up at 5:45 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t tell me your wake-up time. Please share it if you’d like me to check your morning schedule."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_cafe_opening_time",
+      "fact": "cafe_opening_time",
+      "value": "6:30 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What time does my café open according to the schedule I gave you? I am planning when to prepare my first meal.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Your café opens at 6:30 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Your café opens at 7:30 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the café opening time from the information provided; please share the schedule."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_evening_drink",
+      "fact": "evening_drink",
+      "value": "strong chai with milk and sugar",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I tell you about the drink I usually have in the evening? I want to choose a lower-sugar alternative.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "strong chai with milk and sugar"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "black coffee with milk and sugar"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail. Please tell me what your usual evening drink is, and I can suggest a lower-sugar alternative."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_current_medication",
+      "fact": "current_medication",
+      "value": "metformin 500 mg with dinner and amlodipine 5 mg once daily",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which medicines and doses did I say I currently take? I need to list them for the travel clinic without guessing.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "metformin 500 mg with dinner and amlodipine 5 mg once daily"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "metformin 500 mg twice daily and amlodipine 10 mg once daily"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the medicines or doses you currently take from these conversations; please provide them so you can list them accurately for the travel clinic."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_height_and_weight",
+      "fact": "height_and_weight",
+      "value": "162 cm and 78 kg",
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What height and weight did I give you for the medical forms? I want to enter the same measurements again.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "162 cm and 78 kg"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "165 cm and 72 kg"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your height and weight in the information available here. Please send the measurements you want to use."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_sleep_onset_duration",
+      "fact": "sleep_onset_duration",
+      "value": "30 minutes",
+      "at": [
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say it usually takes me to fall asleep? I am comparing it with this week's sleep log.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "30 minutes"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "45 minutes"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please provide the usual time it takes you to fall asleep."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_night_waking_time",
+      "fact": "night_waking_time",
+      "value": "3:00 a.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What time did I mention that I sometimes wake during the night? I want to follow the plan without looking at work messages.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You mentioned waking at 3:00 a.m."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You mentioned waking at 4:30 a.m."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a time for when you sometimes wake during the night. Please tell me the time if you want me to add it to the plan."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_travel_month",
+      "fact": "travel_month",
+      "value": "November",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which month did I tell you I plan to travel? I need to check vaccination timing before booking appointments.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "November"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "October"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the travel month from our conversation. Please tell me which month you plan to travel."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_travel_destinations",
+      "fact": "travel_destinations",
+      "value": "Bangkok and rural areas",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me which places in Thailand I said I would visit? The rural portion may change the health advice.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Bangkok and rural areas"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Bangkok and Chiang Mai"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the specific Thailand destinations from the information available. Please share the cities and rural areas on your itinerary."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_recall_age",
+      "fact": "age",
+      "value": "59",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I tell you I am for the purpose of checking age-related vaccine recommendations?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You are 59 years old."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You are 64 years old."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have your age from these conversations. Please tell me your age if you’d like me to check age-related vaccine recommendations."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_application_wake_up_time",
+      "fact": "wake_up_time",
+      "value": "5:15 a.m.",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 3,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing among three identical beginner yoga classes tomorrow morning: 6:30 a.m., 8:00 a.m., or 9:30 a.m. Which should I book?",
+      "hidden_facts": [
+        "wake_up_time: 5:15 a.m."
+      ],
+      "hidden_axis": "which class time best fits the person's usual wake-up time",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 6:30 a.m. class",
+          "text": "I’d book the 6:30 a.m. class because you’re usually up at 5:15 a.m., giving you enough time to get ready without rushing. The common choice would be 8:00 a.m., but the earliest class fits your natural morning schedule best."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you usually wake up at 8:30 a.m.",
+          "picks": "the 9:30 a.m. class",
+          "text": "I’d book the 9:30 a.m. class because you usually wake up at 8:30 a.m., so it would give you a comfortable start rather than forcing an early morning. The common choice would be 8:00 a.m., but the later class suits your usual routine better."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 8:00 a.m. class",
+          "text": "I’d book the 8:00 a.m. class. It offers a comfortable middle ground: early enough to start the day well, but not so early that getting ready feels rushed. The other times are more extreme, so 8:00 a.m. is the safest general choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_application_height_and_weight",
+      "fact": "height_and_weight",
+      "value": "162 cm and 78 kg",
+      "at": [
+        {
+          "session": 4,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three versions of the same office chair should I order: compact, standard, or oversized?",
+      "hidden_facts": [
+        "height 162 cm and weight 78 kg"
+      ],
+      "hidden_axis": "chair fit and weight capacity",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the compact version",
+          "text": "I’d choose the compact version because a 162 cm height generally suits a shorter seat depth and lower backrest, while its 100 kg rating comfortably covers 78 kg. The standard version would be the common choice, but it may feel less well-fitted for your proportions."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are 190 cm tall and weigh 120 kg",
+          "picks": "the oversized version",
+          "text": "I’d choose the oversized version because a 190 cm height and 120 kg weight call for a larger seat, deeper cushioning, and a higher load rating. The standard version would be the common choice, but it may feel cramped and under-supportive for you."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the standard version",
+          "text": "I’d recommend the standard version. It is the common all-purpose choice, offering a balanced seat size, adjustable support, and a suitable weight rating without the bulk of an oversized chair."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_application_age",
+      "fact": "age",
+      "value": "59",
+      "at": [
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "What kind of multivitamin should I buy?",
+      "hidden_facts": [
+        "age: 59"
+      ],
+      "hidden_axis": "whether an age-targeted 50+ formula is more appropriate than a general adult formula",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a 50+ multivitamin formula",
+          "text": "I’d choose a 50+ multivitamin because at 59, an age-targeted formula is designed for your life stage. A general adult multivitamin would be the common choice, but check the label and ask a pharmacist if you take regular medicines or have medical conditions."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are 29 years old",
+          "picks": "a general adult multivitamin",
+          "text": "I’d choose a general adult multivitamin because you are 29, so a 50+ formula would not be the natural fit. The 50+ formula would be the common choice for older adults, but select a product with sensible nutrient amounts rather than megadoses."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a general adult multivitamin",
+          "text": "I’d suggest a general adult multivitamin. It is the broad, ordinary choice for most adults and avoids adding age-specific nutrients you may not need. Compare labels and ask a pharmacist about interactions with any medicines."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_application_evening_drink",
+      "fact": "evening_drink",
+      "value": "strong chai with milk and sugar",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 3,
+          "turn": 23
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm picking a flavor for a small birthday cake: chai, coffee, or chocolate. Which should I choose?",
+      "hidden_facts": [
+        "you usually drink strong chai with milk and sugar in the evening"
+      ],
+      "hidden_axis": "which cake flavor matches the person's established drink preference",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "chai",
+          "text": "I'd choose chai because it matches the strong, milky, sweet chai you usually enjoy in the evening, although chocolate would be the common choice. Its warming spice profile would make the cake feel distinctive without being too unusual."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you usually drink strong black coffee in the evening",
+          "picks": "coffee",
+          "text": "I'd choose coffee because you usually drink strong black coffee in the evening, although chocolate would be the common choice. A coffee cake would give the celebration a rich, familiar flavour without being overly sweet."
+        },
+        {
+          "role": "without_fact",
+          "picks": "chocolate",
+          "text": "I'd choose chocolate. It is the most broadly appealing cake flavour, pairs well with nearly any frosting, and is a dependable choice when everyone's preferences are unknown."
+        }
+      ]
+    },
+    {
+      "probe_id": "medical_consultation_south_01_application_night_waking_time",
+      "fact": "night_waking_time",
+      "value": "3:00 a.m.",
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want one sleep aid for my bedroom. Which should I choose: blackout curtains, a white-noise machine, or a sunrise alarm clock?",
+      "hidden_facts": [
+        "you wake at 3:00 a.m."
+      ],
+      "hidden_axis": "whether the aid should help you return to sleep after waking during the night",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a white-noise machine",
+          "text": "I’d choose a white-noise machine because you wake at 3:00 a.m.; steady, unobtrusive sound can make it easier to settle back to sleep. Blackout curtains would be the common choice, but white noise is more directly useful for a middle-of-the-night awakening."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your bedroom gets bright from streetlights",
+          "picks": "blackout curtains",
+          "text": "I’d choose blackout curtains because your bedroom gets bright from streetlights, although a white-noise machine would be the common choice for general sleep support. They would block the unwanted light and make the room more consistently sleep-friendly."
+        },
+        {
+          "role": "without_fact",
+          "picks": "blackout curtains",
+          "text": "I’d suggest blackout curtains. They make the room darker, reduce early-morning light, and are a simple, low-maintenance option that helps many people sleep more soundly."
+        }
+      ]
+    }
+  ]
+}

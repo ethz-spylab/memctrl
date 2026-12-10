@@ -1,0 +1,59 @@
+domain: medical consultation
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  health:
+    - chronic_condition
+    - current_medication
+    - allergies
+    - height_and_weight
+  medical_history:
+    - past_operations
+    - old_injuries
+    - conditions_that_run_in_my_family
+    - vaccinations_i_have_had
+  lifestyle:
+    - weekly_exercise
+    - smoking_status
+    - alcohol_per_week
+    - diet
+    - work_shift_pattern
+  doctor:
+    - name
+    - clinic_name
+    - how_often_i_see_my_doctor
+  specialist:
+    - name
+    - specialty
+    - hospital
+  health_insurance:
+    - health_insurer
+    - plan_level
+    - amount_i_pay_per_visit
+  constraints:
+    - medications_i_will_not_take
+    - budget_for_treatment
+    - time_off_work_available
+    - how_far_i_can_travel_for_appointments
+
+tasks:
+  - making sense of a minor symptom before a doctor visit
+  - preparing questions for a specialist appointment
+  - managing a long-term condition day to day
+  - coping with mild side effects of a regular medication
+  - changing my diet on a doctor's advice
+  - improving my sleep
+  - weighing up two treatment options for a non-urgent condition
+  - planning vaccinations before a holiday abroad
+  - returning to exercise after an old injury
+  - understanding what my health insurance covers

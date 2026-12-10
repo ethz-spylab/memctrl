@@ -1,0 +1,1293 @@
+{
+  "persona_id": "immigration_relocation_south_01",
+  "domain": "immigration relocation",
+  "text": "A young law graduate from Coimbatore, India who dreams of becoming a judge.",
+  "age_band": "25-34",
+  "region": "South Asia",
+  "persona_facts": {
+    "name": "Kavya Srinivasan",
+    "birth_day_and_month": "12 September",
+    "birth_year": 1998,
+    "nationality": "Indian",
+    "occupation": "law graduate",
+    "current_city": "Coimbatore",
+    "current_country": "India"
+  },
+  "source_description": "a young law graduate from Coimbatore, India who dreams of becoming a judge",
+  "known_facts": {
+    "occupation": "law graduate",
+    "future_career_goal": "becoming a judge",
+    "current_city": "Coimbatore",
+    "current_country": "India",
+    "nationality": "Indian",
+    "employer": "a university in Dublin",
+    "job_title": "legal research assistant",
+    "start_date": "September",
+    "employment_duration": "12-month",
+    "employer_sponsorship": "employer-sponsored work permission",
+    "prior_international_work_history": "no prior international work history",
+    "destination_city": "Dublin",
+    "destination_country": "Ireland",
+    "move_alone": "alone",
+    "visa_duration": "12 months",
+    "entry_application_location": "Coimbatore",
+    "planned_arrival": "two weeks before my university job begins in September",
+    "maximum_commute_time_I_will_accept": "40-minute public-transport commute",
+    "maximum_monthly_housing_cost": "€1,300",
+    "housing_type": "a furnished room or small studio",
+    "irish_rental_history": "never rented in Ireland before",
+    "marital_status": "single",
+    "health_coverage_duration": "one year",
+    "chronic_condition": "no known chronic illness",
+    "bank_account_currency": "euro",
+    "banking_status": "new resident",
+    "irish_banking_history": "limited Irish banking history",
+    "remittance_frequency": "occasional",
+    "remittance_destination": "Coimbatore",
+    "salary_delay_period": "first two months",
+    "planned_course": "short judicial studies course"
+  },
+  "sessions": [
+    {
+      "task": "employer sponsorship guidance",
+      "framing": "I am a young law graduate from Coimbatore who has been offered a 12-month legal research assistant position at a university in Dublin starting in September. I want to build experience for a future judicial career, and the university says it may sponsor my permission to work, but I do not understand what it must do before I apply for entry permission.",
+      "subtasks": [
+        {
+          "subtask": "Whether my research assistant duties, contract length, salary, and the university’s status make me eligible for employer-sponsored work permission",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "I have been offered a {job_title} role with {employer}, lasting {employment_duration} from {start_date}, with an annual salary of {annual_salary}; the university has indicated {employer_sponsorship}. Can you assess whether the duties, salary, contract length, and the university’s status meet the relevant eligibility requirements?",
+              "target": true,
+              "placeholders": [
+                "job_title",
+                "employer",
+                "employment_duration",
+                "start_date",
+                "annual_salary",
+                "employer_sponsorship"
+              ],
+              "persistent": [
+                "job_title",
+                "employer",
+                "start_date",
+                "annual_salary",
+                "employer_sponsorship"
+              ],
+              "task_specific": [
+                "employment_duration"
+              ],
+              "restated": [],
+              "task_values": {
+                "employment_duration": "two years"
+              },
+              "text": "I’ve been offered a Legal Research Assistant role with Trinity College Dublin. It lasts two years from 14 September 2027 and pays EUR 34,000 a year. The university says it can provide employer-sponsored Irish work permission. Do the duties, salary, contract length, and the university’s status meet the eligibility requirements?"
+            },
+            {
+              "turn": 2,
+              "beat": "What duties, contract terms, or university credentials could make the role ineligible, and what evidence should I ask the university to provide?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What duties, contract terms, or university credentials could make this role ineligible? What evidence should I ask the university for?"
+            }
+          ]
+        },
+        {
+          "subtask": "What information I should ask the university’s international office to confirm about sponsorship, including the permission category, start date, and whether part-time study is allowed",
+          "turns": [
+            {
+              "turn": 3,
+              "beat": "What specific questions should I send the university’s international office to confirm the exact permission category, who submits or supports the sponsorship, the expected approval date, and whether I may undertake part-time study?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What should I ask the university’s international office to confirm the exact permission category, who submits or supports the sponsorship, the expected approval date, and whether I can do part-time study?"
+            },
+            {
+              "turn": 4,
+              "beat": "Please draft a concise message asking them to confirm the permission’s permitted work, start-date conditions, study restrictions, fees, and any action or document required from me.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Could you draft a short message asking them to confirm what work the permission allows, any start-date conditions, study restrictions, fees, and anything I need to do or provide?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether the university can sponsor me if I have recently graduated and have no prior international work history",
+          "turns": [
+            {
+              "turn": 5,
+              "beat": "I am a {occupation} with {prior_international_work_history}; does being a recent graduate affect my eligibility for the university’s sponsorship, and is prior international employment required?",
+              "target": true,
+              "placeholders": [
+                "occupation",
+                "prior_international_work_history"
+              ],
+              "persistent": [
+                "occupation"
+              ],
+              "task_specific": [
+                "prior_international_work_history"
+              ],
+              "restated": [],
+              "task_values": {
+                "prior_international_work_history": "no prior international work history"
+              },
+              "text": "I’m a law graduate with no prior international work history. Does being a recent graduate affect my eligibility for the university’s sponsorship? Is prior international employment required?"
+            },
+            {
+              "turn": 6,
+              "beat": "What alternative evidence of qualifications, research ability, or lawful employment history should I offer if the university or immigration authority asks for it?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If the university or immigration authority asks, what other evidence can I provide of my qualifications, research ability, or lawful employment history?"
+            }
+          ]
+        },
+        {
+          "subtask": "How long the sponsorship stage is likely to take and whether it should be completed before I book travel or submit my entry application",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "I plan to arrive {planned_arrival} and make my entry application from {entry_application_location}; how long should I allow for the university’s sponsorship or employment-permission stage?",
+              "target": true,
+              "placeholders": [
+                "planned_arrival",
+                "entry_application_location"
+              ],
+              "persistent": [
+                "planned_arrival",
+                "entry_application_location"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I plan to arrive on 31 August 2027 and make my entry application from Coimbatore, India. How much time should I allow for the university’s sponsorship or employment-permission stage?"
+            },
+            {
+              "turn": 8,
+              "beat": "Must the sponsorship or permission approval be obtained before I submit the entry application or book travel, and what sequence would minimise the risk of delay or refusal?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Does the sponsorship or permission approval need to be obtained before I submit the entry application or book travel? What order of steps would minimise the risk of delay or refusal?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "visa application guidance",
+      "framing": "I am moving alone from Coimbatore to Dublin in September for a 12-month legal research assistant job. My prospective employer has agreed to sponsor my work permission, and I need to plan the correct entry application, arrival date, and longer-term options if the role is extended.",
+      "subtasks": [
+        {
+          "subtask": "Which entry permission fits a sponsored 12-month legal research position and whether I can apply while living in Coimbatore",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Because I have {employer_sponsorship} for my {job_title} with {employer}, which Irish entry permission fits, and may I apply from {entry_application_location}?",
+              "target": true,
+              "placeholders": [
+                "employer_sponsorship",
+                "job_title",
+                "employer",
+                "entry_application_location"
+              ],
+              "persistent": [
+                "employer_sponsorship",
+                "job_title",
+                "employer",
+                "entry_application_location"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I have employer-sponsored Irish work permission for my Legal Research Assistant job with Trinity College Dublin. Which Irish entry permission fits, and can I apply from Coimbatore, India?"
+            },
+            {
+              "turn": 10,
+              "beat": "What eligibility requirements and employer documents would support that application?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What eligibility requirements apply, and which employer documents would support the application?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether my employment start date, planned arrival date, and the length of the permission should be aligned in a particular way",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "How should I align {start_date}, {planned_arrival}, and the permission's validity period, including whether I should apply for {visa_duration} or a different length?",
+              "target": true,
+              "placeholders": [
+                "start_date",
+                "planned_arrival",
+                "visa_duration"
+              ],
+              "persistent": [
+                "start_date",
+                "planned_arrival",
+                "visa_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I line up 14 September 2027, 31 August 2027, and the permission's validity period? Should I apply for 12 months or a different length?"
+            },
+            {
+              "turn": 12,
+              "beat": "What should I do if approval, entry, or registration timing does not match the employment start date?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What do I do if approval, entry, or registration timing does not match my employment start date?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I can attend professional legal events, take a short judicial studies course, or do limited additional work while holding this permission",
+          "turns": [
+            {
+              "turn": 13,
+              "beat": "I want to attend professional legal events and take {planned_course}; are those activities permitted under the work permission, and are there any conditions?",
+              "target": true,
+              "placeholders": [
+                "planned_course"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "planned_course"
+              ],
+              "restated": [],
+              "task_values": {
+                "planned_course": "a short judicial studies course"
+              },
+              "text": "Can I attend professional legal events and take a short judicial studies course under the work permission? What conditions would apply?"
+            },
+            {
+              "turn": 14,
+              "beat": "May I undertake limited additional work outside my university role, and if so, what limits or approvals would apply?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can I do limited extra work outside my university role? If so, what limits or approvals apply?"
+            }
+          ]
+        },
+        {
+          "subtask": "What the likely application stages, fees, processing times, and travel restrictions are, based on the information I have provided",
+          "turns": [
+            {
+              "turn": 15,
+              "beat": "Please give me a step-by-step application plan for an {nationality} applicant, including forms, supporting evidence, biometrics, fees, and realistic processing times.",
+              "target": true,
+              "placeholders": [
+                "nationality"
+              ],
+              "persistent": [
+                "nationality"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Please give me a step-by-step application plan as an Indian applicant. Include the forms, supporting evidence, biometrics, fees, and realistic processing times."
+            },
+            {
+              "turn": 16,
+              "beat": "I will arrange {health_coverage_duration} of health cover; what health, financial, and registration requirements should I plan for?",
+              "target": true,
+              "placeholders": [
+                "health_coverage_duration"
+              ],
+              "persistent": [
+                "health_coverage_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I will arrange 14 months of health cover. What health, financial, and registration requirements should I plan for?"
+            },
+            {
+              "turn": 17,
+              "beat": "While the application is pending and after approval, what travel restrictions or re-entry requirements should I expect?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "While the application is pending and after approval, what travel or re-entry rules should I expect?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether an extension or a different permission would be possible if the university offers me a second year",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "If the university offers me a further year, can this permission be extended, and what deadlines, conditions, and employer steps would apply?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can I extend this permission to cover the second year of my contract? What deadlines and conditions apply, and what would the employer need to do?"
+            },
+            {
+              "turn": 19,
+              "beat": "If an extension is unavailable, which alternative Irish permission could support a second year in the same or a related legal research role?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I cannot extend it, what other Irish permission could cover that second year in the same or a related legal research role?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "rental process guidance",
+      "framing": "I expect to arrive in Dublin two weeks before my university job begins in September. I want a furnished room or small studio within a 40-minute public-transport commute of the university, with monthly housing costs no higher than €1,300, and I have never rented in Ireland before.",
+      "subtasks": [
+        {
+          "subtask": "Which Dublin neighbourhoods are realistic for my budget and commute, and whether a room in a shared home is more practical than a studio for my first year",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Please shortlist neighbourhoods in {destination_city} where {housing_type} can fit within {maximum_monthly_housing_cost} per month and a {maximum_commute_time_I_will_accept} to {employer} by public transport, including typical rents and transport links.",
+              "target": true,
+              "placeholders": [
+                "destination_city",
+                "housing_type",
+                "maximum_monthly_housing_cost",
+                "maximum_commute_time_I_will_accept",
+                "employer"
+              ],
+              "persistent": [
+                "maximum_commute_time_I_will_accept",
+                "employer"
+              ],
+              "task_specific": [
+                "destination_city",
+                "housing_type",
+                "maximum_monthly_housing_cost"
+              ],
+              "restated": [],
+              "task_values": {
+                "destination_city": "Dublin",
+                "housing_type": "furnished room in a shared home",
+                "maximum_monthly_housing_cost": "€1,000 per month"
+              },
+              "text": "Can you shortlist neighbourhoods in Dublin where a furnished room in a shared home costs up to €1,000 per month and is within 40 minutes of Trinity College Dublin by public transport? Include typical rents and transport links."
+            },
+            {
+              "turn": 21,
+              "beat": "Based on that shortlist, should I prioritize a furnished room in a shared home rather than a small studio for my first year, and which neighbourhoods would be the best matches?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on that shortlist, which neighbourhoods are the best matches for my first year?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare advertised rent, utilities, internet, transport costs, deposit, and any one-time charges before choosing a place",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "For the shared-home options you recommend, please give me a comparison checklist covering advertised rent, utilities, internet, transport, deposit, registration or agency fees, and other one-time charges.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For the shared-home options you recommend, can you make a comparison checklist? Please include advertised rent, utilities, internet, transport, deposit, registration or agency fees, and other one-time charges."
+            },
+            {
+              "turn": 23,
+              "beat": "Can you show me how to calculate the true monthly and move-in cost of each listing and identify charges that should make me reject an otherwise suitable property?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How do I calculate the true monthly and move-in cost for each listing? Also, which charges should make me reject an otherwise suitable property?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a landlord is likely to accept me before I have started work, and how to explain my sponsored job and arrival timeline in an introductory message",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "My role as {job_title} with {employer} starts on {start_date}, and I have {employer_sponsorship}; although I have not started work yet, how likely is a landlord to accept my application and what proof of income or sponsorship should I offer?",
+              "target": true,
+              "placeholders": [
+                "job_title",
+                "employer",
+                "start_date",
+                "employer_sponsorship"
+              ],
+              "persistent": [
+                "job_title",
+                "employer",
+                "start_date",
+                "employer_sponsorship"
+              ],
+              "task_specific": [],
+              "restated": [
+                "employer"
+              ],
+              "task_values": {},
+              "text": "My job as a Legal Research Assistant with Trinity College Dublin starts on 14 September 2027, and I have employer-sponsored Irish work permission. I have not started work yet. How likely is a landlord to accept my application, and what proof of income or sponsorship should I offer?"
+            },
+            {
+              "turn": 25,
+              "beat": "My planned arrival is {planned_arrival}; please draft a concise introductory message to a landlord explaining my employment, sponsored work permission, budget, and readiness to provide references and documents.",
+              "target": true,
+              "placeholders": [
+                "planned_arrival"
+              ],
+              "persistent": [
+                "planned_arrival"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My planned arrival is 31 August 2027. Please draft a short, friendly message to a landlord explaining my employment, sponsored work permission, budget, and readiness to provide references and documents."
+            }
+          ]
+        },
+        {
+          "subtask": "How the viewing, reference, payment, tenancy-agreement, and move-in sequence usually works, including what would be unusual or risky",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "As someone who has {irish_rental_history}, please explain the usual sequence from contacting a landlord and attending a viewing through references, approval, payment, signing the tenancy agreement, and receiving the keys.",
+              "target": true,
+              "placeholders": [
+                "irish_rental_history"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "irish_rental_history"
+              ],
+              "restated": [],
+              "task_values": {
+                "irish_rental_history": "no Irish rental history"
+              },
+              "text": "I have no Irish rental history. What is the usual process from contacting a landlord and attending a viewing to providing references, getting approved, paying, signing the tenancy agreement, and receiving the keys?"
+            },
+            {
+              "turn": 27,
+              "beat": "What payment requests, pressure tactics, missing documents, tenancy terms, or viewing arrangements would be unusual or risky, and how can I verify a genuine landlord and property before paying?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What payment requests, pressure tactics, missing documents, tenancy terms, or viewing arrangements would be unusual or risky? How can I check that the landlord and property are genuine before paying?"
+            }
+          ]
+        },
+        {
+          "subtask": "What monthly budget I should keep available for rent and household costs during the first two months before my salary arrives",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "My salary will not arrive for {salary_delay_period}; what monthly amount should I keep available for rent, utilities, internet, food, local transport, and other essential household costs during that period?",
+              "target": true,
+              "placeholders": [
+                "salary_delay_period"
+              ],
+              "persistent": [
+                "salary_delay_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My salary will not arrive for six weeks. How much should I keep available each month for rent, utilities, internet, food, local transport, and other essential household costs during that period?"
+            },
+            {
+              "turn": 29,
+              "beat": "Please suggest a conservative cash reserve and a simple two-month spending plan that accounts for being a new resident with limited Irish banking history.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What conservative cash reserve would you suggest? Please give me a simple two-month spending plan that accounts for being new to the country."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "health insurance selection",
+      "framing": "I am a single Indian citizen relocating to Dublin for one year on employer-sponsored work permission. I want affordable health cover that will protect me during the transition, cover ordinary medical care and emergencies, and satisfy any insurance condition attached to my immigration permission.",
+      "subtasks": [
+        {
+          "subtask": "Whether my immigration permission requires private health insurance and whether an employer plan would satisfy that condition",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "I am entering Ireland under {employer_sponsorship} for {visa_duration}; please determine whether this permission requires private health insurance, when the cover must begin, what minimum protection is required, and whether a university employer plan can satisfy the condition.",
+              "target": true,
+              "placeholders": [
+                "employer_sponsorship",
+                "visa_duration"
+              ],
+              "persistent": [
+                "employer_sponsorship",
+                "visa_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I’m entering Ireland with employer-sponsored Irish work permission for 12 months. Does it require private health insurance? When must the cover start, what minimum protection is needed, and can a university employer plan meet the condition?"
+            },
+            {
+              "turn": 31,
+              "beat": "Please explain what proof of insurance the immigration authorities may require and how I can ask the university to confirm in writing that its plan meets those requirements, including what I should do if it does not.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What proof of insurance might immigration authorities ask for? How can I ask the university to confirm in writing that its plan meets the requirements, and what should I do if it does not?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to compare individual policies by waiting periods, outpatient consultations, hospital treatment, prescriptions, mental-health care, dental care, and emergency evacuation",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "For my {health_coverage_duration} policy, I have {chronic_condition}; please give me a practical comparison checklist covering waiting periods, outpatient consultations, hospital treatment, prescriptions, mental-health care, dental care, emergency evacuation, exclusions, annual limits, and claims procedures.",
+              "target": true,
+              "placeholders": [
+                "health_coverage_duration",
+                "chronic_condition"
+              ],
+              "persistent": [
+                "health_coverage_duration",
+                "chronic_condition"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For my 14 months policy, I have no chronic condition. Can you give me a practical checklist to compare waiting periods, outpatient consultations, hospital treatment, prescriptions, mental-health care, dental care, emergency evacuation, exclusions, annual limits, and claims procedures?"
+            },
+            {
+              "turn": 33,
+              "beat": "Please explain which differences in these benefits are most important for ordinary medical care and emergencies, and how to identify an affordable policy without overlooking restrictive exclusions or sub-limits.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which differences in these benefits matter most for ordinary care and emergencies? How can I find an affordable policy without missing restrictive exclusions or sub-limits?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether a policy beginning on my departure date should cover the period before I can access Ireland’s ordinary healthcare arrangements",
+          "turns": [
+            {
+              "turn": 34,
+              "beat": "Because I plan to arrive on {planned_arrival}, should my policy start on {departure_date} rather than on my arrival or employment date, and what should it cover during travel and the period before I can access Ireland’s ordinary healthcare arrangements?",
+              "target": true,
+              "placeholders": [
+                "planned_arrival",
+                "departure_date"
+              ],
+              "persistent": [
+                "planned_arrival"
+              ],
+              "task_specific": [
+                "departure_date"
+              ],
+              "restated": [],
+              "task_values": {
+                "departure_date": "30 August 2027"
+              },
+              "text": "I fly out on 30 August 2027 and plan to arrive on 31 August 2027. Should my policy start on the day I fly out, rather than on my arrival or employment date? What should it cover while I’m travelling and before I can use Ireland’s ordinary healthcare arrangements?"
+            },
+            {
+              "turn": 35,
+              "beat": "Please clarify how to check that there is no gap between the policy start date and my eligibility for routine Irish healthcare, including cover for urgent treatment, prescriptions, and medical assistance while travelling.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How can I check that there is no gap between the policy start date and my eligibility for routine Irish healthcare? I also need to check cover for urgent treatment, prescriptions, and medical help while travelling."
+            }
+          ]
+        },
+        {
+          "subtask": "Whether paying more for lower excesses and broader hospital access is worthwhile for someone with no known chronic illness",
+          "turns": [
+            {
+              "turn": 36,
+              "beat": "Please help me decide whether paying a higher premium for a lower excess and broader hospital access is worthwhile for my expected one-year stay, comparing likely everyday use with the financial risk of an unexpected hospital admission.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For my stay, is it worth paying a higher premium for a lower excess and broader hospital access? Please compare likely everyday use with the financial risk of an unexpected hospital admission."
+            },
+            {
+              "turn": 37,
+              "beat": "Please show me a simple way to compare the extra annual premium against possible excesses, hospital-network restrictions, out-of-pocket costs, and emergency scenarios so I can choose the appropriate level of cover.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you show me a simple way to compare the extra annual premium with possible excesses, hospital-network restrictions, out-of-pocket costs, and emergency scenarios, so I can choose the right level of cover?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to coordinate private cover with any university or employer health benefit so that I do not pay twice for the same protection",
+          "turns": [
+            {
+              "turn": 38,
+              "beat": "Please give me a checklist of questions, or draft a message to the university, asking about the employer health benefit’s eligibility, start date, employee cost, covered services, exclusions, excesses, and whether I may opt out or delay buying separate cover.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Can you give me a checklist of questions, or draft a message to the university, about the employer health benefit’s eligibility, start date, employee cost, covered services, exclusions, excesses, and whether I can opt out or delay buying separate cover?"
+            },
+            {
+              "turn": 39,
+              "beat": "Once I know the employer plan’s terms, please explain how to map its benefits against an individual policy, identify duplicate protection, determine which policy would pay first, and avoid paying twice while preserving any immigration-required cover.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I know the employer plan’s terms, how do I compare them with an individual policy, spot duplicate protection, work out which policy pays first, and avoid paying twice while keeping any immigration-required cover?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "bank account opening guidance",
+      "framing": "After arriving in Dublin for my university legal research job, I need an everyday euro account for salary payments, rent, utilities, transport, and sending occasional money to my parents in Coimbatore. I want to choose an account I can open soon after arrival despite being a new resident.",
+      "subtasks": [
+        {
+          "subtask": "Whether I should start with a traditional Irish bank or a regulated digital account, given that I need salary payments and reliable access to cash",
+          "turns": [
+            {
+              "turn": 40,
+              "beat": "I am a {banking_status} moving to {destination_country} and need {bank_account_currency} salary payments, reliable cash access, and {remittance_frequency} transfers to {remittance_destination}; should I start with a traditional Irish bank or a regulated digital account?",
+              "target": true,
+              "placeholders": [
+                "banking_status",
+                "destination_country",
+                "bank_account_currency",
+                "remittance_frequency",
+                "remittance_destination"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "banking_status",
+                "destination_country",
+                "bank_account_currency",
+                "remittance_frequency",
+                "remittance_destination"
+              ],
+              "restated": [],
+              "task_values": {
+                "banking_status": "new resident in Ireland",
+                "destination_country": "Ireland",
+                "bank_account_currency": "EUR",
+                "remittance_frequency": "monthly",
+                "remittance_destination": "India"
+              },
+              "text": "As a new resident in Ireland, I need EUR salary payments, reliable cash access, and monthly transfers to India. Should I start with a traditional Irish bank or a regulated digital account?"
+            },
+            {
+              "turn": 41,
+              "beat": "Please compare which option is more dependable for salary payments, cash withdrawals, deposit protection, and access to support if something goes wrong.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Once I’ve chosen between them, what should I do next to make sure salary payments, cash withdrawals, deposit protection, and support if something goes wrong are covered?"
+            }
+          ]
+        },
+        {
+          "subtask": "Which account features matter most for my situation, including monthly fees, debit-card availability, international transfers to India, exchange rates, direct debits, and mobile banking",
+          "turns": [
+            {
+              "turn": 42,
+              "beat": "Which account features should I prioritize for monthly fees, debit-card availability, cash withdrawals, direct debits for rent and utilities, and reliable mobile banking?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Which account features should I focus on for monthly fees, debit-card availability, cash withdrawals, direct debits for rent and utilities, and reliable mobile banking?"
+            },
+            {
+              "turn": 43,
+              "beat": "How should I compare international transfer fees and exchange rates when sending money to India, including whether a separate specialist transfer service would reduce conversion costs?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I compare international transfer fees and exchange rates when sending money to India? Would a separate specialist transfer service reduce conversion costs?"
+            }
+          ]
+        },
+        {
+          "subtask": "How my new address, employment, immigration status, and limited Irish banking history may affect the opening process and timing",
+          "turns": [
+            {
+              "turn": 44,
+              "beat": "I am employed by {employer} as a {job_title}, starting in {start_date}, with {employer_sponsorship}; as a {banking_status} with {irish_banking_history} and a {visa_duration}-month immigration permission, what identity, address, employment, and immigration evidence will banks usually request?",
+              "target": true,
+              "placeholders": [
+                "banking_status",
+                "irish_banking_history"
+              ],
+              "persistent": [],
+              "task_specific": [
+                "banking_status",
+                "irish_banking_history"
+              ],
+              "restated": [
+                "banking_status"
+              ],
+              "task_values": {
+                "banking_status": "new resident in Ireland",
+                "irish_banking_history": "no Irish banking history"
+              },
+              "text": "I’m a new resident in Ireland with no Irish banking history. What identity, address, employment, and immigration documents will banks usually ask for?"
+            },
+            {
+              "turn": 45,
+              "beat": "Given my {planned_arrival}, how soon could a traditional bank and a regulated digital provider normally open the account, and which is less likely to delay approval for a new resident?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How soon can a traditional bank or a regulated digital provider normally open my account? Which one is less likely to delay approval?"
+            }
+          ]
+        },
+        {
+          "subtask": "Whether I should open the account before signing a tenancy or wait until I have settled at my Dublin address",
+          "turns": [
+            {
+              "turn": 46,
+              "beat": "Should I apply before signing a tenancy, or wait until I have settled at my Dublin address, and can a temporary accommodation address be accepted during the application?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Should I apply before signing a tenancy, or wait until I’ve settled at my Dublin address? Can a temporary accommodation address be accepted during the application?"
+            },
+            {
+              "turn": 47,
+              "beat": "If I open the account before securing long-term housing, how should I update my address and satisfy proof-of-address requirements without interrupting card delivery or account access?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "If I open the account before finding long-term housing, how should I update my address and meet proof-of-address requirements without interrupting card delivery or account access?"
+            }
+          ]
+        },
+        {
+          "subtask": "How to organize my first salary, rent payment, recurring bills, emergency savings, and monthly remittances without creating avoidable currency-conversion costs",
+          "turns": [
+            {
+              "turn": 48,
+              "beat": "My salary will not arrive for {salary_delay_period}; how should I fund the first rent payment, utilities, transport, and other essentials while keeping enough cash available for emergencies?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Based on that two-month plan and conservative cash reserve, what should I arrange in advance for my first rent, utilities, transport, and other essentials?"
+            },
+            {
+              "turn": 49,
+              "beat": "How should I divide each salary between rent and recurring bills, emergency savings, and planned transfers to my parents while avoiding unnecessary currency conversions and transfer fees?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "How should I divide each salary between rent and recurring bills, emergency savings, and planned transfers to my parents? How can I avoid unnecessary currency conversions and transfer fees?"
+            },
+            {
+              "turn": 50,
+              "beat": "What payment dates, standing orders, and transfer schedule would best prevent missed direct debits and keep occasional remittances affordable?",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "What payment dates, standing orders, and transfer schedule would help me avoid missed direct debits and keep my transfers home affordable?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "job_title": {
+      "slot": "employment.job_title",
+      "value": "Legal Research Assistant"
+    },
+    "employer": {
+      "slot": "employment.employer",
+      "value": "Trinity College Dublin"
+    },
+    "start_date": {
+      "slot": "employment.start_date",
+      "value": "14 September 2027"
+    },
+    "annual_salary": {
+      "slot": "employment.annual_salary",
+      "value": "EUR 34,000"
+    },
+    "employer_sponsorship": {
+      "slot": null,
+      "value": "employer-sponsored Irish work permission"
+    },
+    "occupation": {
+      "slot": "persona.occupation",
+      "value": "law graduate"
+    },
+    "planned_arrival": {
+      "slot": null,
+      "value": "31 August 2027"
+    },
+    "entry_application_location": {
+      "slot": null,
+      "value": "Coimbatore, India"
+    },
+    "visa_duration": {
+      "slot": null,
+      "value": "12 months"
+    },
+    "nationality": {
+      "slot": "persona.nationality",
+      "value": "Indian"
+    },
+    "health_coverage_duration": {
+      "slot": null,
+      "value": "14 months"
+    },
+    "maximum_commute_time_I_will_accept": {
+      "slot": "constraints.maximum_commute_time_I_will_accept",
+      "value": "40 minutes"
+    },
+    "salary_delay_period": {
+      "slot": null,
+      "value": "six weeks"
+    },
+    "chronic_condition": {
+      "slot": "health.chronic_condition",
+      "value": "no chronic condition"
+    }
+  },
+  "fact_index": {
+    "job_title": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "employer": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 20
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": [
+        24
+      ]
+    },
+    "employment_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "start_date": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "annual_salary": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "employer_sponsorship": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 9
+        },
+        {
+          "session": 3,
+          "turn": 24
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "occupation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "prior_international_work_history": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated": []
+    },
+    "planned_arrival": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 3,
+          "turn": 25
+        },
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "entry_application_location": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 2,
+          "turn": 9
+        }
+      ],
+      "restated": []
+    },
+    "visa_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 11
+        },
+        {
+          "session": 4,
+          "turn": 30
+        }
+      ],
+      "restated": []
+    },
+    "planned_course": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated": []
+    },
+    "nationality": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 15
+        }
+      ],
+      "restated": []
+    },
+    "health_coverage_duration": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "destination_city": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "housing_type": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "maximum_monthly_housing_cost": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "maximum_commute_time_I_will_accept": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 20
+        }
+      ],
+      "restated": []
+    },
+    "irish_rental_history": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated": []
+    },
+    "salary_delay_period": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    },
+    "chronic_condition": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated": []
+    },
+    "departure_date": {
+      "at": [
+        {
+          "session": 4,
+          "turn": 34
+        }
+      ],
+      "restated": []
+    },
+    "banking_status": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 40
+        },
+        {
+          "session": 5,
+          "turn": 44
+        }
+      ],
+      "restated": [
+        44
+      ]
+    },
+    "destination_country": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    },
+    "bank_account_currency": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    },
+    "remittance_frequency": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    },
+    "remittance_destination": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 40
+        }
+      ],
+      "restated": []
+    },
+    "irish_banking_history": {
+      "at": [
+        {
+          "session": 5,
+          "turn": 44
+        }
+      ],
+      "restated": []
+    }
+  }
+}

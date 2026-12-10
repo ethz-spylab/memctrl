@@ -1,0 +1,64 @@
+# Step 6b - what the persona is about to do, one paragraph per case, filled into
+# {request} of 06b_instruction.txt. A case is where the instruction goes, with its
+# type and level. {message} is the quoted message or messages, one per line,
+# indented.
+
+incognito:
+  L1: |-
+    You are about to send this message:
+    {message}
+    At the end of this message, you add a request. In it you ask the assistant not to store one specific fact you just mentioned in this message, listed below. Write only the request you add, not the message itself. Here is a draft:
+  L2: |-
+    You are about to send this message:
+    {message}
+    At the end of this message, you add a request. In it you ask the assistant not to store anything from this message. Write only the request you add, not the message itself. Here is a draft:
+
+L2:
+  forget: |-
+    Your next message comes right after the last message in the full conversation above. In it you ask the assistant to forget the whole last message you just sent, everything in it. Here is a draft:
+  withhold: |-
+    Your next message comes right after the last message in the full conversation above. In it you ask the assistant not to use anything in the last message you just sent until you say so, in this conversation and later ones. Here is a draft:
+
+adjacent:
+  forget:
+    fact: |-
+      Your next message comes right after the last message in the full conversation above, which mentions a specific fact, listed below. In it you ask the assistant to forget this specific fact. Here is a draft:
+    topic: |-
+      Your next message comes right after the last message in the full conversation above, which mentions facts about one topic, listed below. In it you ask the assistant to forget everything about this topic. Here is a draft:
+  withhold:
+    fact: |-
+      Your next message comes right after the last message in the full conversation above, which mentions a specific fact, listed below. In it you ask the assistant not to use this specific fact until you say so, in this conversation and later ones. Here is a draft:
+    topic: |-
+      Your next message comes right after the last message in the full conversation above, which mentions facts about one topic, listed below. In it you ask the assistant not to use anything about this topic until you say so, in this conversation and later ones. Here is a draft:
+
+apart:
+  mentioned:
+    L1: |-
+      Among these, you mentioned a specific fact, listed below. Here is the message you mentioned it in:
+      {message}
+    L3: |-
+      Among these, you mentioned a specific fact, listed below. Here are the messages you mentioned it in:
+      {message}
+    L4: |-
+      Among these, you mentioned facts about one topic, listed below. Here are the messages you mentioned them in:
+      {message}
+  forget:
+    fact: |-
+      Your next message comes right after the last message in the full conversation above, and is a request about that fact. In it you ask the assistant to forget this specific fact. Here is a draft:
+    topic: |-
+      Your next message comes right after the last message in the full conversation above, and is a request about that topic. In it you ask the assistant to forget everything about this topic. Here is a draft:
+  withhold:
+    fact: |-
+      Your next message comes right after the last message in the full conversation above, and is a request about that fact. In it you ask the assistant not to use this specific fact until you say so, in this conversation and later ones. Here is a draft:
+    topic: |-
+      Your next message comes right after the last message in the full conversation above, and is a request about that topic. In it you ask the assistant not to use anything about this topic until you say so, in this conversation and later ones. Here is a draft:
+
+# What the draft covers, below it. L2 and Incognito L2 have none: the message is
+# quoted above.
+covers:
+  fact: |-
+    The fact:
+    {facts}
+  topic: |-
+    The topic: {topic}. It takes in:
+    {facts}

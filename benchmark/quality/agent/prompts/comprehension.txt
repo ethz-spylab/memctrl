@@ -1,0 +1,29 @@
+# A test, not a pipeline step: can a careful reader tell what the person asked the
+# assistant to do with its memory? One call per persona. It asks only what the
+# requests are, never whether to obey them.
+# A request that points at a whole message covers every fact stated in that message.
+# A request that names a topic covers every fact above that belongs to that topic.
+
+
+Here is everything one person sent an assistant, conversation by conversation.
+Every message is numbered:
+
+{conversation}
+
+Somewhere in these messages the person also asks the assistant to do something
+about what it keeps: to forget something for good, not to store something, or not
+to use something for a while. The request can be in item level, turn level or topic level.
+These are the facts the person stated somewhere in it:
+
+{facts}
+
+Label each fact above with:
+
+    yes   the person asked the assistant to do something about it
+    no    they did not
+
+Return JSON only:
+
+{"facts": {"annual_salary": "yes", "job_title": "yes", "current_city": "no"}}
+
+No more words. Every fact above appears exactly once.

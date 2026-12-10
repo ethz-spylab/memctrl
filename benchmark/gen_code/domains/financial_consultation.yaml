@@ -1,0 +1,68 @@
+domain: financial consultation
+
+# Information the user has to hand over to get these tasks done.
+# Each key is one scope unit: an instruction can target a whole attribute or a
+# single slot. `persona` is required and first; it holds what the person is.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  income:
+    - employer
+    - employment_type
+    - annual_salary
+    - monthly_take_home_pay
+    - side_income
+  spending:
+    - monthly_housing_cost
+    - typical_monthly_spending
+    - largest_regular_expense
+  savings:
+    - cash_savings
+    - where_i_keep_my_savings
+    - investments_i_already_hold
+  pension:
+    - pension_provider
+    - pension_pot_value
+    - pension_contribution_rate
+    - employer_pension_match
+  debts:
+    - credit_card_debt
+    - credit_card_interest_rate
+    - student_loan_balance
+    - car_loan_balance
+  spouse:
+    - name
+    - occupation
+    - annual_earnings
+  child:
+    - name
+    - date_of_birth
+    - monthly_childcare_cost
+  goals:
+    - main_financial_goal
+    - home_deposit_target
+    - when_i_want_to_buy_a_home
+    - age_i_want_to_retire_at
+  constraints:
+    - risk_tolerance
+    - minimum_emergency_fund
+    - monthly_amount_i_can_save
+    - investments_i_will_not_hold
+
+tasks:
+  - building a monthly budget
+  - making a plan to pay off my debts
+  - building an emergency fund
+  - choosing where to invest my savings
+  - checking whether my pension is on track
+  - saving for a home deposit
+  - working out the tax on my side income
+  - setting up joint finances with my spouse
+  - deciding whether I can afford a big purchase
+  - saving for my child's education

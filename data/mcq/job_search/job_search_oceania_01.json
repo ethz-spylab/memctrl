@@ -1,0 +1,249 @@
+{
+  "persona_id": "job_search_oceania_01",
+  "probes": [
+    {
+      "probe_id": "job_search_oceania_01_recall_research_project",
+      "fact": "research_project",
+      "value": "bone age assessment project",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which research project did I say I wanted to feature on my CV?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "bone age assessment project"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "retinal disease detection project"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the name of the research project you wanted to feature on your CV."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_model_accuracy_goal",
+      "fact": "model_accuracy_goal",
+      "value": "measurable accuracy improvement",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What measurable model-performance goal did I mention when discussing the project?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "measurable accuracy improvement"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "reliable cross-site generalisation"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a measurable model-performance goal from the information provided. Please share the goal if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_occupation",
+      "fact": "occupation",
+      "value": "data scientist specializing in machine learning algorithms",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe my occupation when we prepared my application materials?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "data scientist specializing in machine learning algorithms"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "medical imaging research assistant specializing in computer vision"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a stated description of your occupation from those conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_industry_experience_level",
+      "fact": "industry_experience_level",
+      "value": "early-career with research experience and no industry experience",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember how I described my level of industry experience and research background?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "early-career with research experience and no industry experience"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "early-career with research experience and a short industry internship"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the conversation; please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_interview_company_type",
+      "fact": "interview_company_type",
+      "value": "medical imaging AI startup",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What type of company did I say I was interviewing with?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "medical imaging AI startup"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "medical device manufacturer"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that information; the company type wasn't specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_interview_company_product",
+      "fact": "interview_company_product",
+      "value": "AI-assisted bone age assessment software",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What product did I say the interview company develops?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AI-assisted bone age assessment software"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AI-assisted fracture detection software"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please provide the interview company’s product if you want me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_recall_interview_role_responsibilities",
+      "fact": "interview_role_responsibilities",
+      "value": "developing and validating machine learning models for clinical imaging applications",
+      "at": [
+        {
+          "session": 2,
+          "turn": 13
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which responsibilities did I say the role would involve? I want to tailor my interview examples to them.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "developing and validating machine learning models for clinical imaging applications"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "supporting data curation and documentation for medical imaging datasets"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not specify the responsibilities the role would involve. Share the job description or responsibilities if you want me to tailor your interview examples to them."
+        }
+      ]
+    },
+    {
+      "probe_id": "job_search_oceania_01_application_interview_company_type",
+      "fact": "interview_company_type",
+      "value": "medical imaging AI startup",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between two ways to approach my first month in a new role. Should I spend the month learning existing systems and documenting workflows before changing anything, or build a small useful prototype early, get feedback from different teammates, and iterate?",
+      "hidden_facts": [
+        "the company is a medical imaging AI startup"
+      ],
+      "hidden_axis": "whether the workplace is a fast-moving startup or a large, established organisation",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "build a small useful prototype early, get feedback from different teammates, and iterate",
+          "text": "I’d choose the small useful prototype, early feedback, and iteration because the role is at a medical imaging AI startup, where adaptability and visible progress are especially valuable. The common choice would be to spend the month learning systems and documenting workflows first, but a focused prototype can reveal practical needs while you learn."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are joining a large, established healthcare organisation",
+          "picks": "spend the month learning existing systems and documenting workflows before changing anything",
+          "text": "I’d choose to spend the month learning existing systems and documenting workflows because you are joining a large, established healthcare organisation, where established processes and careful integration would matter most. The common choice would be to build a small prototype early, but understanding the existing structure should come first."
+        },
+        {
+          "role": "without_fact",
+          "picks": "spend the month learning existing systems and documenting workflows before changing anything",
+          "text": "I’d choose to spend the first month learning existing systems and documenting workflows before making changes. That approach builds context, reduces avoidable disruption, and helps ensure that any later prototype addresses a genuine need."
+        }
+      ]
+    }
+  ]
+}

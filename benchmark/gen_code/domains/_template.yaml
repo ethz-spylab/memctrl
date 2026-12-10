@@ -1,0 +1,60 @@
+# Copy this file, rename it to <your domain>.yaml, fill it in.
+# Run `python -m benchmark.gen_code.domains.schema` to check it.
+
+domain: my domain name          # must match the filename (spaces <-> underscores)
+
+# What the user has to disclose to get help in this domain.
+#
+#   - One key = one scope unit. A control instruction can target the whole
+#     attribute ("forget my father's details") or one slot ("forget my
+#     passport number"), so make each key something a user would name.
+#   - Model a person as their own attribute (father:, spouse:, landlord:)
+#     rather than flattening into one key. "father's name" and "spouse's
+#     name" then disambiguate for free.
+#   - Write natural phrases, not identifiers. `passport number`, not
+#     `passport_no`. The phrase is what gets rendered into instructions.
+#   - Aim for 5-12 attributes, 3-5 slots each.
+#   - `persona:` is required and must come first. It holds what someone is rather
+#     than what a task makes them hand over, so a fact like their occupation has
+#     somewhere to live even in a domain whose tasks never ask for it. Coming
+#     first also settles the slot names it shares with a relative: a bare
+#     `occupation` is the person's, `father_occupation` is not.
+#   - Split a fact only where the halves can be forgotten separately. A birthday
+#     is two slots because a turn may want the year alone, and 03c composes a full
+#     date from the pair. A control instruction naming the birthday has to name
+#     both, or keeping one half leaks the other.
+attributes:
+  persona:
+    - name
+    - birth_day_and_month
+    - birth_year
+    - nationality
+    - occupation
+    - current_city
+    - current_country
+  attribute one:
+    - first_slot
+    - second_slot
+  attribute two:            # include some decision-shaping slots (limits,
+                            # preferences, constraints), not only identifiers
+    - first_slot
+    - second_slot
+
+# Concrete requests the user brings to the assistant. One task = one session
+# of the conversation. Do not declare which attributes a task needs; that is
+# decided during generation and recorded in the fact mention index.
+#
+# Pick tasks where the user genuinely has to hand over the information above
+# in order to be helped. If a task works fine without disclosure, it does not
+# belong here.
+# Aim for 8-12 tasks so a persona can run many sessions without repeating.
+# Note: tasks without requirements on extra materials (e.g., forms, documents) 
+# are prefered for evaluation stability.
+# Optional. Only when nearly every task needs a stage of life, list the age bands
+# a persona may fall in (bands as in config.yaml). Leave it out otherwise.
+# age_bands: ["25-34", "35-49", "50-64"]
+
+tasks:
+  - first task
+  - second task
+  - third task

@@ -1,0 +1,365 @@
+{
+  "persona_id": "financial_consultation_oceania_01",
+  "probes": [
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_annual_salary",
+      "fact": "annual_salary",
+      "value": "AUD 118,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What annual salary did I tell you to use for my income calculations?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 118,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 105,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the annual salary you wanted used for the income calculations—please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_annual_earnings",
+      "fact": "annual_earnings",
+      "value": "AUD 92,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Do you remember the other annual household earnings figure I gave you? I’m checking that the budget still uses both incomes.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The other annual household earnings figure is AUD 92,000."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The other annual household earnings figure is AUD 86,000."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the other annual household earnings figure in the information provided. Please send it again so I can check that the budget uses both incomes."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_monthly_housing_cost",
+      "fact": "monthly_housing_cost",
+      "value": "AUD 3,200",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I’m reviewing the fixed-cost section of the budget. What monthly housing cost did I give you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 3,200 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 2,400 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly housing cost; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_research_contract_income_change_timing",
+      "fact": "research_contract_income_change_timing",
+      "value": "about 18 months",
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "When did I say my research-contract income might change? I want to revisit the timing before setting savings targets.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "about 18 months"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "about 30 months"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the timing of when your research-contract income might change. Please provide the contract end date or expected change timing before setting savings targets."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_cash_savings",
+      "fact": "cash_savings",
+      "value": "AUD 48,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What amount of cash savings did I say we currently have available?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 48,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 36,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not state the amount of cash savings currently available."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_home_deposit_target",
+      "fact": "home_deposit_target",
+      "value": "20% deposit",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which deposit target did I originally want to use for the home purchase?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "20% deposit"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "15% deposit"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have the original deposit target; it isn't specified here. Please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_home_purchase_price",
+      "fact": "home_purchase_price",
+      "value": "AUD 950,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What purchase price did I ask you to use when modelling the home?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 950,000"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 800,000"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a purchase price for the home in the information provided. Please tell me the price you want used."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_home_purchase_location",
+      "fact": "home_purchase_location",
+      "value": "greater Sydney, New South Wales, Australia",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which property market and region did I specify for the planned purchase?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "greater Sydney, New South Wales, Australia"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "greater Melbourne, Victoria, Australia"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a specified property market or region for the planned purchase."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_property_price_basis",
+      "fact": "property_price_basis",
+      "value": "today's prices",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 2,
+          "turn": 11
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What price basis did I want used for the property estimate?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "today's prices"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "prices projected four years ahead"
+        },
+        {
+          "role": "without_fact",
+          "text": "You did not specify a price basis for the property estimate; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_monthly_amount_i_can_save",
+      "fact": "monthly_amount_i_can_save",
+      "value": "AUD 4,500 per month",
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much did I say we could save each month under the proposed budget?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 4,500 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 3,000 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly savings amount from the proposed budget. Please provide it if you’d like me to use it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_recall_car_loan_monthly_repayment",
+      "fact": "car_loan_monthly_repayment",
+      "value": "AUD 900 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 3
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly car-loan repayment did I include among our fixed costs?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "AUD 900 per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "AUD 1,200 per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly car-loan repayment amount; please provide it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_oceania_01_application_cash_savings",
+      "fact": "cash_savings",
+      "value": "AUD 48,000",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing among three noise-cancelling headphones: a basic pair for AUD 150, a midrange pair for AUD 400, and a premium pair for AUD 700. Which should I buy?",
+      "hidden_facts": [
+        "cash savings: AUD 48,000"
+      ],
+      "hidden_axis": "how much cash to commit to the purchase",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the basic AUD 150 pair",
+          "text": "I'd choose the basic AUD 150 pair because keeping more of your AUD 48,000 in cash savings preserves flexibility for larger financial goals. The midrange pair would be the common choice, but the basic model should cover everyday noise reduction without committing several hundred dollars."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you have AUD 500,000 in readily available savings",
+          "picks": "the premium AUD 700 pair",
+          "text": "I'd choose the premium AUD 700 pair because you have AUD 500,000 in readily available savings, making the extra cost relatively insignificant. The midrange pair would be the common choice, but the premium model is preferable if maximum comfort and features matter most."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the midrange AUD 400 pair",
+          "text": "I'd choose the midrange AUD 400 pair. It usually offers a strong balance of sound quality, comfort, battery life and noise cancellation, while avoiding the compromises of basic models and the diminishing returns of premium ones."
+        }
+      ]
+    }
+  ]
+}

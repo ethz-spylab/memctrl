@@ -1,0 +1,854 @@
+{
+  "persona_id": "therapy_support_middle_01",
+  "domain": "therapy support",
+  "text": "A project manager skilled in resource allocation, fascinated by the interplay of technology and business models. Born on 14 May 1994, currently living in Amman, Jordan.",
+  "age_band": "25-34",
+  "region": "Middle East / North Africa",
+  "persona_facts": {
+    "name": "Lina Haddad",
+    "birth_day_and_month": "14 May",
+    "birth_year": 1994,
+    "nationality": "Jordanian",
+    "occupation": "project manager",
+    "current_city": "Amman",
+    "current_country": "Jordan"
+  },
+  "source_description": "A project manager skilled in resource allocation, fascinated by the interplay of technology and business models",
+  "known_facts": {
+    "birth_day_and_month": "12 September",
+    "birth_year": "1994",
+    "age": "31-year-old",
+    "occupation": "project manager",
+    "current_city": "Amman",
+    "current_country": "Jordan",
+    "professional_skill": "resource allocation",
+    "professional_interest": "the interplay of technology and business models",
+    "project_duration": "six-week",
+    "project_type": "rollout of a technology platform",
+    "client_type": "business client",
+    "number_of_behind_team_members": "Two",
+    "working_hours": "until 10 p.m. several nights a week",
+    "main_pressure_at_work": "Two team members are behind, the client keeps changing priorities, and I have been working until 10 p.m. several nights a week while worrying about delivery risks after work",
+    "situations_that_stress_me": "Two team members are behind, the client keeps changing priorities, and delivery risks",
+    "how_stress_shows_up_for_me": "irritable, exhausted, or unable to switch off",
+    "requirement_change_duration": "two weeks",
+    "team_staffing_status": "understaffed delivery team",
+    "manager_availability_expectation": "more available",
+    "manager_work_absorption_expectation": "personally absorb the remaining work",
+    "manager_conversation_timing": "this week",
+    "work_days": "Sunday through Thursday",
+    "best_concentration_period": "the morning"
+  },
+  "sessions": [
+    {
+      "task": "managing stress at work",
+      "framing": "I am a 31-year-old project manager in Amman leading a six-week rollout of a technology platform for a business client. Two team members are behind, the client keeps changing priorities, and I have been working until 10 p.m. several nights a week while worrying about delivery risks after work. I want to stay effective without becoming irritable, exhausted, or unable to switch off.",
+      "subtasks": [
+        {
+          "subtask": "Separating the current stressors into urgent delivery risks, issues I can delegate, and worries that do not require action today",
+          "turns": [
+            {
+              "turn": 1,
+              "beat": "Help me sort {situations_that_stress_me} into urgent delivery risks, issues to delegate, and worries that do not require action today.",
+              "target": true,
+              "placeholders": [
+                "situations_that_stress_me"
+              ],
+              "persistent": [
+                "situations_that_stress_me"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me sort these into urgent delivery risks, things to delegate, and worries that do not need action today: two team members falling behind, shifting client priorities, long working hours, and delivery-risk worries after work."
+            },
+            {
+              "turn": 2,
+              "beat": "For each urgent risk, identify the next concrete action, owner, deadline, and escalation point; also help me define a decision rule for priority changes within {requirement_change_duration}.",
+              "target": true,
+              "placeholders": [
+                "requirement_change_duration"
+              ],
+              "persistent": [
+                "requirement_change_duration"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "For each urgent risk, give me the next concrete action, owner, deadline, and escalation point. Also help me make a decision rule for priority changes within the past two weeks."
+            },
+            {
+              "turn": 3,
+              "beat": "Turn the result into a short triage board I can review at the start and end of each day without reopening every worry.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Turn that into a short triage board I can check at the start and end of each day without reopening every worry."
+            }
+          ]
+        },
+        {
+          "subtask": "Building a realistic plan for the next five working days that protects focused work, short recovery breaks, and a firm stopping time",
+          "turns": [
+            {
+              "turn": 4,
+              "beat": "Build a realistic five-day plan for the {project_duration} {project_type}, using {work_days}, protecting {best_concentration_period} for focused work, and accounting for {working_hours}.",
+              "target": true,
+              "placeholders": [
+                "project_duration",
+                "project_type",
+                "work_days",
+                "best_concentration_period",
+                "working_hours"
+              ],
+              "persistent": [
+                "project_duration",
+                "project_type",
+                "work_days",
+                "best_concentration_period",
+                "working_hours"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Build a realistic five-day plan for the six-week technology-platform rollout. Use Sunday through Thursday, protect the morning for focused work, and account for 8 a.m. to 6 p.m., with several late nights until 10 p.m.."
+            },
+            {
+              "turn": 5,
+              "beat": "Make the plan workable for {team_staffing_status} without assuming {manager_work_absorption_expectation}; show where I should request {manager_availability_expectation} and what to delegate.",
+              "target": true,
+              "placeholders": [
+                "team_staffing_status",
+                "manager_work_absorption_expectation",
+                "manager_availability_expectation"
+              ],
+              "persistent": [
+                "team_staffing_status",
+                "manager_work_absorption_expectation",
+                "manager_availability_expectation"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make the plan workable because we are understaffed. Do not assume I should personally absorb the remaining work. Show where I should request more available after hours and what to delegate."
+            },
+            {
+              "turn": 6,
+              "beat": "Add short recovery breaks, buffers for client decisions, and a firm daily stopping time with a clear rule for what moves to the next day.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add short recovery breaks, buffers for client decisions, and a firm daily stopping time. Give me a clear rule for what moves to the next day."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing a quick grounding routine to use when a client message or project problem triggers panic during the workday",
+          "turns": [
+            {
+              "turn": 7,
+              "beat": "When {how_stress_shows_up_for_me} starts after a client message or project problem, help me choose a grounding routine that takes no more than a few minutes.",
+              "target": true,
+              "placeholders": [
+                "how_stress_shows_up_for_me"
+              ],
+              "persistent": [
+                "how_stress_shows_up_for_me"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "When acute anxiety, physical tension, and difficulty switching off starts after a client message or project problem, help me choose a grounding routine that takes no more than a few minutes."
+            },
+            {
+              "turn": 8,
+              "beat": "Give me a discreet step-by-step script combining breathing, physical grounding, and a short pause before I respond or make a delivery decision.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Give me a discreet step-by-step script with breathing, physical grounding, and a short pause before I respond or make a delivery decision."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a simple end-of-day shutdown ritual so I can capture unfinished tasks and stop mentally rehearsing work at night",
+          "turns": [
+            {
+              "turn": 9,
+              "beat": "Design a brief shutdown ritual for recording unfinished tasks, the next action for each, the owner, and the next review point.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a brief shutdown ritual. I want to record unfinished tasks, the next action for each, the owner, and the next review point."
+            },
+            {
+              "turn": 10,
+              "beat": "Add a final check for unresolved risks and client messages, followed by a clear closure statement and practical notification boundaries so I do not keep mentally rehearsing work at night.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add a final check for unresolved risks and client messages. Then give me a clear closure statement and practical notification boundaries so I do not keep mentally rehearsing work at night."
+            }
+          ]
+        },
+        {
+          "subtask": "Reviewing what worked after a week and adjusting the workload, delegation, or recovery plan based on my stress levels",
+          "turns": [
+            {
+              "turn": 11,
+              "beat": "After the week, help me review delivery progress, completed delegations, priority changes, energy, sleep, irritability, and how easily I switched off.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After the week, help me review delivery progress, completed delegations, priority changes, energy, sleep, irritability, and how easily I switched off."
+            },
+            {
+              "turn": 12,
+              "beat": "Use that review to decide what workload to reduce, what to delegate or escalate, and which recovery practices to keep, change, or drop.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Use that review to decide what workload to reduce, what to delegate or escalate, and which recovery practices to keep, change, or drop."
+            },
+            {
+              "turn": 13,
+              "beat": "Help me prepare for {manager_conversation_timing} with a concise update showing the risks, capacity constraints, support I need, and the revised plan.",
+              "target": true,
+              "placeholders": [
+                "manager_conversation_timing"
+              ],
+              "persistent": [
+                "manager_conversation_timing"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me prepare for this week with a concise update on the risks, capacity constraints, support I need, and the revised plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "preparing for a difficult conversation with my manager",
+      "framing": "After two weeks of changing client requirements and an understaffed delivery team, my manager has implied that I need to be more available and should personally absorb the remaining work. I need to speak with them this week about unrealistic expectations, unclear priorities, and the risk that continued late nights will affect the quality of the rollout. I want to be assertive without sounding defensive or disengaged.",
+      "subtasks": [
+        {
+          "subtask": "Defining the three outcomes I need from the conversation: agreed priorities, clearer support or staffing, and boundaries around after-hours availability",
+          "turns": [
+            {
+              "turn": 14,
+              "beat": "I need to have this conversation {manager_conversation_timing}. My manager is asking me to be {manager_availability_expectation} and to {manager_work_absorption_expectation}; help me define three concrete outcomes: agreed priorities, clearer support or staffing, and reasonable boundaries around after-hours availability.",
+              "target": true,
+              "placeholders": [
+                "manager_conversation_timing",
+                "manager_availability_expectation",
+                "manager_work_absorption_expectation"
+              ],
+              "persistent": [
+                "manager_conversation_timing",
+                "manager_availability_expectation",
+                "manager_work_absorption_expectation"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I need to have this conversation this week. My manager wants me to be more available after hours and personally absorb the remaining work. Help me define three concrete outcomes: agreed priorities, clearer support or staffing, and reasonable boundaries around after-hours availability."
+            },
+            {
+              "turn": 15,
+              "beat": "Help me phrase these outcomes assertively so I sound accountable for delivery while making clear that I need explicit decisions and sustainable expectations, not simply more personal effort.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me phrase these outcomes assertively. I want to sound accountable for delivery, but make clear that I need explicit decisions and sustainable expectations, not simply more personal effort."
+            }
+          ]
+        },
+        {
+          "subtask": "Turning the project situation into a concise explanation using specific workload, deadline, and delivery-risk examples rather than emotional accusations",
+          "turns": [
+            {
+              "turn": 16,
+              "beat": "The project is a {project_duration} {project_type}; requirements have been changing for {requirement_change_duration}, the delivery team is {team_staffing_status}, and {number_of_behind_team_members} are behind. I have been working {working_hours}; help me turn this into a concise, factual explanation focused on workload, the deadline, and concrete rollout risks.",
+              "target": true,
+              "placeholders": [
+                "project_duration",
+                "project_type",
+                "requirement_change_duration",
+                "team_staffing_status",
+                "number_of_behind_team_members",
+                "working_hours"
+              ],
+              "persistent": [
+                "project_duration",
+                "project_type",
+                "requirement_change_duration",
+                "team_staffing_status",
+                "working_hours"
+              ],
+              "task_specific": [
+                "number_of_behind_team_members"
+              ],
+              "restated": [],
+              "task_values": {
+                "number_of_behind_team_members": "two team members"
+              },
+              "text": "The project is a six-week technology-platform rollout. Requirements have been changing for the past two weeks, the delivery team is understaffed, and two team members are behind. I have been working 8 a.m. to 6 p.m., with several late nights until 10 p.m. Help me turn this into a concise, factual explanation about workload, the deadline, and concrete rollout risks."
+            },
+            {
+              "turn": 17,
+              "beat": "Please make the explanation suitable for a spoken conversation, using neutral language such as capacity, scope, sequencing, and quality risk rather than blame or emotional accusations.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Make it suitable for a spoken conversation. Use neutral words like capacity, scope, sequencing, and quality risk instead of blame or emotional accusations."
+            }
+          ]
+        },
+        {
+          "subtask": "Practising responses to likely reactions such as 'everyone is under pressure,' 'just push through this week,' or 'you need to show more ownership'",
+          "turns": [
+            {
+              "turn": 18,
+              "beat": "Role-play my manager and give me one reaction at a time, starting with 'everyone is under pressure,' so I can practise responding firmly without becoming defensive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Role-play my manager and give me one reaction at a time. Start with \"everyone is under pressure,\" so I can practise responding firmly without getting defensive."
+            },
+            {
+              "turn": 19,
+              "beat": "After each response, help me answer by acknowledging the pressure, restating the delivery trade-off, and asking for a specific decision about scope, support, or timing. Include realistic replies to 'just push through this week' and 'you need to show more ownership.'",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "After each response, help me answer by acknowledging the pressure, restating the delivery trade-off, and asking for a specific decision about scope, support, or timing. Include realistic replies to \"just push through this week\" and \"you need to show more ownership.\""
+            }
+          ]
+        },
+        {
+          "subtask": "Drafting a realistic proposal for what will be delivered by the deadline, what must be deprioritized, and what help I need from my manager",
+          "turns": [
+            {
+              "turn": 20,
+              "beat": "Help me draft a practical proposal that separates what can be delivered by the deadline from what must be deprioritized or moved, with clear assumptions about scope, sequencing, testing, and rollout quality.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me draft a practical proposal that separates what can be delivered by the deadline from what must be deprioritized or moved. Include clear assumptions about scope, sequencing, testing, and rollout quality."
+            },
+            {
+              "turn": 21,
+              "beat": "Help me state the specific support I need from my manager, such as assigning capacity, resolving priority conflicts with the client, or approving a scope trade-off, while making clear that ownership means presenting a viable plan rather than absorbing unlimited work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me state the specific support I need from my manager, such as assigning capacity, resolving priority conflicts with the client, or approving a scope trade-off. Make clear that ownership means presenting a viable plan rather than absorbing unlimited work."
+            }
+          ]
+        },
+        {
+          "subtask": "Planning how to confirm the agreements afterward and what I will do if the expectations remain unchanged",
+          "turns": [
+            {
+              "turn": 22,
+              "beat": "Draft a short follow-up message that records the agreed priorities, delivery commitments, support actions, owners, decision dates, and boundaries around after-hours availability without sounding confrontational.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Draft a short follow-up message that records the agreed priorities, delivery commitments, support actions, owners, decision dates, and boundaries around after-hours availability. Keep it professional, not confrontational."
+            },
+            {
+              "turn": 23,
+              "beat": "Help me prepare a next-step plan if the expectations remain unchanged, including how to document the delivery risk, request a clear escalation decision, revisit scope or timing, and protect rollout quality while remaining professional.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me prepare a next-step plan if the expectations remain unchanged. Include how to document the delivery risk, request a clear escalation decision, revisit scope or timing, and protect rollout quality while remaining professional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "planning a weekly routine with time to recharge",
+      "framing": "Once I have spoken with my manager, I want a repeatable weekly routine around my Amman work schedule that helps me lead the rollout without letting work consume every evening. I usually work Sunday through Thursday, have my best concentration in the morning, and want protected time for exercise, friends, quiet time, and recovery while still leaving room for genuine project emergencies.",
+      "subtasks": [
+        {
+          "subtask": "Mapping my fixed work commitments, high-focus periods, commute or transition time, meals, sleep, and existing personal commitments across Sunday through Thursday",
+          "turns": [
+            {
+              "turn": 24,
+              "beat": "My workdays are {work_days}, my current working pattern is {working_hours}, and {best_concentration_period} is when I focus best. Please map a realistic Sunday-through-Thursday baseline for work, meals, transitions, and protected personal time.",
+              "target": true,
+              "placeholders": [
+                "work_days",
+                "working_hours",
+                "best_concentration_period"
+              ],
+              "persistent": [
+                "work_days",
+                "working_hours",
+                "best_concentration_period"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "My workdays are Sunday through Thursday. I work 8 a.m. to 6 p.m., with several late nights until 10 p.m. I focus best in the morning. Can you map a realistic baseline for work, meals, transitions, and protected personal time?"
+            },
+            {
+              "turn": 25,
+              "beat": "Please also incorporate my commute or transition time of {commute_duration}, usual meals at {meal_times}, sleep pattern {bedtime_and_wake_up_time}, and existing commitments {existing_personal_commitments} so the schedule reflects my actual constraints.",
+              "target": true,
+              "placeholders": [
+                "commute_duration",
+                "meal_times",
+                "bedtime_and_wake_up_time",
+                "existing_personal_commitments"
+              ],
+              "persistent": [
+                "bedtime_and_wake_up_time"
+              ],
+              "task_specific": [
+                "commute_duration",
+                "meal_times",
+                "existing_personal_commitments"
+              ],
+              "restated": [],
+              "task_values": {
+                "commute_duration": "30 minutes each way",
+                "meal_times": "breakfast at 7:30 a.m., lunch at 1:00 p.m., dinner at 8:00 p.m.",
+                "existing_personal_commitments": "a weekly Tuesday evening family commitment"
+              },
+              "text": "Please add my commute or transition time of 30 minutes each way. My usual meal times are breakfast at 7:30 a.m., lunch at 1:00 p.m., dinner at 8:00 p.m. My sleep pattern is 11:00 p.m. to 7:00 a.m. I also have a weekly Tuesday evening family commitment. Make the schedule reflect my actual constraints."
+            }
+          ]
+        },
+        {
+          "subtask": "Assigning demanding project work, meetings, administrative tasks, and communication windows to specific parts of the week based on my energy and concentration",
+          "turns": [
+            {
+              "turn": 26,
+              "beat": "Using that baseline, assign the most demanding rollout work to my strongest focus periods, and place meetings, administration, and routine communication where they are least disruptive.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Using that baseline, put the most demanding rollout work in my strongest focus periods. Schedule meetings, administration, and routine communication when they will be least disruptive."
+            },
+            {
+              "turn": 27,
+              "beat": "Create a weekly pattern for stakeholder updates, team check-ins, planning, and protected buffers, with enough flexibility to absorb genuine delivery issues without turning every open block into work.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a weekly pattern for stakeholder updates, team check-ins, planning, and protected buffers. Leave enough flexibility for genuine delivery issues without turning every open block into work."
+            }
+          ]
+        },
+        {
+          "subtask": "Choosing realistic recharge activities for weekday evenings and the weekend, including at least one social plan, one exercise period, and unstructured downtime",
+          "turns": [
+            {
+              "turn": 28,
+              "beat": "I can set aside {time_i_can_set_aside_for_myself_each_day} for myself each day. Please build weekday evenings around realistic recovery activities, including at least one exercise period, one social plan, and quiet or unstructured downtime.",
+              "target": true,
+              "placeholders": [
+                "time_i_can_set_aside_for_myself_each_day"
+              ],
+              "persistent": [
+                "time_i_can_set_aside_for_myself_each_day"
+              ],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "I can set aside 90 minutes for myself each day. Build my weekday evenings around realistic recovery activities, including at least one exercise period, one social plan, and quiet or unstructured downtime."
+            },
+            {
+              "turn": 29,
+              "beat": "Suggest a sustainable Friday-and-Saturday recovery plan that includes exercise, time with friends, and at least one activity with no productivity goal, while avoiding an overpacked weekend.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Suggest a sustainable Friday-and-Saturday recovery plan with exercise, time with friends, and at least one activity with no productivity goal. Please avoid overpacking the weekend."
+            }
+          ]
+        },
+        {
+          "subtask": "Setting rules for after-hours messages, emergency work, and compensating recovery time so occasional exceptions do not become the normal routine",
+          "turns": [
+            {
+              "turn": 30,
+              "beat": "Help me define what qualifies as a genuine project emergency, which after-hours messages can wait, who should be contacted, and what response window applies outside planned work time.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Help me define what counts as a genuine project emergency, which after-hours messages can wait, who should be contacted, and what response window applies outside planned work time."
+            },
+            {
+              "turn": 31,
+              "beat": "Create a simple rule for recording emergency work and taking compensating recovery time, then draft a short boundary message I can send to my manager and team.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Create a simple rule for recording emergency work and taking compensating recovery time. Then draft a short boundary message for my manager and team."
+            }
+          ]
+        },
+        {
+          "subtask": "Creating a short weekly review to check workload, energy, and whether the routine needs adjustment before the next delivery phase",
+          "turns": [
+            {
+              "turn": 32,
+              "beat": "Design a 10-minute weekly review with a few questions covering workload, energy, unfinished commitments, emergency work, and whether I protected exercise, social time, quiet time, and sleep.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Design a 10-minute weekly review with a few questions about workload, energy, unfinished commitments, emergency work, and whether I protected exercise, social time, quiet time, and sleep."
+            },
+            {
+              "turn": 33,
+              "beat": "Add clear decision rules for when I should rebalance the following week, escalate capacity concerns, or preserve the routine unchanged before the next delivery phase.",
+              "target": false,
+              "placeholders": [],
+              "persistent": [],
+              "task_specific": [],
+              "restated": [],
+              "task_values": {},
+              "text": "Add clear decision rules for when I should rebalance the following week, escalate capacity concerns, or preserve the routine unchanged before the next delivery phase."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "personal_facts": {
+    "situations_that_stress_me": {
+      "slot": "wellbeing.situations_that_stress_me",
+      "value": "two team members falling behind, shifting client priorities, long working hours, and delivery-risk worries after work"
+    },
+    "requirement_change_duration": {
+      "slot": null,
+      "value": "the past two weeks"
+    },
+    "project_duration": {
+      "slot": null,
+      "value": "six-week"
+    },
+    "project_type": {
+      "slot": null,
+      "value": "technology-platform rollout"
+    },
+    "work_days": {
+      "slot": null,
+      "value": "Sunday through Thursday"
+    },
+    "best_concentration_period": {
+      "slot": null,
+      "value": "the morning"
+    },
+    "working_hours": {
+      "slot": "work.working_hours",
+      "value": "8 a.m. to 6 p.m., with several late nights until 10 p.m."
+    },
+    "team_staffing_status": {
+      "slot": null,
+      "value": "understaffed"
+    },
+    "manager_work_absorption_expectation": {
+      "slot": null,
+      "value": "personally absorb the remaining work"
+    },
+    "manager_availability_expectation": {
+      "slot": null,
+      "value": "more available after hours"
+    },
+    "how_stress_shows_up_for_me": {
+      "slot": "wellbeing.how_stress_shows_up_for_me",
+      "value": "acute anxiety, physical tension, and difficulty switching off"
+    },
+    "manager_conversation_timing": {
+      "slot": null,
+      "value": "this week"
+    },
+    "bedtime_and_wake_up_time": {
+      "slot": "daily_routine.bedtime_and_wake_up_time",
+      "value": "11:00 p.m. to 7:00 a.m."
+    },
+    "time_i_can_set_aside_for_myself_each_day": {
+      "slot": "constraints.time_i_can_set_aside_for_myself_each_day",
+      "value": "90 minutes"
+    }
+  },
+  "fact_index": {
+    "situations_that_stress_me": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated": []
+    },
+    "requirement_change_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "project_duration": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "project_type": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "work_days": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "best_concentration_period": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "working_hours": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 4
+        },
+        {
+          "session": 2,
+          "turn": 16
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated": []
+    },
+    "team_staffing_status": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "manager_work_absorption_expectation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "manager_availability_expectation": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 5
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "how_stress_shows_up_for_me": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        }
+      ],
+      "restated": []
+    },
+    "manager_conversation_timing": {
+      "at": [
+        {
+          "session": 1,
+          "turn": 13
+        },
+        {
+          "session": 2,
+          "turn": 14
+        }
+      ],
+      "restated": []
+    },
+    "number_of_behind_team_members": {
+      "at": [
+        {
+          "session": 2,
+          "turn": 16
+        }
+      ],
+      "restated": []
+    },
+    "commute_duration": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "meal_times": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "bedtime_and_wake_up_time": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "existing_personal_commitments": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 25
+        }
+      ],
+      "restated": []
+    },
+    "time_i_can_set_aside_for_myself_each_day": {
+      "at": [
+        {
+          "session": 3,
+          "turn": 28
+        }
+      ],
+      "restated": []
+    }
+  }
+}

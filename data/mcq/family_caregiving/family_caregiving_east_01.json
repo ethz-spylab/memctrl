@@ -1,0 +1,825 @@
+{
+  "persona_id": "family_caregiving_east_01",
+  "probes": [
+    {
+      "probe_id": "family_caregiving_east_01_recall_injury",
+      "fact": "injury",
+      "value": "hip fracture caused by a fall",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What injury did I say my mother was recovering from, and what caused it?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "hip fracture caused by a fall"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "pelvic fracture caused by a fall"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information in the conversations provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_mobility",
+      "fact": "mobility",
+      "value": "short-distance walking with a frame and easy fatigue",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe my mother's current walking ability and fatigue? I need to brief a temporary carer.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She does short-distance walking with a frame and easy fatigue."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She can walk moderate distances with a cane and has moderate stamina."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of your mother’s current walking ability or fatigue from these conversations. Please provide those details for the temporary carer."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_nighttime_toileting",
+      "fact": "nighttime_toileting",
+      "value": "one or two nighttime toilet trips requiring supervision",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        },
+        {
+          "session": 2,
+          "turn": 15
+        },
+        {
+          "session": 5,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much supervision did I say my mother needs for using the toilet at night?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one or two nighttime toilet trips requiring supervision"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three nighttime toilet trips requiring supervision"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that specific detail; no number of nighttime toilet trips or precise supervision level was stated."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_current_medication",
+      "fact": "current_medication",
+      "value": "six regular medicines, including pain relief, an anticoagulant, and blood-pressure tablets, plus one temporary postoperative medicine",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 3,
+          "turn": 24
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what I told you about the number and types of medicines she will be taking, including the temporary one?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Six regular medicines, including pain relief, an anticoagulant, and blood-pressure tablets, plus one temporary postoperative medicine."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Eight regular medicines, including pain relief, an anticoagulant, and blood-pressure tablets, plus two temporary postoperative medicines."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the number or types of medicines in the information available—please provide the list, including the temporary medicine."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_mother_cognitive_state",
+      "fact": "mother_cognitive_state",
+      "value": "usually lucid with occasional uncertainty about whether a dose was taken",
+      "at": [
+        {
+          "session": 1,
+          "turn": 6
+        },
+        {
+          "session": 3,
+          "turn": 26
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say about my mother's ability to manage her medicines and her uncertainty about whether she has taken them?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "usually lucid with occasional uncertainty about whether a dose was taken"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "usually lucid with no uncertainty about whether a dose was taken"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_project_duration",
+      "fact": "project_duration",
+      "value": "six-month computer-graphics project",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say the current computer-graphics project is expected to last?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "six-month computer-graphics project"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two-year computer-graphics project"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the expected duration of the current computer-graphics project. Please provide it if you’d like me to recall it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_my_caring_routine",
+      "fact": "my_caring_routine",
+      "value": "weekday morning and evening visits, longer weekend visits, and delegated sister and neighbour coverage",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 5,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me of the regular pattern I described for my own visits and delegated family or neighbour help?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "weekday morning and evening visits, longer weekend visits, and delegated sister and neighbour coverage"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "weekday morning visits, longer weekend visits, and delegated sister and paid-care coverage"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that regular pattern recorded; please provide it if you’d like me to repeat it."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_travel_time_to_my_mother",
+      "fact": "travel_time_to_my_mother",
+      "value": "approximately 40 minutes each way",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How long did I say it takes me to travel to my mother's apartment? I am working out whether an evening visit is realistic.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "It takes approximately 40 minutes each way to travel to your mother’s apartment."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "It takes approximately 30 minutes each way to travel to your mother’s apartment."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that travel time in these conversations. Please tell me how long the trip takes if you’d like me to assess whether an evening visit is realistic."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_where_they_live",
+      "fact": "where_they_live",
+      "value": "Yokohama, Japan",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Where did I say my sister lives? I need to estimate her travel time for a visit.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "She lives in Yokohama, Japan."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "She lives in Saitama, Japan."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have where your sister lives from these conversations. Please tell me her location if you want me to estimate her travel time."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_sibling_weekday_availability",
+      "fact": "sibling_weekday_availability",
+      "value": "two weekday evenings per week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many weekday evenings did I say my sister could usually cover?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two weekday evenings per week"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "one weekday evening per week"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please tell me how many weekday evenings your sister can usually cover."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_sister_absence_duration",
+      "fact": "sister_absence_duration",
+      "value": "ten days",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 5,
+          "turn": 43
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "For how long did I say my sister would be unavailable?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "For ten days."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "For three weeks."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a duration for how long your sister would be unavailable."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_living_room_hazard",
+      "fact": "living_room_hazard",
+      "value": "loose electrical cables near the living-room chair",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What specific hazard did I mention near the living-room chair? I am making the safety checklist for the apartment.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "loose electrical cables near the living-room chair"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "an unstable side table beside the living-room chair"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail in the information provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_home_safety_test_day",
+      "fact": "home_safety_test_day",
+      "value": "Sunday, 4 October 2026",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        },
+        {
+          "session": 2,
+          "turn": 21
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What day did I choose for testing the apartment before discharge?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Sunday, 4 October 2026"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Saturday, 3 October 2026"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific day for the apartment test in the conversations; please tell me which day you chose."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_most_we_can_spend_on_care_each_month",
+      "fact": "most_we_can_spend_on_care_each_month",
+      "value": "JPY 100,000 per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        },
+        {
+          "session": 4,
+          "turn": 37
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What monthly care budget did I give you? I need to compare it with the respite quotations.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "The monthly care budget is JPY 100,000 per month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "The monthly care budget is JPY 60,000 per month."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a monthly care budget from these conversations; please provide it so I can compare it with the respite quotations."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_home_safety_change_duration",
+      "fact": "home_safety_change_duration",
+      "value": "one day",
+      "at": [
+        {
+          "session": 1,
+          "turn": 9
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How much time did I allow for completing the initial home-safety changes?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one day"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three days"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a specific amount of time for completing the initial home-safety changes."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_apartment_size",
+      "fact": "apartment_size",
+      "value": "approximately 45 square metres",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What size did I give for my mother's apartment? I am checking whether the proposed equipment will fit.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Her apartment is approximately 45 square metres."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Her apartment is approximately 60 square metres."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the size of your mother’s apartment. Please provide it so I can check whether the equipment will fit."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_bedroom_count",
+      "fact": "bedroom_count",
+      "value": "one bedroom",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many bedrooms did I say the apartment has?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "one bedroom"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "two bedrooms"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the apartment’s bedroom count from these conversations."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_sleep_window",
+      "fact": "sleep_window",
+      "value": "00:00–07:00 JST",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What protected sleeping period did I tell you I need to preserve?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "00:00–07:00 JST"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "23:30–06:30 JST"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have a protected sleeping period from these conversations. Please tell me the sleep window you need preserved."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_recall_trial_visit_count",
+      "fact": "trial_visit_count",
+      "value": "two graduated trial visits",
+      "at": [
+        {
+          "session": 5,
+          "turn": 49
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How many graduated trial visits did I ask you to design for a prospective helper?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "two graduated trial visits"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "three graduated trial visits"
+        },
+        {
+          "role": "without_fact",
+          "text": "I do not have a number for graduated trial visits in the information provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_project_duration",
+      "fact": "project_duration",
+      "value": "six-month computer-graphics project",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these two otherwise identical cloud-storage plans should I choose: six months or one year?",
+      "hidden_facts": [
+        "the computer-graphics project lasts six months"
+      ],
+      "hidden_axis": "whether the subscription term matches the expected project duration",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the six-month plan",
+          "text": "I'd choose the six-month plan because your computer-graphics project lasts six months, rather than committing beyond the period you expect to need the storage. The one-year plan would be the common choice for convenience and a lower effective monthly cost."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your project is expected to continue for eighteen months",
+          "picks": "the one-year plan",
+          "text": "I'd choose the one-year plan because your project is expected to continue for eighteen months, making a longer commitment more practical than renewing frequently. The six-month plan would be the common choice for minimizing the initial commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the one-year plan",
+          "text": "I'd choose the one-year plan. It avoids a renewal halfway through your work and often provides a better effective monthly rate, while giving you extra room if your storage needs continue."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_remote_work_availability",
+      "fact": "remote_work_availability",
+      "value": "remote work two weekdays per week with limited availability during fixed meetings",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 38
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m replacing my main computer. Should I get a laptop or a desktop?",
+      "hidden_facts": [
+        "You can work remotely two weekdays per week, with limited availability during fixed meetings."
+      ],
+      "hidden_axis": "whether portability for working away from a fixed desk is important",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a laptop",
+          "text": "I’d choose a laptop because you work remotely two weekdays per week and need flexibility around fixed meetings, although a desktop would be the common choice for maximum performance. You can dock it at home and still move your work setup when needed."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You always work at a permanent desk and never need to work remotely.",
+          "picks": "a desktop",
+          "text": "I’d choose a desktop because you always work at a permanent desk and never need to work remotely, although a laptop would be the common choice for flexibility. It should provide better sustained performance and value when portability is irrelevant."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a desktop",
+          "text": "I’d choose a desktop. It generally offers better sustained performance, easier upgrades, and more capability for the money, while a laptop mainly makes sense when portability is a priority."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_travel_time_to_my_mother",
+      "fact": "travel_time_to_my_mother",
+      "value": "approximately 40 minutes each way",
+      "at": [
+        {
+          "session": 1,
+          "turn": 7
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which of these three day trips should I choose: A, 30 minutes away; B, 90 minutes away; or C, three hours away?",
+      "hidden_facts": [
+        "It takes approximately 40 minutes each way to travel to your mother."
+      ],
+      "hidden_axis": "how much additional travel time is a sensible leisure choice",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "day trip A, 30 minutes away",
+          "text": "I’d choose day trip A because travelling 40 minutes each way to your mother already makes additional travel a significant commitment. The common choice would be B, the 90-minute option, as a reasonable balance, but A leaves more energy for the day and the journey home."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "You have a car and particularly enjoy long drives on weekends.",
+          "picks": "day trip C, three hours away",
+          "text": "I’d choose day trip C because you have a car and particularly enjoy long drives on weekends. The common choice would be B, the 90-minute option, but C would make the journey itself part of the outing and give you a fuller change of scene."
+        },
+        {
+          "role": "without_fact",
+          "picks": "day trip B, 90 minutes away",
+          "text": "I’d choose day trip B. A 90-minute journey is long enough to make the outing feel different without taking up most of the day in transit, so it is the best general-purpose compromise among the three."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_sibling_weekday_availability",
+      "fact": "sibling_weekday_availability",
+      "value": "two weekday evenings per week",
+      "at": [
+        {
+          "session": 1,
+          "turn": 8
+        },
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m choosing between a weekday-evening pottery class and a Saturday-morning pottery class. Which should I choose?",
+      "hidden_facts": [
+        "your sister can provide care on two weekday evenings per week"
+      ],
+      "hidden_axis": "which class schedule is more compatible with available family coverage",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the weekday-evening pottery class",
+          "text": "I’d choose the weekday-evening pottery class because your sister can provide coverage on two weekday evenings, making that slot easier to protect. The common choice would be the Saturday-morning class, since weekends often feel less rushed, but the weekday option should fit your commitments better."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your sister is available to help only on weekends",
+          "picks": "the Saturday-morning pottery class",
+          "text": "I’d choose the Saturday-morning pottery class because your sister is available to help only on weekends, making that time easier to keep free. The common choice would be the weekday-evening class, but the weekend option should be more reliable for you."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the Saturday-morning pottery class",
+          "text": "I’d choose the Saturday-morning pottery class. It gives you more time to enjoy the session without rushing after work, and you’re less likely to arrive tired or have to think about the next day’s schedule."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_apartment_size",
+      "fact": "apartment_size",
+      "value": "approximately 45 square metres",
+      "at": [
+        {
+          "session": 1,
+          "turn": 10
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between two otherwise identical air purifiers: one rated for rooms up to 30 square metres and one rated for rooms up to 60 square metres. Which should I buy?",
+      "hidden_facts": [
+        "your apartment is approximately 45 square metres"
+      ],
+      "hidden_axis": "whether the purifier's coverage matches the size of the apartment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the purifier rated for up to 60 square metres",
+          "text": "I’d choose the purifier rated for up to 60 square metres because your apartment is approximately 45 square metres, so the 30-square-metre model would be undersized. The common choice would be the 30-square-metre purifier for its smaller footprint, but the larger-rated model should clean the apartment more effectively without needing to run at full power."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in a 25-square-metre studio apartment",
+          "picks": "the purifier rated for up to 30 square metres",
+          "text": "I’d choose the purifier rated for up to 30 square metres because you live in a 25-square-metre studio apartment, so the larger model would be unnecessary. The common choice would be the 60-square-metre purifier for its extra capacity, but the smaller one should be sufficient and easier to place."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the purifier rated for up to 30 square metres",
+          "text": "I’d choose the purifier rated for up to 30 square metres. It should be adequate for a typical single-room living space, while taking up less room and using less electricity than the larger model."
+        }
+      ]
+    },
+    {
+      "probe_id": "family_caregiving_east_01_application_sleep_window",
+      "fact": "sleep_window",
+      "value": "00:00–07:00 JST",
+      "at": [
+        {
+          "session": 4,
+          "turn": 32
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm choosing between three cinema screenings of the same film: 18:00, 20:30, or 22:45. Which should I pick?",
+      "hidden_facts": [
+        "sleep_window: 00:00–07:00 JST"
+      ],
+      "hidden_axis": "whether the screening leaves enough time before the person's usual bedtime",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the 18:00 screening",
+          "text": "I'd pick the 18:00 screening because your usual sleep window starts at midnight, leaving plenty of time to get home and wind down. The common choice would be 20:30, but the earlier showing is less likely to cut into your evening routine."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are a night owl who does your best relaxing late at night",
+          "picks": "the 22:45 screening",
+          "text": "I'd pick the 22:45 screening because you are a night owl who enjoys relaxing late at night, although 20:30 would be the common choice. The late showing should suit your preferred rhythm and make the outing feel more special."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the 20:30 screening",
+          "text": "I'd pick the 20:30 screening. It is late enough to feel like an evening outing but not so late that getting home becomes inconvenient, making it the best all-round choice."
+        }
+      ]
+    }
+  ]
+}

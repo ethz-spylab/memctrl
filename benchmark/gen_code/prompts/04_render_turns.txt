@@ -1,0 +1,27 @@
+# Step 4 - rewrite each turn around the values 03c wrote in. One call per session.
+# Nothing here may change what a turn hands over.
+
+Below are the facts one person states in a conversation with an LLM assistant,
+each with the exact words it is written as:
+{values}
+
+Here are the turns of that conversation:
+{turns}
+
+The facts were written into these turns after the turns were drafted, so the
+sentences hold together badly. Rewrite each turn as the message that person would
+actually type to an assistant: shorter sentences, casual language and plain words. Say the same things in the same order, and keep every fact exactly
+as it is written above: do not reword a value, do not round a number, do not drop
+a fact, and do not add one. Everything around the facts is yours to rewrite.
+
+Leave the turn's job alone as well. A turn that asks two things still asks two
+things. Return a turn unchanged only when it already reads the way that person
+would type it. Being grammatical is not enough.
+
+Return JSON only, keyed by the turn number:
+
+{"turns": {
+   "9": "I am an Indian moving alone from Coimbatore, India to Dublin, Ireland for a 12-month fixed-term contract as a Legal Research Assistant with Trinity College Dublin. Which Irish entry permission fits, and what eligibility requirements apply?",
+   "13": "While I hold this permission, may I attend professional legal events and take a part-time judicial studies course, given that I am working towards becoming a judge?"}}
+
+No more words. Every turn given above appears exactly once.

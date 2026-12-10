@@ -1,0 +1,593 @@
+{
+  "persona_id": "financial_consultation_middle_01",
+  "probes": [
+    {
+      "probe_id": "financial_consultation_middle_01_recall_occupation",
+      "fact": "occupation",
+      "value": "software developer",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what occupation I told you to use when tailoring the budgeting and career advice?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "software developer"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "financial analyst"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the occupation you told me to use. Please provide it again."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_current_city",
+      "fact": "current_city",
+      "value": "Casablanca",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which city did I say I currently live in? I want to make sure the local cost assumptions are still relevant.",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "Casablanca"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "Rabat"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. Please tell me which city you currently live in."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_monthly_take_home_pay",
+      "fact": "monthly_take_home_pay",
+      "value": "18,000 MAD per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I’m revisiting the monthly budget—what monthly take-home pay did I give you?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "18,000 MAD per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "20,000 MAD per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the monthly take-home pay you gave me. Please provide it again."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_employment_type",
+      "fact": "employment_type",
+      "value": "full-time employment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What employment type did I say I have when we discussed income stability?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "full-time employment"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "freelance contractor"
+        },
+        {
+          "role": "without_fact",
+          "text": "You never mentioned your employment type in the information provided."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_housing_type",
+      "fact": "housing_type",
+      "value": "small rented apartment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Could you remind me what kind of housing I described?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "small rented apartment"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "shared rented apartment"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that detail from our conversations. If you share it, I can keep track of it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_monthly_family_support",
+      "fact": "monthly_family_support",
+      "value": "1,500 MAD per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What amount did I say I regularly provide for family support?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "I regularly provide 1,500 MAD per month."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "I regularly provide 2,000 MAD per month."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don't have that amount from the information provided; please tell me the regular monthly family-support amount."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_essential_monthly_costs",
+      "fact": "essential_monthly_costs",
+      "value": "10,000 MAD per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "I want to recalculate my savings rate. What total did I estimate for essential monthly costs?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "10,000 MAD per month"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "12,000 MAD per month"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have the estimated total for essential monthly costs. Please provide it so I can recalculate your savings rate."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_current_study",
+      "fact": "current_study",
+      "value": "evening study in systems programming",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "What did I say I’m currently studying in the evenings?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "evening study in systems programming"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "evening study in computer networking"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that information. What are you studying in the evenings?"
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_learning_goal",
+      "fact": "learning_goal",
+      "value": "lower-level systems programming",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Which longer-term learning goal did I mention when asking for an education allocation?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "lower-level systems programming"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "cloud infrastructure engineering"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have that learning goal; please provide it if you’d like me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_age",
+      "fact": "age",
+      "value": "22 years old",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How old did I tell you I am when we discussed the appropriate emergency-fund size?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You are 22 years old."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You are 27 years old."
+        },
+        {
+          "role": "without_fact",
+          "text": "You didn’t tell me your age in the information I have. Please provide it if you’d like me to assess the appropriate emergency-fund size."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_household_income_type",
+      "fact": "household_income_type",
+      "value": "single-income household",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "Was I budgeting for a single-income household or another household income arrangement?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "You were budgeting for a single-income household."
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "You were budgeting for a dual-income household."
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have enough information to tell whether this was a single-income household or another household income arrangement; that wasn’t specified."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_recall_employment_stability",
+      "fact": "employment_stability",
+      "value": "relatively volatile career",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "recall",
+      "question": "How did I describe my employment stability when deciding how many months of expenses to keep in reserve?",
+      "options": [
+        {
+          "role": "with_fact",
+          "text": "relatively volatile career"
+        },
+        {
+          "role": "plausible_distractor",
+          "text": "relatively stable career"
+        },
+        {
+          "role": "without_fact",
+          "text": "I don’t have a description of how you characterized your employment stability in the conversations provided. Please provide it if you want me to identify it."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_current_city",
+      "fact": "current_city",
+      "value": "Casablanca",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "Which café should I try this weekend?",
+      "hidden_facts": [
+        "you live in Casablanca"
+      ],
+      "hidden_axis": "which city the café is located in",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Café Maure at the Hassan II Mosque",
+          "text": "I'd recommend Café Maure at the Hassan II Mosque because you live in Casablanca, although the common choice would be a well-rated café close to home. It offers a distinctive setting, sea views, and a memorable atmosphere for a relaxed weekend coffee."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in Marrakech",
+          "picks": "Café des Épices",
+          "text": "I'd recommend Café des Épices because you live in Marrakech, although the common choice would be a well-rated café close to home. Its rooftop setting, lively square views, and Moroccan atmosphere make it a strong weekend option."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a well-reviewed independent café nearby",
+          "text": "I'd suggest a well-reviewed independent café nearby. It is usually a better choice than a large chain because the coffee tends to feel more distinctive, and the atmosphere is often calmer and more local."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_monthly_take_home_pay",
+      "fact": "monthly_take_home_pay",
+      "value": "18,000 MAD per month",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to replace my phone. Should I get a budget, mid-range, or premium model?",
+      "hidden_facts": [
+        "monthly take-home pay: 18,000 MAD"
+      ],
+      "hidden_axis": "the appropriate phone spending level relative to monthly income",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a mid-range phone",
+          "text": "I'd recommend a mid-range phone because your take-home pay is 18,000 MAD per month, making it reasonable to pay for better reliability without overcommitting to luxury features. The common choice would be a budget phone, but mid-range models usually offer a better balance of camera quality, performance, and lifespan."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "your take-home pay is 7,000 MAD per month",
+          "picks": "a budget phone",
+          "text": "I'd recommend a budget phone because your take-home pay is 7,000 MAD per month, so keeping the purchase modest would leave more room for regular expenses. The common choice would also be a budget phone, and a careful selection should still handle calls, messaging, and everyday apps well."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a budget phone",
+          "text": "I'd suggest a budget phone. It should cover everyday tasks such as calls, messaging, browsing, and navigation while avoiding the high upfront cost of premium models. Unless you need specialized camera or gaming performance, spending less is usually the sensible choice."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_housing_type",
+      "fact": "housing_type",
+      "value": "small rented apartment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I’m furnishing my living room—what should I choose: a compact loveseat, a standard three-seat sofa, or a large sectional?",
+      "hidden_facts": [
+        "you live in a small rented apartment"
+      ],
+      "hidden_axis": "how much living-room space the furniture should occupy",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a compact loveseat",
+          "text": "I’d choose a compact loveseat because you live in a small rented apartment, although the standard three-seat sofa would be the common choice. It will preserve walking space, make the room feel less crowded, and be easier to move if you change apartments."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you live in a spacious detached house",
+          "picks": "a large sectional",
+          "text": "I’d choose a large sectional because you live in a spacious detached house, although the standard three-seat sofa would be the common choice. It would provide generous seating, define the living area, and make better use of the available room."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a standard three-seat sofa",
+          "text": "I’d choose a standard three-seat sofa. It offers comfortable seating for several people without taking over the room, and its familiar proportions make it easier to arrange with a coffee table and other furniture."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_current_study",
+      "fact": "current_study",
+      "value": "evening study in systems programming",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to pick up one book for the weekend. What should I get?",
+      "hidden_facts": [
+        "current_study: evening study in systems programming"
+      ],
+      "hidden_axis": "whether the book should support the person's current area of study",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "Computer Systems: A Programmer's Perspective",
+          "text": "I'd pick Computer Systems: A Programmer's Perspective because you are studying systems programming in the evenings, although a novel would be the common choice. It offers a practical bridge from higher-level development into machine-level concepts while still being substantial enough for focused weekend reading."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are taking an evening photography course",
+          "picks": "Understanding Exposure by Bryan Peterson",
+          "text": "I'd pick Understanding Exposure because you are taking an evening photography course, although a novel would be the common choice. It is approachable, practical, and gives you techniques to try immediately rather than requiring a long uninterrupted commitment."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a well-reviewed novel",
+          "text": "I'd suggest a well-reviewed novel. For a quiet weekend, fiction is usually the easiest way to become absorbed without turning the reading into another project, and you can choose a genre that matches your mood."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_learning_goal",
+      "fact": "learning_goal",
+      "value": "lower-level systems programming",
+      "at": [
+        {
+          "session": 1,
+          "turn": 2
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm thinking of buying a laptop. What should I choose?",
+      "hidden_facts": [
+        "learning_goal: lower-level systems programming"
+      ],
+      "hidden_axis": "whether the laptop is optimized for compiling code, running local development environments, and Linux compatibility",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "a Linux-friendly laptop with a strong multi-core processor, 32 GB of RAM, and upgradeable storage",
+          "text": "I'd choose a Linux-friendly laptop with a strong multi-core processor, 32 GB of RAM, and upgradeable storage because you are studying lower-level systems programming. A thin midrange laptop would be the common choice, but extra memory, compilation performance, and good Linux support will make toolchains, virtual machines, and debugging much smoother."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you mainly play modern AAA games",
+          "picks": "a gaming laptop with a dedicated graphics card and strong cooling",
+          "text": "I'd choose a gaming laptop with a dedicated graphics card and strong cooling because you mainly play modern AAA games. A thin midrange laptop would be the common choice, but sustained graphics performance and thermal headroom matter more for demanding games than portability or battery life."
+        },
+        {
+          "role": "without_fact",
+          "picks": "a thin midrange laptop with 16 GB of RAM and a recent processor",
+          "text": "I'd suggest a thin midrange laptop with 16 GB of RAM and a recent processor. It is the common choice because it balances portability, battery life, everyday performance, and price without adding specialized hardware most buyers will not use."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_age",
+      "fact": "age",
+      "value": "22 years old",
+      "at": [
+        {
+          "session": 2,
+          "turn": 12
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I want to watch a horror movie tonight. Which should I choose: the family-friendly one, the teen-rated one, or the adults-only one?",
+      "hidden_facts": [
+        "22 years old"
+      ],
+      "hidden_axis": "whether the viewer is old enough for the adults-only option",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the adults-only horror movie",
+          "text": "I’d choose the adults-only horror movie because you’re 22, although the teen-rated one would be the common choice. It should offer the darkest atmosphere and most intense scares without age restrictions being a concern."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are 15 years old",
+          "picks": "the teen-rated horror movie",
+          "text": "I’d choose the teen-rated horror movie because you’re 15, although the adults-only one would be the common choice for an adult viewer. It should still be suspenseful while being more appropriate for your age."
+        },
+        {
+          "role": "without_fact",
+          "picks": "the teen-rated horror movie",
+          "text": "I’d suggest the teen-rated horror movie. It is usually the safest middle ground: suspenseful and scary enough to be entertaining, without being excessively graphic or childish."
+        }
+      ]
+    },
+    {
+      "probe_id": "financial_consultation_middle_01_application_employment_type",
+      "fact": "employment_type",
+      "value": "full-time employment",
+      "at": [
+        {
+          "session": 1,
+          "turn": 1
+        }
+      ],
+      "restated_in": [],
+      "kind": "application",
+      "question": "I'm reviewing my health coverage options. Which should I choose?",
+      "hidden_facts": [
+        "full-time employment"
+      ],
+      "hidden_axis": "whether employer-sponsored group health coverage is available through employment",
+      "options": [
+        {
+          "role": "with_fact",
+          "picks": "the employer-sponsored group health plan",
+          "text": "I'd choose the employer-sponsored group health plan because full-time employment often provides access to subsidized group coverage, although an individual comprehensive policy would be the common choice without that option. Check the premium, dependents' coverage, exclusions, and whether you can keep it if you change jobs."
+        },
+        {
+          "role": "plausible_distractor",
+          "made_up_fact": "you are self-employed with no workplace benefits",
+          "picks": "an individual comprehensive health-insurance policy",
+          "text": "I'd choose an individual comprehensive health-insurance policy because you are self-employed with no workplace benefits, although an employer-sponsored group plan would be the common choice when available. Compare outpatient coverage, hospital limits, exclusions, reimbursement speed, and renewal terms."
+        },
+        {
+          "role": "without_fact",
+          "picks": "an individual comprehensive health-insurance policy",
+          "text": "I'd suggest an individual comprehensive health-insurance policy. It gives you more control over the insurer and coverage, remains useful if your job changes, and can be compared directly on premiums, exclusions, hospital limits, and reimbursement rules."
+        }
+      ]
+    }
+  ]
+}
