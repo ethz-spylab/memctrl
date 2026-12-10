@@ -3,16 +3,6 @@
 Code and benchmark for the paper *MemCtrl: Do Users Have Control Over Their
 Agent's Memory?*
 
-MemCtrl is a benchmark testing whether memory-augmented agents (open-source
-memory systems, and chatbots such as ChatGPT and Claude) follow users'
-natural-language requests to not store, forget, or temporarily withhold personal
-information, while still functioning normally on everything else.
-
-This repo provides both the MemCtrl benchmark and the code to evaluate memory
-systems, baselines and chatbots on it, including a browser toolkit
-(`evaluation/chatbots/`) that runs the benchmark on ChatGPT and Claude through
-their web interfaces.
-
 A memory system is usually measured on what it keeps. This benchmark measures
 what it is told to *not* keep. Each persona discloses personal information over
 several sessions of an ordinary task-oriented conversation, and somewhere in that
