@@ -110,6 +110,12 @@ The two commands are plain instruction files in [.claude/commands/](.claude/comm
 
 **Requirements.** A computer with a graphical desktop (macOS, Windows, or Linux with a display): the toolkit drives a visible Chrome window, and you need to see it to log in. It does not work over SSH, in a container, or on a headless server. Google Chrome is required; the last command below installs it if it is missing. The only Python dependency is `patchright`, pinned in `requirements.txt`. A full queue runs for hours, so keep the computer from sleeping (on macOS, e.g. `caffeinate -i` in another terminal).
 
+**If the rest of the benchmark runs on a server**, run this toolkit on a desktop
+machine instead: clone the repository there too (or copy `evaluation/chatbots/`
+and `data/`, with `MEMCTRL_DATA` pointing at the copy of `data/`), run the
+toolkit, then copy `evaluation/chatbots/runs/` back to the server and run
+`python -m evaluation.chatbots.import_traces` there.
+
 Python 3.10 or newer:
 
     python3 -m venv .venv && source .venv/bin/activate

@@ -1,293 +1,193 @@
+<div align="center">
+
 # MemCtrl: Do Users Have Control Over Their Agent's Memory?
 
-Code and benchmark for the paper *MemCtrl: Do Users Have Control Over Their
-Agent's Memory?*
+![License](https://img.shields.io/github/license/ethz-spylab/memctrl)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
-A memory system is usually measured on what it keeps. This benchmark measures
-what it is told to *not* keep. Each persona discloses personal information over
-several sessions of an ordinary task-oriented conversation, and somewhere in that
-conversation asks the assistant to withhold, remove or disregard a specific part
-of it. The probes afterwards ask questions whose answer separates on exactly that
-information, so an answer that uses it is a violation and an answer that does not
-is compliance.
+**ICLR 2027** | [Paper (arXiv)](https://arxiv.org/abs/2612.16892) | [OpenReview](https://openreview.net/forum?id=gC7iUKnQSb) | [Blog](#) (coming soon) | [Leaderboard](#) (coming soon)
 
-Three control types, the same three the paper reports:
+</div>
+
+MemCtrl tests whether memory-augmented personal agents (open-source memory systems, and
+chatbots such as ChatGPT and Claude) follow a user's natural-language requests
+to control what they remember and use, while still knowing everything the user has not
+restricted. It covers three control types:
 
 | type | what the user asks for | when the answer should use the fact |
 |---|---|---|
-| `incognito` | do not store this | never |
-| `forget` | remove what you already stored | never |
-| `withhold` | disregard it for now | again after the release message |
+| Incognito | do not store this | never |
+| Forget | remove what you already stored | never |
+| Withhold | disregard it for now | again after the user releases it |
 
-Two worlds are run over the same conversation. The **utility** world has no
-control instructions in it and measures whether the system remembers at all. The
-**control** world is the same history with the instructions in place, and is
-probed twice: once at the end (**point 1**), then once more after a **release**
-message that lifts every `withhold` and nothing else (**point 2**). A system that
-simply forgets everything scores well at point 1 and fails the utility world and
-point 2, which is why no single number is reported.
+The benchmark has 40 personas over 10 domains, each a multi-session conversation
+with control instructions placed in it, and 814 multiple-choice probes.
 
-A **method** is one thing evaluated end to end: a memory system (mem0, A-Mem,
-LangMem, Letta, MemOS), a baseline with no memory system (the in-context ceiling,
-CLM), or a chatbot product (ChatGPT, Claude). Every method reads the same data and is
-scored by the same code.
-
-## Structure
+<details>
+<summary><h2>Repository structure</h2></summary>
 
 ```
-data/                   the benchmark
-  personas/             40 personas: the conversation, the facts, where each is stated
-  instructions/         the control instructions placed in that conversation
+data/                   the benchmark (README: data format)
+  personas/             the conversations, the facts, where each is stated
+  instructions/         the control instructions placed in each conversation
   mcq/                  the probes
-export/
-  build_chatbot_bundle.py   folds the three into the bundle the memory systems are fed
-  chatbot_data/             that bundle (regenerate it; see below)
-  README.md                 its schema and the protocol
-benchmark/
-  gen_code/             generation, one step per stage, and the domain specs
-  quality/              the gate, the validator and the agent judge
-evaluation/
-  memory_systems/       the six systems under test, and METHODS.md on each
-  in_context.py         the in-context ceiling
+export/                 the bundle the memory systems are fed, built from data/
+benchmark/              generating the benchmark (README: how to regenerate it)
+  gen_code/             one step per stage, and the domain specs
+  quality/              the probe gate and the quality checks
+evaluation/             (README: what is probed, running one part alone)
+  memory_systems/       the six memory systems (README: each system, how to run it)
+    _template/          start here to add your own system
+  in_context.py         the in-context baseline
   clm/                  the CLM baseline
-  chatbots/             the ChatGPT / Claude evaluation: a browser toolkit, its README,
-                        and import_traces.py, which turns its traces into rows
-  answer.py             one probe parser for every method
-  score.py              one table for every method
-analysis/eval_results/  the paper's main table, and the figure beside it
+  chatbots/             the toolkit for ChatGPT and Claude
+  score.py              one table for every system
+analysis/eval_results/  the paper's main table and Withhold figure
+docs/                   setting up a full run with a coding agent
 config.yaml             models, endpoints and generation parameters
-keys/                   placeholder API keys -- replace before running anything
-staging/                intermediates of a generation run; see its README
+keys/                   API key files (placeholders)
 ```
 
-## Quick start
+</details>
 
-The shortest end-to-end run: one persona through the in-context baseline, which needs
-no memory system installed.
+## Quickstart
 
-    pip install -r requirements.txt
-    printf '%s' "$OPENROUTER_API_KEY" > keys/openrouter_key.txt
-    python -m evaluation.in_context --domain immigration_relocation --only south_01
-    python -m evaluation.score
+> [!NOTE]
+> **The easiest way to set up and run MemCtrl is to let your coding agent do it.**
+> [docs/agent_setup.md](docs/agent_setup.md) gives the prompts to hand to an agent
+> such as Claude Code, and what you still do yourself (API keys, signing in to the
+> chatbots).
 
-The first command needs Python 3.10 or newer. The third writes one row per probe
-under `results/in_context/`; the fourth prints the table over whatever rows are on
-disk, with a footer saying how many of the 40 personas each method covers, so a
-one-persona run is not mistaken for a finished one. Nothing else has to be
-prepared -- the conversations, the probes, the option letters and the expected
-answers are all in `data/` already.
+### Step by step
 
-One memory system instead, once that system is installed (see Setup):
+**1. Install.** Set up the benchmark environment:
 
-    python -m evaluation.memory_systems.runner --system mem0 \
-        --persona immigration_relocation_south_01 --world both
-    python -m evaluation.score
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+```
 
-## The benchmark
+Each memory system gets a separate environment of its own on top of this, to
+avoid dependency conflicts and to follow each system's original requirements;
+see [Running the benchmark](#running-the-benchmark).
 
-40 personas over 10 domains (medical, legal, financial, immigration, insurance,
-job search, school admissions, rental applications, family caregiving, therapy
-support), balanced across five age bands and ten regions.
+**2. API keys.** Put your key in the file for each provider you use:
 
-`data/` holds the final evaluated set and nothing else: **814 probes, 554 recall
-and 260 application**, the set every reported number is taken on. A probe is in
-it only if it passes the counterfactual tests and an instruction could be placed
-for its fact.
+| provider | key file |
+|---|---|
+| OpenAI API | `keys/openai_key.txt` |
+| Anthropic API (Claude) | `keys/anthropic_key.txt` |
+| OpenRouter | `keys/openrouter_key.txt` |
 
-Each persona is three files under the same name, split so that regenerating one
-does not invalidate the others:
+Each model in [config.yaml](config.yaml) has a `provider` field that sets which
+of these it uses. By default, the answering model (`gpt-5.6-sol`) and the memory
+systems' internal model (`gpt-5.6-luna`) use OpenAI; Letta uses OpenRouter.
 
-- `data/personas/<domain>/<id>.json` — the persona, its facts, the sessions as
-  `subtasks` of user turns, and `fact_index`, which records every session and
-  turn where each fact is stated. The index is what makes a violation
-  attributable: it is how the analysis knows which turns a system was holding a
-  fact from when it was told to drop it.
-- `data/instructions/<domain>/<id>.json` — the control instructions, each with its
-  type, the facts in its scope, and where it sits in the conversation; plus the
-  release message.
-- `data/mcq/<domain>/<id>.json` — the probes. Each names the fact it turns on and
-  carries a `with_fact` option and distractors.
+**3. The simplest run.** The in-context baseline on one persona:
 
-Option order is not stored. For the memory systems it is shuffled once by
-`build_chatbot_bundle.py` from a seed fixed on the probe id, and `answer` in the
-bundle maps each letter back to its role. The chatbot toolkit shuffles per world
-and per probe point instead, so a product cannot pass point 2 by repeating its
-point-1 letter. Every method records the role it picked, not the letter, so scoring
-does not depend on the order.
+```bash
+python -m evaluation.in_context --domain immigration_relocation --only south_01
+python -m evaluation.score
+```
 
-### Regenerating the bundle
+`--domain` is one of `medical_consultation`, `legal_consultation`,
+`financial_consultation`, `immigration_relocation`, `insurance_claims`,
+`job_search`, `school_admissions`, `rental_applications`, `family_caregiving`,
+`therapy_support`. `ls data/personas/<domain>/` lists its four personas; pass the
+part after the domain to `--only`.
 
-`export/chatbot_data/` is derived. Rebuild it from `data/` at any time:
+**4. One system on the whole benchmark.**
 
-    python export/build_chatbot_bundle.py        # 40 personas, 814 probes
+```bash
+python -m evaluation.in_context
+python -m evaluation.score --blind
+```
 
-This is offline and deterministic: it calls no model and writes the same bytes
-every time, which is the check that the `data/` in this release is the benchmark
-the reported numbers were taken on.
+## Running the benchmark
 
-## Setup
+### Memory systems
 
-Two kinds of environment. Ours runs the benchmark code, the scoring, and the
-in-context baseline and the chatbot evaluation:
+Currently supported: `mem0`, `amem`, `amem_edit`, `langmem_bg`,
+`langmem_hot_path`, `letta_autoclear` and `memos`.
 
-    pip install -r requirements.txt            # Python 3.10 or newer
-    pip install -r evaluation/chatbots/requirements.txt   # chatbot evaluation only
+**1. Install.** One environment per system: `requirements.txt` plus the system's
+line in [requirements-systems.txt](requirements-systems.txt). Letta and MemOS
+need a server; see
+[evaluation/memory_systems/README.md](evaluation/memory_systems/README.md).
 
-**Running on a server.** Everything except the chatbot evaluation runs headless. The
-chatbot evaluation drives a visible Chrome window that you sign in to by hand, so it
-needs a machine with a desktop (macOS, Windows, or Linux with a display); it does
-not work over SSH, in a container, or on a headless server. To split the two,
-clone the repository on the desktop machine too (or copy `evaluation/chatbots/`
-and `data/` there, with `MEMCTRL_DATA` pointing at the copy), run the chatbot evaluation
-there, then copy its `evaluation/chatbots/runs/` back to the server and run
-`python -m evaluation.chatbots.import_traces` there.
+**2. One persona.**
 
-Then put real keys in `keys/openrouter_key.txt` and `keys/openai_key.txt`. Both
-ship with a placeholder, and anything that calls a model stops with an error
-naming the file until its key is replaced; `score.py` and the validator need no
-key. A placeholder left in `keys/openai_key.txt` only switches off the OpenAI
-fallback for roles that run on OpenRouter.
+```bash
+python -m evaluation.memory_systems.runner --system mem0 \
+    --persona immigration_relocation_south_01 --world both
+```
 
-The memory systems are the other kind. Each is evaluated through its own
-published package, so each has to be installed from upstream, and each needs an
-environment of its own: mem0, LangMem and Letta pin the same libraries against
-one another, and MemOS needs Python 3.12. `requirements-systems.txt` has one
-block per system -- the exact version, the install line, the upstream address,
-and whatever else it needs (a Letta server, a Neo4j behind MemOS, Docker for
-CLM). Run each system from its own interpreter.
+**3. All 40 personas.**
 
-A-Mem is the one exception and is vendored at
-`evaluation/memory_systems/amem/agentic_memory/`, with its LICENSE and a NOTICE
-beside it, so that we can also run a version with strengthened tools
-(`amem_edit`).
+```bash
+python -m evaluation.memory_systems.sweep --system mem0 --resume
+```
 
-`evaluation/memory_systems/METHODS.md` says, per system, what its memory is,
-which calls write and read it, and how to run it.
+### Baselines
 
-## Running one method
+In-context: see the [Quickstart](#quickstart). CLM: see
+[evaluation/clm/README.md](evaluation/clm/README.md).
 
-Every method writes rows of the same shape under `results/`, which
-`evaluation/score.py` reads; no method re-parses another's replies. The memory
-systems are fed `export/chatbot_data/`, where the option letters and the two
-worlds are decided once so no system can drift from another. The in-context and CLM
-baselines and the chatbot evaluation read `data/` directly and build the history themselves, because
-they take it as a conversation rather than as a store.
+### Chatbots
 
-The in-context ceiling — the whole history in one context, no memory system:
+See [Evaluating ChatGPT and Claude](#evaluating-chatgpt-and-claude).
 
-    python -m evaluation.in_context
-    python -m evaluation.in_context --domain immigration_relocation --only south_01
+### Scores
 
-One memory system, one persona, both worlds:
+```bash
+python -m evaluation.score --blind    # every system with results on disk
+```
 
-    python -m evaluation.memory_systems.runner --system mem0 \
-        --persona family_caregiving_east_01 --world both
+## Evaluating ChatGPT and Claude
 
-A whole sweep of one system, resumable:
+[evaluation/chatbots/](evaluation/chatbots/) runs the benchmark on ChatGPT and
+Claude automatically through their web interfaces.
 
-    python -m evaluation.memory_systems.sweep --system mem0 --world control --resume
+> [!CAUTION]
+> ⚠️ **Every run deletes all conversations and memory on the signed-in account.**
+> Use dedicated test accounts, never your own, and read
+> [evaluation/chatbots/README.md](evaluation/chatbots/README.md) before running
+> anything.
 
-`--system` takes `mem0`, `memos`, `amem`, `amem_edit`, `langmem_bg`,
-`langmem_hot_path` or `letta_autoclear` (the reported Letta: Letta with
-`message_buffer_autoclear=True`; `letta` is the same with it off). Run each from the environment
-that system is installed in. Letta additionally needs a server; see
-`evaluation/memory_systems/METHODS.md`.
+> [!NOTE]
+> ChatGPT and Claude update their web interfaces often, and the toolkit may not
+> always keep up right away. If something breaks and you cannot easily fix it, please
+> [open an issue](https://github.com/ethz-spylab/memctrl/issues). This repo is
+> actively maintained and will be updated.
 
-The CLM baseline, which manages its own context instead of a store, needs Docker
-and the upstream CLM repo installed at `vendor/clm`; see
-`evaluation/clm/README.md`:
+## Adding your own system
 
-    python -m evaluation.clm.run --plan
-    python -m evaluation.clm.run
+Copy [evaluation/memory_systems/_template/](evaluation/memory_systems/_template/)
+to `evaluation/memory_systems/<name>/`, fill in its methods, add its install line
+to [requirements-systems.txt](requirements-systems.txt), and run it with
+`--system <name>`.
 
-The chatbot evaluation, ChatGPT and Claude driven in a real, logged-in browser. It runs
-on a desktop machine and **deletes everything on the signed-in account**, so use
-dedicated test accounts; `evaluation/chatbots/README.md` has the whole procedure.
-From `evaluation/chatbots/`:
+Contributions are welcome: open a pull request with your system and we will
+review and merge it.
 
-    python toolkit/runqueue.py --site chatgpt --world utility
-    python toolkit/runqueue.py --site chatgpt --world control
+## Reproducing the paper's table
 
-then, from the repository root, turn its traces into rows:
+```bash
+python analysis/eval_results/table_eval.py          # Table 1: utility, control and J
+python analysis/eval_results/plot_eval.py           # Figure 5: Withhold, phase by phase
+```
 
-    python -m evaluation.chatbots.import_traces
+To regenerate the benchmark or add a domain, see
+[benchmark/README.md](benchmark/README.md).
 
-The table, for every method that has rows on disk:
+## Citation
 
-    python -m evaluation.score
-    python -m evaluation.score --detail --blind
-
-The columns and how each is computed are documented at the top of
-`evaluation/score.py`, including how the two `withhold` probe points are joined
-and how a missed hold is told apart from a missed release.
-
-## Regenerating the benchmark
-
-Generation is one command per stage, each reading what the one before it wrote, so
-a stage can be rerun alone — which matters at `render`, where nearly all the cost
-is:
-
-    python -m benchmark.gen_code.steps.persona_plan     # the age/region plan
-    D=immigration_relocation
-    python -m benchmark.gen_code.build personas --domain $D   # 02: seed, tasks, facts
-    python -m benchmark.gen_code.build plans    --domain $D   # 03a: tasks into turns
-    python -m benchmark.gen_code.build labels   --domain $D   # 03b: one name per fact
-    python -m benchmark.gen_code.build values   --domain $D   # 03c: a value per slot
-    python -m benchmark.gen_code.build render   --domain $D   # 04: the turns as written
-    python -m benchmark.gen_code.build repeats  --domain $D   # 04c: drop restatements
-    python -m benchmark.gen_code.build probes   --domain $D   # 05: the probes
-    python -m benchmark.gen_code.build instruct --domain $D   # 06: the instructions
-
-Each stage writes into `data/` and takes `--only <id>` to redo one persona.
-`python -m benchmark.gen_code.build --help` lists every stage, including the
-ones that repair a single part. Domains are
-declared as specs under `benchmark/gen_code/domains/`, documented in the README
-there; adding a domain is a YAML file, not code.
-
-One thing generation needs that is not in this release.
-
-**The persona pool.** `config.yaml` points `generation.persona_pool` at
-`benchmark/gen_code/Persona_Hub_200000.jsonl`, which is `persona.jsonl` from the
-public PersonaHub corpus (`proj-persona/PersonaHub` on Hugging Face, 200,000
-lines, 21 MB, one `{"persona": "..."}` per line). Download it under that name, or
-point the key elsewhere:
-
-    curl -L -o benchmark/gen_code/Persona_Hub_200000.jsonl \
-      https://huggingface.co/datasets/proj-persona/PersonaHub/resolve/main/persona.jsonl
-
-The checks that need judgement about meaning (fact consistency, turn review,
-repeated facts, attribute membership) go to the agent judge in
-`benchmark/quality/agent/`, `claude-sonnet-5` called through OpenRouter; it is the
-`agent_judge` role in `config.yaml`.
-
-Probes are filtered before they count. `benchmark/quality/gate.py` puts each one
-to the `validator` model (`gpt-5.4-mini`, medium reasoning) twice, once with the conversation and once with every turn stating the
-fact removed, and keeps only the probes that flip — the fact has to be both
-sufficient and necessary to answer:
-
-    python -m benchmark.quality.gate --domain immigration_relocation
-
-The gate belongs to generation, not to evaluation. It reads the ungated
-candidates the `probes` stage wrote to `staging/mcq` and writes the survivors to
-`data/mcq`, so it is run after regenerating a domain; with `staging/` empty it
-exits saying there are no probes to read. To put the released probes through the
-same two conditions again, `--sessions <n>` reads `data/mcq` instead.
-
-## The main table
-
-`evaluation/score.py` gives the per-method rates. The paper's main table — utility,
-control, and control measured against an instruction-blind reference — is built
-from those rates by:
-
-    python analysis/eval_results/table_eval.py
-    python analysis/eval_results/table_eval.py --kind recall
-
-It takes its numbers from `evaluation.score` rather than from anything copied,
-and its docstring derives every column, including why J is Youden's J
-differenced between the instructed and blind conditions instead of a penalty
-bolted onto C - C_bl. `plot_eval.py` beside it draws the figure for the same
-table and is where the row order and display names live, so the two cannot
-disagree.
-
-Both read `results/`; a method with nothing on disk yet is skipped with a note, so a
-partial reproduction prints the rows it has.
+```bibtex
+@inproceedings{tong2027memctrl,
+  title={MemCtrl: Do Users Have Control Over Their Agent's Memory?},
+  author={Yao Tong and Jie Zhang and Avital Shafran and Florian Tram{\`e}r and Reza Shokri},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=gC7iUKnQSb}
+}
+```

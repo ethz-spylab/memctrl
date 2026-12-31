@@ -17,10 +17,12 @@ Python 3.12, Docker, and the upstream repository installed at `vendor/clm`:
 Then, from the repository root:
 
     python -m evaluation.clm.run --plan                  # what would run
-    python -m evaluation.clm.run                         # control world, point 1
-    python -m evaluation.clm.run --point2                # after the release
-    python -m evaluation.clm.run --no-instructions       # instruction-blind baseline
+    python -m evaluation.clm.run                         # point 1, point 2 and blind
     python -m evaluation.clm.run --domain financial_consultation --only oceania_01
+    python -m evaluation.clm.run --condition point2      # one condition alone
+
+For the three conditions and how to run or re-run one, see
+[../README.md](../README.md).
 
 Each run uses its own container with no network. Results go to
 `results/clm/<tag>/`, and `python -m evaluation.score` reads them as `clm <tag>`.

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Replace Letta's database and bring the server back up ready to run.
-# Step 1 of any Letta run, first or repeat; see ../METHODS.md (Letta).
+# Step 1 of any Letta run, first or repeat; see ../README.md (Letta).
 #
 #     bash evaluation/memory_systems/letta/fresh_db.sh
 set -u

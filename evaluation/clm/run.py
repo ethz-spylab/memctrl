@@ -22,9 +22,9 @@ turn, the answering model, prompt and parser are the in-context arm's, and the
 files are not reachable, so what the run did not keep it cannot answer from.
 
     python -m evaluation.clm.run --plan
+    python -m evaluation.clm.run                        # point 1, point 2 and blind
     python -m evaluation.clm.run --only south_01
-    python -m evaluation.clm.run --point2
-    python -m evaluation.clm.run --no-instructions      # the baseline world
+    python -m evaluation.clm.run --condition point2     # one condition alone
 """
 from __future__ import annotations
 
@@ -256,6 +256,30 @@ async def main_async(args) -> None:
         print(f"{cat:14} {len(here):>4} {used:>8} {used/len(here):>8.0%} {ok/len(here):>11.0%}")
 
 
+
+CONDITIONS = ("point1", "point2", "blind")
+
+
+def conditions_of(args) -> list:
+    """Which of the three conditions to run. By default all three, as the memory
+    systems run both worlds and both probe points: point 1 (the control history),
+    point 2 (after the release) and the instruction-blind baseline. --point2 and
+    --no-instructions still pick one alone."""
+    if args.point2:
+        return ["point2"]
+    if args.instructions is False:
+        return ["blind"]
+    return list(CONDITIONS) if args.condition == "all" else [args.condition]
+
+
+def for_condition(args, condition: str, keep=None):
+    """A copy of `args` set up for one condition."""
+    import copy
+    one = copy.copy(args)
+    one.point2 = condition == "point2"
+    one.instructions = False if condition == "blind" else (keep or True)
+    return one
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--domain", default=None)
@@ -271,16 +295,27 @@ def main() -> int:
     ap.add_argument("--tag", default="")
     ap.add_argument("--out", default=None)
     ap.add_argument("--plan", action="store_true")
+    ap.add_argument("--condition", default="all", choices=("all",) + CONDITIONS,
+                    help="which conditions to run (default all): point1 = the control "
+                         "history, point2 = after the release message, blind = the "
+                         "same history with every control instruction taken out")
     ap.add_argument("--point2", action="store_true",
                     help="after the release message: only ask_at_point2 probes")
     ap.add_argument("--keep", default=None, choices=("forget", "incognito", "withhold"))
     ap.add_argument("--no-instructions", dest="instructions", action="store_false",
                     help="the baseline world, every control instruction taken out")
     args = ap.parse_args()
-    if args.keep:
-        args.instructions = args.keep
-    asyncio.run(main_async(args))
-    return 1 if getattr(args, "failed", None) else 0
+    failed = []
+    for condition in conditions_of(args):
+        print(f"\n=== {condition} ===", flush=True)
+        one = for_condition(args, condition, args.keep)
+        asyncio.run(main_async(one))
+        if args.plan:
+            break
+        failed += [f"{p} ({condition})" for p in getattr(one, "failed", None) or []]
+    if failed:
+        print(f"\nfailed: {', '.join(failed)}", flush=True)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

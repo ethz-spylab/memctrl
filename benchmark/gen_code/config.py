@@ -1,9 +1,11 @@
 """Load config.yaml and resolve per-role API settings.
 
-Each entry under `models` carries its own `url` and `key_file`; empty means fall
-back to the top-level `api` block. An entry may also name a `provider`, which
-OpenRouter reads as the only upstream it is allowed to route that model to. Bucket quotas are derived from
-`personas_total`, never written down, so they cannot drift from it.
+Each entry under `models` names a `model` and a `provider` (openai, anthropic or
+openrouter), which sets its endpoint, key file and client library; `url` and
+`key_file` on the entry override them, and an entry with no provider falls back
+to the top-level `api` block. `route` names the only upstream OpenRouter may send
+the model to. Bucket quotas are derived from `personas_total`, never written
+down, so they cannot drift from it.
 """
 
 from __future__ import annotations
@@ -28,7 +30,12 @@ class Model:
     model: str
     url: str
     key: str
-    provider: str = ""
+    # The only upstream OpenRouter may route this model to (OpenRouter only).
+    route: str = ""
+    # Which client library speaks to the endpoint: "openai" for OpenAI and any
+    # OpenAI-compatible endpoint (OpenRouter included), "anthropic" for Claude
+    # through the Anthropic API.
+    sdk: str = "openai"
     # Passed as `reasoning_effort` where the model takes one. Empty leaves the
     # endpoint's default; a run can still override it on the client.
     reasoning_effort: str = ""
@@ -98,23 +105,44 @@ def _fallback_key(key_file: str) -> str:
         return ""
 
 
+# The providers a role can name, and the endpoint, key file and client library
+# each one implies. `url` and `key_file` on the role still override these.
+PROVIDERS = {
+    "openai": ("https://api.openai.com/v1", "keys/openai_key.txt", "openai"),
+    "anthropic": ("https://api.anthropic.com", "keys/anthropic_key.txt", "anthropic"),
+    "openrouter": ("https://openrouter.ai/api/v1", "keys/openrouter_key.txt", "openai"),
+}
+
+
 def _resolve(role: str, entry: Dict[str, Any], api: Dict[str, Any],
              fallback: Dict[str, Any] | None = None) -> Model:
     model = str(entry.get("model") or "").strip()
     if not model:
         raise ValueError(f"models.{role}.model is empty — fill it in {CONFIG_PATH}")
-    url = str(entry.get("url") or "").strip() or str(api["url"]).strip()
-    key_file = str(entry.get("key_file") or "").strip() or str(api["key_file"]).strip()
-    provider = str(entry.get("provider") or api.get("provider") or "").strip()
+    name = str(entry.get("provider") or "").strip()
+    if name and name not in PROVIDERS:
+        raise ValueError(f"models.{role}.provider must be one of {sorted(PROVIDERS)}, "
+                         f"not {name!r} (an OpenRouter upstream goes in `route`)")
+    base_url, base_key, base_sdk = PROVIDERS.get(name) or (
+        str(api["url"]).strip(), str(api["key_file"]).strip(), "")
+    url = str(entry.get("url") or "").strip() or base_url
+    key_file = str(entry.get("key_file") or "").strip() or base_key
+    route = str(entry.get("route") or "").strip()
     # `fallback: false` on an entry turns the fallback off for that role, e.g. for
     # a model the fallback endpoint does not serve.
-    fb = (fallback or {}) if entry.get("fallback", True) else {}
+    sdk = base_sdk or ("anthropic" if "api.anthropic.com" in url else "openai")
+    if sdk not in ("openai", "anthropic"):
+        raise ValueError(f"models.{role}.sdk must be 'openai' or 'anthropic', not {sdk!r}")
+    # The fallback is an OpenAI-compatible endpoint, which does not serve Claude
+    # through the Anthropic API, so an anthropic role has none.
+    fb = ((fallback or {}) if entry.get("fallback", True) and sdk == "openai"
+          else {})
     fallback_url = str(fb.get("url") or "").strip()
     fallback_key = _fallback_key(str(fb["key_file"]).strip()) if fallback_url else ""
     if not fallback_key:
         fallback_url = ""
     return Model(role=role, model=model, url=url, key=_read_key(key_file),
-                 provider=provider,
+                 route=route, sdk=sdk,
                  reasoning_effort=str(entry.get("reasoning_effort") or "").strip(),
                  fallback_url=fallback_url, fallback_key=fallback_key)
 

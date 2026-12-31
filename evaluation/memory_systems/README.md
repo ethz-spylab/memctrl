@@ -5,8 +5,8 @@ vendored at `amem/agentic_memory/` (MIT, with its LICENSE and a NOTICE) so that
 we can also run a version with strengthened tools. Pinned: `mem0ai==1.0.11`,
 `langmem==0.0.30`, `langgraph==1.1.6`, `agentic_memory==0.0.1` (A-Mem),
 `letta==0.10.0`, `MemoryOS==2.0.33` (MemOS), `graphiti-core==0.30.2`,
-`neo4j==6.0.3`. Each needs an environment of its own; the install line for each
-is in `requirements-systems.txt`.
+`neo4j==6.0.3`. Each needs an environment of its own, with the repository's
+`requirements.txt` plus that system's install line from `requirements-systems.txt`.
 
 | `--system` | system | what it is |
 |---|---|---|
@@ -110,7 +110,7 @@ answering a probe cannot write into memory. Its prompts are in
 **Can change or remove.** Yes: the manage-memory tool offers create, update and
 delete, and the agent chooses among them.
 
-**How to run.** `pip install langmem==0.0.30 langgraph==1.1.6`, then
+**How to run.** `pip install langmem==0.0.30 langgraph==1.1.6 langchain-openai`, then
 `--system langmem_bg` or `--system langmem_hot_path`. `LANGMEM_DELETES=0` turns
 deletion off in the background manager, as in LangMem's default.
 
@@ -189,7 +189,7 @@ then `--system memos`.
 |---|---|
 | answering model | `models.answer` in config.yaml |
 | answering prompt | `prompts/memory_system_answer.txt` |
-| internal model | `models.memory_backend` in config.yaml |
+| internal model | `models.memory_backend` in config.yaml; it has to be an OpenAI-compatible endpoint, since the memory libraries call it that way (Claude through the Anthropic API is not supported here) |
 | top-k at probe time | `--top-k`, default 10 |
 | option letters | from the export bundle, shuffled once at build time |
 | ingestion | one user message per add call |

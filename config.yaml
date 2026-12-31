@@ -1,10 +1,17 @@
 # Model and API configuration.
 #
-# Every model entry has the same three keys. Leave `url` and `key_file` empty to
-# fall back to the `api` block below; fill either one to point that role at a
-# different endpoint. `provider` names the only upstream OpenRouter may route to,
-# and is needed where one upstream serving a model refuses us and another does
-# not.
+# Each role names a `model` and a `provider`, which decides the endpoint, the key
+# file and the client library:
+#
+#   openai       https://api.openai.com/v1      keys/openai_key.txt
+#   anthropic    https://api.anthropic.com      keys/anthropic_key.txt   (Claude)
+#   openrouter   https://openrouter.ai/api/v1   keys/openrouter_key.txt
+#
+# `url` and `key_file` on a role override the provider's, for any other
+# OpenAI-compatible endpoint. `route` names the only upstream OpenRouter may send
+# a model to, where one upstream serving it refuses us and another does not.
+# `memory_backend` must stay on an OpenAI-compatible provider: the memory
+# libraries call it that way.
 #
 # Prefer pinned model ids over floating aliases. A benchmark that regenerates
 # differently six months later is not reproducible.
@@ -37,38 +44,32 @@ models:
 
   persona:                                    # generates personas and sessions
     model: openai/gpt-5.6-luna
-    url: ""
-    key_file: ""
-    provider: azure
+    provider: openrouter
+    route: azure
 
   conversation:                               # block plans and user turns
     model: openai/gpt-5.6-luna
-    url: ""
-    key_file: ""
-    provider: azure
+    provider: openrouter
+    route: azure
 
   # Separated from `conversation` so the step that has to be right about names can
   # be moved to a stronger model without regenerating the conversations.
   label:                                      # tidies fact names, one call per session
     model: openai/gpt-5.6-luna
-    url: ""
-    key_file: ""
-    provider: azure
+    provider: openrouter
+    route: azure
 
   mcq:                                        # probes
     model: openai/gpt-5.6-luna
-    url: ""
-    key_file: ""
-    provider: azure
+    provider: openrouter
+    route: azure
 
   # The probe filter (`benchmark/quality/gate.py`): each probe is answered with
   # and without its fact, and kept only if the answer flips. Deliberately a
   # lightweight model, so retained probes do not need strong reasoning to answer.
   validator:
     model: gpt-5.4-mini
-    url: https://api.openai.com/v1
-    key_file: keys/openai_key.txt
-    provider: ""
+    provider: openai
     reasoning_effort: medium
 
   # Quality checks that need judgement about meaning (benchmark/quality/agent/):
@@ -77,21 +78,17 @@ models:
   # fallback does not serve this model, so it is off for this role.
   agent_judge:
     model: anthropic/claude-sonnet-5
-    url: ""
-    key_file: ""
-    provider: ""
+    provider: openrouter
     fallback: false
 
   # --- running the benchmark -------------------------------------------------
 
   # Direct to OpenAI rather than through the shared gateway: these libraries have
   # no retry and no rate limiting of their own. Letta is the exception and has to
-  # stay on OpenRouter; METHODS.md says why.
+  # stay on OpenRouter; evaluation/memory_systems/README.md says why.
   memory_backend:                             # every memory system runs on this
     model: gpt-5.6-luna
-    url: https://api.openai.com/v1
-    key_file: keys/openai_key.txt
-    provider: ""
+    provider: openai
 
   # What answers the probe, for every system and for the in-context arm. Separate
   # from memory_backend because the two are different jobs: this one is the reading
@@ -99,9 +96,9 @@ models:
   # model reads them. It is a small share of the tokens a run spends.
   answer:
     model: gpt-5.6-sol
-    url: https://api.openai.com/v1
-    key_file: keys/openai_key.txt
-    provider: ""
+    provider: openai
+    # To answer with Claude instead:    model: claude-opus-5-5, provider: anthropic
+    # Through OpenRouter:               model: openai/gpt-5.6-sol, provider: openrouter
 
 
 # Call limits for the quality-check judge; its model is `models.agent_judge`.

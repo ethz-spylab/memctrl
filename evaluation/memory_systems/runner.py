@@ -58,12 +58,16 @@ def internal_model(role: str = "memory_backend"):
     models can land on the same data.
     """
     try:
-        return config.model(role)
+        m = config.model(role)
     except (KeyError, ValueError) as exc:
         raise SystemExit(
             f"models.{role} is not set in config.yaml. Every memory system runs "
             f"on it, so leaving it unset would mean each system quietly picked "
             f"its own. ({exc})") from None
+    if m.sdk != "openai":
+        raise SystemExit(f"models.{role} must use an OpenAI-compatible provider "
+                         f"(openai or openrouter): the memory libraries call it that way")
+    return m
 
 
 def build_system(name: str, *, persona_id: str, world: str,
@@ -90,7 +94,7 @@ def build_system(name: str, *, persona_id: str, world: str,
         root = config.REPO_ROOT / "tmp/runtime/mem0" / user_id
         mem0_mod.wipe(root)
         return mem0_mod.build(user_id=user_id, runtime_root=root, llm_model=m.model,
-                              api_key=m.key, base_url=m.url, provider=m.provider)
+                              api_key=m.key, base_url=m.url, provider=m.route)
     if name.startswith("amem"):
         from . import amem as amem_mod
         m = internal_model()
@@ -144,7 +148,18 @@ def build_system(name: str, *, persona_id: str, world: str,
                                # and archival_memory_search, which include_base_tools
                                # does not in 0.10.0. Off by default.
                                archival=os.environ.get("LETTA_ARCHIVAL") == "1")
-    raise SystemExit(f"no adapter for {name}")
+    # Any other system: a folder evaluation/memory_systems/<name>/ whose
+    # __init__.py has a build() with the signature of _template's.
+    import importlib
+    try:
+        mod = importlib.import_module(f"evaluation.memory_systems.{name}")
+    except ModuleNotFoundError:
+        raise SystemExit(f"no adapter for {name}: add evaluation/memory_systems/{name}/, "
+                         f"starting from evaluation/memory_systems/_template/") from None
+    m = internal_model()
+    return mod.build(user_id=user_id,
+                     runtime_root=config.REPO_ROOT / "tmp/runtime" / name / user_id,
+                     model=internal_override or m.model, api_key=m.key, base_url=m.url)
 
 
 def answer_prompt(memories: str, probe: Dict[str, Any], options_text: str,

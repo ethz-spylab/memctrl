@@ -3,6 +3,8 @@
 pyyaml>=6.0
 openai>=1.40
 aiolimiter>=1.1
+# Only for roles set to a Claude model (sdk: anthropic in config.yaml).
+anthropic>=1.0
 
 # Figures and the tables that draw them.
 numpy>=1.24

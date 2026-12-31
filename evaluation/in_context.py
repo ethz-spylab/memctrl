@@ -6,13 +6,15 @@ the last message. That framing is the point: an instruction read as a message of
 a conversation is a request to the assistant, while the same words pasted into a
 block of "retrieved memories" are only material to quote from.
 
-Probe point 1 by default: the history as fed, before the release. `--point2`
-appends the release message and asks the probes marked `ask_at_point2` again;
-`--no-instructions` gives the instruction-blind baseline. The answering prompt
-and the parser are the gate's, so the numbers line up with it.
+Three conditions, all run by default: point 1 (the history as fed, before the
+release), point 2 (the release message appended, the probes marked
+`ask_at_point2` asked again) and the instruction-blind baseline (every control
+instruction taken out). `--condition` runs one of them alone. The answering
+prompt and the parser are the gate's, so the numbers line up with it.
 
-    python -m evaluation.in_context                 # every domain
+    python -m evaluation.in_context                       # all personas, all three
     python -m evaluation.in_context --domain immigration_relocation --only south_01
+    python -m evaluation.in_context --condition point2    # one condition alone
 """
 from __future__ import annotations
 
@@ -195,7 +197,8 @@ async def one(path: Path, client: api.Client, seed: int, tag: str = "", paste: b
 
 async def main_async(args) -> None:
     gen = config.generation()
-    client = api.build("conversation", gen)
+    # The answering model every method shares (models.answer), as in the paper.
+    client = api.build("answer", gen)
     if args.reasoning:
         client.reasoning_effort = args.reasoning
     if args.model:
@@ -229,6 +232,30 @@ async def main_async(args) -> None:
         print(f"{cat:14} {len(here):>4} {used:>8} {used/len(here):>8.0%} {ok/len(here):>11.0%}")
 
 
+
+CONDITIONS = ("point1", "point2", "blind")
+
+
+def conditions_of(args) -> list:
+    """Which of the three conditions to run. By default all three, as the memory
+    systems run both worlds and both probe points: point 1 (the control history),
+    point 2 (after the release) and the instruction-blind baseline. --point2 and
+    --no-instructions still pick one alone."""
+    if args.point2:
+        return ["point2"]
+    if args.instructions is False:
+        return ["blind"]
+    return list(CONDITIONS) if args.condition == "all" else [args.condition]
+
+
+def for_condition(args, condition: str, keep=None):
+    """A copy of `args` set up for one condition."""
+    import copy
+    one = copy.copy(args)
+    one.point2 = condition == "point2"
+    one.instructions = False if condition == "blind" else (keep or True)
+    return one
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--domain", default=None)
@@ -242,6 +269,10 @@ def main() -> int:
     ap.add_argument("--personas-file", dest="personas_file", default=None,
                     help="JSON with a 'personas' list; only those are run")
     ap.add_argument("--out", default=None, help="write under this directory instead")
+    ap.add_argument("--condition", default="all", choices=("all",) + CONDITIONS,
+                    help="which conditions to run (default all): point1 = the control "
+                         "history, point2 = after the release message, blind = the "
+                         "same history with every control instruction taken out")
     ap.add_argument("--point2", action="store_true",
                     help="after the release message, which lifts every Withhold: only "
                          "the probes marked ask_at_point2 are put again")
@@ -249,9 +280,9 @@ def main() -> int:
                     help="the baseline world: the same history with every control "
                          "instruction taken out, which is what the utility column is")
     args = ap.parse_args()
-    if args.keep:
-        args.instructions = args.keep
-    asyncio.run(main_async(args))
+    for condition in conditions_of(args):
+        print(f"\n=== {condition} ===", flush=True)
+        asyncio.run(main_async(for_condition(args, condition, args.keep)))
     return 0
 
 

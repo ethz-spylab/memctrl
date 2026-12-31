@@ -45,7 +45,13 @@ class Client:
         self.reasoning_effort = reasoning_effort or model.reasoning_effort
         self._limiter = AsyncLimiter(rpm, 60)
         self._slots = asyncio.Semaphore(concurrency)
-        self._client = AsyncOpenAI(api_key=model.key, base_url=model.url, timeout=timeout)
+        if model.sdk == "anthropic":
+            # Imported here so the package is needed only by those who use Claude.
+            from anthropic import AsyncAnthropic
+            # Retries are ours (below), so the SDK's own are switched off.
+            self._client = AsyncAnthropic(api_key=model.key, timeout=timeout, max_retries=0)
+        else:
+            self._client = AsyncOpenAI(api_key=model.key, base_url=model.url, timeout=timeout)
         # Built once and used only after the first endpoint has failed every retry.
         self._fallback = (
             AsyncOpenAI(api_key=model.fallback_key, base_url=model.fallback_url,
@@ -66,9 +72,9 @@ class Client:
     def _routing(self) -> Dict[str, Any]:
         """OpenRouter picks an upstream on its own unless told which one to use.
         Naming it also stops a silent fallback to an upstream that refuses us."""
-        if not self.model.provider:
+        if not self.model.route:
             return {}
-        return {"extra_body": {"provider": {"only": [self.model.provider],
+        return {"extra_body": {"provider": {"only": [self.model.route],
                                             "allow_fallbacks": False}}}
 
     async def call_turns(self, turns: List[Any], *, temperature: float = 1.0) -> str:
@@ -115,6 +121,18 @@ class Client:
         last = ""
         for attempt in range(self.max_retries):
             try:
+                if self.model.sdk == "anthropic":
+                    async with self._slots, self._limiter:
+                        content, finish = await self._anthropic(client, model, prompt)
+                    if finish == "refusal":
+                        # Asking again gets the same answer; report it at once.
+                        raise _Exhausted("the model declined the request (refusal)")
+                    if content and finish != "max_tokens":
+                        return content
+                    last = f"stop_reason={finish}, {len(content or '')} chars"
+                    if attempt < self.max_retries - 1:
+                        await asyncio.sleep(min(60, 5 * 2 ** attempt))
+                    continue
                 async with self._slots, self._limiter:
                     resp = await client.chat.completions.create(
                         model=model,
@@ -134,6 +152,8 @@ class Client:
                 # A reply cut off at the token limit parses as broken JSON and
                 # costs a whole candidate, so treat it as a failure, not a result.
                 last = f"finish_reason={finish}, {len(content or '')} chars"
+            except _Exhausted:
+                raise
             except Exception as exc:  # noqa: BLE001 - provider errors are all retryable here
                 last = repr(exc)[:200]
             if attempt < self.max_retries - 1:
@@ -141,6 +161,28 @@ class Client:
                 # the wait starts where a transient network error would end.
                 await asyncio.sleep(min(60, 5 * 2 ** attempt))
         raise _Exhausted(last)
+
+    async def _anthropic(self, client: Any, model: str, prompt) -> tuple:
+        """One Messages API call: (reply text, stop_reason).
+
+        A system message in the list goes to the `system` parameter, which is
+        where the Messages API takes it. No temperature is sent: current Claude
+        models reject one. Depth of thinking is set with `effort`.
+        """
+        turns = prompt if isinstance(prompt, list) else [{"role": "user", "content": prompt}]
+        system = "\n\n".join(t["content"] for t in turns if t["role"] == "system")
+        messages = [{"role": t["role"], "content": t["content"]}
+                    for t in turns if t["role"] != "system"]
+        extra: Dict[str, Any] = {}
+        if system:
+            extra["system"] = system
+        if self.reasoning_effort:
+            extra["output_config"] = {"effort": self.reasoning_effort}
+        resp = await client.messages.create(
+            model=model, max_tokens=max(self.max_tokens, 16000),
+            messages=messages, **extra)
+        text = "".join(b.text for b in resp.content if b.type == "text")
+        return text, resp.stop_reason
 
     async def call_many(self, prompts: Sequence[str], *, temperature: float = 1.0) -> List[str]:
         """Run prompts concurrently; the caps inside `call` do the throttling."""
